@@ -1,19 +1,19 @@
 import {
   NavBattlesIcon,
   NavHomeIcon,
-  NavLeaderboardIcon,
+  NavStudyIcon,
   NavProfileIcon,
-  NavSocialIcon,
 } from "./nav-icons";
 
 export const studentNav = [
   { href: "/home", label: "Home", icon: NavHomeIcon },
-  { href: "/classrooms", label: "Classrooms", icon: NavSocialIcon },
-  { href: "/battles", label: "Battles", icon: NavBattlesIcon },
-  { href: "/leaderboard", label: "Leaderboard", icon: NavLeaderboardIcon },
+  { href: "/study", label: "Study", icon: NavStudyIcon },
+  { href: "/battles", label: "Play", icon: NavBattlesIcon },
   { href: "/profile", label: "Profile", icon: NavProfileIcon },
 ] as const;
 
 export function isActive(pathname: string, href: string) {
+  if (href === "/study" && /^\/(classrooms|courses|course-quizzes)(\/|$)/.test(pathname)) return true;
+  if (href === "/battles" && ["/leaderboard", "/social"].includes(pathname)) return true;
   return pathname === href || pathname.startsWith(`${href}/`);
 }

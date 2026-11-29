@@ -12,14 +12,14 @@ import { TopicMastery } from "@/components/lesson/topic-mastery";
 import { CourseLightAssignments } from "@/components/lesson/course-light-assignments";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { PageHeader, Progress } from "@/components/ui/misc";
+import { Progress } from "@/components/ui/misc";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
 import { resolveContinueLesson, resolveContinueLessonId } from "@/lib/continue-lesson";
 
-function BackToHome() {
+function BackToStudy() {
   return (
-    <Link href="/home" className="mb-4 inline-flex min-h-11 items-center gap-1 font-semibold text-brand-primary hover:underline">
-      <ArrowLeft className="size-4" aria-hidden /> Home
+    <Link href="/study" className="mb-4 inline-flex min-h-11 items-center gap-1 font-semibold text-brand-primary hover:underline">
+      <ArrowLeft className="size-4" aria-hidden /> Study
     </Link>
   );
 }
@@ -40,8 +40,8 @@ export default function CourseOverviewPage() {
   if (overview.data && overview.data.offering_id !== offeringId) {
     return (
       <>
-        <BackToHome />
-        <LoadingState variant="course" label="Opening your course…" />
+        <BackToStudy />
+        <LoadingState variant="course" label="Opening your courseâ€¦" />
       </>
     );
   }
@@ -52,7 +52,7 @@ export default function CourseOverviewPage() {
     if (isApiError(overview.error, "NOT_ENROLLED")) {
       return (
         <>
-          <BackToHome />
+          <BackToStudy />
           <EmptyState
             title="Enroll to open this course"
             description="You need to be enrolled to see lessons, assessments and your progress."
@@ -76,13 +76,13 @@ export default function CourseOverviewPage() {
     if (isApiError(overview.error, "CONTENT_UNAVAILABLE")) {
       return (
         <>
-          <BackToHome />
+          <BackToStudy />
           <EmptyState
             title={COPY.empty.contentRemoved}
             description="This course isn't available right now. Please check back later."
             action={
               <Button asChild>
-                <Link href="/home">Back to Home</Link>
+                <Link href="/study">Back to Study</Link>
               </Button>
             }
           />
@@ -91,7 +91,7 @@ export default function CourseOverviewPage() {
     }
     return (
       <>
-        <BackToHome />
+        <BackToStudy />
         <ErrorState error={overview.error} onRetry={() => void overview.refetch()} />
       </>
     );
@@ -99,8 +99,8 @@ export default function CourseOverviewPage() {
 
   return (
     <>
-      <BackToHome />
-      <LoadingState variant="course" label="Loading course…" />
+      <BackToStudy />
+      <LoadingState variant="course" label="Loading courseâ€¦" />
     </>
   );
 }
@@ -111,10 +111,10 @@ function courseStatsLine(data: CourseOverview): string | null {
   if (data.requirement_status) parts.push(`Status ${data.requirement_status}`);
   if (data.lecture_hours != null || data.practical_hours != null) {
     parts.push(
-      `Lecture ${data.lecture_hours ?? "—"} h · Practical ${data.practical_hours ?? "—"} h`,
+      `Lecture ${data.lecture_hours ?? "â€”"} h Â· Practical ${data.practical_hours ?? "â€”"} h`,
     );
   }
-  return parts.length ? parts.join(" · ") : null;
+  return parts.length ? parts.join(" Â· ") : null;
 }
 
 function primaryLessonCta(
@@ -149,16 +149,13 @@ function Overview({ data }: { data: CourseOverview }) {
 
   return (
     <>
-      <BackToHome />
-      <PageHeader
-        eyebrow={data.course.code}
-        title={data.course.title}
-        description={data.course.description ?? undefined}
-      />
-
-      {statsLine ? (
-        <p className="mb-4 text-sm text-ink-muted">{statsLine}</p>
-      ) : null}
+      <BackToStudy />
+      <header className="mb-4 grid gap-1 rounded-card bg-brand-primary p-4 text-white">
+        <p className="text-sm font-semibold">{data.course.code}</p>
+        <h1 className="break-words text-2xl font-bold">{data.course.title}</h1>
+        {statsLine && <p className="text-sm">{statsLine}</p>}
+      </header>
+      {data.course.description && <p className="mb-4 text-ink-muted">{data.course.description}</p>}
 
       {progress.lessons_total > 0 ? (
         <Card className="mb-5 border-line bg-surface-tint shadow-none">
@@ -184,7 +181,7 @@ function Overview({ data }: { data: CourseOverview }) {
                   </Link>
                 </Button>
               ) : progress.percent >= 100 ? (
-                <p className="text-sm font-medium text-success">All lessons complete — great work.</p>
+                <p className="text-sm font-medium text-success">All lessons complete â€” great work.</p>
               ) : null}
               <div className="flex flex-wrap gap-2">
                 {data.battle_ready ? (
@@ -194,8 +191,6 @@ function Overview({ data }: { data: CourseOverview }) {
                 ) : null}
                 <Button asChild variant="outline" size="sm">
                   <Link href={`/courses/${data.offering_id}/challenges`}>Course challenges</Link>
-                </Button>
-                <Button asChild variant="outline" size="sm">
                 </Button>
               </div>
             </div>

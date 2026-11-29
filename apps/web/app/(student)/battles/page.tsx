@@ -19,7 +19,7 @@ export default function BattlesPage() {
     <div className="battle-lobby flex flex-col gap-4">
       <header className="battle-hero">
         <div className="battle-hero-copy">
-          <h1>Battles</h1>
+          <h1>Play</h1>
           <p>1v1 quizzes. Earn XP for correct answers and match results.</p>
         </div>
       </header>
@@ -67,6 +67,7 @@ function Lobby() {
       <section aria-label="Challenges and recent battles" className="battle-community flex min-w-0 flex-col gap-4">
         <InvitationsPanel />
         <BattleHistory />
+        <Link href="/leaderboard" className="battle-friends-link">Leaderboard <ChevronRight size={18} aria-hidden /></Link>
         <Link
           href="/social"
           className="battle-friends-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[5px] focus-visible:outline-brand-primary"

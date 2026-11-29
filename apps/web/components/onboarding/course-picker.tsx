@@ -163,7 +163,7 @@ export function CoursePicker() {
       setProgress({ done: i + 1, total: ids.length });
     }
     if (Object.keys(failed).length === 0) {
-      router.push("/home");
+      router.push("/study");
       return;
     }
     setFailures(failed);
@@ -240,7 +240,7 @@ export function CoursePicker() {
 
           <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
             {choicesComplete && selectedCount === 0 ? <Button asChild variant="ghost">
-              <Link href="/home">Continue to home</Link>
+              <Link href="/study">Continue to Study</Link>
             </Button> : <p className="text-sm text-ink-muted">{choicesComplete ? "Save your selections to continue." : "Complete your elective choices to continue."}</p>}
             {selectable.length > 0 ? <Button onClick={() => void enrollSelected()} loading={running} disabled={selectedCount === 0 || !choicesComplete}>
               Add electives and continue

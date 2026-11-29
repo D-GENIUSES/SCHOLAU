@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { type ReactNode, useState } from "react";
+import { StudentFeed } from "@/components/home/student-feed";
 import { CourseLearningMap } from "@/components/home/course-learning-map";
 import { CourseSelector } from "@/components/home/course-selector";
 import { StreakFlame } from "@/components/icons/streak-flame";
@@ -27,6 +28,14 @@ export function GuestExperience() {
   let content: ReactNode;
 
   switch (view) {
+    case "study":
+      pathname = "/study";
+      content = <GuestHome course={course} />;
+      break;
+    case "classrooms":
+      pathname = "/classrooms";
+      content = <section className="account-prompt"><h1>Classes</h1><p>Sign in to join your classroom.</p><AccountLinks next={pathname} /></section>;
+      break;
     case "battles":
       pathname = "/battles";
       content = <GuestBattles />;
@@ -44,7 +53,7 @@ export function GuestExperience() {
       break;
     }
     default:
-      content = <GuestHome course={course} />;
+      content = <div className="mx-auto grid w-full max-w-3xl gap-6"><StudentFeed /></div>;
   }
 
   return <ShellFrame guest pathname={pathname} guestControls={<GuestControls next={pathname} />}>{content}</ShellFrame>;
