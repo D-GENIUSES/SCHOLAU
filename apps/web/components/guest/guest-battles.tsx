@@ -8,8 +8,8 @@ import { Button } from "@/components/ui/button";
 
 const sampleBattle: Pick<Battle, "participants"> = {
   participants: [
-    { seat: 1, display_name: "Ada M.", avatar_path: null, is_me: true, ready: true, forfeited: false, correct_count: null },
-    { seat: 2, display_name: "Tobi A.", avatar_path: null, is_me: false, ready: true, forfeited: false, correct_count: null },
+    { seat: 1, display_name: "Learner 1", avatar_path: null, is_me: true, ready: true, forfeited: false, correct_count: null },
+    { seat: 2, display_name: "Learner 2", avatar_path: null, is_me: false, ready: true, forfeited: false, correct_count: null },
   ],
 };
 

@@ -1,40 +1,50 @@
-import type { CourseOverview, HomeSummary, LeaderboardRow } from "@scholau/api";
+import type { HomeSummary } from "@scholau/api";
 
+/** Real public course samples available to visitors without an account. */
 export const guestCourses = [
-  { id: "1", title: "Course 1" },
-  { id: "2", title: "Course 2" },
-  { id: "3", title: "Course 3" },
+  {
+    id: "sta-111",
+    code: "STA 111",
+    title: "Descriptive Statistics",
+    description: "Practice lessons for STA 111 Descriptive Statistics at Adeleke University. These are study notes, not past examination papers.",
+    topics: 11,
+    lessons: 22,
+    questions: 104,
+  },
+  {
+    id: "sta-112",
+    code: "STA 112",
+    title: "Probability I",
+    description: "Practice lessons for STA 112 Probability I at Adeleke University. These are study notes, not past papers.",
+    topics: 20,
+    lessons: 40,
+    questions: 198,
+  },
+  {
+    id: "sta-121",
+    code: "STA 121",
+    title: "Statistical Inference I",
+    description: "Practice lessons for STA 121 Statistical Inference I at Adeleke University. These are study notes, not past papers.",
+    topics: 11,
+    lessons: 22,
+    questions: 98,
+  },
+  {
+    id: "bio-101",
+    code: "BIO 101",
+    title: "General Biology I",
+    description: "BIO 101 lessons from the chapter 1–7 notes. Practice questions, not past papers.",
+    topics: 7,
+    lessons: 21,
+    questions: 10,
+  },
 ] as const;
 
-export const guestCourseOptions = guestCourses.map(({ id, title }): HomeSummary["enrolled_courses"][number] => ({
-  offering_id: id,
-  course_id: id,
-  code: id,
-  title,
-  lessons_total: 15,
+export const guestCourseOptions: HomeSummary["enrolled_courses"] = guestCourses.map((course) => ({
+  offering_id: course.id,
+  course_id: course.id,
+  code: course.code,
+  title: course.title,
+  lessons_total: course.lessons,
   lessons_completed: 0,
 }));
-
-export const guestModules: CourseOverview["modules"] = [1, 2, 3, 4, 5].map((topic) => ({
-  id: `guest-topic-${topic}`,
-  position: topic,
-  title: `Topic ${topic}`,
-  lessons: [1, 2, 3].map((lesson) => ({
-    lesson_id: `guest-${topic}-${lesson}`,
-    lesson_version_id: `guest-${topic}-${lesson}`,
-    position: lesson,
-    title: `Lesson ${lesson}`,
-    objective: "",
-    estimated_minutes: 1,
-    state: "not_started",
-    completed_at: null,
-  })),
-}));
-
-export const guestRanking: LeaderboardRow[] = [
-  { rank: 1, user_id: "guest-1", display_name: "Ada M.", xp_total: 1280 },
-  { rank: 2, user_id: "guest-2", display_name: "Tobi A.", xp_total: 1050 },
-  { rank: 3, user_id: "guest-3", display_name: "Sam K.", xp_total: 940 },
-  { rank: 4, user_id: "guest-4", display_name: "Nora E.", xp_total: 820 },
-  { rank: 5, user_id: "guest-5", display_name: "Mika O.", xp_total: 710 },
-].map((row) => ({ ...row, is_me: false, avatar_path: null }));
