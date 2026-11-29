@@ -114,7 +114,7 @@ export function TimetablePage() {
   }
 
   const scheduleGrid = <div className={styles.calendarScroll}>
-    <div className={styles.calendar} style={{ "--day-count": days.length, "--hour-height": `${hourHeight}px` } as CSSProperties}>
+    <div className={styles.calendar} style={{ "--day-count": days.length, "--hour-height": `${hourHeight}px` } as CSSProperties & { "--day-count": number; "--hour-height": string }}>
       <div className={styles.dayHeader}>
         <span className={styles.corner} />
           {days.map(day => <span className={styles.dayName} key={day.key}>{day.short}</span>)}
