@@ -1,8 +1,5 @@
-import { GetObjectCommand } from "@aws-sdk/client-s3";
-import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
 import { NextRequest, NextResponse } from "next/server";
 import { getRequestSupabase } from "@/lib/supabase/request";
-import { getR2Storage } from "@/lib/r2-storage";
 import { UUID_PATTERN } from "@/lib/lesson-asset-path";
 
 export const runtime = "nodejs";
@@ -22,16 +19,9 @@ export async function GET(request: NextRequest) {
       if (error) return reply("Course materials could not be loaded. Check your enrollment or try again.", 403);
       return NextResponse.json({ items: data.items }, { headers });
     }
-    const { data, error } = await client.rpc("get_course_material_access_v1", { p_offering_id: offeringId, p_sha256: material });
-    if (error || !data?.object_key) return reply("This material is not available for your account.", 403);
-    const { client: storage, bucket } = getR2Storage();
-    const filename = String(data.filename).replace(/[\r\n]/g, "");
-    const signedUrl = await getSignedUrl(storage, new GetObjectCommand({
-      Bucket: bucket, Key: data.object_key,
-      ResponseContentDisposition: `attachment; filename="course-material"; filename*=UTF-8''${encodeURIComponent(filename).replace(/'/g, "%27")}`,
-      ResponseCacheControl: "private, no-store",
-    }), { expiresIn: 300 });
-    return new NextResponse(null, { status: 303, headers: { ...headers, Location: signedUrl } });
+    // Source originals are staff review evidence. Students read the published
+    // lessons in-app; never issue a storage URL from this student endpoint.
+    return reply("Read course materials inside ScholAu. Source downloads are not available.", 403);
   } catch (error) {
     if (error instanceof Error && error.message === "INVALID_BEARER_TOKEN") return reply("Sign in to continue.", 401);
     return reply("Course material access is temporarily unavailable.", 503);

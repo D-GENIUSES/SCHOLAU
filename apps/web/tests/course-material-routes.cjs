@@ -53,6 +53,8 @@ const bundle = {course_code:'COS 101',materials:[{sha256:sha,object_key:`course-
   user=false;assert.equal((await materialRoute.GET(get('offeringId='+offering))).status,401);user=true;
   const list = await materialRoute.GET(get('offeringId='+offering));assert.equal(list.status,200);assert.equal((await list.json()).items.length,1);
   role=false;assert.equal((await materialRoute.GET(get(`offeringId=${offering}&material=${sha}`))).status,403);assert.equal(signed,0);role=true;
-  const download = await materialRoute.GET(get(`offeringId=${offering}&material=${sha}`));assert.equal(download.status,303);assert.equal(signed,1);assert.equal(download.headers.get('cache-control'),'private, no-store');
-  console.log('Passed API checks: origin, authentication, administrator gate, missing/corrupt R2 object, dry run, publication, invalid path, enrollment authorization, list, and private signed download.');
+  calls=[];
+  const download = await materialRoute.GET(get(`offeringId=${offering}&material=${sha}`));assert.equal(download.status,403);assert.equal(signed,0);assert.equal(calls.length,0);assert.equal(download.headers.get('location'),null);assert.equal(download.headers.get('cache-control'),'private, no-store');
+  assert.ok(!(await download.text()).includes('object_key'));
+  console.log('Passed API checks: origin, authentication, administrator gate, missing/corrupt R2 object, dry run, publication, invalid path, list, and blocked student source downloads without storage access.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

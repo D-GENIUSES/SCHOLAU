@@ -1,50 +1,44 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, BookOpen, Download, FileQuestion, FileText, ListChecks } from "lucide-react";
-import { useEffect, useState } from "react";
-
-type Material = { id: string; filename: string; bytes: number };
-type Category = "Course outline" | "Past questions" | "Practice & assignments" | "Lecture material";
-const categoryOrder: Category[] = ["Course outline", "Past questions", "Practice & assignments", "Lecture material"];
-
-function category(filename: string): Category {
-  if (/outline|syllabus|course.?plan/i.test(filename)) return "Course outline";
-  if (/past[\s_-]*questions?|question[\s_-]*paper|exams?|examination/i.test(filename)) return "Past questions";
-  if (/practice|quiz|mcq|assignment|tutorial|sample.?question/i.test(filename)) return "Practice & assignments";
-  return "Lecture material";
-}
-
-function cleanName(filename: string) {
-  return filename.replace(/\.[^.]+$/, "").replace(/[_]+/g, " ").replace(/\s+/g, " ").trim() || filename;
-}
+import { ArrowLeft, BookOpen, Check, ChevronRight } from "lucide-react";
+import { use } from "react";
+import { useCourseOverview } from "@scholau/api/react";
+import { ErrorState, LoadingState } from "@/components/ui/states";
+import { courseMaterialOutline } from "@/lib/course-material-outline";
+import styles from "./materials.module.css";
 
 export default function CourseMaterialsPage({ params }: { params: Promise<{ offeringId: string }> }) {
-  const [offeringId, setOfferingId] = useState("");
-  const [items, setItems] = useState<Material[]>([]);
-  const [error, setError] = useState("");
-  const [retry, setRetry] = useState(0);
-  useEffect(() => {
-    const controller = new AbortController();
-    void params.then(({ offeringId: id }) => {
-      setOfferingId(id);
-      return fetch(`/api/course-materials?offeringId=${encodeURIComponent(id)}`, { credentials: "same-origin", signal: controller.signal });
-    }).then(async response => {
-      if (!response) return;
-      if (!response.ok) throw new Error("Course materials could not be loaded.");
-      const body = await response.json();
-      if (!controller.signal.aborted) setItems(Array.isArray(body.items) ? body.items : []);
-    }).catch(() => { if (!controller.signal.aborted) setError("Course materials could not be loaded. Please try again."); });
-    return () => controller.abort();
-  }, [params, retry]);
-  const groups = categoryOrder.map(label => ({ label, items: items.filter(item => category(item.filename) === label) })).filter(group => group.items.length);
-  return <main className="course-subpage course-materials-page">
-    <Link className="course-subpage-back" href={`/study/courses/${offeringId}`}><ArrowLeft size={18}/> Course</Link>
-    <header><p>Study</p><h1>Course Material</h1><span>{items.length ? `${items.length} published ${items.length === 1 ? "item" : "items"}` : "Files grouped by topic and type"}</span></header>
-    {error ? <p className="course-materials-error" role="status">{error} <button type="button" onClick={() => { setError(""); setRetry(value => value + 1); }}>Try again</button></p> : null}
-    {groups.length ? <div className="course-material-groups">{groups.map(group => {
-      const Icon = group.label === "Past questions" ? FileQuestion : group.label === "Course outline" ? ListChecks : group.label === "Practice & assignments" ? FileText : BookOpen;
-      return <section key={group.label} aria-labelledby={`material-${group.label}`}><h2 id={`material-${group.label}`}><span>{group.label}</span><small>{group.items.length}</small></h2><ul className="course-resource-list">{group.items.map(item => <li key={item.id}><Icon size={19} aria-hidden/><span><strong>{cleanName(item.filename)}</strong><small>{Math.max(1, Math.round(item.bytes / 1024))} KB</small></span><a href={`/api/course-materials?offeringId=${encodeURIComponent(offeringId)}&material=${encodeURIComponent(item.id)}`} aria-label={`Open ${cleanName(item.filename)}`}><Download size={17}/></a></li>)}</ul></section>;
-    })}</div> : !error ? <div className="course-subpage-empty"><BookOpen size={28}/><strong>No course material yet</strong><p>Published notes, outlines and practice papers will appear here.</p></div> : null}
+  const { offeringId } = use(params);
+  const overview = useCourseOverview(offeringId);
+  const data = overview.data;
+  const modules = courseMaterialOutline(data?.modules ?? []);
+  const count = modules.reduce((total, module) => total + module.lessons.length, 0);
+  const coursePath = `/study/courses/${data?.offering_id ?? offeringId}`;
+
+  return <main className={styles.page}>
+    <header className={styles.header}>
+      <Link href={coursePath} aria-label="Back to course"><ArrowLeft size={19} /></Link>
+      <h1>{data ? `${data.course.code} Course Material` : "Course Material"}</h1>
+    </header>
+    {overview.isPending ? <LoadingState label="Loading course material…" /> : null}
+    {overview.isError ? <ErrorState error={overview.error} onRetry={() => void overview.refetch()} /> : null}
+    {data && count === 0 ? <div className="course-subpage-empty"><BookOpen size={28} /><strong>No course material yet</strong><p>Published lessons will appear here, organised by topic.</p></div> : null}
+    {data && count > 0 ? <div className={styles.topics}>
+      {modules.map((module, index) => <section key={module.id} aria-labelledby={`topic-${module.id}`}>
+        <h2 className={styles.topic} id={`topic-${module.id}`}><span>Topic {index + 1}</span>{module.title}</h2>
+        <ul className={styles.list}>{module.lessons.map(lesson => <li key={lesson.lesson_id}>
+          <Link className={styles.row} href={`/study/lessons/${lesson.lesson_id}`}>
+            <span className={styles.cover} aria-hidden="true"><BookOpen size={27} strokeWidth={1.5} /></span>
+            <span className={styles.content}>
+              <strong>{lesson.title}</strong>
+              <span className={styles.metadata}><span>Lesson notes</span>{lesson.estimated_minutes > 0 ? <span>{lesson.estimated_minutes} min</span> : null}</span>
+              <span className={styles.progressLine}><span className={styles.track} role="progressbar" aria-label={`${lesson.title} completion`} aria-valuemin={0} aria-valuemax={100} aria-valuenow={lesson.progress}><span style={{ width: `${lesson.progress}%` }} /></span><span className={styles.percent}>{lesson.progress}%</span></span>
+            </span>
+            {lesson.progress === 100 ? <Check className={styles.done} size={17} aria-label="Completed" /> : <ChevronRight className={styles.chevron} size={16} aria-hidden="true" />}
+          </Link>
+        </li>)}</ul>
+      </section>)}
+    </div> : null}
   </main>;
 }
