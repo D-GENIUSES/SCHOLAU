@@ -33,7 +33,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
     </Link>
 
   </>;
-  return <div className="student-shell">
+  return <div className={cn("student-shell", isHome && "home-shell", isStudy && "study-shell")}>
     <aside className="desktop-sidebar"><Link href={destination("/home")} aria-label="ScholAu home" className="sidebar-logo"><Logo /></Link>
       <nav aria-label="Main" className="sidebar-nav">{studentNav.map(({ href, label, icon: Icon }) => <Link key={href} href={destination(href)} aria-current={isActive(pathname, href) ? "page" : undefined} className={cn("sidebar-link", isActive(pathname, href) && "is-active")}><Icon className="size-5" /><span>{label}</span>{isActive(pathname, href) ? <ChevronRight className="ml-auto size-4" aria-hidden /> : null}</Link>)}
       {isAdmin ? <Link href="/admin" className="sidebar-link"><Shield className="size-5" aria-hidden />Admin</Link> : null}</nav>

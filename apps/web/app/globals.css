@@ -1147,6 +1147,102 @@
   .home-action-tile { padding-inline: 10px; gap: 8px; }
   .home-action-tile strong, .home-action-tile small { overflow-wrap: anywhere; }
 }
+.home-shell .student-feed { gap: 12px; }
+.home-shell .student-feed > header > a { gap: 6px; font-size: 13px; }
+.home-shell .student-feed > header > a > span { width: 38px; height: 38px; font-size: 14px; }
+.home-shell .student-continue > div:first-child h1 { font-size: 15px; }
+.home-shell .student-continue > div:first-child a { font-size: 12px; }
+.home-shell .student-course-chip { min-width: 64px; height: 30px; font-size: 10px; }
+.home-shell .student-course-card { gap: 10px; padding: 12px; border-radius: 15px; }
+.home-shell .student-course-card strong { font-size: 13px; }
+.home-shell .student-course-card p { margin-top: 3px; font-size: 10px; }
+.home-shell .student-course-icon { width: 48px; height: 58px; }
+.home-shell .student-course-icon svg { width: 19px; height: 19px; }
+.home-shell .student-course-progress { height: 5px; margin-top: 5px; }
+.home-shell .student-course-action { min-height: 36px; gap: 5px; padding-inline: 10px; font-size: 11px; }
+.home-shell .student-course-action svg { width: 14px; height: 14px; }
+.home-shell #plan-your-day { border-radius: 15px; padding: 12px; }
+.home-shell #plan-your-day h2 { font-size: 14px; }
+.home-shell #plan-your-day > p { font-size: 10px; }
+.home-shell .student-calendar-icon { font-size: 46px; }
+.home-shell #plan-your-day strong { font-size: 13px; }
+.home-shell #plan-your-day .text-xs { font-size: 10px; }
+.home-shell #plan-your-day > div button { min-height: 34px; padding: 0 10px; font-size: 11px; }
+.home-shell #plan-your-day > div button svg { width: 12px; height: 12px; }
+.home-shell #plan-your-day form,
+.home-shell #plan-your-day details { font-size: 11px; }
+.home-shell #plan-your-day input { min-height: 36px; font-size: 12px; }
+.home-shell .student-home-extras { gap: 10px; }
+.home-shell .student-audio-card { border-radius: 16px; }
+.home-shell .student-audio-label { padding: 11px 12px 6px; }
+.home-shell .student-audio-label span { padding: 4px 9px; font-size: 8px; }
+.home-shell .student-audio-main { grid-template-columns: 42px minmax(0, 1fr) auto; gap: 9px; padding: 8px 12px 12px; }
+.home-shell .student-audio-icon { width: 42px; height: 42px; border-width: 4px; }
+.home-shell .student-audio-icon svg { width: 18px; height: 18px; }
+.home-shell .student-audio-copy h2 { font-size: 13px; }
+.home-shell .student-audio-copy p { font-size: 10px; }
+.home-shell .student-audio-try { min-height: 36px; gap: 5px; padding-inline: 10px; font-size: 11px; }
+.home-shell .student-audio-try svg { width: 15px; height: 15px; }
+.home-shell .student-audio-notice { font-size: 10px; }
+.home-shell .student-audio-all { min-height: 40px; font-size: 11px; }
+.home-shell .student-home-action-grid { gap: 8px; }
+.home-shell .student-home-action { min-height: 124px; gap: 6px; padding: 11px; border-radius: 16px; }
+.home-shell .student-home-action-icon { width: 38px; height: 38px; }
+.home-shell .student-home-action-icon svg { width: 18px; height: 18px; }
+.home-shell .student-home-action-arrow { top: 13px; right: 12px; width: 16px; height: 16px; }
+.home-shell .student-home-action strong { font-size: 12px; }
+.home-shell .student-home-action > span:last-child { font-size: 10px; }
+.home-shell .header-account .notification-button { width: 36px; height: 36px; }
+.home-shell .header-account .notification-button svg,
+.home-shell .header-streak > svg { width: 17px; height: 17px; }
+.home-shell .header-streak { min-width: 38px; height: 36px; gap: 3px; font-size: 12px; }
+.home-shell .nav-icon { flex-basis: 24px; width: 40px; height: 24px; }
+.home-shell .nav-icon-svg { width: 18px; height: 18px; }
+.home-shell .nav-label { font-size: 10px; line-height: 12px; }
+.home-shell .mobile-navigation a { min-height: 50px; gap: 2px; }
+
+.study-shell .study-index { gap: 14px; }
+.study-shell .study-page-heading h1 { font-size: 20px; }
+.study-shell .study-semester-card { padding: 16px 17px; border-radius: 16px; }
+.study-shell .study-semester-kicker { font-size: 11px; }
+.study-shell .study-semester-heading h2 { font-size: 18px; }
+.study-shell .study-semester-name { font-size: 12px; }
+.study-shell .study-semester-change { min-height: 32px; gap: 5px; padding-inline: 9px; font-size: 10px; }
+.study-shell .study-semester-change svg { width: 13px; height: 13px; }
+.study-shell .study-semester-error { font-size: 11px; }
+.study-shell .study-semester-stats { gap: 8px; margin-top: 16px; padding-top: 12px; }
+.study-shell .study-semester-stats strong { font-size: 16px; }
+.study-shell .study-semester-stats span { font-size: 10px; }
+.study-shell .study-tools-panel,
+.study-shell .study-courses-section { border-radius: 16px; padding: 12px; }
+.study-shell .study-tools-heading { min-height: 30px; font-size: 14px; }
+.study-shell .study-tools-heading svg { width: 16px; height: 16px; }
+.study-shell .study-tools-grid { gap: 8px 5px; }
+.study-shell .study-tool { min-height: 70px; gap: 5px; border-radius: 12px; }
+.study-shell .study-tool-icon { width: 36px; height: 36px; }
+.study-shell .study-tool-icon svg { width: 18px; height: 18px; }
+.study-shell .study-tool-label { font-size: 10px; }
+.study-shell .study-courses-section { gap: 10px; }
+.study-shell .study-courses-heading { gap: 7px; }
+.study-shell .study-courses-heading h2 { font-size: 14px; }
+.study-shell .study-course-heading-actions { gap: 5px; }
+.study-shell .study-classrooms-link { min-height: 30px; gap: 3px; font-size: 9px; }
+.study-shell .study-classrooms-link svg { width: 12px; height: 12px; }
+.study-shell .study-edit-courses { min-height: 30px; padding-inline: 9px; font-size: 10px; }
+.study-shell .study-course-list { gap: 7px; }
+.study-shell .study-course-row { grid-template-columns: 33px minmax(0, 1fr) 16px; gap: 8px; padding: 8px 9px; border-radius: 12px; }
+.study-shell .study-course-number { width: 32px; height: 32px; border-radius: 9px; font-size: 12px; }
+.study-shell .study-course-copy { gap: 3px; }
+.study-shell .study-course-meta { gap: 6px; }
+.study-shell .study-course-meta strong { font-size: 11px; }
+.study-shell .study-course-lessons { padding: 2px 6px; font-size: 8px; }
+.study-shell .study-course-title { font-size: 10px; }
+.study-shell .study-course-chevron { width: 16px; height: 16px; }
+.study-shell .study-empty-courses { font-size: 12px; }
+.study-shell .nav-icon { flex-basis: 24px; width: 40px; height: 24px; }
+.study-shell .nav-icon-svg { width: 18px; height: 18px; }
+.study-shell .nav-label { font-size: 10px; line-height: 12px; }
+.study-shell .mobile-navigation a { min-height: 50px; gap: 2px; }
 
 .answer-correct-tick { display: inline-flex; color: #16834a; animation: answer-tick-pop 360ms ease-out both; }
 @keyframes answer-tick-pop { 0% { transform: scale(.65); opacity: .3; } 65% { transform: scale(1.14); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
