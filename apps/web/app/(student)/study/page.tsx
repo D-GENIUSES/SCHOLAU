@@ -37,7 +37,7 @@ export default function StudyIndexPage() {
   if (summary.isError) return <ErrorState error={summary.error} title="Could not load your study page" />;
 
   const tools = [
-    { label: "Timetable", icon: CalendarDays, href: "/home#plan-your-day" },
+    { label: "Timetable", icon: CalendarDays, href: "/timetable" },
     { label: "Tasks", icon: ListChecks, href: "/home#plan-your-day" },
     { label: "Calendar", icon: CalendarRange, href: "/home#plan-your-day" },
     { label: "Countdown", icon: Clock3, href: "/home#plan-your-day" },

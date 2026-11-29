@@ -7,7 +7,7 @@ import { useLesson } from "@scholau/api/react";
 import type { HomeSummary, Lesson } from "@scholau/api";
 import { ReportDialog } from "@/components/report-dialog";
 
-type Kind = "Timetable" | "Task" | "Countdown";
+type Kind = "Task" | "Countdown";
 type Entry = { title: string; date: string; kind: Kind };
 function localDate() {
   const d = new Date();
@@ -45,7 +45,7 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
   const resume = summary?.continue_learning;
   const course = courses.find(c => c.offering_id === selected) ?? courses.find(c => c.offering_id === resume?.offering_id) ?? courses[0];
   const lesson = resume && course?.offering_id === resume.offering_id ? resume : null;
-  const href = lesson ? `/study/lessons/${lesson.lesson_id}` : course ? `/study/courses/${course.offering_id}` : summary ? "/onboarding/courses" : "/courses";
+  const href = course ? `/study/courses/${course.offering_id}` : summary ? "/onboarding/courses" : "/courses";
   const name = summary?.display_name?.trim().split(/\s+/)[0] || "there";
   const [kind, choose] = useState<Kind | null>(null);
   const key = "scholau:planner:" + (owner ?? "guest");
@@ -72,7 +72,7 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
         <div className="flex min-w-0 items-center gap-3">
           <span className="student-course-icon grid shrink-0 place-items-center rounded-control border border-line bg-white text-brand-primary"><FileText size={24}/></span>
           <div className="min-w-0 flex-1">
-            <strong className="block truncate">{lesson?.title || course?.title || (summary ? "Choose your courses" : "Explore course samples")}</strong>
+            <strong className="block truncate">{course?.title || (summary ? "Choose your courses" : "Explore course samples")}</strong>
             {course && <><p className="mt-1 text-xs text-ink-muted">{course.lessons_completed} of {course.lessons_total} lessons completed</p><progress aria-label="Course progress" className="student-course-progress mt-2 w-full accent-brand-primary" value={course.lessons_completed} max={course.lessons_total || 1}/></>}
           </div>
         </div>
@@ -90,7 +90,7 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
     <section id="plan-your-day" className="rounded-card border border-line bg-white p-4">
       <h2 className="font-semibold">Plan your day</h2><p suppressHydrationWarning className="text-xs text-ink-muted">{new Date().toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})}</p>
       {todays.length ? <ul className="my-4 grid gap-2">{todays.map((e,i)=><li key={i}><small>{e.kind}</small> · {e.title}</li>)}</ul> : <div className="grid justify-items-center gap-2 py-5 text-center"><span className="student-calendar-icon" aria-hidden="true">🗓️</span><strong className="text-sm">Nothing planned yet</strong><p className="text-xs text-ink-muted">Add a timetable, task or countdown.</p></div>}
-      <div className="flex flex-wrap justify-center gap-2">{(["Timetable","Task","Countdown"] as const).map(k=><button key={k} type="button" onClick={()=>choose(k)} className="inline-flex items-center gap-1 rounded-full border border-brand-primary px-3 py-2 text-xs text-brand-primary"><Plus size={13}/>{k}</button>)}</div>
+      <div className="flex flex-wrap justify-center gap-2">{(["Timetable","Task","Countdown"] as const).map(k=>k === "Timetable" ? <Link key={k} href="/timetable" className="inline-flex items-center gap-1 rounded-full border border-brand-primary px-3 py-2 text-xs text-brand-primary"><Plus size={13}/>{k}</Link> : <button key={k} type="button" onClick={()=>choose(k)} className="inline-flex items-center gap-1 rounded-full border border-brand-primary px-3 py-2 text-xs text-brand-primary"><Plus size={13}/>{k}</button>)}</div>
       {kind && <form key={kind} className="mt-4 grid gap-2" onSubmit={event=>{
         event.preventDefault(); const data = new FormData(event.currentTarget); const title = String(data.get("title")).trim(); if (!title) return;
         const next = [...entries,{title,date:String(data.get("date")),kind}];

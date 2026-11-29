@@ -1,7 +1,7 @@
 .page {
   width: min(100%, 820px);
   margin: 0 auto;
-  padding-bottom: 28px;
+  padding: 0 12px 28px;
   color: var(--color-ink);
 }
 .header {
@@ -9,8 +9,8 @@
   grid-template-columns: 42px minmax(0, 1fr) 42px;
   align-items: center;
   gap: 10px;
-  min-height: 80px;
-  margin-bottom: 28px;
+  min-height: 62px;
+  margin-bottom: 18px;
   border-bottom: 1px solid var(--color-line);
 }
 .header h1 {
@@ -29,23 +29,22 @@
   background: var(--color-surface-card);
   color: var(--color-brand-primary);
 }
+.groups { display: grid; gap: 18px; }
 .list {
   display: grid;
-  gap: 18px;
+  gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.paperSection { display: grid; gap: 10px; margin-bottom: 22px; }
-.paperSection h2 { margin: 0; font-size: 14px; font-weight: 650; }
-.paperCopy { display: grid; flex: 1; min-width: 0; gap: 3px; }
-.paperCopy small { color: var(--color-ink-muted); font-size: 12px; }
+.paperSection { display: grid; gap: 9px; }
+.paperSection h2 { margin: 0; font-size: 13px; font-weight: 650; }
 .card {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 16px;
   min-height: 88px;
-  padding: 20px 30px;
+  padding: 16px 18px;
   border: 1px solid var(--color-line);
   border-radius: 17px;
   background: var(--color-surface-card);
@@ -66,7 +65,7 @@
   flex: 1;
   min-width: 0;
   overflow-wrap: anywhere;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: .02em;
@@ -83,6 +82,9 @@
 .empty strong { color: var(--color-ink); }
 .empty p { max-width: 340px; margin: 0; font-size: 14px; }
 @media (max-width: 480px) {
-  .card { gap: 18px; padding: 18px 22px; }
+  .header { min-height: 58px; margin-bottom: 16px; }
+  .card { gap: 14px; padding: 15px 14px; }
+  .title { font-size: 12px; }
+  .list { gap: 14px; }
 }
 
