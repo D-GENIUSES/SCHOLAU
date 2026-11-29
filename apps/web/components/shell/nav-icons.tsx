@@ -1,5 +1,5 @@
 import type { SVGProps } from "react";
-import { Swords } from "lucide-react";
+import { BookOpen, Swords } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 type NavIconProps = SVGProps<SVGSVGElement> & { className?: string };
@@ -49,22 +49,7 @@ export function NavSocialIcon({ className, ...props }: NavIconProps) {
 
 /** Open book — used in app chrome / course links. */
 export function NavStudyIcon({ className, ...props }: NavIconProps) {
-  return (
-    <svg {...iconProps(className, props)}>
-      <path
-        d="M12 4.2c-4.35 0-7.75 1.25-7.75 2.85V18.4c0 .75.62 1.35 1.38 1.35.42 0 .82-.2 1.08-.52L12 16.5l5.29 3.73c.26.32.66.52 1.08.52.76 0 1.38-.6 1.38-1.35V7.05c0-1.6-3.4-2.85-7.75-2.85Z"
-        fill="currentColor"
-      />
-      <path
-        d="M12 4.2v14.8M5.63 7.05 12 9.85l6.37-2.8M5.63 17.55 12 14.75l6.37 2.8"
-        stroke="currentColor"
-        strokeWidth="1.15"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        opacity="0.28"
-      />
-    </svg>
-  );
+  return <BookOpen {...props} size={24} strokeWidth={1.8} className={cn("shrink-0", className)} aria-hidden />;
 }
 
 export function NavBattlesIcon({ className, ...props }: NavIconProps) {
@@ -74,14 +59,18 @@ export function NavBattlesIcon({ className, ...props }: NavIconProps) {
 export function NavLeaderboardIcon({ className, ...props }: NavIconProps) {
   return (
     <svg {...iconProps(className, props)}>
-      <rect x="3.5" y="12" width="5" height="9" rx="1.2" fill="currentColor" opacity="0.45" />
-      <rect x="9.5" y="5" width="5" height="16" rx="1.2" fill="currentColor" />
-      <rect x="15.5" y="9" width="5" height="12" rx="1.2" fill="currentColor" opacity="0.65" />
       <path
-        d="M12 2.5 13.1 5h2.4l-2 1.5.8 2.4L12 7.4 9.7 8.9l.8-2.4-2-1.5h2.4L12 2.5Z"
-        fill="currentColor"
-        opacity="0.9"
+        d="M7.1 4.5h9.4c2.3 0 3.9 1.6 3.9 3.9v5.4c0 4.3-3.7 7.7-8.5 7.7s-8.5-3.4-8.5-7.7V8.4c0-2.3 1.5-3.9 3.7-3.9Z"
+        fill="#e7a08a"
+        stroke="#cd8874"
+        strokeWidth="0.7"
       />
+      <path
+        d="M9.2 7.2h5.1c1.4 0 2.2.9 2.2 2.1v2.1c0 2.4-1.7 4-4.4 4H9.2V7.2Z"
+        fill="#d48a74"
+        opacity="0.76"
+      />
+      <path d="M6.1 6.1c.5-.5 1.1-.7 2-.7h.6v13.8c-2-.9-3.2-2.9-3.2-5.3V8.4c0-1 .2-1.7.6-2.3Z" fill="#f2b19c" opacity="0.56" />
     </svg>
   );
 }

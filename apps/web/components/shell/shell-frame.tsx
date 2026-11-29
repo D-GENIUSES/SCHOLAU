@@ -11,15 +11,22 @@ import { isActive, studentNav } from "./nav-items";
 import type { Streak } from "@scholau/api";
 import { StreakBadge } from "./streak-badge";
 import { NavbarPeopleSearch } from "./people-search";
+import { NavLeaderboardIcon } from "./nav-icons";
 
 export function ShellFrame({ children, pathname = "/home", displayName = "", unread = 0, isAdmin = false, guest = false, avatarPath = null, streak, guestControls }: {
   children: ReactNode; pathname?: string; displayName?: string; unread?: number; isAdmin?: boolean; guest?: boolean; avatarPath?: string | null; streak?: Streak; guestControls?: ReactNode;
 }) {
   const destination = (href: string) => guest ? href === "/home" ? "/home" : `/home?view=${href.slice(1)}` : href;
+  const isHome = pathname === "/home";
+  const isStudy = pathname === "/study";
   const activeLabel = studentNav.find((item) => isActive(pathname, item.href))?.label ?? "Home";
   const account = guest ? guestControls ?? <Button asChild size="sm"><Link href="/sign-in">Sign in</Link></Button> : <>
-    <NavbarPeopleSearch />
+    {!isHome && !isStudy ? <NavbarPeopleSearch /> : null}
     {streak ? <StreakBadge streak={streak} /> : null}
+    <Link href="/leaderboard" className="notification-button header-leaderboard-button" aria-label="Leaderboard">
+      <NavLeaderboardIcon className="size-5" />
+      <span aria-hidden className="leaderboard-indicator" />
+    </Link>
     <Link href="/notification-settings" className="notification-button" aria-label={unread ? `Notifications, ${unread} unread` : "Notifications"}>
       <AppBellIcon size={20} />
       {unread > 0 ? <span aria-hidden className="notification-badge">{unread > 9 ? "9+" : unread}</span> : null}
@@ -33,7 +40,7 @@ export function ShellFrame({ children, pathname = "/home", displayName = "", unr
       
       <div className="sidebar-footer">{guest ? <><div><strong>Exploring ScholAu</strong><Link href="/sign-up">Create account</Link></div></> : <><Avatar name={displayName} path={avatarPath} size={40} /><div><strong>{displayName || "Your account"}</strong><Link href="/profile">View profile</Link></div></>}</div>
     </aside>
-    <div className="shell-body"><header className="app-header"><Link href={destination("/home")} aria-label="ScholAu home" className={cn("header-brand lg:hidden", guest && "guest-header-brand")}><Logo className="header-wordmark" /><Logo compact className="header-mark" />{guest ? <span className="guest-header-name">ScholAu</span> : null}</Link><div className="hidden lg:flex items-center gap-2 text-sm text-ink-muted"><span>ScholAu</span><ChevronRight className="size-3" aria-hidden /><span className="font-semibold text-ink">{activeLabel}</span></div>
+    <div className="shell-body"><header className={cn("app-header", isHome && "home-app-header", isStudy && "study-app-header")}><Link href={destination("/home")} aria-label="ScholAu home" className={cn("header-brand lg:hidden", guest && "guest-header-brand", isHome && "home-header-brand")}><Logo className="header-wordmark" /><Logo compact className="header-mark" />{guest ? <span className="guest-header-name">ScholAu</span> : null}</Link><div className="hidden lg:flex items-center gap-2 text-sm text-ink-muted"><span>ScholAu</span><ChevronRight className="size-3" aria-hidden /><span className="font-semibold text-ink">{activeLabel}</span></div>
       <nav aria-label="Main" className="tablet-nav">{studentNav.map(({ href, label }) => <Link key={href} href={destination(href)} aria-current={isActive(pathname, href) ? "page" : undefined}>{label}</Link>)}</nav>
       <div className="header-account">{guest ? <span className="guest-label hidden sm:inline">Guest mode</span> : null}{account}{isAdmin ? <Link href="/admin" className="notification-button lg:hidden" aria-label="Admin"><Shield className="size-5" aria-hidden /></Link> : null}</div>
     </header><main id="main" tabIndex={-1} className="app-main">{children}{guest ? <footer className="mt-8 border-t border-line pt-5"><LegalLinks /></footer> : null}</main></div>
