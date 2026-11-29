@@ -9,10 +9,12 @@ import { Input } from "@/components/ui/input";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { authErrorMessage } from "./auth-errors";
 import { AuthHeading } from "./auth-heading";
+import { safeNext } from "@/lib/utils";
+import { Alert } from "@/components/ui/alert";
 
 const COOLDOWN_SECONDS = 60;
 
-export function VerifyPanel({ email: initialEmail, lecturer = false }: { email?: string; lecturer?: boolean }) {
+export function VerifyPanel({ email: initialEmail, lecturer = false, next, error }: { email?: string; lecturer?: boolean; next?: string; error?: string }) {
   const [email, setEmail] = useState(initialEmail ?? "");
   const [cooldown, setCooldown] = useState(0);
   const [sending, setSending] = useState(false);
@@ -37,7 +39,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false }: { email?:
       const { error } = await getBrowserSupabase().auth.resend({
         type: "signup",
         email: parsed.data,
-        options: { emailRedirectTo: `${window.location.origin}/auth/callback?next=/auth/continue` },
+        options: { emailRedirectTo: `${window.location.origin}/auth/confirm?${new URLSearchParams({ next: safeNext(next, "/auth/continue") })}` },
       });
       setSending(false);
       if (error) {
@@ -45,7 +47,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false }: { email?:
         return;
       }
       setCooldown(COOLDOWN_SECONDS);
-      setStatus({ tone: "ok", text: "Email sent. Check your inbox and spam folder." });
+      setStatus({ tone: "ok", text: "Email sent. Use the newest confirmation email and check your spam folder." });
     } catch {
       setStatus({ tone: "error", text: "The email could not be sent. Check your connection and try again." });
     } finally {
@@ -68,8 +70,10 @@ export function VerifyPanel({ email: initialEmail, lecturer = false }: { email?:
         }
       />
       <div className="flex flex-col gap-4">
+        {error === "link" && !status ? <Alert tone="warning">This confirmation link is invalid, expired or has already been used. Request a new email below, or sign in if you already confirmed your account.</Alert> : null}
+        {error === "confirmation-session" && !status ? <Alert tone="warning">Verification did not create a session. Request a new confirmation email below.</Alert> : null}
         <p className="text-ink-muted">
-          Open the confirmation link to sign in to ScholAu. It expires 10 minutes after it was sent.
+          Open the newest confirmation email, then select “Confirm and enter” to sign in to ScholAu.
           {lecturer ? " Your lecturer application still requires administrator approval." : null}
         </p>
         {initialEmail ? null : (

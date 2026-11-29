@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { briefFlashcardBack, briefFlashcardFront, briefFlashcardLabel, solutionLines } from "./flashcards";
+import { briefFlashcardBack, briefFlashcardFront, briefFlashcardLabel, solutionLines, splitFlashcardBack } from "./flashcards";
 
 test("flashcard topic labels stay short without forcing a question", () => {
   assert.equal(briefFlashcardLabel("Propositional logic"), "Propositional logic");
@@ -15,14 +15,27 @@ test("flashcard fronts stay short", () => {
   assert.match(briefFlashcardFront(long), /\?$/);
 });
 
-test("flashcard backs stay to a few short points", () => {
+test("flashcard back normalization preserves every sentence and list item", () => {
   const story = "A proposition is a statement that is either true or false. Students should read the entire chapter, copy the historical background, and then rewrite every example before the tutorial. The next section continues with several pages of commentary.";
   const brief = briefFlashcardBack(story);
-  assert.ok(brief.length < story.length);
-  assert.equal(brief.includes("historical background"), false);
+  assert.equal(brief, story);
+  assert.ok(brief.includes("historical background"));
   assert.match(brief, /true or false/);
-  assert.ok(brief.split("\n").length <= 2);
-  assert.ok(brief.length <= 170);
+  const items = "• Metaphysics\n• Epistemology\n• Ethics\n• Logic";
+  assert.deepEqual(briefFlashcardBack(items).split("\n"), ["Metaphysics", "Epistemology", "Ethics", "Logic"]);
+});
+
+test("long notes split on sentence boundaries without losing text", () => {
+  const source = "First complete definition explains the main concept. Second complete point explains how it is used. Third complete point gives an important limitation.";
+  const chunks = splitFlashcardBack(source, 72);
+  assert.ok(chunks.length > 1);
+  assert.equal(chunks.join(" "), source);
+  assert.ok(chunks.every((chunk) => !chunk.endsWith("…")));
+});
+
+test("an indivisible long sentence remains complete", () => {
+  const source = "A proposition is a statement with a truth value that may be true or false and this full clause must remain intact.";
+  assert.deepEqual(splitFlashcardBack(source, 24), [source]);
 });
 
 test("calculation explanations become separate steps", () => {

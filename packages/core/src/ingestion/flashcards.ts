@@ -1,15 +1,5 @@
-const POINT_LIMIT = 78;
-const POINT_COUNT = 2;
-const BACK_TOTAL_LIMIT = 170;
+const FLASHCARD_CHUNK_TARGET = 180;
 const FRONT_LIMIT = 96;
-
-function clipPoint(text: string, limit = POINT_LIMIT): string {
-  const clean = text.replace(/\s+/g, " ").trim();
-  if (clean.length <= limit) return clean;
-  const cut = clean.slice(0, limit - 1);
-  const space = cut.lastIndexOf(" ");
-  return `${(space > 40 ? cut.slice(0, space) : cut).trim()}…`;
-}
 
 export function stripFlashcardPrefixes(text: string): string {
   return text
@@ -24,7 +14,9 @@ export function briefFlashcardLabel(text: string): string {
   const cleaned = stripFlashcardPrefixes(text).replace(/\s+/g, " ").trim();
   if (!cleaned) return "";
   if (cleaned.length <= FRONT_LIMIT) return cleaned;
-  return clipPoint(cleaned, FRONT_LIMIT);
+  const cut = cleaned.slice(0, FRONT_LIMIT - 1);
+  const space = cut.lastIndexOf(" ");
+  return `${(space > 40 ? cut.slice(0, space) : cut).trim()}…`;
 }
 
 /** Short question side — one line, fits the card. */
@@ -34,41 +26,43 @@ export function briefFlashcardFront(text: string): string {
   if (cleaned.length <= FRONT_LIMIT) return cleaned;
   const questionMark = cleaned.indexOf("?");
   if (questionMark >= 24 && questionMark < FRONT_LIMIT) return cleaned.slice(0, questionMark + 1);
-  const clipped = clipPoint(cleaned, FRONT_LIMIT);
+  const cut = cleaned.slice(0, FRONT_LIMIT - 1);
+  const space = cut.lastIndexOf(" ");
+  const clipped = `${(space > 40 ? cut.slice(0, space) : cut).trim()}…`;
   return clipped.endsWith("?") ? clipped : `${clipped.replace(/[.…]+$/u, "")}?`;
 }
 
-/** One idea, or up to two short points. Long notes and stories are not flashcards. */
+/** Normalize note text without dropping words, points, or list entries. */
 export function briefFlashcardBack(text: string): string {
-  const cleaned = stripFlashcardPrefixes(text);
-  if (!cleaned) return "";
-  const pieces = cleaned
-    .split(/\n+|(?:^|\s)[•]\s+/)
-    .map((part) => part.replace(/^(\d+[.)]|[-*])\s+/, "").trim())
-    .filter((part) => part.length > 0);
-  let source: string[];
-  if (pieces.length > 1) {
-    source = pieces;
-  } else {
-    source = [firstSentence(cleaned.replace(/\s+/g, " "))];
-  }
-  let brief = source
-    .slice(0, POINT_COUNT)
-    .map((part) => clipPoint(part))
+  return stripFlashcardPrefixes(text)
+    .split(/\n+/)
+    .map((line) => line.replace(/^(\d+[.)]|[-*]|[•])\s+/, "").replace(/\s+/g, " ").trim())
     .filter(Boolean)
     .join("\n");
-  if (brief.length > BACK_TOTAL_LIMIT) {
-    brief = brief
-      .split("\n")
-      .map((line) => clipPoint(line, Math.floor(BACK_TOTAL_LIMIT / POINT_COUNT)))
-      .join("\n");
-  }
-  return brief;
 }
 
-function firstSentence(text: string): string {
-  const sentence = text.split(/(?<=[.!?])\s+/)[0]?.trim();
-  return sentence || text;
+/** Split at sentence or existing list boundaries; an indivisible long sentence stays complete. */
+export function splitFlashcardBack(text: string, target = FLASHCARD_CHUNK_TARGET): string[] {
+  const normalized = briefFlashcardBack(text);
+  if (!normalized) return [];
+  const units = normalized.split("\n").flatMap((line, lineIndex) => {
+    const sentences = line.split(/(?<=[.!?])\s+/).filter(Boolean);
+    return (sentences.length ? sentences : [line]).map((value, sentenceIndex) => ({
+      value,
+      breakBefore: lineIndex > 0 && sentenceIndex === 0,
+    }));
+  });
+  const chunks: string[] = [];
+  let current = "";
+  for (const unit of units) {
+    const next = current ? `${current}${unit.breakBefore ? "\n" : " "}${unit.value}` : unit.value;
+    if (current && next.length > target) {
+      chunks.push(current);
+      current = unit.value;
+    } else current = next;
+  }
+  if (current) chunks.push(current);
+  return chunks;
 }
 
 /** Numbered working for a calculation. Ordinary explanations stay as one paragraph. */

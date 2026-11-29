@@ -2,7 +2,7 @@
 
 import { MathText } from "@/components/math/math-text";
 import { briefFlashcardBack } from "@scholau/core";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, SkipForward } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { lessonCardText, type ExamFlashcard } from "@/lib/lesson-exam-cards";
@@ -85,7 +85,7 @@ export function FlashcardDeck({ cards, onLastCardReached }: FlashcardDeckProps) 
       if (target instanceof HTMLElement && (target.isContentEditable || target.closest("input, textarea, select, button, a"))) {
         return;
       }
-      if (event.key === "ArrowRight" && index < total - 1) {
+      if ((event.key === "ArrowRight" || event.key.toLowerCase() === "s") && index < total - 1) {
         event.preventDefault();
         goTo(index + 1);
       } else if (event.key === "ArrowLeft" && index > 0) {
@@ -139,7 +139,7 @@ export function FlashcardDeck({ cards, onLastCardReached }: FlashcardDeckProps) 
           <ArrowLeft className="size-4" aria-hidden /> Back
         </Button>
         <Button type="button" variant="outline" size="sm" onClick={() => goTo(index + 1)} disabled={index >= total - 1}>
-          Next <ArrowRight className="size-4" aria-hidden />
+          Skip <SkipForward className="size-4" aria-hidden />
         </Button>
       </nav>
     </div>

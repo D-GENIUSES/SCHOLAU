@@ -61,7 +61,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       password: values.password,
       options: {
         data: { username: values.username, display_name: values.username, ...registrationAcademicMetadata(values), ...legal.metadata() },
-        emailRedirectTo: `${window.location.origin}/auth/callback?${new URLSearchParams({ next: destination })}`,
+        emailRedirectTo: `${window.location.origin}/auth/confirm?${new URLSearchParams({ next: destination })}`,
       },
     });
     if (authError) {
@@ -74,7 +74,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       return;
     }
     analytics.track({ name: "signup_completed" });
-    setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? destination : `/verify?email=${encodeURIComponent(values.email)}` });
+    setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? destination : `/verify?${new URLSearchParams({ email: values.email, next: destination })}` });
     } catch {
       setError("Registration could not be confirmed. Check your email or try signing in before retrying.");
     }

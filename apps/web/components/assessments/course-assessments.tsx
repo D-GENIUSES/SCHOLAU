@@ -5,7 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, ClipboardList, Coffee, ListChecks, Timer, Trophy } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronRight, ClipboardList, Coffee, ListChecks, Timer, Trophy } from "lucide-react";
 
 const CourseQuizzes = dynamic(
   () => import("@/components/lecturer-quizzes/course-quizzes").then((m) => m.CourseQuizzes),
@@ -21,110 +21,75 @@ import { ErrorState, InlineError } from "@/components/ui/states";
 import { ConfirmDialog } from "@/components/ui/dialog";
 import { api as challengeApi, Failure, Paging } from "@/components/challenges/course-challenges";
 import { useAnalytics } from "@/lib/analytics";
+import styles from "./course-assessments.module.css";
 
 const tabs = [
-  { id: "quiz", label: "Topic quiz", icon: ListChecks },
-  { id: "mock", label: "Mock exam", icon: Timer },
+  { id: "quiz", label: "Topic Quiz", icon: ListChecks },
+  { id: "mock", label: "Mock Exam", icon: Timer },
   { id: "challenges", label: "Challenges", icon: Trophy },
-  { id: "class-quizzes", label: "Class quizzes", icon: ClipboardList },
+  { id: "class-quizzes", label: "Class Quizzes", icon: ClipboardList },
 ] as const;
 
 export function CourseAssessments({
-  data,
-  initialTab = "quiz",
-  initialQuizList,
-  quizListError,
+  data, initialTab, initialQuizList, quizListError,
 }: {
   data: CourseOverview;
   initialTab?: (typeof tabs)[number]["id"];
   initialQuizList?: LecturerQuizList;
   quizListError?: string;
 }) {
-  const [tab, setTabState] = useState(initialTab);
   const [selected, setSelected] = useState<string[]>([]);
   const [requested, setRequested] = useState("20");
   const [chosenMock, setChosenMock] = useState("");
-  function setTab(next: (typeof tabs)[number]["id"]) {
-    setTabState(next);
-    const url = new URL(window.location.href);
-    url.searchParams.set("tab", next);
-    window.history.replaceState(null, "", url);
-  }
+  const active = tabs.find(item => item.id === initialTab);
+  const base = `/study/courses/${data.offering_id}/assessments`;
   return (
-    <>
-      <header className="mb-5">
-        <p className="text-xs font-semibold text-brand-primary">{data.course.code} · {data.course.title}</p>
-        <h1 className="mt-1 text-2xl font-bold tracking-tight">Assessments</h1>
-        <p className="mt-1 text-sm text-ink-muted">Choose how you want to practise.</p>
-        {quizListError?.startsWith("FORBIDDEN") ? (
-          <p className="mt-2 rounded-lg border border-warning bg-warning-bg px-3 py-2 text-sm text-warning">
-            You must be enrolled as a student in this course to see class quizzes. Topic quizzes below may still work.
-          </p>
-        ) : null}
+    <div className={styles.page}>
+      <header className={styles.header}>
+        <Link className={styles.back} href={active ? base : `/study/courses/${data.offering_id}`} aria-label={active ? "Back to assessments" : "Back to course"}>
+          <ArrowLeft size={20} aria-hidden />
+        </Link>
+        <h1>{data.course.code} {active?.label ?? "Assessments"}</h1>
       </header>
-      {tab !== "class-quizzes" ? (
-        <ClassQuizBanner offeringId={data.offering_id} initialQuizList={initialQuizList} onOpen={() => setTab("class-quizzes")} />
-      ) : null}
-      <div role="tablist" aria-label="Assessment type" className="mb-4 grid grid-cols-2 sm:grid-cols-4 border-b border-line">
-        {tabs.map(({ id, label, icon: Icon }, index) => (
-          <button key={id} type="button" role="tab" id={`assessment-tab-${id}`} aria-controls={`assessment-panel-${id}`} aria-selected={tab === id}
-            tabIndex={tab === id ? 0 : -1}
-            onClick={() => setTab(id)}
-            onKeyDown={event => {
-              const next = event.key === "ArrowRight" ? (index + 1) % tabs.length : event.key === "ArrowLeft" ? (index + tabs.length - 1) % tabs.length : event.key === "Home" ? 0 : event.key === "End" ? tabs.length - 1 : null;
-              if (next === null) return;
-              event.preventDefault();
-              const target = tabs[next];
-              if (!target) return;
-              setTab(target.id);
-              document.getElementById(`assessment-tab-${target.id}`)?.focus();
-            }}
-            className={`flex min-h-11 min-w-0 items-center justify-center gap-1.5 border-b-2 px-1 py-2 text-xs font-semibold focus-visible:outline-2 focus-visible:outline-brand-primary sm:gap-2 sm:text-sm ${tab === id ? "border-brand-primary text-brand-primary" : "border-transparent text-ink-muted hover:text-ink"}`}>
-            <Icon className="size-4 shrink-0" aria-hidden />{label}
-          </button>
-        ))}
-      </div>
-      {tabs.map(({ id }) => (
-        <section key={id} role="tabpanel" id={`assessment-panel-${id}`} aria-labelledby={`assessment-tab-${id}`} hidden={tab !== id}
-          className="min-w-0 rounded-card border border-line bg-surface-card p-4 sm:p-5">
-          {tab !== id ? null : id === "quiz" ? (
-            <TopicQuiz data={data} selected={selected} setSelected={setSelected} requested={requested} setRequested={setRequested} />
-          ) : id === "mock" ? <MockExam assessments={data.assessments.filter(a => a.kind === "mock")} chosen={chosenMock} setChosen={setChosenMock} />
-            : id === "challenges" ? <CompactChallenges offeringId={data.offering_id} />
-              : <CourseQuizzes offering={data.offering_id} initialList={initialQuizList} />}
+      {quizListError?.startsWith("FORBIDDEN") ? <p className={styles.notice} role="status">Enroll in this course to see class quizzes. Topic quizzes may still be available.</p> : null}
+      {!active || active.id !== "class-quizzes" ? <ClassQuizBanner offeringId={data.offering_id} initialQuizList={initialQuizList} href={`${base}?tab=class-quizzes`} /> : null}
+      {!active ? (
+        <nav aria-label="Assessment types">
+          <ul className={styles.menu}>
+            {tabs.map(({ id, label, icon: Icon }) => <li key={id}>
+              <Link className={styles.card} href={`${base}?tab=${id}`}>
+                <span className={styles.icon}><Icon size={18} strokeWidth={1.6} aria-hidden /></span>
+                <span>{label}</span><ChevronRight className={styles.chevron} size={20} aria-hidden />
+              </Link>
+            </li>)}
+          </ul>
+        </nav>
+      ) : (
+        <section className={styles.panel} aria-label={active.label}>
+          {active.id === "quiz" ? <TopicQuiz data={data} selected={selected} setSelected={setSelected} requested={requested} setRequested={setRequested} />
+            : active.id === "mock" ? <MockExam assessments={data.assessments.filter(a => a.kind === "mock")} chosen={chosenMock} setChosen={setChosenMock} />
+              : active.id === "challenges" ? <CompactChallenges offeringId={data.offering_id} />
+                : <CourseQuizzes offering={data.offering_id} initialList={initialQuizList} compact />}
         </section>
-      ))}
-    </>
+      )}
+    </div>
   );
 }
 
-function ClassQuizBanner({
-  offeringId,
-  initialQuizList,
-  onOpen,
-}: {
+function ClassQuizBanner({ offeringId, initialQuizList, href }: {
   offeringId: string;
   initialQuizList?: LecturerQuizList;
-  onOpen: () => void;
+  href: string;
 }) {
   const list = useCourseQuizzes(offeringId, 0, initialQuizList);
-  const items = list.data?.items ?? [];
-  const visible = items.filter((q) => q.state === "open" || q.state === "upcoming" || q.state === "closed");
-  if (!list.isSuccess || visible.length === 0) return null;
-  const openCount = visible.filter((q) => q.state === "open").length;
-  return (
-    <div className="mb-4 rounded-card border border-brand-primary/25 bg-surface-tint px-4 py-3 text-sm">
-      <p className="font-semibold text-ink">Class quiz from your lecturer</p>
-      <p className="mt-1 text-ink-muted">
-        {openCount > 0
-          ? `${pluralize(openCount, "quiz")} open now. They are not the same as topic quizzes below.`
-          : `${pluralize(visible.length, "class quiz")} from your lecturer — open the tab to see schedules, take open quizzes, or review closed ones.`}
-      </p>
-      <Button type="button" size="sm" className="mt-3" onClick={onOpen}>
-        Open class quizzes
-      </Button>
-    </div>
-  );
+  const visible = (list.data?.items ?? []).filter(q => q.state === "open" || q.state === "upcoming" || q.state === "closed");
+  if (!list.isSuccess || !visible.length) return null;
+  const openCount = visible.filter(q => q.state === "open").length;
+  return <Link className={styles.noticeLink} href={href}>
+    <ClipboardList size={16} aria-hidden />
+    <span>{openCount ? `${pluralize(openCount, "class quiz")} open now` : `${pluralize(visible.length, "class quiz")} available`}</span>
+    <ChevronRight size={16} aria-hidden />
+  </Link>;
 }
 
 function ActiveAttempt({ error }: { error: unknown }) {
@@ -202,7 +167,7 @@ function TopicQuiz({ data, selected, setSelected, requested, setRequested }: {
         </div>
       </div>
       {options.isPending ? <p role="status" className="text-sm text-ink-muted">Loading topics…</p> : options.isError ? <ErrorState error={options.error} onRetry={() => void options.refetch()} /> : topics.length === 0 ? <p className="text-sm text-ink-muted">Topics will appear here when your course content is ready.</p> : (
-        <fieldset disabled={start.isPending} className="grid min-w-0 items-start gap-x-6 gap-y-1 sm:grid-cols-2">
+        <fieldset disabled={start.isPending} className="grid min-w-0 items-start gap-2">
           <legend className="sr-only">Choose up to 30 topics to practise</legend>
           {[...modules].map(([key, group]) => {
             const first = group[0];
@@ -298,7 +263,7 @@ function CompactChallenges({ offeringId }: { offeringId: string }) {
       <Failure error={query.error} retry={() => void query.refetch()} />
       {query.isPending ? <p role="status" className="text-sm text-ink-muted">Loading challenges…</p> : null}
       {query.data?.items.length === 0 ? <p className="text-sm text-ink-muted">Challenges from your lecturers will appear here.</p> : null}
-      <ul className="divide-y divide-line">{query.data?.items.map(c => (
+      <ul className={styles.challengeList}>{query.data?.items.map(c => (
         <li key={c.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
           <div className="min-w-0 flex-1"><div className="flex flex-wrap items-center gap-2"><h3 className="break-words text-sm font-semibold">{c.title}</h3><Badge tone={c.state === "active" ? "brand" : "neutral"} className="px-2 py-0.5 capitalize">{c.state === "active" ? "Open" : c.state}</Badge></div><p className="mt-1 text-xs text-ink-muted">{pluralize(c.question_count, "question")} · {c.duration_minutes} min{c.starts_at ? ` · ${new Date(c.starts_at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}` : ""}</p></div>
           <Button asChild size="sm" variant="outline"><Link href={`/challenges/${c.id}`}>{c.state === "active" ? "Open" : c.state === "finished" ? "Results" : "Details"}</Link></Button>

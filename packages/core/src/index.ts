@@ -10,7 +10,7 @@ export * from "./nigerian-universities";
 export * from "./registration";
 export * from "./lecturer-registration";
 export { normalizeGapAnswer } from "./ingestion/normalize-gap";
-export { briefFlashcardBack, briefFlashcardFront, briefFlashcardLabel, solutionLines, stripFlashcardPrefixes } from "./ingestion/flashcards";
+export { briefFlashcardBack, briefFlashcardFront, briefFlashcardLabel, solutionLines, splitFlashcardBack, stripFlashcardPrefixes } from "./ingestion/flashcards";
 export * from "./course-challenges";
 export * from "./classrooms";
 export * from "./lecturer-quizzes";

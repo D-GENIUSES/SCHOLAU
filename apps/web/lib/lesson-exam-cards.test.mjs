@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildExamFlashcards, lessonCardText, MAX_LESSON_FLASHCARDS } from "./lesson-exam-cards.ts";
+import { buildExamFlashcards, lessonCardText } from "./lesson-exam-cards.ts";
 
 test("buildExamFlashcards maps lesson content into multiple compact notes", () => {
   const cards = buildExamFlashcards({
@@ -19,15 +19,30 @@ test("buildExamFlashcards maps lesson content into multiple compact notes", () =
   });
 
   assert.ok(cards.length >= 5);
-  assert.ok(cards.length <= MAX_LESSON_FLASHCARDS);
-  assert.ok(cards.every((c) => c.back.length <= 170));
+  assert.ok(cards.every((c) => !c.back.endsWith("…")));
   assert.ok(cards.every((c) => c.front.length <= 96));
   assert.equal(cards.some((c) => c.tag === "tip" && /examiners/i.test(c.back)), true);
   assert.equal(cards.some((c) => c.tag === "focus" && c.back.includes("Define philosophy")), true);
   assert.equal(cards.some((c) => c.tag === "section" && c.front.toLowerCase().includes("philosophy")), true);
   assert.equal(cards.some((c) => c.front.includes("primarily deals")), false);
   assert.equal(cards.some((c) => c.front.startsWith("How would you explain")), false);
-  assert.equal(cards.some((c) => c.front.toLowerCase().includes("philosophy") && /metaphysics/i.test(c.back)), true);
+  const branches = cards.find((c) => c.front.toLowerCase().includes("philosophy") && /metaphysics/i.test(c.back));
+  assert.ok(branches);
+  for (const branch of ["Metaphysics", "Epistemology", "Ethics", "Logic"]) assert.ok(branches.back.includes(branch));
+});
+
+test("lesson generation keeps long notes and more than ten cards", () => {
+  const sections = Array.from({ length: 12 }, (_, index) => [
+    { type: "heading", text: `Topic ${index + 1}`, level: 2 },
+    { type: "paragraph", text: `Topic ${index + 1} contains a complete definition and meaning. It also includes a second complete explanation that must remain available to the student.` },
+  ]);
+  const cards = buildExamFlashcards({ lesson_id: "long-lesson", title: "Long lesson", objective: "", blocks: sections.flat() });
+  assert.ok(cards.length > 10);
+  for (let i = 1; i <= 12; i++) {
+    const topicCards = cards.filter(card => card.front === `Topic ${i}`);
+    assert.ok(topicCards.some(card => card.back.includes("complete definition and meaning")));
+    assert.ok(topicCards.some(card => card.back.includes("second complete explanation")));
+  }
 });
 
 test("buildExamFlashcards returns no generic cards when lesson content is empty", () => {

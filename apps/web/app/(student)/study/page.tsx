@@ -16,7 +16,6 @@ import {
   HandHeart,
   ListChecks,
   Pencil,
-  UsersRound,
 } from "lucide-react";
 import { useHomeSummary, useProfile } from "@scholau/api/react";
 import { ErrorState, LoadingState } from "@/components/ui/states";
@@ -44,7 +43,6 @@ export default function StudyIndexPage() {
     { label: "Countdown", icon: Clock3, href: "/home#plan-your-day" },
     { label: "Contribute", icon: HandHeart, unavailable: true },
     { label: "CGPA", icon: Calculator, unavailable: true },
-    { label: "Attendance", icon: UsersRound, unavailable: true },
     {
       label: "Assessments",
       icon: ClipboardList,

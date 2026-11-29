@@ -79,7 +79,7 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
         <nav className="student-course-actions flex gap-2 overflow-x-auto" aria-label="Course shortcuts">
           <Link className="student-course-action student-course-action-primary" href={href}><Play size={15} fill="currentColor"/>{lesson ? "Continue" : course ? "Open course" : "Browse courses"}</Link>
           {course && <>
-            <Link className="student-course-action" href={lesson ? `${href}#lesson-flashcards-heading` : href}><Layers size={16}/><span>Flashcards</span></Link>
+            <Link className="student-course-action" href={`/study/courses/${course.offering_id}/flashcards`}><Layers size={16}/><span>Flashcards</span></Link>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/assessments`}><ClipboardList size={16}/><span>Quiz</span></Link>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/assessments?tab=mock`}><BookOpen size={16}/><span>Mock exam</span></Link>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/past-questions`}><ListChecks size={16}/><span>Past Questions</span></Link>

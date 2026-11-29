@@ -61,10 +61,12 @@ function lecturerQuizCta(quiz: LecturerQuiz) {
 export function CourseQuizzes({
   offering,
   lecturer = false,
+  compact = false,
   initialList,
 }: {
   offering: string;
   lecturer?: boolean;
+  compact?: boolean;
   initialList?: LecturerQuizList;
 }) {
   const [offset, setOffset] = useState(0);
@@ -96,7 +98,7 @@ export function CourseQuizzes({
         <div className="min-w-0">
           {lecturer ? (
             <p className="text-sm text-ink-muted">Timed class quizzes with live results.</p>
-          ) : (
+          ) : compact ? null : (
             <>
               {list.data?.course ? <p className="text-xs font-semibold text-brand-primary">{list.data.course.code} · {list.data.course.title}</p> : null}
               <h2 className="text-xl font-bold tracking-tight sm:text-[1.35rem]">Class quizzes</h2>
@@ -119,14 +121,14 @@ export function CourseQuizzes({
           />
         ) : <p className="text-sm text-ink-muted">Your lecturer has not published a quiz for this course yet.</p>
       ) : null}
-      <ul className={lecturer ? "divide-y divide-line overflow-hidden rounded-card border border-line bg-surface-card" : "grid gap-3 sm:grid-cols-2"}>
+      <ul className={lecturer ? "divide-y divide-line overflow-hidden rounded-card border border-line bg-surface-card" : compact ? "grid gap-2" : "grid gap-3 sm:grid-cols-2"}>
         {list.data?.items.map(q => (
           <li key={q.id} className={lecturer
             ? "flex min-w-0 flex-wrap items-center justify-between gap-2 px-3.5 py-3 break-words"
-            : "flex min-w-0 flex-col justify-between gap-3 rounded-card border border-line bg-surface-card p-4 break-words"}>
-            <div className={lecturer ? "min-w-0 space-y-0.5" : "space-y-2"}>
+            : compact ? "flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-xl border border-line bg-surface-card p-3 break-words" : "flex min-w-0 flex-col justify-between gap-3 rounded-card border border-line bg-surface-card p-4 break-words"}>
+            <div className={lecturer ? "min-w-0 space-y-0.5" : compact ? "min-w-0 flex-1 space-y-1" : "space-y-2"}>
               <div className="flex flex-wrap items-center gap-2">
-                <h3 className={lecturer ? "text-sm font-semibold" : "font-bold"}>{q.title}</h3>
+                <h3 className={lecturer ? "text-sm font-semibold" : compact ? "text-[13px] font-semibold" : "font-bold"}>{q.title}</h3>
                 <QuizStateBadge state={q.state} />
               </div>
               <p className="text-xs text-ink-muted">{q.question_count} questions · {q.duration_minutes} min · {q.max_attempts} attempt{q.max_attempts === 1 ? "" : "s"} · {formatQuizWindow(q.opens_at, q.closes_at)}</p>

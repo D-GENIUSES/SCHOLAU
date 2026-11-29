@@ -1,6 +1,4 @@
-import { briefFlashcardBack, briefFlashcardLabel, type LessonBlock } from "@scholau/core";
-
-export const MAX_LESSON_FLASHCARDS = 10;
+import { briefFlashcardBack, briefFlashcardLabel, splitFlashcardBack, type LessonBlock } from "@scholau/core";
 
 export type ExamFlashcard = {
   id: string;
@@ -26,10 +24,7 @@ function isEditorialText(text: string): boolean {
 
 function isSkippedBodyLine(text: string): boolean {
   const trimmed = text.trim();
-  if (!trimmed || isEditorialText(trimmed)) return true;
-  if (/^how would you explain\b/i.test(trimmed)) return true;
-  if (/^[^.!?]{8,}\?\s*$/.test(trimmed)) return true;
-  return false;
+  return !trimmed || isEditorialText(trimmed);
 }
 
 function sectionTopicLabel(heading: string, lessonTitle: string): string {
@@ -65,48 +60,25 @@ function collectSectionLines(blocks: LessonBlock[], start: number): { lines: str
       lines.push(block.text.trim());
     }
     if (block.type === "code" && block.code.trim()) {
-      lines.push(`Code: ${block.code.trim().slice(0, 100)}`);
+      lines.push(`Code: ${block.code.trim()}`);
     }
     i += 1;
   }
   return { lines, nextIndex: i };
 }
 
-function pushUnique(cards: ExamFlashcard[], card: ExamFlashcard, max = MAX_LESSON_FLASHCARDS): boolean {
-  if (cards.length >= max || !card.back.trim() || !card.front.trim()) return false;
+function pushUnique(cards: ExamFlashcard[], card: ExamFlashcard): boolean {
+  if (!card.back.trim() || !card.front.trim()) return false;
   if (cards.some((other) => other.back === card.back && other.front === card.front)) return false;
   cards.push(card);
   return true;
 }
 
-function isDefinitionLine(text: string): boolean {
-  return /\b(is|are|means|refers to|defined as)\b/i.test(text);
-}
-
-function summarizeExamBack(lines: string[], role?: "definition" | "recap"): string {
+function summarizeExamBack(lines: string[], _role?: "definition" | "recap"): string {
   if (!lines.length) return "";
   const clean = lines.map((line) => line.trim()).filter(Boolean);
   if (!clean.length) return "";
-
-  if (clean.length === 1) {
-    const brief = briefFlashcardBack(clean[0]!);
-    if (!brief) return "";
-    if (role === "recap") return brief;
-    return brief;
-  }
-
-  const listItems = clean.filter((line) => line.split(/\s+/).length <= 4);
-  const prose = clean.filter((line) => line.split(/\s+/).length > 4);
-  if (listItems.length >= 2) {
-    const lead = prose.find((line) => isDefinitionLine(line)) ?? prose[0];
-    const itemLine = briefFlashcardBack(listItems.join("; "));
-    if (!lead) return itemLine;
-    return briefFlashcardBack(`${briefFlashcardBack(lead)}\n${itemLine}`);
-  }
-
-  const definition = clean.find((line) => isDefinitionLine(line)) ?? clean[0]!;
-  const joined = briefFlashcardBack([definition, clean.find((line) => line !== definition)].filter(Boolean).join(" "));
-  return joined;
+  return briefFlashcardBack(clean.join("\n"));
 }
 
 function appendTopicNotes(
@@ -120,11 +92,13 @@ function appendTopicNotes(
 ): void {
   const back = summarizeExamBack(lines, role);
   if (!back) return;
-  pushUnique(cards, {
-    id: `${lessonId}-${idPrefix}`,
-    front: topic,
-    back,
-    tag,
+  splitFlashcardBack(back).forEach((part, partIndex) => {
+    pushUnique(cards, {
+      id: `${lessonId}-${idPrefix}-${partIndex + 1}`,
+      front: partIndex ? `${topic} — continued` : topic,
+      back: part,
+      tag,
+    });
   });
 }
 
@@ -135,16 +109,10 @@ export function buildExamFlashcards(lesson: LessonFlashcardInput): ExamFlashcard
   let index = 0;
 
   if (objective.trim() && !isEditorialText(objective)) {
-    const objectiveBack = briefFlashcardBack(objective);
-    pushUnique(cards, {
-      id: `${lessonId}-objective`,
-      front: briefFlashcardLabel(title),
-      back: objectiveBack,
-      tag: "focus",
-    });
+    appendTopicNotes(cards, lessonId, briefFlashcardLabel(title), [objective], "focus", "objective");
   }
 
-  while (index < blocks.length && cards.length < MAX_LESSON_FLASHCARDS) {
+  while (index < blocks.length) {
     const block = blocks[index];
     if (!block) {
       index += 1;
@@ -162,12 +130,7 @@ export function buildExamFlashcards(lesson: LessonFlashcardInput): ExamFlashcard
 
     if (block.type === "callout" && (block.tone === "tip" || block.tone === "warning") && block.text.trim() && !isEditorialText(block.text)) {
       const body = block.text.trim().replace(/^(common mistake|exam tip|watch out)\s*:\s*/i, "");
-      pushUnique(cards, {
-        id: `${lessonId}-${block.tone}-${index}`,
-        front: sectionTopic || briefFlashcardLabel(block.tone === "warning" ? "Easy to mix up" : "Tip"),
-        back: briefFlashcardBack(body),
-        tag: "tip",
-      });
+      appendTopicNotes(cards, lessonId, sectionTopic || briefFlashcardLabel(block.tone === "warning" ? "Easy to mix up" : "Tip"), [body], "tip", `${block.tone}-${index}`);
       index += 1;
       continue;
     }
@@ -175,30 +138,24 @@ export function buildExamFlashcards(lesson: LessonFlashcardInput): ExamFlashcard
     if (block.type === "checkpoint") {
       const note = (block.explanation?.trim() || block.options[block.correct_index]?.trim() || "").trim();
       if (note && !isEditorialText(note)) {
-        pushUnique(cards, {
-          id: `${lessonId}-cp-${index}`,
-          front: sectionTopic || briefFlashcardLabel("Tip"),
-          back: briefFlashcardBack(note),
-          tag: "tip",
-        });
+        appendTopicNotes(cards, lessonId, sectionTopic || briefFlashcardLabel("Tip"), [note], "tip", `cp-${index}`);
       }
       index += 1;
       continue;
     }
 
-    if (
-      block.type === "paragraph" &&
-      !blocks.some((item) => item.type === "heading") &&
-      block.text.trim() &&
-      !isSkippedBodyLine(block.text)
-    ) {
-      appendTopicNotes(cards, lessonId, briefFlashcardLabel(title), [block.text.trim()], "section", `p-${index}`);
+    if (block.type === "paragraph" && block.text.trim() && !isSkippedBodyLine(block.text)) {
+      appendTopicNotes(cards, lessonId, sectionTopic || briefFlashcardLabel(title), [block.text.trim()], "section", `p-${index}`);
+    }
+    if (block.type === "list") {
+      const items = block.items.filter((item) => !isSkippedBodyLine(item));
+      if (items.length) appendTopicNotes(cards, lessonId, sectionTopic || briefFlashcardLabel(title), items, "section", `list-${index}`);
     }
 
     index += 1;
   }
 
-  return cards.slice(0, MAX_LESSON_FLASHCARDS);
+  return cards;
 }
 
 /** Keep older saved cards consistent with the lesson wording. */

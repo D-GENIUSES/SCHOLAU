@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, BookOpen, ClipboardList, FileText, Layers, NotebookPen, Video, ClipboardCheck, Clock3 } from "lucide-react";
+import { ArrowLeft, BookOpen, ClipboardList, FileText, Layers, NotebookPen, Video, ClipboardCheck } from "lucide-react";
 import Link from "next/link";
 import { useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
@@ -107,7 +107,6 @@ function Overview({ data }: { data: CourseOverview }) {
     { label: "Past Questions", count: null, icon: ClipboardList, href: `/study/courses/${data.offering_id}/past-questions`, tone: "pink" },
     { label: "Assignment", count: null, icon: ClipboardCheck, href: "#assignments", tone: "orange" },
     { label: "Note Taker", count: null, icon: NotebookPen, href: `/study/courses/${data.offering_id}/notes`, tone: "violet" },
-    { label: "Attendance", count: null, icon: Clock3, href: `/study/courses/${data.offering_id}/attendance`, tone: "blue" },
     { label: "Assessments", count: data.assessments.length, icon: ClipboardList, href: `/study/courses/${data.offering_id}/assessments`, tone: "violet" },
     { label: "YouTube Videos", count: null, icon: Video, href: `/study/courses/${data.offering_id}/videos`, tone: "red" },
     { label: "Flashcards", count: lessonCount, icon: Layers, href: `/study/courses/${data.offering_id}/flashcards`, tone: "teal" },
@@ -119,7 +118,7 @@ function Overview({ data }: { data: CourseOverview }) {
         <Link href="/study" aria-label="Back to Study" className="course-hub-back"><ArrowLeft size={22}/></Link>
         <div className="course-hub-title"><h1>{data.course.title}</h1><p>{data.course.code}{data.unit_count != null ? ` · ${data.unit_count} units` : ""}</p></div>
       </header>
-      <section className="course-hub-about"><h2>About Course</h2><details><summary>{data.course.description || "Course information and learning materials for this course."}</summary></details></section>
+      <section className="course-hub-about"><details><summary>{data.course.description || "Course information and learning materials for this course."}</summary></details></section>
       <nav className="course-hub-grid" aria-label="Course sections">
         {cards.map(({ label, count, icon: Icon, href, tone }) => <Link key={label} href={href} className="course-hub-tile" data-tone={tone}><span className="course-hub-tile-icon"><Icon size={20}/></span><span className="course-hub-tile-count">{count ?? "Open"}</span><strong>{label}</strong></Link>)}
       </nav>

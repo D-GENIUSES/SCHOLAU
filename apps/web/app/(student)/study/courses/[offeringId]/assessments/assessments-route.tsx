@@ -25,7 +25,7 @@ export function AssessmentsRoute({
   const router = useRouter();
   const searchParams = useSearchParams();
   const requestedTab = searchParams.get("tab");
-  const initialTab = requestedTab === "mock" || requestedTab === "challenges" || requestedTab === "class-quizzes" ? requestedTab : "quiz";
+  const initialTab = requestedTab === "quiz" || requestedTab === "mock" || requestedTab === "challenges" || requestedTab === "class-quizzes" ? requestedTab : undefined;
   const overview = useCourseOverview(offeringId, initialOverview);
   const enroll = useEnrollCourse();
   const tabQuery = requestedTab ? `?tab=${encodeURIComponent(requestedTab)}` : "";
@@ -38,10 +38,12 @@ export function AssessmentsRoute({
   }, [overview.data?.offering_id, offeringId, router, tabQuery]);
 
   return (
-    <div className="mx-auto w-full max-w-3xl min-w-0">
-      <Link href="/home" className="mb-4 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-brand-primary hover:underline">
-        <ArrowLeft className="size-4" aria-hidden /> My courses
-      </Link>
+    <div className="mx-auto w-full max-w-[720px] min-w-0">
+      {!overview.data || overview.data.offering_id !== offeringId ? (
+        <Link href={`/study/courses/${offeringId}`} className="mb-3 inline-flex min-h-11 items-center gap-1 text-[13px] text-brand-primary">
+          <ArrowLeft className="size-4" aria-hidden /> Course
+        </Link>
+      ) : null}
       {overview.data && overview.data.offering_id === offeringId ? (
         <CourseAssessments
           key={`${offeringId}:${initialTab}`}
