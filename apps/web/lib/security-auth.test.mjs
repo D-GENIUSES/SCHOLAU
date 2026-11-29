@@ -85,6 +85,66 @@ test("session refresh cookies survive redirects and query/hash destinations stay
   assert.equal(expired.headers.get("location"), "https://scholau.vercel.app/sign-in?next=%2Fadmin");
 });
 
+test("returning users refresh on public pages, including chunked session cookies", async () => {
+  let calls = 0;
+  const { proxy } = load("../proxy.ts", {
+    "next/server": { NextResponse },
+    "@/lib/supabase/proxy": { updateSession: async () => { calls++; return NextResponse.next(); } },
+  });
+  for (const path of ["/home", "/sign-in", "/courses/example", "/q/example"]) {
+    await proxy(new NextRequest(`https://scholau.com${path}`));
+    assert.equal(calls, 0);
+  }
+  for (const cookie of ["sb-project-auth-token=value", "sb-project-auth-token.0=chunk; sb-project-auth-token.1=chunk"]) {
+    for (const path of ["/home", "/sign-in", "/courses/example", "/q/example"]) {
+      await proxy(new NextRequest(`https://scholau.com${path}`, { headers: { cookie } }));
+    }
+  }
+  assert.equal(calls, 8);
+});
+
+test("slow refresh finishes and persists rotated cookies before navigation", async () => {
+  const { updateSession } = load("./supabase/proxy.ts", {
+    "next/server": { NextResponse }, "@/lib/utils": { safeNext },
+    "./request-auth": { isBearerApiRequest: () => false },
+    "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
+    "@supabase/ssr": { createServerClient: (_url, _key, options) => ({ auth: { getClaims: async () => {
+      await new Promise((resolve) => setTimeout(resolve, 2600));
+      options.cookies.setAll([{ name: "sb-project-auth-token", value: "rotated", options: { path: "/" } }], { Pragma: "no-cache" });
+      return { data: { claims: { sub: "account-id" } }, error: null };
+    } } }) },
+  });
+  const result = await updateSession(new NextRequest("https://scholau.com/study"));
+  assert.equal(result.status, 200);
+  assert.equal(result.headers.get("location"), null);
+  assert.equal(result.cookies.get("sb-project-auth-token").value, "rotated");
+  assert.equal(result.headers.get("cache-control"), "private, no-store");
+  assert.equal(result.headers.get("pragma"), "no-cache");
+});
+
+test("temporary auth failures fail closed without signing the user out", async () => {
+  let failure;
+  const { updateSession } = load("./supabase/proxy.ts", {
+    "next/server": { NextResponse }, "@/lib/utils": { safeNext },
+    "./request-auth": { isBearerApiRequest: () => false },
+    "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
+    "@supabase/ssr": { createServerClient: () => ({ auth: { getClaims: async () => {
+      if (failure instanceof Error) throw failure;
+      return { data: null, error: failure };
+    } } }) },
+  });
+  for (const error of [new Error("offline"), { name: "AuthRetryableFetchError", status: 0 }, { status: 503 }]) {
+    failure = error;
+    const result = await updateSession(new NextRequest("https://scholau.com/study", { headers: { cookie: "sb-project-auth-token=saved" } }));
+    assert.equal(result.status, 503);
+    assert.equal(result.headers.get("location"), null);
+    assert.equal(result.headers.get("set-cookie"), null);
+    assert.equal(result.headers.get("cache-control"), "private, no-store");
+  }
+  failure = { name: "AuthApiError", status: 400 };
+  assert.equal((await updateSession(new NextRequest("https://scholau.com/study"))).status, 307);
+});
+
 test("invalid bearer credentials cannot inherit authenticated cookies", async () => {
   let cookies = 0;
   const authenticate = createRequestAuthenticator({

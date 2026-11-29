@@ -42,27 +42,33 @@ export async function updateSession(request: NextRequest) {
   const supabase = createServerClient(SUPABASE_URL, SUPABASE_ANON_KEY || "missing-anon-key", {
     cookies: {
       getAll: () => request.cookies.getAll(),
-      setAll: (toSet) => {
+      setAll: (toSet, headers) => {
         toSet.forEach(({ name, value }) => request.cookies.set(name, value));
+        const previous = response;
         response = NextResponse.next({ request });
+        previous.cookies.getAll().forEach((cookie) => response.cookies.set(cookie));
         toSet.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
+        Object.entries(headers ?? {}).forEach(([name, value]) => response.headers.set(name, value));
+        response.headers.set("Cache-Control", "private, no-store");
       },
     },
   });
 
   let userId: string | null = null;
+  const unavailable = () => new NextResponse("Session verification is temporarily unavailable. Please try again.", {
+    status: 503,
+    headers: { "Cache-Control": "private, no-store", "Retry-After": "5" },
+  });
   try {
-    // Proxy runs before every protected page request. Bound the upstream auth
-    // check so a stalled Supabase connection cannot leave navigation hanging.
-    const { data } = await Promise.race([
-      supabase.auth.getClaims(),
-      new Promise<never>((_, reject) => {
-        setTimeout(() => reject(new Error("Supabase session check timed out")), 2_500);
-      }),
-    ]);
+    // Await refresh completion before returning: a rotated refresh token must
+    // reach the browser in the response cookies, even on a slow connection.
+    const { data, error } = await supabase.auth.getClaims();
+    if (error && (error.name === "AuthRetryableFetchError" || error.status === 0 || (error.status ?? 0) >= 500)) return unavailable();
     userId = (data?.claims?.sub as string | undefined) ?? null;
   } catch {
-    userId = null;
+    // A network failure is not evidence that the user signed out. Preserve
+    // their cookies and fail closed without redirecting to sign-in.
+    return unavailable();
   }
 
   const { pathname, search } = request.nextUrl;
