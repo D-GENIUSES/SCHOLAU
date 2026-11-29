@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useEffect } from "react";
-import { ArrowRight, BookOpen, ChevronRight, ClipboardList, FileText, Gift, Layers, MessageCircle, Music2, Play, Plus } from "lucide-react";
+import { ArrowRight, BookOpen, ChevronRight, ClipboardList, FileText, Gift, Layers, MessageCircle, Music2, Play, Plus, ListChecks } from "lucide-react";
 import { useLesson } from "@scholau/api/react";
 import type { HomeSummary, Lesson } from "@scholau/api";
 import { ReportDialog } from "@/components/report-dialog";
@@ -82,6 +82,7 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
             <Link className="student-course-action" href={lesson ? `${href}#lesson-flashcards-heading` : href}><Layers size={16}/><span>Flashcards</span></Link>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/assessments`}><ClipboardList size={16}/><span>Quiz</span></Link>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/assessments?tab=mock`}><BookOpen size={16}/><span>Mock exam</span></Link>
+            <Link className="student-course-action" href={`/study/courses/${course.offering_id}/past-questions`}><ListChecks size={16}/><span>Past Questions</span></Link>
           </>}
         </nav>
       </div>

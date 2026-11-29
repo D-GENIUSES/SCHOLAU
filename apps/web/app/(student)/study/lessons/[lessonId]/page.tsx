@@ -1,15 +1,14 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, CheckCircle2, ChevronRight, Clock, RefreshCw, Target } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, ChevronRight, Clock, Layers, RefreshCw, Target } from "lucide-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { type CompleteLessonResult, isApiError, type Lesson } from "@scholau/api";
 import { useCompleteLesson, useCourseOverview, useHomeSummary, useLesson, useProfile, useStartLesson } from "@scholau/api/react";
 import { briefFlashcardBack, COPY, formatDate, formatXpDelta, pluralize } from "@scholau/core";
 import { FIRST_LESSON_CELEBRATION_MS } from "@/components/lesson/first-lesson-celebration";
 import { LessonStepper } from "@/components/lesson/lesson-stepper";
-import { FlashcardDeck } from "@/components/lesson/flashcard-deck";
 import { LessonClips } from "@/components/lesson/lesson-clips";
 import { XpCapNotice } from "@/components/lesson/xp-cap-notice";
 import { ReportDialog } from "@/components/report-dialog";
@@ -71,7 +70,6 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
   const start = useStartLesson();
   const home = useHomeSummary();
   const profile = useProfile();
-  const [deckFinished, setDeckFinished] = useState(false);
   const complete = useCompleteLesson({ firstLessonCelebrationMs: FIRST_LESSON_CELEBRATION_MS });
   const examCards = useMemo(() => {
     if (lesson.flashcards?.length) {
@@ -121,9 +119,7 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
     : null;
   const hasBlockContent = lesson.blocks.length > 0;
   const hasStructuredMaths = lesson.blocks.some(block => block.type === "worked_example" || block.type === "equation");
-  const needsDeck = Boolean(examCards.length) && !hasStructuredMaths && !alreadyCompleted;
-  const canMarkComplete = isCompleted || deckFinished || alreadyCompleted || hasStructuredMaths;
-  const showUnlockHint = !isCompleted && hasBlockContent && needsDeck && !canMarkComplete;
+  const canMarkComplete = isCompleted || alreadyCompleted || hasStructuredMaths || hasBlockContent;
 
   return (
     <article className="lesson-study mx-auto flex max-w-reading flex-col pb-28 sm:pb-8">
@@ -180,6 +176,7 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
             ) : null}
           </div>
         </div>
+        {examCards.length ? <Link className="lesson-flashcards-link" href={`/study/courses/${lesson.offering_id}/flashcards`}><Layers size={16} aria-hidden/> Study flashcards <ArrowRight size={15} aria-hidden/></Link> : null}
       </header>
 
       {hasBlockContent ? (
@@ -198,20 +195,6 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
             </div>
           </details>
 
-          {examCards.length ? (
-            <section className="lesson-study-phase lesson-study-check" aria-labelledby="lesson-flashcards-heading">
-              <div className="mb-3">
-                <p className="lesson-phase-label">Study notes</p>
-                <h2 id="lesson-flashcards-heading" className="text-lg font-bold tracking-tight sm:text-xl">
-                  Swipe through the notes
-                </h2>
-              </div>
-              <FlashcardDeck cards={examCards} onLastCardReached={hasStructuredMaths ? undefined : () => setDeckFinished(true)} />
-              {showUnlockHint ? (
-                <p className="mt-3 text-center text-sm text-ink-muted">Go through every note, then you can mark this lesson done.</p>
-              ) : null}
-            </section>
-          ) : null}
         </>
       ) : (
         <EmptyState title="This lesson has no content yet" description={COPY.empty.contentRemoved} />

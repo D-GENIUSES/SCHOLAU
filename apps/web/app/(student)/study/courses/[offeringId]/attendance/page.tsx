@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { ArrowLeft, Clock3 } from "lucide-react";
+export default async function CourseAttendancePage({ params }: { params: Promise<{ offeringId: string }> }) { const { offeringId } = await params; return <main className="course-subpage"><Link className="course-subpage-back" href={`/study/courses/${offeringId}`}><ArrowLeft size={18}/> Course</Link><header><p>Study</p><h1>Attendance</h1><span>Attendance information for this course</span></header><div className="course-subpage-empty"><Clock3 size={28}/><strong>Attendance isn’t available here yet</strong><p>Attendance records will appear when your lecturer publishes them in Scholau.</p></div></main>; }

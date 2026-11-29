@@ -12,7 +12,7 @@ type Assignment = {
   due_at: string;
   completed: boolean;
 };
-export function CourseLightAssignments({ offeringId }: { offeringId: string }) {
+export function CourseLightAssignments({ offeringId, showEmptyState = false }: { offeringId: string; showEmptyState?: boolean }) {
   const [items, setItems] = useState<Assignment[]>([]);
   const [error, setError] = useState("");
   const load = useCallback(async () => {
@@ -24,10 +24,10 @@ export function CourseLightAssignments({ offeringId }: { offeringId: string }) {
     const timer = window.setTimeout(() => void load(), 0);
     return () => window.clearTimeout(timer);
   }, [load]);
-  if (!items.length && !error) return null;
+  if (!items.length && !error && !showEmptyState) return null;
   return (
     <section className="mb-6 space-y-3" aria-labelledby="course-assignments-title">
-      <h2 id="course-assignments-title" className="text-xl font-bold">From your lecturer</h2>
+      {items.length ? <h2 id="course-assignments-title" className="text-xl font-bold">From your lecturer</h2> : null}
       {error ? <p role="status" className="text-sm text-ink-muted">{error}</p> : null}
       <ul className="space-y-2">
         {items.map(item => (

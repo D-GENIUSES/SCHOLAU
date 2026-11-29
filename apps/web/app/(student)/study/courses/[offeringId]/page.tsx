@@ -1,20 +1,14 @@
 "use client";
 
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, BookOpen, ClipboardList, FileText, Layers, NotebookPen, Video, ClipboardCheck, Clock3 } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useMemo } from "react";
+import { useEffect } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { type CourseOverview, isApiError } from "@scholau/api";
 import { useCourseOverview, useEnrollCourse } from "@scholau/api/react";
-import { COPY, pluralize } from "@scholau/core";
-import { CourseLearningMap } from "@/components/home/course-learning-map";
-import { TopicMastery } from "@/components/lesson/topic-mastery";
-import { CourseLightAssignments } from "@/components/lesson/course-light-assignments";
+import { COPY } from "@scholau/core";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Progress } from "@/components/ui/misc";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
-import { resolveContinueLesson, resolveContinueLessonId } from "@/lib/continue-lesson";
 
 function BackToStudy() {
   return (
@@ -105,139 +99,30 @@ export default function CourseOverviewPage() {
   );
 }
 
-function courseStatsLine(data: CourseOverview): string | null {
-  const parts: string[] = [];
-  if (data.unit_count != null) parts.push(pluralize(data.unit_count, "unit"));
-  if (data.requirement_status) parts.push(`Status ${data.requirement_status}`);
-  if (data.lecture_hours != null || data.practical_hours != null) {
-    parts.push(
-      `Lecture ${data.lecture_hours ?? "â€”"} h Â· Practical ${data.practical_hours ?? "â€”"} h`,
-    );
-  }
-  return parts.length ? parts.join(" Â· ") : null;
-}
-
-function primaryLessonCta(
-  data: CourseOverview,
-): { href: string; label: string; ariaLabel: string } | null {
-  const { progress } = data;
-  if (progress.lessons_total === 0) return null;
-  const target = resolveContinueLesson(data.modules);
-  if (!target) return null;
-  const isResume = target.state === "started";
-  const hasAnyCompleted = progress.lessons_completed > 0;
-  const label = isResume
-    ? "Continue learning"
-    : hasAnyCompleted
-      ? "Start next lesson"
-      : "Start first lesson";
-  return {
-    href: `/study/lessons/${target.lesson_id}`,
-    label,
-    ariaLabel: `${label}: ${target.title}`,
-  };
-}
-
 function Overview({ data }: { data: CourseOverview }) {
-  const { progress } = data;
-  const continueLessonId = useMemo(
-    () => resolveContinueLessonId(data.modules),
-    [data.modules],
-  );
-  const statsLine = courseStatsLine(data);
-  const lessonCta = primaryLessonCta(data);
+  const lessonCount = data.modules.reduce((total, module) => total + module.lessons.length, 0);
+  const cards = [
+    { label: "Course Outline", count: lessonCount, icon: FileText, href: `/study/courses/${data.offering_id}/outline`, tone: "violet" },
+    { label: "Course Material", count: null, icon: BookOpen, href: `/study/courses/${data.offering_id}/materials`, tone: "teal" },
+    { label: "Past Questions", count: null, icon: ClipboardList, href: `/study/courses/${data.offering_id}/past-questions`, tone: "pink" },
+    { label: "Assignment", count: null, icon: ClipboardCheck, href: "#assignments", tone: "orange" },
+    { label: "Note Taker", count: null, icon: NotebookPen, href: `/study/courses/${data.offering_id}/notes`, tone: "violet" },
+    { label: "Attendance", count: null, icon: Clock3, href: `/study/courses/${data.offering_id}/attendance`, tone: "blue" },
+    { label: "Assessments", count: data.assessments.length, icon: ClipboardList, href: `/study/courses/${data.offering_id}/assessments`, tone: "violet" },
+    { label: "YouTube Videos", count: null, icon: Video, href: `/study/courses/${data.offering_id}/videos`, tone: "red" },
+    { label: "Flashcards", count: lessonCount, icon: Layers, href: `/study/courses/${data.offering_id}/flashcards`, tone: "teal" },
+  ];
 
   return (
-    <>
-      <BackToStudy />
-      <header className="mb-4 grid gap-1 rounded-card bg-brand-primary p-4 text-white">
-        <p className="text-sm font-semibold">{data.course.code}</p>
-        <h1 className="break-words text-2xl font-bold">{data.course.title}</h1>
-        {statsLine && <p className="text-sm">{statsLine}</p>}
+    <div className="course-hub">
+      <header className="course-hub-hero">
+        <Link href="/study" aria-label="Back to Study" className="course-hub-back"><ArrowLeft size={22}/></Link>
+        <div className="course-hub-title"><h1>{data.course.title}</h1><p>{data.course.code}{data.unit_count != null ? ` · ${data.unit_count} units` : ""}</p></div>
       </header>
-      {data.course.description && <p className="mb-4 text-ink-muted">{data.course.description}</p>}
-
-      {progress.lessons_total > 0 ? (
-        <Card className="mb-5 border-line bg-surface-tint shadow-none">
-          <CardContent className="flex flex-col gap-3 p-3 sm:p-4">
-            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm">
-              <h2 className="font-semibold">Your progress</h2>
-              <p className="text-ink-muted">
-                {progress.lessons_completed}/{progress.lessons_total} completed{" "}
-                <strong className="ml-1 text-brand-primary">{progress.percent}%</strong>
-              </p>
-            </div>
-            <Progress
-              value={progress.percent}
-              label="Lessons completed"
-              tone={progress.percent >= 100 ? "success" : "brand"}
-            />
-            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
-              {lessonCta ? (
-                <Button asChild className="w-full sm:w-auto">
-                  <Link href={lessonCta.href} aria-label={lessonCta.ariaLabel}>
-                    {lessonCta.label}
-                    <ArrowRight className="size-4" aria-hidden />
-                  </Link>
-                </Button>
-              ) : progress.percent >= 100 ? (
-                <p className="text-sm font-medium text-success">All lessons complete â€” great work.</p>
-              ) : null}
-              <div className="flex flex-wrap gap-2">
-                {data.battle_ready ? (
-                  <Button asChild variant="outline" size="sm">
-                    <Link href={`/battles?offering=${data.offering_id}`}>Start a battle</Link>
-                  </Button>
-                ) : null}
-                <Button asChild variant="outline" size="sm">
-                  <Link href={`/courses/${data.offering_id}/challenges`}>Course challenges</Link>
-                </Button>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-      ) : (
-        <p className="mb-4 text-ink-muted">
-          Content coming soon. Published lessons and assessments will appear here when ready.
-        </p>
-      )}
-
-      <section aria-labelledby="course-lessons-heading" className="mb-6 flex flex-col gap-3">
-        <h2 id="course-lessons-heading" className="text-lg font-bold">
-          Lessons
-        </h2>
-        <CourseLearningMap
-          overview={data}
-          continueLessonId={continueLessonId}
-          preview={false}
-          showProgressSummary={false}
-        />
-      </section>
-
-      <CourseLightAssignments offeringId={data.offering_id} />
-      <TopicMastery offeringId={data.offering_id} />
-
-      <section
-        aria-labelledby="assessments-heading"
-        className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-line bg-surface-card p-4"
-      >
-        <div>
-          <h2 id="assessments-heading" className="text-base font-semibold">
-            Assessments
-          </h2>
-          <p className="mt-1 text-sm text-ink-muted">
-            Topic quizzes, timed mock exams, lecturer challenges and class quizzes.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Button asChild size="sm">
-            <Link href={`/study/courses/${data.offering_id}/assessments`}>Open assessments</Link>
-          </Button>
-          <Button asChild size="sm" variant="outline">
-            <Link href={`/study/courses/${data.offering_id}/assessments?tab=class-quizzes`}>Class quizzes</Link>
-          </Button>
-        </div>
-      </section>
-    </>
+      <section className="course-hub-about"><h2>About Course</h2><details><summary>{data.course.description || "Course information and learning materials for this course."}</summary></details></section>
+      <nav className="course-hub-grid" aria-label="Course sections">
+        {cards.map(({ label, count, icon: Icon, href, tone }) => <Link key={label} href={href} className="course-hub-tile" data-tone={tone}><span className="course-hub-tile-icon"><Icon size={20}/></span><span className="course-hub-tile-count">{count ?? "Open"}</span><strong>{label}</strong></Link>)}
+      </nav>
+    </div>
   );
 }
