@@ -18,7 +18,7 @@ export function MyPositionCard({
         {me ? (
           <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-4 gap-y-1">
             <p className="flex items-baseline gap-2">
-              <span className="text-xs text-blue-100">Your {scopeLabel.toLowerCase()} rank</span>
+              <span className="text-xs text-blue-100">Your {scopeLabel} rank</span>
               <span className="text-lg font-extrabold tabular-nums">{formatNumber(me.rank)}</span>
             </p>
             <p className="flex items-baseline gap-2">
@@ -45,7 +45,7 @@ export function MyPositionCard({
         {me ? (
           <div className="flex min-w-0 flex-1 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <p>
-              <span className="text-xs text-blue-100">Your {scopeLabel.toLowerCase()} rank</span>
+              <span className="text-xs text-blue-100">Your {scopeLabel} rank</span>
               <span className="block text-2xl font-extrabold tabular-nums">{formatNumber(me.rank)}</span>
             </p>
             <p className="text-right">

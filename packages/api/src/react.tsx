@@ -9,7 +9,7 @@ import {
   useQueryClient,
 } from "@tanstack/react-query";
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useRef, useState } from "react";
-import { isLiveBattleState, type LeaderboardScope } from "@scholau/core";
+import { isLiveBattleState } from "@scholau/core";
 import { newRequestKey, type ScholauApi } from "./client";
 import { ScholauApiError } from "./errors";
 import { qk } from "./query-keys";
@@ -535,11 +535,11 @@ export function useBattleHistory() {
   });
 }
 
-export function useLeaderboard(scope: LeaderboardScope) {
+export function useLeaderboard() {
   const api = useScholauApi();
   return useInfiniteQuery({
-    queryKey: qk.leaderboard(scope),
-    queryFn: ({ pageParam }) => api.getLeaderboard({ scope, cursor: pageParam, limit: 20 }),
+    queryKey: qk.leaderboard(),
+    queryFn: ({ pageParam }) => api.getLeaderboard({ cursor: pageParam, limit: 20 }),
     initialPageParam: null as string | null,
     getNextPageParam: (last: T.LeaderboardPage) => last.next_cursor ?? undefined,
     refetchInterval: 30_000,

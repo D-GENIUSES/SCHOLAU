@@ -124,7 +124,7 @@ function Overview({ data }: { data: CourseOverview }) {
       </header>
       <section className="course-hub-about"><details><summary>{data.course.description || "Course information and learning materials for this course."}</summary></details></section>
       <nav className="course-hub-grid" aria-label="Course sections">
-        {cards.map(({ label, count, icon: Icon, href, tone }) => <Link key={label} href={href} className="course-hub-tile" data-tone={tone}><span className="course-hub-tile-icon"><Icon size={20}/></span><span className="course-hub-tile-count">{count ?? "Open"}</span><strong>{label}</strong></Link>)}
+        {cards.map(({ label, count, icon: Icon, href, tone }) => <Link key={label} href={href} className="course-hub-tile" data-tone={tone}><span className="course-hub-tile-icon"><Icon size={20}/></span><strong>{label}</strong>{count != null && <span className="course-hub-tile-count">{count}</span>}</Link>)}
       </nav>
     </div>
   );

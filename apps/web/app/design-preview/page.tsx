@@ -26,7 +26,7 @@ export default async function DesignPreview({ searchParams }: { searchParams: Pr
   if (state === "battle-lobby") return <BattleLobbyPreview />;
   if (state === "public-profile") return <PublicProfilePreview />;
   if (state === "public-profile-minimal") return <PublicProfilePreview key={state} minimal />;
-  if (state === "leaderboard") return <ShellFrame pathname="/leaderboard" displayName="Learner"><LeaderboardPreview /></ShellFrame>;
+  if (state === "leaderboard") return <main id="main" className="min-h-screen bg-slate-50 px-3 py-8"><LeaderboardPreview /></main>;
   if (state === "lessons") return <ShellFrame pathname="/home" displayName="Learner"><LessonListPreview /></ShellFrame>;
   if (state === "social") {
     return (

@@ -26,7 +26,7 @@ export type BattleCancelReason =
 export type BattleOutcome = "win" | "draw" | "loss" | "cancelled" | "voided" | "in_progress";
 export type QueueState = "waiting" | "matched" | "cancelled" | "expired";
 
-export type LeaderboardScope = "faculty" | "global";
+export type LeaderboardScope = "league";
 
 export type ReportTargetType = "lesson" | "question" | "battle" | "technical";
 export type ReportCategory = "incorrect" | "unclear" | "typo" | "offensive" | "broken" | "other";

@@ -26,14 +26,8 @@ export function WarmCache() {
         qc.prefetchQuery({ queryKey: ["scholau", "social", "setup", null], queryFn: () => api.getBattleSetup(null), staleTime: fresh }),
         qc.prefetchQuery({ queryKey: ["scholau", "social", "friends"], queryFn: api.getFriends, staleTime: fresh }),
         qc.prefetchInfiniteQuery({
-          queryKey: qk.leaderboard("global"),
-          queryFn: ({ pageParam }) => api.getLeaderboard({ scope: "global", cursor: pageParam, limit: 20 }),
-          initialPageParam: null as string | null,
-          staleTime: fresh,
-        }),
-        qc.prefetchInfiniteQuery({
-          queryKey: qk.leaderboard("faculty"),
-          queryFn: ({ pageParam }) => api.getLeaderboard({ scope: "faculty", cursor: pageParam, limit: 20 }),
+          queryKey: qk.leaderboard(),
+          queryFn: ({ pageParam }) => api.getLeaderboard({ cursor: pageParam, limit: 20 }),
           initialPageParam: null as string | null,
           staleTime: fresh,
         }),

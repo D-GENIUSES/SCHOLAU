@@ -36,6 +36,16 @@ function isValidSlot(slot: Slot) {
   return startHour < 24 && startMinute < 60 && endHour < 24 && endMinute < 60 && minute(slot.end) > minute(slot.start);
 }
 
+const timeChoices = Array.from({ length: 96 }, (_, i) =>
+  String(Math.floor(i / 4)).padStart(2, "0") + ":" + String((i % 4) * 15).padStart(2, "0")
+);
+
+function choicesFor(current: string, after = "") {
+  return [...new Set([...timeChoices, "23:59", current])]
+    .filter(time => time && time > after && (after || time !== "23:59"))
+    .sort();
+}
+
 function displayTime(value: string) {
   const [hour = 0, min = 0] = value.split(":").map(Number);
   const suffix = hour >= 12 ? "PM" : "AM";
@@ -174,11 +184,22 @@ export function TimetablePage() {
           </label>
           {slot ? <div className={styles.dayFields}>
             <div className={styles.timeFields}>
-              <label><span className={styles.timeLabel}>Starts</span><input aria-label={`${day.name} starts`} required type="time" value={slot.start} onChange={event => updateSlot(day.key, { start: event.target.value })} /></label>
+              <label><span className={styles.timeLabel}>Starts</span><select aria-label={`${day.name} starts`} value={slot.start} onChange={event => {
+                const value = event.target.value;
+                updateSlot(day.key, { start: value, end: slot.end > value ? slot.end : "" });
+              }}>
+                <option value="">Select time</option>
+                {choicesFor(slot.start).map(time => <option key={time} value={time}>{displayTime(time)}</option>)}
+              </select></label>
               <span className={styles.connector} />
-              <label><span className={styles.timeLabel}>Ends</span><input aria-label={`${day.name} ends`} required type="time" value={slot.end} onChange={event => updateSlot(day.key, { end: event.target.value })} /></label>
+              <label><span className={styles.timeLabel}>Ends</span><select aria-label={`${day.name} ends`} value={slot.end} onChange={event => {
+                const value = event.target.value;
+                updateSlot(day.key, { end: value });
+              }}>
+                <option value="">Select time</option>
+                {choicesFor(slot.end, slot.start).map(time => <option key={time} value={time}>{displayTime(time)}</option>)}
+              </select></label>
             </div>
-            <label><span className={styles.visuallyHidden}>Venue or notes</span><input className={styles.notes} type="text" placeholder="Venue/Notes" value={slot.notes} onChange={event => updateSlot(day.key, { notes: event.target.value })} /></label>
             {slot.start && slot.end && !isValidSlot(slot) ? <p className={styles.validation}>End time must be later than start time.</p> : null}
           </div> : null}
         </section>;

@@ -1,4 +1,3 @@
-import type { LeaderboardScope } from "@scholau/core";
 
 export const qk = {
   all: ["scholau"] as const,
@@ -22,7 +21,7 @@ export const qk = {
   liveBattle: () => ["scholau", "battle", "live"] as const,
   battle: (battleId: string) => ["scholau", "battle", battleId] as const,
   battles: () => ["scholau", "battles"] as const,
-  leaderboard: (scope: LeaderboardScope) => ["scholau", "leaderboard", scope] as const,
+  leaderboard: () => ["scholau", "leaderboard", "league"] as const,
   appConfig: () => ["scholau", "app-config"] as const,
   materialIngestion: (jobId?: string | null) => ["scholau", "material-ingestion", jobId ?? "none"] as const,
   admin: {

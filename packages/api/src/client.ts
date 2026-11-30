@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { type AdminEntityType, type LeaderboardScope, type ReportCategory, type ReportTargetType, ServerClock, serverClock } from "@scholau/core";
+import { type AdminEntityType, type ReportCategory, type ReportTargetType, ServerClock, serverClock } from "@scholau/core";
 import { parseRpcError, ScholauApiError } from "./errors";
 import type * as T from "./types";
 
@@ -315,10 +315,8 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
       rpc<T.BattleState_>("forfeit_battle_v1", { p_battle_id: a.battleId, p_request_key: a.requestKey }),
     getMyBattles: (a: { before?: string | null; limit?: number } = {}) =>
       rpc<T.BattleHistoryPage>("get_my_battles_v1", { p_before: a.before ?? null, p_limit: a.limit ?? 20 }),
-    getLeaderboard: (a: { scope: LeaderboardScope; facultyId?: string | null; cursor?: string | null; limit?: number }) =>
-      rpc<T.LeaderboardPage>("get_leaderboard_v1", {
-        p_scope: a.scope,
-        p_faculty_id: a.facultyId ?? null,
+    getLeaderboard: (a: { cursor?: string | null; limit?: number } = {}) =>
+      rpc<T.LeaderboardPage>("get_league_leaderboard_v1", {
         p_cursor: a.cursor ?? null,
         p_limit: a.limit ?? 20,
       }),

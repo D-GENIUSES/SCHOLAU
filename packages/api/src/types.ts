@@ -34,7 +34,6 @@ import type {
 
   IsoDateTime,
 
-  LeaderboardScope,
 
   LessonBlock,
 
@@ -959,11 +958,17 @@ export interface LeaderboardRow {
 
 
 
+export interface League {
+  id: "bronze" | "silver" | "gold" | "diamond" | "ruby";
+  name: string;
+  min_xp: number;
+}
+
 export interface LeaderboardPage extends Envelope {
 
-  scope: LeaderboardScope;
-
-  faculty_id: Uuid | null;
+  league_id: League["id"];
+  leagues: League[];
+  xp_total: number;
 
   as_of: IsoDateTime;
 

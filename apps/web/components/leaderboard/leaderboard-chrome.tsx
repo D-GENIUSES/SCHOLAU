@@ -7,7 +7,7 @@ export function LeaderboardChrome() {
     <div className="leaderboard-chrome">
       <PageHeader
         title="Leaderboard"
-        description="Lifetime XP · equal points, earlier signup wins."
+        description="Learn. Earn XP. Rise through the leagues."
       />
     </div>
   );
