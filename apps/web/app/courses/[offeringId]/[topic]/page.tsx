@@ -8,6 +8,7 @@ import { QuestionActions } from "@/components/question-actions";
 import { TopicChecks } from "@/components/public-course/topic-checks";
 import { publicCatalog, publicTopic, topicChecks } from "@/lib/public-courses/catalog";
 import { SITE_URL } from "@/lib/seo";
+import { socialMetadata } from "@/lib/social-preview";
 import { catalogShareByQuestionKey } from "@/lib/shared-study-server";
 
 export function generateStaticParams() {
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ offeringI
   const title = `${found.course.code} ${found.topic.title}`;
   const description = found.topic.description;
   const path = `/courses/${found.course.slug}/${found.topic.slug}`;
-  return { title, description, alternates: { canonical: `${SITE_URL}${path}` }, robots: { index: true, follow: true }, openGraph: { title, description, url: `${SITE_URL}${path}` } };
+  return { title, description, alternates: { canonical: `${SITE_URL}${path}` }, robots: { index: true, follow: true }, ...socialMetadata(title, description, path) };
 }
 
 export default async function PublicTopicPage({ params }: { params: Promise<{ offeringId: string; topic: string }> }) {

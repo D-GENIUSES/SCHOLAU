@@ -10,6 +10,7 @@ import { Providers } from "./providers";
 import "./globals.css";
 import { adsensePublisher } from "@/lib/adsense";
 import { SITE_URL } from "@/lib/seo";
+import { socialMetadata } from "@/lib/social-preview";
 
 export const metadata: Metadata = {
   title: { default: "ScholAu", template: "%s · ScholAu" },
@@ -20,8 +21,7 @@ export const metadata: Metadata = {
   verification: { google: "-pTEF3WmHVIBlSQ5aZ7fS2rEyPDtTjB1iO8KpiGIYjY" },
   other: adsensePublisher ? { "google-adsense-account": adsensePublisher } : undefined,
   robots: { index: false, follow: true },
-  openGraph: { type: "website", siteName: "ScholAu", title: "ScholAu" },
-  twitter: { card: "summary_large_image" },
+  ...socialMetadata("ScholAu", "Study your university courses, practise with feedback and compete in 1v1 quiz battles.", "/"),
   appleWebApp: {
     capable: true,
     title: "ScholAu",

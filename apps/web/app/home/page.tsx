@@ -7,6 +7,7 @@ import { ServiceUnavailable } from "@/components/service-unavailable";
 import { AppShell } from "@/components/shell/app-shell";
 import { LoadingState } from "@/components/ui/states";
 import { getSessionApi, getSessionClaims, requireOnboardedSession } from "@/lib/session";
+import { socialMetadata } from "@/lib/social-preview";
 import { publicPages, SITE_URL } from "@/lib/seo";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }): Promise<Metadata> {
@@ -18,8 +19,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
     description: page.description,
     alternates: { canonical: `${SITE_URL}${page.path}` },
     robots: { index: publicPages.some((entry) => entry.view === view), follow: true },
-    openGraph: { type: "website", siteName: "ScholAu", title: page.title, description: page.description, url: `${SITE_URL}${page.path}`, images: ["/opengraph-image.png"] },
-    twitter: { card: "summary_large_image", title: page.title, description: page.description, images: ["/twitter-image.png"] },
+    ...socialMetadata(page.title, page.description, page.path),
   };
 }
 

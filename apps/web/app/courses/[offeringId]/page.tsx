@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { CourseCrumb, CourseFrame } from "@/components/public-course/course-frame";
 import { publicCatalog, publicCourse } from "@/lib/public-courses/catalog";
 import { SITE_URL } from "@/lib/seo";
+import { socialMetadata } from "@/lib/social-preview";
 
 export function generateStaticParams() {
   return publicCatalog.courses.map((course) => ({ offeringId: course.slug }));
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ offeringI
     description: course.description,
     alternates: { canonical: `${SITE_URL}/courses/${course.slug}` },
     robots: { index: true, follow: true },
-    openGraph: { title, description: course.description, url: `${SITE_URL}/courses/${course.slug}` },
+    ...socialMetadata(title, course.description, `/courses/${course.slug}`),
   };
 }
 

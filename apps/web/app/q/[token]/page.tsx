@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SharedStudyPlayer } from "@/components/shared-study-player";
 import { SITE_URL } from "@/lib/seo";
+import { BRAND_PREVIEW, socialMetadata } from "@/lib/social-preview";
 import { studyInvitation } from "@/lib/shared-study";
 import { getSharedStudyQuestion } from "@/lib/shared-study-server";
 import { getServerSupabase } from "@/lib/supabase/server";
@@ -14,18 +15,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { token } = await params;
   const question = await getSharedStudyQuestion(token);
   const robots = { index: false, follow: false };
-  if (!question) return { title: "Question unavailable", robots };
+  if (!question) return { title: "Question unavailable", robots, ...socialMetadata("ScholAu", "Study. Compete. Rise.", `/q/${encodeURIComponent(token)}`) };
   const title = question.topic ? `Can you solve this? · ${question.topic}` : "Can you solve this?";
   const description = studyInvitation(question.topic);
   const url = `${SITE_URL}/q/${token}`;
-  const images = [{ url: "/icons/app-white-on-blue-v1-512.png", width: 512, height: 512, alt: "ScholAu" }];
+  const image = { ...BRAND_PREVIEW, url: `${url}/preview?v=2`, alt: "A study question on ScholAu - Can you solve this?" };
   return {
     title,
     description,
     robots,
     alternates: { canonical: url },
-    openGraph: { type: "website", siteName: "ScholAu", url, title, description, images },
-    twitter: { card: "summary", title, description, images },
+    ...socialMetadata(title, description, `/q/${token}`, image),
   };
 }
 
