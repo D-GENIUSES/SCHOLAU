@@ -11,9 +11,15 @@ begin
     'teacher := private.challenge_teacher(q.offering_id, u) or private.user_is_admin(u);'
   );
   if definition = original then
-    raise exception 'Could not grant administrators quiz management access';
+    if position(
+      'teacher := private.challenge_teacher(q.offering_id, u) or private.user_is_admin(u);'
+      in original
+    ) = 0 then
+      raise exception 'Could not grant administrators quiz management access';
+    end if;
+  else
+    execute definition;
   end if;
-  execute definition;
 end $$;
 
 create or replace function public.extend_lecturer_quiz_v1(
