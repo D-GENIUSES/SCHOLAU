@@ -11552,7 +11552,7 @@
     "year": "",
     "source": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
     "sourceReference": "Data Struture Tutorial Questions and Model Anwsers-1.pdf, page/slide 1 [SHA-256 66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29]",
-    "answerKeyAvailable": false,
+    "answerKeyAvailable": true,
     "durationMinutes": null,
     "questions": [
       {
@@ -11564,11 +11564,20 @@
           "To store and organize data for efficient access and manipulation",
           "To design algorithms for solving complex mathematical problems"
         ],
-        "correct": null,
+        "correct": 2,
         "source": {
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 1
+        },
+        "solution": {
+          "text": "The purpose is to store and organise data for efficient access and manipulation. This answer was editorially checked; the source does not print an answer letter.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 1
+          }
         }
       },
       {
@@ -11578,7 +11587,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 1
-        }
+        },
+        "solution": {
+          "text": "A data structure organises values and their relationships so a program can access and update them appropriately. Its interface describes operations; its representation determines how those operations are implemented.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11587,7 +11606,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 1
-        }
+        },
+        "solution": {
+          "text": "Data structures support correct, efficient and maintainable processing. Choose one by the required operations, expected data size, time costs and memory costs; no structure is best for every problem.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11596,7 +11625,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 1
-        }
+        },
+        "solution": {
+          "text": "Examples include a queue for waiting jobs, a stack for undo history, a tree for hierarchical information and a hash table for key-based lookup. Explain the relationship between the operation and the chosen structure.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11605,7 +11644,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 1
-        }
+        },
+        "solution": {
+          "text": "Storage depends on the language, type and implementation. A value is represented using an appropriate amount of storage and accessed through a binding or address. Automatic, static and dynamically allocated storage have different lifetimes; returning from a function does not delete every value that function used.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11614,7 +11663,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 2
-        }
+        },
+        "solution": {
+          "text": "In the terminology of this tutorial, file structure refers to organisation on secondary storage and storage structure to organisation in main memory. This is a pedagogical distinction, not a rule that all RAM data disappears at function exit. Lifetime depends on allocation and language semantics.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 2
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11623,7 +11682,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 2
-        }
+        },
+        "solution": {
+          "text": "Linear structures organise elements in a sequence, such as arrays and linked lists. Nonlinear structures express hierarchical or network relationships, such as trees and graphs. A traversal can visit every reachable node of a nonlinear structure; it need not be linear in shape.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 2
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11632,7 +11701,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 2
-        }
+        },
+        "solution": {
+          "text": "A stack is a last-in, first-out abstract data type. Push adds to the top, pop removes the top and peek reads it. Uses include nested function calls, undo operations, expression evaluation and matching parentheses.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 2
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11641,7 +11720,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 4
-        }
+        },
+        "solution": {
+          "text": "Push adds an element, pop removes and returns the top, peek/top reads the top, isEmpty tests emptiness and size returns the element count. Popping an empty stack is underflow; a fixed-capacity implementation can overflow.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 4
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11650,7 +11739,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 4
-        }
+        },
+        "solution": {
+          "text": "A queue is a first-in, first-out abstract data type. Enqueue adds at the rear and dequeue removes from the front. Uses include breadth-first search, waiting-job queues and buffering.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 4
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11659,7 +11758,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 5
-        }
+        },
+        "solution": {
+          "text": "Enqueue adds at the rear; dequeue removes and returns the front. Front/peek reads the next item, rear reads the last item, isEmpty tests emptiness and size returns the count. Removing from an empty queue is underflow.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 5
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11668,7 +11777,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 5
-        }
+        },
+        "solution": {
+          "text": "A stack removes the most recently inserted item (LIFO); a queue removes the earliest waiting item (FIFO). After inserting A then B, a stack removes B first while a queue removes A first.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 5
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11677,7 +11796,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 5
-        }
+        },
+        "solution": {
+          "text": "Use an input stack and an output stack. Enqueue pushes onto input. For dequeue, if output is empty, move every item from input to output; then pop output. For example, pushing A then B transfers B then A, leaving A on top of output. Each item transfers at most once, giving amortised O(1) operations and O(n) total storage.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 5
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11686,7 +11815,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 6
-        }
+        },
+        "solution": {
+          "text": "One implementation uses two queues. To push x, enqueue x into an empty auxiliary queue, move all items from the main queue behind x, then swap the queues. Pop dequeues the main queue. Push costs O(n), pop O(1), and storage O(n). Other implementations exchange these costs.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 6
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11695,7 +11834,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 7
-        }
+        },
+        "solution": {
+          "text": "A conventional array stores indexed elements in contiguous positions. It is not created by combining several arrays and does not inherently hold more values than a list. Uses include tables, image pixels and indexed lookup. Fixed-size arrays have a fixed capacity; dynamic arrays can grow by allocating a larger backing array and copying elements.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 7
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11704,7 +11853,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 7
-        }
+        },
+        "solution": {
+          "text": "A one-dimensional array uses one index. A two-dimensional array uses row and column indices, for example A[row][column]. Higher-dimensional arrays use additional indices. Storage layout and whether dimensions are fixed depend on the language and implementation.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 7
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11713,7 +11872,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 8
-        }
+        },
+        "solution": {
+          "text": "A linked list consists of nodes connected by references. In a singly linked list, each node stores a value and a next reference. Node order is determined by links, not necessarily creation order or physical addresses. Uses include linked implementations of stacks and queues, free lists and navigation histories.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 8
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11722,7 +11891,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 8
-        }
+        },
+        "solution": {
+          "text": "A singly linked list has next references. A doubly linked list has next and previous references. In a circular list the last next reference returns to the first node; a doubly circular list also links the first previous reference to the last. A header/sentinel node simplifies boundary operations. Indexed lookup generally requires traversal; a linked list does not offer constant-time random access.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 8
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11731,7 +11910,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 10
-        }
+        },
+        "solution": {
+          "text": "A conventional array provides O(1) indexed access and good locality. Inserting in its middle generally shifts elements, costing O(n). A linked list generally requires O(n) traversal to locate an index. Changing links at an already known position can be O(1), but locating that position may not be. Linked nodes add reference overhead; neither structure is universally more memory-efficient or faster.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 10
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       },
       {
         "type": "written",
@@ -11740,7 +11929,17 @@
           "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
           "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
           "page": 10
-        }
+        },
+        "solution": {
+          "text": "A binary tree is a tree in which each node has at most two children, conventionally left and right. A leaf has no children; not every node has two children. Nodes store values and links to children. Applications include expression trees, binary search trees and binary heaps. A binary search tree adds an ordering rule; a general binary tree is not necessarily sorted. This answer supplies the applications omitted by the truncated source and corrects its definition.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+            "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+            "page": 10
+          }
+        },
+        "rubric": "Editorial model answer. Compare the definition, operations, examples and complexity assumptions with your response; no automatic mark is assigned."
       }
     ]
   },
@@ -12043,6 +12242,63 @@
           "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
           "page": 55
         }
+      },
+      {
+        "type": "written",
+        "prompt": "Draw an epsilon-NFA for ab(a + b + c)*ac, where + denotes union. (Exercise 1b.)",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 23
+        },
+        "solution": {
+          "text": "One construction has start q0 and sole accepting state q5. Transitions: q0 --a--> q1; q1 --b--> q2; q2 loops on a, b and c; q2 --epsilon--> q3; q3 --a--> q4; q4 --c--> q5. All other transitions are absent. The epsilon branch chooses when the repeated middle portion ends; the final ac is mandatory. The shortest accepted string is abac.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 23
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a regular expression for diagram 2(a). Transcribed DFA: start/sole accepting state q1; q1: 0 -> q1, 1 -> q2; q2: 0 -> q3, 1 -> q2; q3: 0 -> q1, 1 -> q2.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 29
+        },
+        "solution": {
+          "text": "An equivalent regular expression is epsilon + 0 + (0+1)*00, where + denotes union. The empty string and the one-symbol string 0 are accepted at q1. For strings of length at least two, acceptance means the last two symbols are 00. Any 1 moves to q2; the next two consecutive 0s move through q3 to q1.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 29
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a regular expression for diagram 2(b). The source labels two different nodes q3; use positional aliases A (upper left, start), B (upper right), C (lower right), D (lower left, sole accepting state). Transitions: A: 0 -> A, 1 -> B; B: 0 -> C, 1 -> B; C: 0 -> A, 1 -> D; D: 0 -> A, 1 -> B.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 29
+        },
+        "solution": {
+          "text": "The duplicate q3 label is a source error; the positional aliases preserve the four distinct drawn nodes. Let U = 0*11*0. An equivalent expression is U(0U + 1(0U + 11*0))*1. Here concatenation binds before union. U takes A to C without an earlier visit to C. From C, a complete return to C is either 0U, or 1 followed from D by 0U or 11*0. Finally 1 moves C to accepting D. Expanding U gives an ordinary regular expression; this solution follows the drawn edges rather than assuming the language is simply all strings ending in 101.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 29
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
       }
     ]
   },
@@ -12200,7 +12456,17 @@
           "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
           "filename": "Automata note. .pdf",
           "page": 40
-        }
+        },
+        "solution": {
+          "provenance": "authored",
+          "source": {
+            "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+            "filename": "Automata note. .pdf",
+            "page": 41
+          },
+          "text": "Correction to the source: aabbcc is not accepted by the listed transitions. With the stack top written on the left, the configurations are (q0,aabbcc,Z) -> (q0,abbcc,aZ) -> (q0,bbcc,aaZ) -> (q1,bcc,aZ) -> (q1,cc,Z) -> (q2,c,Z). One c remains unread, and no transition from q2 on c is listed. Thus no complete accepting run exists, regardless of whether q2 was intended to be final. Reaching q2 after reading the first c does not consume the second c. The original also omits a full acceptance-state specification, so no acceptance result for other inputs is inferred."
+        },
+        "rubric": "Show every unread suffix and the stack. In particular, distinguish input cc from input c after the two b symbols."
       },
       {
         "type": "written",
@@ -12219,6 +12485,63 @@
           "filename": "Automata note. .pdf",
           "page": 40
         }
+      },
+      {
+        "type": "written",
+        "prompt": "Convert NFA exercise 1 to a DFA. The question begins on page 28 and its diagram continues on page 29. Start p, sole accepting state s; alphabet {a,b}. Transitions: p on a -> {q,r}, p on b -> {s}; q on b -> {s}; r on a -> {r}; s on a -> {r}. All unlisted transitions are empty.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 29
+        },
+        "solution": {
+          "text": "Start state: {p}. A subset is accepting exactly when it contains s.\n{p}: a -> {q,r}; b -> {s}\n{q,r}: a -> {r}; b -> {s}\n{s} (accepting): a -> {r}; b -> empty\n{r}: a -> {r}; b -> empty\nempty: a -> empty; b -> empty",
+          "provenance": "authored",
+          "source": {
+            "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+            "filename": "Automata note. .pdf",
+            "page": 29
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
+      },
+      {
+        "type": "written",
+        "prompt": "Convert NFA exercise 2 to a DFA. Start p, sole accepting state s; alphabet {0,1}. Transitions: p on 0 -> {p,q}, p on 1 -> {p}; q on 0 or 1 -> {r}; r on 0 -> {s}; s on 0 or 1 -> {s}. All unlisted transitions are empty.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 29
+        },
+        "solution": {
+          "text": "Start state: {p}. A subset is accepting exactly when it contains s.\n{p}: 0 -> {p,q}; 1 -> {p}\n{p,q}: 0 -> {p,q,r}; 1 -> {p,r}\n{p,q,r}: 0 -> {p,q,r,s}; 1 -> {p,r}\n{p,r}: 0 -> {p,q,s}; 1 -> {p}\n{p,q,r,s} (accepting): 0 -> {p,q,r,s}; 1 -> {p,r,s}\n{p,q,s} (accepting): 0 -> {p,q,r,s}; 1 -> {p,r,s}\n{p,r,s} (accepting): 0 -> {p,q,s}; 1 -> {p,s}\n{p,s} (accepting): 0 -> {p,q,s}; 1 -> {p,s}",
+          "provenance": "authored",
+          "source": {
+            "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+            "filename": "Automata note. .pdf",
+            "page": 29
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
+      },
+      {
+        "type": "written",
+        "prompt": "The source prints: \"Construct the parse tree for 1001 3\". Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, determine whether the literal printed target 1001 3 has a parse tree.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 36
+        },
+        "solution": {
+          "text": "No parse tree exists for the literal printed target: the grammar generates only terminal symbols 0 and 1, but the target contains 3 (and a printed space). Visual review confirms that 3 is present in the PDF, not an OCR substitution. This is a malformed source exercise. Do not silently replace it with 1001 or 10013 as an allegedly intended question. If practising with the explicitly edited binary target 1001, a derivation is S -> A1B -> 1B -> 10B -> 100B -> 1001B -> 1001; that is an editorial example, not a restoration of missing source text.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+            "filename": "Automata note. .pdf",
+            "page": 36
+          }
+        },
+        "rubric": "Editorial transcription and solution based on visual review of the original. Written response: self-assessment only."
       }
     ]
   },

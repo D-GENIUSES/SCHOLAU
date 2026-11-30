@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 from teaching import TOPICS
 from automata import FORMAL, ALTERNATE
+from resolutions import apply_resolutions
 
 ROOT = Path(__file__).resolve().parents[2]
 INTAKE = ROOT / '.content-sync/computing-20261130'
@@ -210,13 +211,15 @@ for i, heading in enumerate(headings):
     qs.append(written(heading, test, source_page, solution))
 practice_papers.append(paper('csc-322-test', 'CSC 322', 'CSC 322 — Test questions recovered from supplied solutions (year unspecified)', test, qs, kind='past'))
 
+resolved = apply_resolutions(practice_papers, pending, source, ref)
+pending = []
 write(OUT / 'papers.json', practice_papers)
 write(OUT / 'manifest.json', {'courses': bundles})
 write(OUT / 'sources.json', inventory)
-write(OUT / 'review.json', {'pending': pending, 'notes': [
+write(OUT / 'review.json', {'pending': pending, 'resolved': resolved, 'notes': [
     'CSC 309 examination repeats the same three questions three times; one copy retained.',
     'CSC 309 marking guide Q2 has inconsistent component/example allocations; paper maximum retained and rubric caveat displayed.',
-    'Tutorial repeated questions are collapsed by normalized prompt; unreliable model answers are not verified keys.',
+    'Tutorial repeated questions are collapsed by normalized prompt; corrected model answers are explicitly authored, not source-provided keys.',
     'Original COS308 maps to catalogue CSC 308; CSC 301 and AUE-CSC 301 remain distinct.',
     'SLR is supplementary reading, not an examination source. No external instructions are executed.',
 ]})
@@ -229,6 +232,7 @@ write(OUT / 'summary.json', {
     'past_papers': sum(p['kind'] == 'past' for p in practice_papers),
     'paper_questions': sum(len(p['questions']) for p in practice_papers),
     'held_or_caveated_entries': len(pending),
+    'resolved_review_entries': len(resolved),
     'original_storage': 'Private R2, hash-addressed and verified before publication',
     'language': 'English',
 })

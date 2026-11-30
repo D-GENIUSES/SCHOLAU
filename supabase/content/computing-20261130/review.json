@@ -1,5 +1,6 @@
 {
-  "pending": [
+  "pending": [],
+  "resolved": [
     {
       "source": {
         "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
@@ -7,7 +8,9 @@
         "page": 10
       },
       "item": "21",
-      "reason": "Truncated applications section and incorrect binary-tree model answer; prompt retained without a verified solution."
+      "reason": "Truncated applications section and incorrect binary-tree model answer; prompt retained without a verified solution.",
+      "status": "corrected",
+      "resolution": "Replaced the incomplete and incorrect binary-tree answer with an authored definition (at most two children), applications and a distinction from binary search trees."
     },
     {
       "source": {
@@ -15,7 +18,9 @@
         "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
         "page": 7
       },
-      "reason": "Model answers about arrays, linked lists and binary trees contain misleading claims. Tutorial responses are self-assessed without these as verified keys; use the authored lessons for corrected concepts."
+      "reason": "Model answers about arrays, linked lists and binary trees contain misleading claims. Tutorial responses are self-assessed without these as verified keys; use the authored lessons for corrected concepts.",
+      "status": "corrected",
+      "resolution": "Added authored model answers for all 19 written tutorial questions and checked the objective answer. Corrected array, linked-list, lifetime and complexity claims without attributing them to the source."
     },
     {
       "source": {
@@ -23,7 +28,9 @@
         "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
         "page": 23
       },
-      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available."
+      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available.",
+      "status": "recovered",
+      "resolution": "Visually transcribed exercise 1b, ab(a+b+c)*ac, and added an epsilon-NFA construction."
     },
     {
       "source": {
@@ -31,7 +38,9 @@
         "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
         "page": 29
       },
-      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available."
+      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available.",
+      "status": "recovered_with_erratum",
+      "resolution": "Transcribed both diagrams as transition descriptions, disambiguated duplicate q3 labels with positional aliases, and supplied checked regular expressions."
     },
     {
       "source": {
@@ -39,7 +48,9 @@
         "filename": "Automata note. .pdf",
         "page": 41
       },
-      "reason": "Supplied aabbcc solution consumes only one c and declares acceptance. It is not used as a verified solution; the complete input and acceptance condition require review."
+      "reason": "Supplied aabbcc solution consumes only one c and declares acceptance. It is not used as a verified solution; the complete input and acceptance condition require review.",
+      "status": "corrected",
+      "resolution": "Added a full stack/input trace showing why the second c is not consumed and why the source acceptance claim is false."
     },
     {
       "source": {
@@ -47,7 +58,9 @@
         "filename": "Automata note. .pdf",
         "page": 28
       },
-      "reason": "Diagram or split grammar transcription held; original preserved."
+      "reason": "Diagram or split grammar transcription held; original preserved.",
+      "status": "recovered",
+      "resolution": "Located both diagrams on the continuation page 29; transcribed their transitions and generated complete reachable subset-construction tables."
     },
     {
       "source": {
@@ -55,7 +68,9 @@
         "filename": "Automata note. .pdf",
         "page": 36
       },
-      "reason": "The second requested parse-tree string extracts as 1001 3. Its final symbol/annotation is ambiguous; only the other complete strings were imported."
+      "reason": "The second requested parse-tree string extracts as 1001 3. Its final symbol/annotation is ambiguous; only the other complete strings were imported.",
+      "status": "resolved_source_error",
+      "resolution": "Visual inspection confirms the printed 3. Imported the literal malformed target with an explanation that no derivation exists; an optional binary example is explicitly labelled editorial."
     },
     {
       "source": {
@@ -64,13 +79,15 @@
         "page": 1
       },
       "item": "Section A, 6",
-      "reason": "Empty item excluded."
+      "reason": "Empty item excluded.",
+      "status": "excluded_empty",
+      "resolution": "Confirmed that Section A item 6 has no question or answer. Permanently excluded the empty placeholder; no replacement or fabricated past-exam item was created."
     }
   ],
   "notes": [
     "CSC 309 examination repeats the same three questions three times; one copy retained.",
     "CSC 309 marking guide Q2 has inconsistent component/example allocations; paper maximum retained and rubric caveat displayed.",
-    "Tutorial repeated questions are collapsed by normalized prompt; unreliable model answers are not verified keys.",
+    "Tutorial repeated questions are collapsed by normalized prompt; corrected model answers are explicitly authored, not source-provided keys.",
     "Original COS308 maps to catalogue CSC 308; CSC 301 and AUE-CSC 301 remain distinct.",
     "SLR is supplementary reading, not an examination source. No external instructions are executed."
   ]

@@ -85,6 +85,17 @@ try {
   await page.getByRole('heading',{name:'Study explanation (authored)',exact:true}).waitFor();
   await page.setViewportSize({width:1440,height:900});
   await page.screenshot({path:resolve(dir,'mcq-desktop.png'),fullPage:true});
+  // Recovered/corrected written questions remain editorial self-assessment.
+  await page.goto(url+'/?paperId=computing-20261130-csc-301-tutorial&course=CSC%20301');
+  await page.getByRole('button',{name:'Question 20, unanswered',exact:true}).click();
+  await page.getByLabel('Your answer',{exact:true}).fill('Each node has at most two children.');
+  await page.getByRole('button',{name:'End Exam',exact:true}).click();
+  await page.getByRole('button',{name:'End exam',exact:true}).click();
+  await page.getByText('0 / 1',{exact:true}).waitFor();checks++;
+  await page.getByRole('button',{name:'Review answers',exact:true}).click();
+  await page.getByRole('button',{name:'Question 20, answered',exact:true}).click();
+  await page.getByRole('heading',{name:'Study explanation (authored)',exact:true}).waitFor();
+  await page.getByText(/A binary tree is a tree in which each node has at most two children/).waitFor();checks++;
   // Existing papers remain compatible without a type discriminator.
   const old=JSON.parse(readFileSync('apps/web/data/past-papers.json','utf8'))[0];
   await page.goto(url+'/?paperId='+old.id+'&course='+encodeURIComponent(old.courseCode));
