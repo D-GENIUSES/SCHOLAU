@@ -10,9 +10,11 @@
 .corner,.dayName{display:grid;place-items:center;border-bottom:1px solid #e7e8ec;color:#5a6473;font-size:11px;font-weight:600;letter-spacing:.045em}
 .corner{border-right:1px solid #e7e8ec}
 .dayName+ .dayName,.dayHeader .dayName:not(:first-child){border-left:1px solid #e7e8ec}
-.timeLabels,.dayColumn{display:grid;grid-template-rows:repeat(24,var(--hour-height));position:relative}
+.timeLabels{height:calc(var(--hour-count,9) * var(--hour-height));margin-bottom:18px}
+.timeLabels>span:last-child{position:absolute;top:calc(100% - 6px);right:0;left:0}
+.timeLabels,.dayColumn{display:grid;grid-template-rows:repeat(var(--hour-count,9),var(--hour-height));position:relative}
 .timeLabels>span{position:relative;top:-6px;padding:0 8px 0 0;text-align:right;color:#6e7785;font-size:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.dayColumn{display:block;height:calc(24 * var(--hour-height));border-left:1px solid #e7e8ec}
+.dayColumn{display:block;height:calc(var(--hour-count,9) * var(--hour-height));border-left:1px solid #e7e8ec}
 .hourCell{display:block;height:var(--hour-height);border-bottom:1px solid #e7e8ec}
 .hourCell:first-child{border-top:0}
 .event{position:absolute;z-index:1;left:4px;right:4px;display:flex;flex-direction:column;gap:2px;overflow:hidden;padding:5px 6px;border:1px solid #83b5f5;border-left:3px solid var(--color-brand-primary,#1473e6);border-radius:6px;background:#eaf3ff;color:#174c8d;font-size:10px;line-height:1.25}
@@ -78,4 +80,20 @@
   .courseTabs { justify-content: space-between; }
   .page:has(.courseTabs) { padding-inline: 5.4vw; }
 }
-.timeFields select { width:100%; min-height:48px; border:1px solid #79a1d4; border-radius:10px; background:white; color:#283648; padding:0 8px; font-size:16px; }
+
+.timeTrigger{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;min-height:48px;padding:0 10px;border:1px solid #b9cee9;border-radius:12px;background:#f8faff;color:#283648;font-size:13px;font-variant-numeric:tabular-nums;cursor:pointer}
+.timeTrigger:focus-visible,.clockDialog button:focus-visible{outline:2px solid #2864df;outline-offset:3px}
+.timeTrigger:disabled{opacity:.4;cursor:not-allowed}
+.clockDialog{width:calc(100vw - 32px);max-width:304px;gap:12px;padding:20px;border-radius:22px;background:white}
+.clockDialog h2{font-size:16px}.clockDialog p{font-size:11px}
+.clockReadout{display:flex;align-items:center;justify-content:center;gap:5px;color:#233d66;font-size:30px;font-variant-numeric:tabular-nums}
+.clockReadout button{min-width:52px;padding:5px;border:0;border-radius:10px;background:#f1f5fb;color:inherit;cursor:pointer}
+.clockReadout button[aria-pressed="true"]{background:#e6eeff;color:#245ad0}
+.clockReadout small{margin-left:6px;font-size:12px;font-weight:600}
+.clockPrompt{margin:0;text-align:center;color:#69778b}
+.clockFace{position:relative;width:240px;height:240px;max-width:100%;align-self:center;border-radius:50%;background:#f2f5fa}
+.clockNumber{position:absolute;z-index:1;display:grid;place-items:center;width:40px;height:40px;transform:translate(-50%,-50%);padding:0;border:0;border-radius:50%;background:transparent;color:#31405a;font-size:14px;font-variant-numeric:tabular-nums;cursor:pointer}
+.clockNumber[aria-pressed="true"]{background:#2864df;color:white}.clockNumber:disabled{opacity:.22;cursor:not-allowed}
+.clockHand{position:absolute;bottom:50%;left:calc(50% - 1px);width:2px;height:39%;transform-origin:bottom;background:#2864df}
+.clockFace::after{position:absolute;top:calc(50% - 4px);left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:#2864df;content:""}
+.clockActions{display:flex;justify-content:flex-end;gap:8px}.clockActions button{min-height:40px;padding:0 15px;border:0;border-radius:10px;background:#f2f5fa;color:#4b5d76;font-size:13px;font-weight:600;cursor:pointer}.clockActions button:last-child{background:#2864df;color:white}

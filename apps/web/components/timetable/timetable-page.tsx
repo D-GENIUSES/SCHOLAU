@@ -6,10 +6,9 @@ import type { CSSProperties } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CalendarCog, Check, ChevronLeft } from "lucide-react";
 import { useHomeSummary, useProfile } from "@scholau/api/react";
-import type { HomeSummary } from "@scholau/api";
 import styles from "./timetable.module.css";
+import { ClockTimePicker } from "./clock-time-picker";
 
-type Course = HomeSummary["enrolled_courses"][number];
 type Day = 0 | 1 | 2 | 3 | 4 | 5 | 6;
 type Slot = { id: string; courseId: string; day: Day; start: string; end: string; notes: string };
 const days: { key: Day; name: string; short: string }[] = [
@@ -18,8 +17,8 @@ const days: { key: Day; name: string; short: string }[] = [
   { key: 5, name: "Friday", short: "FRI" }, { key: 6, name: "Saturday", short: "SAT" },
   { key: 0, name: "Sunday", short: "SUN" },
 ];
-const firstHour = 0;
-const lastHour = 24;
+const firstHour = 8;
+const lastHour = 17;
 const hourHeight = 54;
 const emptySlot = (courseId: string, day: Day): Slot => ({ id: `${courseId}:${day}`, courseId, day, start: "", end: "", notes: "" });
 const storagePrefix = "scholau:timetable:v1:";
@@ -34,16 +33,6 @@ function isValidSlot(slot: Slot) {
   const [startHour = 0, startMinute = 0] = slot.start.split(":").map(Number);
   const [endHour = 0, endMinute = 0] = slot.end.split(":").map(Number);
   return startHour < 24 && startMinute < 60 && endHour < 24 && endMinute < 60 && minute(slot.end) > minute(slot.start);
-}
-
-const timeChoices = Array.from({ length: 96 }, (_, i) =>
-  String(Math.floor(i / 4)).padStart(2, "0") + ":" + String((i % 4) * 15).padStart(2, "0")
-);
-
-function choicesFor(current: string, after = "") {
-  return [...new Set([...timeChoices, "23:59", current])]
-    .filter(time => time && time > after && (after || time !== "23:59"))
-    .sort();
 }
 
 function displayTime(value: string) {
@@ -72,19 +61,21 @@ export function TimetablePage() {
 
   useEffect(() => {
     if (!storageKey || loadedKey === storageKey) return;
-    try {
-      const saved = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
-      const valid = Array.isArray(saved) ? saved.filter((slot): slot is Slot => slot && typeof slot.id === "string" && typeof slot.courseId === "string" && typeof slot.day === "number" && slot.day >= 0 && slot.day <= 6 && typeof slot.start === "string" && typeof slot.end === "string" && typeof slot.notes === "string" && isValidSlot(slot as Slot)) : [];
-      setSlots(valid);
-    } catch {
-      setSlots([]);
-    }
-    setLoadedKey(storageKey);
+    let cancelled = false;
+    // Storage is scoped to the signed-in account; discard a pending load on account changes.
+    queueMicrotask(() => {
+      if (cancelled) return;
+      try {
+        const saved = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
+        const valid = Array.isArray(saved) ? saved.filter((slot): slot is Slot => slot && typeof slot.id === "string" && typeof slot.courseId === "string" && typeof slot.day === "number" && slot.day >= 0 && slot.day <= 6 && typeof slot.start === "string" && typeof slot.end === "string" && typeof slot.notes === "string" && isValidSlot(slot as Slot)) : [];
+        setSlots(valid);
+      } catch {
+        setSlots([]);
+      }
+      setLoadedKey(storageKey);
+    });
+    return () => { cancelled = true; };
   }, [loadedKey, storageKey]);
-
-  useEffect(() => {
-    if (!courseId && courses.length) setCourseId(courses[0]?.offering_id ?? "");
-  }, [courseId, courses]);
 
   const activeCourse = courses.find(course => course.offering_id === courseId) ?? courses[0];
   const selectedDays = useMemo(() => new Map(draft.filter(slot => slot.courseId === activeCourse?.offering_id).map(slot => [slot.day, slot])), [draft, activeCourse?.offering_id]);
@@ -114,12 +105,12 @@ export function TimetablePage() {
 
   function save() {
     if (!storageKey) return;
-    const invalid = draft.find(slot => !isValidSlot(slot));
+    const invalid = draft.find(slot => !isValidSlot(slot) || slot.start < "08:00" || slot.end > "17:00");
     if (invalid) {
       const code = courses.find(course => course.offering_id === invalid.courseId)?.code ?? "Course";
       const day = days.find(item => item.key === invalid.day)?.name;
       setCourseId(invalid.courseId);
-      setSaveError(`${code}, ${day}: enter both times and choose an end later than the start.`);
+      setSaveError(`${code}, ${day}: choose times between 8:00 AM and 5:00 PM, with an end later than the start.`);
       requestAnimationFrame(() => document.getElementById(`slot-${invalid.day}`)?.scrollIntoView({ block: "center" }));
       return;
     }
@@ -135,24 +126,24 @@ export function TimetablePage() {
   }
 
   const scheduleGrid = <div className={styles.calendarScroll}>
-    <div className={styles.calendar} style={{ "--day-count": days.length, "--hour-height": `${hourHeight}px` } as CSSProperties & { "--day-count": number; "--hour-height": string }}>
+    <div className={styles.calendar} style={{ "--day-count": days.length, "--hour-count": lastHour - firstHour, "--hour-height": `${hourHeight}px` } as CSSProperties & { "--day-count": number; "--hour-height": string }}>
       <div className={styles.dayHeader}>
         <span className={styles.corner} />
           {days.map(day => <span className={styles.dayName} key={day.key}>{day.short}</span>)}
       </div>
       <div className={styles.timeGrid}>
-        <div className={styles.timeLabels}>{Array.from({ length: lastHour - firstHour }, (_, i) => <span key={i}>{hourLabel(firstHour + i)}</span>)}</div>
+        <div className={styles.timeLabels}>{Array.from({ length: lastHour - firstHour + 1 }, (_, i) => <span key={i}>{hourLabel(firstHour + i)}</span>)}</div>
         {days.map(day => {
-          const daySlots = slots.filter(slot => slot.day === day.key);
+          const daySlots = slots.filter(slot => slot.day === day.key && minute(slot.end) > firstHour * 60 && minute(slot.start) < lastHour * 60);
           return <div className={styles.dayColumn} key={day.key} aria-label={day.name}>
             {Array.from({ length: lastHour - firstHour }, (_, i) => <span className={styles.hourCell} key={i} />)}
             {daySlots.map(slot => {
               const course = courses.find(item => item.offering_id === slot.courseId);
-              const start = minute(slot.start);
-              const end = minute(slot.end);
+              const start = Math.max(minute(slot.start), firstHour * 60);
+              const end = Math.min(minute(slot.end), lastHour * 60);
               const top = (start - firstHour * 60) / 60 * hourHeight;
               const height = (end - start) / 60 * hourHeight;
-              return <article className={styles.event} key={slot.id} style={{ top: `${top}px`, height: `${Math.max(height, 28)}px` }} title={`${course?.code ?? "Course"} · ${displayTime(slot.start)}–${displayTime(slot.end)}${slot.notes ? ` · ${slot.notes}` : ""}`}>
+              return <article className={styles.event} key={slot.id} style={{ top: `${top}px`, height: `${height}px` }} title={`${course?.code ?? "Course"} · ${displayTime(slot.start)}–${displayTime(slot.end)}${slot.notes ? ` · ${slot.notes}` : ""}`}>
                 <strong>{course?.code ?? "Course"}</strong><small>{displayTime(slot.start)}</small>{slot.notes && height >= 74 ? <small>{slot.notes}</small> : null}
               </article>;
             })}
@@ -184,21 +175,13 @@ export function TimetablePage() {
           </label>
           {slot ? <div className={styles.dayFields}>
             <div className={styles.timeFields}>
-              <label><span className={styles.timeLabel}>Starts</span><select aria-label={`${day.name} starts`} value={slot.start} onChange={event => {
-                const value = event.target.value;
+              <div><span className={styles.timeLabel}>Starts</span><ClockTimePicker label={`${day.name} starts`} value={slot.start} onChange={value => {
                 updateSlot(day.key, { start: value, end: slot.end > value ? slot.end : "" });
-              }}>
-                <option value="">Select time</option>
-                {choicesFor(slot.start).map(time => <option key={time} value={time}>{displayTime(time)}</option>)}
-              </select></label>
+              }} /></div>
               <span className={styles.connector} />
-              <label><span className={styles.timeLabel}>Ends</span><select aria-label={`${day.name} ends`} value={slot.end} onChange={event => {
-                const value = event.target.value;
+              <div><span className={styles.timeLabel}>Ends</span><ClockTimePicker label={`${day.name} ends`} value={slot.end} after={slot.start} onChange={value => {
                 updateSlot(day.key, { end: value });
-              }}>
-                <option value="">Select time</option>
-                {choicesFor(slot.end, slot.start).map(time => <option key={time} value={time}>{displayTime(time)}</option>)}
-              </select></label>
+              }} /></div>
             </div>
             {slot.start && slot.end && !isValidSlot(slot) ? <p className={styles.validation}>End time must be later than start time.</p> : null}
           </div> : null}
