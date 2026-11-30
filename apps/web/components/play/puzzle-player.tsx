@@ -79,16 +79,23 @@ function createArrowMaze(level: PuzzleLevel) {
   return { columns, rows, routes, walls: wallSegments.join(" "), pathData };
 }
 
-function arrowDifficulty(ordinal: number) {
-  if (ordinal <= 3) return "Easy";
-  if (ordinal <= 6) return "Medium";
-  if (ordinal <= 9) return "Hard";
-  return "Expert";
-}
-
 export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame; userId: string; initialLevel?: string }) {
   const library = usePuzzleLibrary(userId);
   const [selected, setSelected] = useState<string | null>(initialLevel ?? null);
+  useEffect(() => {
+    if (game !== "arrows" || initialLevel) return;
+    try {
+      const saved = localStorage.getItem(`scholau:arrows:level:${userId}`);
+      // The saved cursor is browser-only and restored after hydration.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      if (saved) setSelected(saved);
+    } catch { /* The first level remains available without storage. */ }
+  }, [game, initialLevel, userId]);
+  function selectLevel(id: string) {
+    setSelected(id);
+    if (game === "arrows") try { localStorage.setItem(`scholau:arrows:level:${userId}`, id); } catch { /* Optional cursor. */ }
+  }
+
   if (library.isPending) return <p className="text-sm text-ink-muted">Loading puzzles…</p>;
   if (library.isError) return <div className="puzzle-shell"><Link href="/battles">← Play</Link><p>Puzzles are temporarily unavailable.</p><Button onClick={() => void library.refetch()}>Retry</Button></div>;
   const levels = library.data.levels.filter(l => l.game === game);
@@ -98,11 +105,11 @@ export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame;
   return <div className={`puzzle-shell${game === "arrows" ? " puzzle-shell--arrows" : ""}`}>
     {game !== "arrows" && <>
     <div className="puzzle-toolbar"><Link href="/battles" className="text-sm text-brand-primary">← Play</Link><span className="text-xs text-ink-muted">Solo · No XP</span></div>
-    <header><h1 className="text-xl font-semibold">{game === "arrows" ? "Arrows" : "Pairs"}</h1><p className="text-xs text-ink-muted">{game === "arrows" ? "Tap an arrow with a clear path ahead." : "Turn over two cards. Find all six matching pairs."}</p></header>
-    <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{game === "arrows" ? ` · ${arrowDifficulty(l.ordinal)}` : ""}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
-    {game !== "arrows" && library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
+    <header><h1 className="text-xl font-semibold">Pairs</h1><p className="text-xs text-ink-muted">Turn over two cards. Find all six matching pairs.</p></header>
+    <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
+    {library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
     </>}
-    <Game key={level.id} level={level} userId={userId} cloud={library.data.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) setSelected(nextLevel.id); }} />
+    <Game key={level.id} level={level} userId={userId} cloud={library.data.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) selectLevel(nextLevel.id); }} />
   </div>;
 }
 
@@ -223,7 +230,7 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
     if (value.completed) void sync();
   }
   function restart() {
-    if (run && !run.completed && run.moves.length && !window.confirm("Restart this level? Your current board will be replaced.")) return;
+    if (level.game !== "arrows" && run && !run.completed && run.moves.length && !window.confirm("Restart this level? Your current board will be replaced.")) return;
     void sync();
     stopped.current = false;
     setPaused(false); setNotice(""); setRevealed([]); setHint(undefined);

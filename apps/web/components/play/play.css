@@ -237,3 +237,7 @@
 @keyframes arrow-confetti{to{translate:30px 105dvh;rotate:480deg}}
 @media(min-width:768px){.arrow-focus-main{padding-top:24px}.puzzle-shell--arrows{min-height:calc(100dvh - 48px)}.arrow-path-game{max-width:320px}}
 @media(prefers-reduced-motion:reduce){.arrow-path-control[data-flying] .arrow-path-line,.arrow-path-control[data-flying] .arrow-path-head-flight{animation-duration:.01s}.arrow-confetti{display:none}.arrow-praise,.arrow-path-control[data-blocked]{animation:none}}
+
+.arrow-end-overlay,.arrow-win{margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;color:#101941}
+
+.arrow-win-preview{width:160px;height:170px;max-height:24dvh}

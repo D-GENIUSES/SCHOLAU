@@ -22,7 +22,7 @@ export function ArrowPathBoard({ level, state, move, disabled = false, hint }: {
       timers.current.push(setTimeout(() => setBlocked(null), 350));
     }
   }
-  return <div className="arrow-path-game">
+  return <div className="arrow-path-game" style={{ maxWidth: `min(100%, ${level.width * 22 + 22}px)` }}>
     <div className="arrow-path-viewport" role="group" aria-label="Arrow paths board">
       <svg className="arrow-path-art" viewBox={`-0.5 -0.5 ${level.width + 1} ${height + 1}`} style={{ width: `${zoom * 100}%`, maxWidth: "none" }} aria-label="Tap a whole arrow path to slide it out">
         <defs><pattern id={`${marker}-dots`} width="1" height="1" patternUnits="userSpaceOnUse" x=".5" y=".5"><circle cx="0" cy="0" r=".035" fill="#c9cee2" /></pattern></defs>

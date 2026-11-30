@@ -57,6 +57,39 @@ try {
   await visit("arrows");
   await page.locator(".arrow-path-control").last().waitFor({state:"attached"});
   await page.screenshot({path:path.join(output,"arrows-mobile.png")});
+  for (const effect of ["tap", "clear"]) {
+    const response = await page.request.get(`${origin}/sounds/arrows/${effect}.mp3`);
+    assert.equal(response.status(), 200);
+    assert.match(response.headers()["content-type"], /audio/);
+  }
+  await page.getByRole("button", {name:"Game settings"}).click();
+  await page.getByRole("button", {name:/Sound/}).click();
+  assert.match(await page.getByRole("button", {name:/Sound/}).innerText(), /Sound\s*Off/);
+  await page.getByRole("button", {name:"Close settings"}).click();
+  await page.reload({waitUntil:"networkidle"});
+  await page.getByRole("button", {name:"Game settings"}).click();
+  assert.match(await page.getByRole("button", {name:/Sound/}).innerText(), /Sound\s*Off/);
+  await page.getByRole("button", {name:/Sound/}).click();
+  await page.getByRole("button", {name:"Close settings"}).click();
+  const blocked = level.cells.findIndex((_, index) => {try {replayPuzzle(level,[index]);return false;} catch{return true;}});
+  assert.ok(blocked >= 0, "level contains a blocked arrow");
+  await page.getByRole("button", {name:`Arrow ${blocked+1}`,exact:true}).press("Enter");
+  await page.getByRole("img", {name:"2 of 3 lives"}).waitFor();
+  assert.equal(await page.getByRole("button", {name:/^Arrow \d+$/}).count(), level.paths.length, "blocked arrow stays on board");
+  await page.reload({waitUntil:"networkidle"});
+  await page.getByRole("img", {name:"2 of 3 lives"}).waitFor();
+  for(let i=0;i<2;i++) await page.getByRole("button", {name:`Arrow ${blocked+1}`,exact:true}).press("Enter");
+  await page.getByRole("heading", {name:"A fresh start?"}).waitFor();
+  await page.screenshot({path:path.join(output,"arrows-retry-mobile.png")});
+  await page.getByRole("button", {name:"Try again",exact:true}).click();
+  await page.getByRole("img", {name:"3 of 3 lives"}).waitFor();
+  await page.getByRole("button", {name:"Hint",exact:true}).click();
+  assert.equal(await page.locator("[data-hint=true]").count(),1);
+  for (const width of [320,390,768]) {
+    await page.setViewportSize({width,height:844});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth), `arrow layout fits ${width}px`);
+  }
+  await page.setViewportSize({width:390,height:844});
   const moves = [];
   while (!replayPuzzle(level, moves).complete) {
     let choice = -1;
@@ -83,7 +116,9 @@ try {
   }
   await page.getByRole("heading", { name: "Fantastic!" }).waitFor();
   await page.screenshot({path:path.join(output,"arrows-win-mobile.png")});
-  await page.getByRole("button", { name: "Next level", exact:true }).click();
+  await page.getByRole("button", { name: "Next level", exact:true }).waitFor();
+  await page.getByRole("heading", {name:"Level 2",exact:true}).waitFor({timeout:10000});
+  await page.reload({waitUntil:"networkidle"});
   await page.getByRole("heading", {name:"Level 2",exact:true}).waitFor();
   await visit("pairs");
   await page.locator(".puzzle-cell").first().waitFor();
@@ -118,5 +153,5 @@ try {
   assert.equal(await page.locator('.puzzle-cell[data-matched="true"]').count(), 0);
   await page.getByText("Personal best: 6 moves").waitFor();
   assert.deepEqual(errors, []);
-  console.log("Play UI passed: compact catalog, both games, pause, reload, offline recovery, verification, records, restart, 320/390/768px layouts.");
+  console.log("Play UI passed: compact catalog, both games, arrow lives/retry/hints, mute persistence, audio delivery, automatic next level, level resume, pause, reload, offline recovery, verification, records, restart, 320/390/768px layouts.");
 } finally { await browser.close(); }
