@@ -9,6 +9,7 @@ import { useCourseOverview, useEnrollCourse } from "@scholau/api/react";
 import { COPY } from "@scholau/core";
 import { Button } from "@/components/ui/button";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
+import pastPapers from "@/data/past-papers.json";
 
 function BackToStudy() {
   return (
@@ -101,10 +102,13 @@ export default function CourseOverviewPage() {
 
 function Overview({ data }: { data: CourseOverview }) {
   const lessonCount = data.modules.reduce((total, module) => total + module.lessons.length, 0);
+  const pastQuestionCount = pastPapers
+    .filter(paper => paper.courseCode.toLowerCase() === data.course.code.toLowerCase())
+    .reduce((total, paper) => total + paper.questions.length, 0);
   const cards = [
     { label: "Course Outline", count: lessonCount, icon: FileText, href: `/study/courses/${data.offering_id}/outline`, tone: "violet" },
     { label: "Course Material", count: null, icon: BookOpen, href: `/study/courses/${data.offering_id}/materials`, tone: "teal" },
-    { label: "Past Questions", count: null, icon: ClipboardList, href: `/study/courses/${data.offering_id}/past-questions`, tone: "pink" },
+    { label: "Past Questions", count: pastQuestionCount, icon: ClipboardList, href: `/study/courses/${data.offering_id}/past-questions`, tone: "pink" },
     { label: "Assignment", count: null, icon: ClipboardCheck, href: "#assignments", tone: "orange" },
     { label: "Note Taker", count: null, icon: NotebookPen, href: `/study/courses/${data.offering_id}/notes`, tone: "violet" },
     { label: "Assessments", count: data.assessments.length, icon: ClipboardList, href: `/study/courses/${data.offering_id}/assessments`, tone: "violet" },

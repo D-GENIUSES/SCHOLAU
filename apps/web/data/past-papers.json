@@ -4844,5 +4844,5409 @@
         "correct": null
       }
     ]
+  },
+  {
+    "id": "chm-101-source-practice",
+    "courseCode": "CHM 101",
+    "courseLabel": "General Chemistry I",
+    "kind": "practice",
+    "title": "CHM 101 · Source-linked practice set",
+    "year": "",
+    "source": "Faculty of Science course practice bank",
+    "sourceReference": "supabase/migrations/20261110100100_fos_100_200_practice_banks.sql",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "An isotope has atomic number 11 and mass number 23. How many neutrons does it contain?",
+        "options": [
+          "12",
+          "11",
+          "23",
+          "24"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An isotope has atomic number 12 and mass number 25. How many neutrons does it contain?",
+        "options": [
+          "13",
+          "12",
+          "25",
+          "26"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An isotope has atomic number 14 and mass number 29. How many neutrons does it contain?",
+        "options": [
+          "15",
+          "14",
+          "29",
+          "30"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An isotope has atomic number 15 and mass number 31. How many neutrons does it contain?",
+        "options": [
+          "16",
+          "15",
+          "31",
+          "32"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ion has 13 protons and 11 electrons. Enter its signed charge number, for example +1.",
+        "options": [
+          "+2",
+          "−2",
+          "+1",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ion has 14 protons and 12 electrons. Enter its signed charge number, for example +1.",
+        "options": [
+          "+2",
+          "−2",
+          "+1",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ion has 16 protons and 14 electrons. Enter its signed charge number, for example +1.",
+        "options": [
+          "+2",
+          "−2",
+          "+1",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ion has 17 protons and 15 electrons. Enter its signed charge number, for example +1.",
+        "options": [
+          "+2",
+          "−2",
+          "+1",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Using the 2n² rule, what is the maximum electron capacity of the n=3 shell?",
+        "options": [
+          "18",
+          "9",
+          "6",
+          "20"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Using the 2n² rule, what is the maximum electron capacity of the n=4 shell?",
+        "options": [
+          "32",
+          "16",
+          "8",
+          "34"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Using the 2n² rule, what is the maximum electron capacity of the n=5 shell?",
+        "options": [
+          "50",
+          "25",
+          "10",
+          "52"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Using the 2n² rule, what is the maximum electron capacity of the n=6 shell?",
+        "options": [
+          "72",
+          "36",
+          "12",
+          "74"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the neutral empirical formula of the ionic compound formed from Al³⁺ and O²⁻?",
+        "options": [
+          "Al2O3",
+          "AlO",
+          "Al3O2",
+          "Al2O2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the neutral empirical formula of the ionic compound formed from Ca²⁺ and F⁻?",
+        "options": [
+          "CaF2",
+          "CaF",
+          "Ca3F2",
+          "Ca2F2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the neutral empirical formula of the ionic compound formed from Li⁺ and O²⁻?",
+        "options": [
+          "Li2O",
+          "LiO",
+          "Li3O2",
+          "Li2O2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the neutral empirical formula of the ionic compound formed from Al³⁺ and Cl⁻?",
+        "options": [
+          "AlCl3",
+          "AlCl",
+          "Al3Cl2",
+          "Al2Cl2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 25 °C a solution has [H⁺] = 10^−2 mol/L. Find its pH.",
+        "options": [
+          "2",
+          "-2",
+          "3",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 25 °C a solution has [H⁺] = 10^−3 mol/L. Find its pH.",
+        "options": [
+          "3",
+          "-3",
+          "4",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 25 °C a solution has [H⁺] = 10^−5 mol/L. Find its pH.",
+        "options": [
+          "5",
+          "-5",
+          "6",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 25 °C a solution has [H⁺] = 10^−6 mol/L. Find its pH.",
+        "options": [
+          "6",
+          "-6",
+          "7",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A strong acid of pH 2 is diluted tenfold, with water autoionisation negligible. Find its new pH.",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "4"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A strong acid of pH 3 is diluted tenfold, with water autoionisation negligible. Find its new pH.",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A strong acid of pH 5 is diluted tenfold, with water autoionisation negligible. Find its new pH.",
+        "options": [
+          "6",
+          "4",
+          "5",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A strong acid of pH 6 is diluted tenfold, with water autoionisation negligible. Find its new pH.",
+        "options": [
+          "7",
+          "5",
+          "6",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In the half-reaction Cu(1+) → Cu(2+), how many electrons are released per ion?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In the half-reaction Cr(2+) → Cr(3+), how many electrons are released per ion?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In the half-reaction Co(2+) → Co(3+), how many electrons are released per ion?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In the half-reaction Mn(2+) → Mn(4+), how many electrons are released per ion?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "3"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the conjugate base when HNO3 donates exactly one proton.",
+        "options": [
+          "NO3−",
+          "NO2−",
+          "H2NO3+",
+          "NO3+"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the conjugate base when H2SO4 donates exactly one proton.",
+        "options": [
+          "HSO4−",
+          "SO4²−",
+          "H3SO4+",
+          "SO3−"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the conjugate base when NH4+ donates exactly one proton.",
+        "options": [
+          "NH3",
+          "NH2−",
+          "N2",
+          "NH4−"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the conjugate base when H2PO4− donates exactly one proton.",
+        "options": [
+          "HPO4²−",
+          "PO4³−",
+          "H3PO4",
+          "HPO4−"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ideal gas at constant temperature has volume 9 L and pressure 120 kPa. It is compressed to 3 L. Find its final pressure in kPa.",
+        "options": [
+          "360",
+          "40",
+          "120",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ideal gas at constant temperature has volume 12 L and pressure 120 kPa. It is compressed to 4 L. Find its final pressure in kPa.",
+        "options": [
+          "360",
+          "40",
+          "120",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ideal gas at constant temperature has volume 18 L and pressure 120 kPa. It is compressed to 6 L. Find its final pressure in kPa.",
+        "options": [
+          "360",
+          "40",
+          "120",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ideal gas at constant temperature has volume 21 L and pressure 120 kPa. It is compressed to 7 L. Find its final pressure in kPa.",
+        "options": [
+          "360",
+          "40",
+          "120",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At constant pressure an ideal gas occupies 4 L at 300 K. Find its volume in L at 450 K.",
+        "options": [
+          "6",
+          "2.666667",
+          "4",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At constant pressure an ideal gas occupies 5 L at 300 K. Find its volume in L at 450 K.",
+        "options": [
+          "7.5",
+          "3.333333",
+          "5",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At constant pressure an ideal gas occupies 7 L at 300 K. Find its volume in L at 450 K.",
+        "options": [
+          "10.5",
+          "4.666667",
+          "7",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At constant pressure an ideal gas occupies 8 L at 300 K. Find its volume in L at 450 K.",
+        "options": [
+          "12",
+          "5.333333",
+          "8",
+          "16"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At dynamic equilibrium the forward rate is 4 mol/(L·s). What is the reverse rate in mol/(L·s)?",
+        "options": [
+          "4",
+          "0",
+          "2",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At dynamic equilibrium the forward rate is 5 mol/(L·s). What is the reverse rate in mol/(L·s)?",
+        "options": [
+          "5",
+          "0",
+          "2.5",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At dynamic equilibrium the forward rate is 7 mol/(L·s). What is the reverse rate in mol/(L·s)?",
+        "options": [
+          "7",
+          "0",
+          "3.5",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At dynamic equilibrium the forward rate is 8 mol/(L·s). What is the reverse rate in mol/(L·s)?",
+        "options": [
+          "8",
+          "0",
+          "4",
+          "16"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At equilibrium for A ⇌ B, [A]=0.2 mol/L and [B]=0.3 mol/L. Find Kc.",
+        "options": [
+          "1.5",
+          "0.666667",
+          "0.3",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At equilibrium for A ⇌ B, [A]=0.2 mol/L and [B]=0.4 mol/L. Find Kc.",
+        "options": [
+          "2",
+          "0.5",
+          "0.4",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At equilibrium for A ⇌ B, [A]=0.2 mol/L and [B]=0.6 mol/L. Find Kc.",
+        "options": [
+          "3",
+          "0.333333",
+          "0.6",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At equilibrium for A ⇌ B, [A]=0.2 mol/L and [B]=0.7 mol/L. Find Kc.",
+        "options": [
+          "3.5",
+          "0.285714",
+          "0.7",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A 30 g sample with specific heat 4 J/(g·K) warms by 5 K. Find the heat absorbed in J.",
+        "options": [
+          "600",
+          "120",
+          "150",
+          "-600"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A 40 g sample with specific heat 4 J/(g·K) warms by 5 K. Find the heat absorbed in J.",
+        "options": [
+          "800",
+          "160",
+          "200",
+          "-800"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A 60 g sample with specific heat 4 J/(g·K) warms by 5 K. Find the heat absorbed in J.",
+        "options": [
+          "1200",
+          "240",
+          "300",
+          "-1200"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A 70 g sample with specific heat 4 J/(g·K) warms by 5 K. Find the heat absorbed in J.",
+        "options": [
+          "1400",
+          "280",
+          "350",
+          "-1400"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 300 K, ΔH=12 kJ/mol and ΔS=40 J/(mol·K). Find ΔG in kJ/mol.",
+        "options": [
+          "0",
+          "24",
+          "12",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 300 K, ΔH=13 kJ/mol and ΔS=40 J/(mol·K). Find ΔG in kJ/mol.",
+        "options": [
+          "1",
+          "25",
+          "13",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 300 K, ΔH=15 kJ/mol and ΔS=40 J/(mol·K). Find ΔG in kJ/mol.",
+        "options": [
+          "3",
+          "27",
+          "15",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "At 300 K, ΔH=16 kJ/mol and ΔS=40 J/(mol·K). Find ΔG in kJ/mol.",
+        "options": [
+          "4",
+          "28",
+          "16",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A current of 3 A flows through an electrolytic cell for 30 s. Find the charge passed in C.",
+        "options": [
+          "90",
+          "0.1",
+          "10",
+          "180"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A current of 4 A flows through an electrolytic cell for 30 s. Find the charge passed in C.",
+        "options": [
+          "120",
+          "0.133333",
+          "7.5",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A current of 6 A flows through an electrolytic cell for 30 s. Find the charge passed in C.",
+        "options": [
+          "180",
+          "0.2",
+          "5",
+          "360"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A current of 7 A flows through an electrolytic cell for 30 s. Find the charge passed in C.",
+        "options": [
+          "210",
+          "0.233333",
+          "4.285714",
+          "420"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "During electrolysis 6 mol of electrons reach a cathode where M²⁺ becomes M. How many moles of M form at 100% current efficiency?",
+        "options": [
+          "3",
+          "6",
+          "12",
+          "1.5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "During electrolysis 8 mol of electrons reach a cathode where M²⁺ becomes M. How many moles of M form at 100% current efficiency?",
+        "options": [
+          "4",
+          "8",
+          "16",
+          "2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "During electrolysis 12 mol of electrons reach a cathode where M²⁺ becomes M. How many moles of M form at 100% current efficiency?",
+        "options": [
+          "6",
+          "12",
+          "24",
+          "3"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "During electrolysis 14 mol of electrons reach a cathode where M²⁺ becomes M. How many moles of M form at 100% current efficiency?",
+        "options": [
+          "7",
+          "14",
+          "28",
+          "3.5"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "mth-101-source-practice",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "practice",
+    "title": "MTH 101 · Source-linked practice set",
+    "year": "",
+    "source": "Faculty of Science course practice bank",
+    "sourceReference": "supabase/migrations/20261110100100_fos_100_200_practice_banks.sql",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Evaluate 4 + 3 × (6 − 1).",
+        "options": [
+          "19",
+          "35",
+          "21",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 5 + 3 × (7 − 1).",
+        "options": [
+          "23",
+          "48",
+          "25",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 7 + 3 × (9 − 1).",
+        "options": [
+          "31",
+          "80",
+          "33",
+          "18"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 8 + 3 × (10 − 1).",
+        "options": [
+          "35",
+          "99",
+          "37",
+          "20"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve (x + 2)/3 = 8.",
+        "options": [
+          "22",
+          "24",
+          "26",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve (x + 3)/3 = 9.",
+        "options": [
+          "24",
+          "27",
+          "30",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve (x + 5)/3 = 11.",
+        "options": [
+          "28",
+          "33",
+          "38",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve (x + 6)/3 = 12.",
+        "options": [
+          "30",
+          "36",
+          "42",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If x = 11, evaluate 4(x − 4).",
+        "options": [
+          "28",
+          "40",
+          "60",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If x = 13, evaluate 4(x − 5).",
+        "options": [
+          "32",
+          "47",
+          "72",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If x = 17, evaluate 4(x − 7).",
+        "options": [
+          "40",
+          "61",
+          "96",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If x = 19, evaluate 4(x − 8).",
+        "options": [
+          "44",
+          "68",
+          "108",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What integer lies strictly between √35 and √37?",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What integer lies strictly between √48 and √50?",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What integer lies strictly between √80 and √82?",
+        "options": [
+          "9",
+          "8",
+          "10",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What integer lies strictly between √99 and √101?",
+        "options": [
+          "10",
+          "9",
+          "11",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An induction proof starts at n = 2. Which implication must hold at every step k ≥ 2?",
+        "options": [
+          "P(k) implies P(k+1)",
+          "P(k+1) implies P(k)",
+          "P(k) implies P(k+2) only",
+          "P(k+1) implies P(k−1)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An induction proof starts at n = 3. Which implication must hold at every step k ≥ 3?",
+        "options": [
+          "P(k) implies P(k+1)",
+          "P(k+1) implies P(k)",
+          "P(k) implies P(k+2) only",
+          "P(k+1) implies P(k−1)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An induction proof starts at n = 5. Which implication must hold at every step k ≥ 5?",
+        "options": [
+          "P(k) implies P(k+1)",
+          "P(k+1) implies P(k)",
+          "P(k) implies P(k+2) only",
+          "P(k+1) implies P(k−1)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An induction proof starts at n = 6. Which implication must hold at every step k ≥ 6?",
+        "options": [
+          "P(k) implies P(k+1)",
+          "P(k+1) implies P(k)",
+          "P(k) implies P(k+2) only",
+          "P(k+1) implies P(k−1)"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find 1 + 2 + … + 8.",
+        "options": [
+          "36",
+          "28",
+          "72",
+          "64"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find 1 + 2 + … + 9.",
+        "options": [
+          "45",
+          "36",
+          "90",
+          "81"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find 1 + 2 + … + 11.",
+        "options": [
+          "66",
+          "55",
+          "132",
+          "121"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find 1 + 2 + … + 12.",
+        "options": [
+          "78",
+          "66",
+          "156",
+          "144"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 6 positive odd integers.",
+        "options": [
+          "36",
+          "42",
+          "25",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 7 positive odd integers.",
+        "options": [
+          "49",
+          "56",
+          "36",
+          "13"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 9 positive odd integers.",
+        "options": [
+          "81",
+          "90",
+          "64",
+          "17"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 10 positive odd integers.",
+        "options": [
+          "100",
+          "110",
+          "81",
+          "19"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 1 + 2 + 2² + … + 2^5.",
+        "options": [
+          "63",
+          "31",
+          "64",
+          "32"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 1 + 2 + 2² + … + 2^6.",
+        "options": [
+          "127",
+          "63",
+          "128",
+          "64"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 1 + 2 + 2² + … + 2^8.",
+        "options": [
+          "511",
+          "255",
+          "512",
+          "256"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate 1 + 2 + 2² + … + 2^9.",
+        "options": [
+          "1023",
+          "511",
+          "1024",
+          "512"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A sequence starts at 6 and increases by 3 per term. Find term 7.",
+        "options": [
+          "24",
+          "27",
+          "21",
+          "25"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A sequence starts at 7 and increases by 3 per term. Find term 8.",
+        "options": [
+          "28",
+          "31",
+          "25",
+          "24"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A sequence starts at 9 and increases by 3 per term. Find term 10.",
+        "options": [
+          "36",
+          "39",
+          "33",
+          "30"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A sequence starts at 10 and increases by 3 per term. Find term 11.",
+        "options": [
+          "40",
+          "43",
+          "37",
+          "33"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 8 terms of 4, 6, 8, …",
+        "options": [
+          "88",
+          "96",
+          "80",
+          "18"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 9 terms of 5, 7, 9, …",
+        "options": [
+          "117",
+          "126",
+          "108",
+          "21"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 11 terms of 7, 9, 11, …",
+        "options": [
+          "187",
+          "198",
+          "176",
+          "27"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first 12 terms of 8, 10, 12, …",
+        "options": [
+          "228",
+          "240",
+          "216",
+          "30"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first five terms of 2, 4, 8, …",
+        "options": [
+          "62",
+          "64",
+          "30",
+          "32"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first five terms of 3, 6, 12, …",
+        "options": [
+          "93",
+          "96",
+          "45",
+          "48"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first five terms of 5, 10, 20, …",
+        "options": [
+          "155",
+          "160",
+          "75",
+          "80"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the sum of the first five terms of 6, 12, 24, …",
+        "options": [
+          "186",
+          "192",
+          "90",
+          "96"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An infinite geometric series starts at 5 and has common ratio 1/4. Find the sum to six decimal places or exactly as a fraction.",
+        "options": [
+          "6.666667",
+          "4",
+          "20",
+          "1.25"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An infinite geometric series starts at 6 and has common ratio 1/4. Find the sum to six decimal places or exactly as a fraction.",
+        "options": [
+          "8",
+          "4.8",
+          "24",
+          "1.5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An infinite geometric series starts at 8 and has common ratio 1/4. Find the sum to six decimal places or exactly as a fraction.",
+        "options": [
+          "10.666667",
+          "6.4",
+          "32",
+          "2"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An infinite geometric series starts at 9 and has common ratio 1/4. Find the sum to six decimal places or exactly as a fraction.",
+        "options": [
+          "12",
+          "7.2",
+          "36",
+          "2.25"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the larger root of x² − 7x + 10 = 0.",
+        "options": [
+          "5",
+          "2",
+          "-5",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the larger root of x² − 9x + 18 = 0.",
+        "options": [
+          "6",
+          "3",
+          "-6",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the larger root of x² − 13x + 40 = 0.",
+        "options": [
+          "8",
+          "5",
+          "-8",
+          "13"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Find the larger root of x² − 15x + 54 = 0.",
+        "options": [
+          "9",
+          "6",
+          "-9",
+          "15"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the minimum value of y = (x − 2)² + 4?",
+        "options": [
+          "4",
+          "2",
+          "6",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the minimum value of y = (x − 3)² + 5?",
+        "options": [
+          "5",
+          "3",
+          "8",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the minimum value of y = (x − 5)² + 7?",
+        "options": [
+          "7",
+          "5",
+          "12",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is the minimum value of y = (x − 6)² + 8?",
+        "options": [
+          "8",
+          "6",
+          "14",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the smallest integer x satisfying (x−2)(x−5) < 0.",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the smallest integer x satisfying (x−3)(x−6) < 0.",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the smallest integer x satisfying (x−5)(x−8) < 0.",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Give the smallest integer x satisfying (x−6)(x−9) < 0.",
+        "options": [
+          "7",
+          "6",
+          "8",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Three successive terms of an arithmetic progression are 2, x, and 10. Find x.",
+        "options": [
+          "6",
+          "4",
+          "8",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Three successive terms of an arithmetic progression are 3, x, and 11. Find x.",
+        "options": [
+          "7",
+          "5",
+          "9",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Three successive terms of an arithmetic progression are 5, x, and 13. Find x.",
+        "options": [
+          "9",
+          "7",
+          "11",
+          "13"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Three successive terms of an arithmetic progression are 6, x, and 14. Find x.",
+        "options": [
+          "10",
+          "8",
+          "12",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How many two-person teams can be selected from 7 volunteers?",
+        "options": [
+          "21",
+          "42",
+          "49",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How many two-person teams can be selected from 8 volunteers?",
+        "options": [
+          "28",
+          "56",
+          "64",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How many two-person teams can be selected from 10 volunteers?",
+        "options": [
+          "45",
+          "90",
+          "100",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How many two-person teams can be selected from 11 volunteers?",
+        "options": [
+          "55",
+          "110",
+          "121",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "From 7 volunteers, how many ways can three distinct officer roles be assigned to different people?",
+        "options": [
+          "210",
+          "35",
+          "343",
+          "42"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "From 8 volunteers, how many ways can three distinct officer roles be assigned to different people?",
+        "options": [
+          "336",
+          "56",
+          "512",
+          "337"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "From 10 volunteers, how many ways can three distinct officer roles be assigned to different people?",
+        "options": [
+          "720",
+          "120",
+          "1000",
+          "90"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "From 11 volunteers, how many ways can three distinct officer roles be assigned to different people?",
+        "options": [
+          "990",
+          "165",
+          "1331",
+          "110"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Of 5 symbols in a row, exactly two are identical and the rest are distinct. How many orders are possible?",
+        "options": [
+          "60",
+          "120",
+          "24",
+          "240"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Of 6 symbols in a row, exactly two are identical and the rest are distinct. How many orders are possible?",
+        "options": [
+          "360",
+          "720",
+          "120",
+          "1440"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Of 8 symbols in a row, exactly two are identical and the rest are distinct. How many orders are possible?",
+        "options": [
+          "20160",
+          "40320",
+          "5040",
+          "80640"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Of 9 symbols in a row, exactly two are identical and the rest are distinct. How many orders are possible?",
+        "options": [
+          "181440",
+          "362880",
+          "40320",
+          "725760"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A café offers 4 mains, four drinks and three sides. How many meals have one of each?",
+        "options": [
+          "48",
+          "16",
+          "12",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A café offers 5 mains, four drinks and three sides. How many meals have one of each?",
+        "options": [
+          "60",
+          "20",
+          "15",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A café offers 7 mains, four drinks and three sides. How many meals have one of each?",
+        "options": [
+          "84",
+          "28",
+          "21",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A café offers 8 mains, four drinks and three sides. How many meals have one of each?",
+        "options": [
+          "96",
+          "32",
+          "24",
+          "15"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Write (x^4)³ as a single power of x. Give the exponent.",
+        "options": [
+          "12",
+          "7",
+          "13",
+          "11"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Write (x^5)³ as a single power of x. Give the exponent.",
+        "options": [
+          "15",
+          "8",
+          "16",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Write (x^7)³ as a single power of x. Give the exponent.",
+        "options": [
+          "21",
+          "10",
+          "22",
+          "20"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Write (x^8)³ as a single power of x. Give the exponent.",
+        "options": [
+          "24",
+          "11",
+          "25",
+          "23"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate log base 2 of 32.",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "32"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate log base 2 of 64.",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "64"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate log base 2 of 256.",
+        "options": [
+          "8",
+          "7",
+          "9",
+          "256"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate log base 2 of 512.",
+        "options": [
+          "9",
+          "8",
+          "10",
+          "512"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate (√7 + √2)(√7 − √2).",
+        "options": [
+          "5",
+          "9",
+          "14",
+          "-5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate (√8 + √2)(√8 − √2).",
+        "options": [
+          "6",
+          "10",
+          "16",
+          "-6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate (√10 + √2)(√10 − √2).",
+        "options": [
+          "8",
+          "12",
+          "20",
+          "-8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Evaluate (√11 + √2)(√11 − √2).",
+        "options": [
+          "9",
+          "13",
+          "22",
+          "-9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve log base 3 of (x − 2) = 2.",
+        "options": [
+          "11",
+          "7",
+          "8",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve log base 3 of (x − 3) = 2.",
+        "options": [
+          "12",
+          "6",
+          "9",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve log base 3 of (x − 5) = 2.",
+        "options": [
+          "14",
+          "4",
+          "11",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Solve log base 3 of (x − 6) = 2.",
+        "options": [
+          "15",
+          "3",
+          "12",
+          "11"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "phy-101-source-practice",
+    "courseCode": "PHY 101",
+    "courseLabel": "General Physics I",
+    "kind": "practice",
+    "title": "PHY 101 · Source-linked practice set",
+    "year": "",
+    "source": "Faculty of Science course practice bank",
+    "sourceReference": "supabase/migrations/20261110100100_fos_100_200_practice_banks.sql",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "A trolley starts at 4 m/s and accelerates uniformly at 2 m/s² for 5 s. Find its final speed in m/s.",
+        "options": [
+          "14",
+          "10",
+          "6",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A trolley starts at 5 m/s and accelerates uniformly at 2 m/s² for 6 s. Find its final speed in m/s.",
+        "options": [
+          "17",
+          "12",
+          "7",
+          "15"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A trolley starts at 7 m/s and accelerates uniformly at 2 m/s² for 8 s. Find its final speed in m/s.",
+        "options": [
+          "23",
+          "16",
+          "9",
+          "21"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A trolley starts at 8 m/s and accelerates uniformly at 2 m/s² for 9 s. Find its final speed in m/s.",
+        "options": [
+          "26",
+          "18",
+          "10",
+          "24"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A body starts from rest and accelerates uniformly at 4 m/s² for 4 s. Find its displacement in m.",
+        "options": [
+          "32",
+          "64",
+          "16",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A body starts from rest and accelerates uniformly at 4 m/s² for 5 s. Find its displacement in m.",
+        "options": [
+          "50",
+          "100",
+          "20",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A body starts from rest and accelerates uniformly at 4 m/s² for 7 s. Find its displacement in m.",
+        "options": [
+          "98",
+          "196",
+          "28",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A body starts from rest and accelerates uniformly at 4 m/s² for 8 s. Find its displacement in m.",
+        "options": [
+          "128",
+          "256",
+          "32",
+          "16"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A force has horizontal component 5 N and vertical component 4 N. It moves a crate horizontally by 5 m. Find the work in J.",
+        "options": [
+          "25",
+          "45",
+          "20",
+          "9"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A force has horizontal component 6 N and vertical component 4 N. It moves a crate horizontally by 5 m. Find the work in J.",
+        "options": [
+          "30",
+          "50",
+          "20",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A force has horizontal component 8 N and vertical component 4 N. It moves a crate horizontally by 5 m. Find the work in J.",
+        "options": [
+          "40",
+          "60",
+          "20",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A force has horizontal component 9 N and vertical component 4 N. It moves a crate horizontally by 5 m. Find the work in J.",
+        "options": [
+          "45",
+          "65",
+          "20",
+          "13"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A projectile is launched from level ground with upward velocity 20 m/s. Take g=10 m/s². Find total flight time in seconds.",
+        "options": [
+          "4",
+          "2",
+          "20",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A projectile is launched from level ground with upward velocity 25 m/s. Take g=10 m/s². Find total flight time in seconds.",
+        "options": [
+          "5",
+          "2.5",
+          "25",
+          "10"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A projectile is launched from level ground with upward velocity 35 m/s. Take g=10 m/s². Find total flight time in seconds.",
+        "options": [
+          "7",
+          "3.5",
+          "35",
+          "14"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A projectile is launched from level ground with upward velocity 40 m/s. Take g=10 m/s². Find total flight time in seconds.",
+        "options": [
+          "8",
+          "4",
+          "40",
+          "16"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An incompressible fluid moves at 4 m/s through a pipe. The downstream area is one-third as large. Find downstream speed in m/s.",
+        "options": [
+          "12",
+          "1.333333",
+          "4",
+          "36"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An incompressible fluid moves at 5 m/s through a pipe. The downstream area is one-third as large. Find downstream speed in m/s.",
+        "options": [
+          "15",
+          "1.666667",
+          "5",
+          "45"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An incompressible fluid moves at 7 m/s through a pipe. The downstream area is one-third as large. Find downstream speed in m/s.",
+        "options": [
+          "21",
+          "2.333333",
+          "7",
+          "63"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An incompressible fluid moves at 8 m/s through a pipe. The downstream area is one-third as large. Find downstream speed in m/s.",
+        "options": [
+          "24",
+          "2.666667",
+          "8",
+          "72"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Water flows steadily in a horizontal pipe at 2 m/s then 5 m/s. Density is 1000 kg/m³. Find the pressure drop in Pa, neglecting viscosity.",
+        "options": [
+          "10500",
+          "21000",
+          "1500",
+          "14500"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Water flows steadily in a horizontal pipe at 2 m/s then 6 m/s. Density is 1000 kg/m³. Find the pressure drop in Pa, neglecting viscosity.",
+        "options": [
+          "16000",
+          "32000",
+          "2000",
+          "20000"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Water flows steadily in a horizontal pipe at 2 m/s then 8 m/s. Density is 1000 kg/m³. Find the pressure drop in Pa, neglecting viscosity.",
+        "options": [
+          "30000",
+          "60000",
+          "3000",
+          "34000"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Water flows steadily in a horizontal pipe at 2 m/s then 9 m/s. Density is 1000 kg/m³. Find the pressure drop in Pa, neglecting viscosity.",
+        "options": [
+          "38500",
+          "77000",
+          "3500",
+          "42500"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In laminar flow through a cylindrical tube, the radius increases by a factor of 3 at the same pressure difference. By what factor does volume flow increase?",
+        "options": [
+          "81",
+          "9",
+          "3",
+          "12"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In laminar flow through a cylindrical tube, the radius increases by a factor of 4 at the same pressure difference. By what factor does volume flow increase?",
+        "options": [
+          "256",
+          "16",
+          "4",
+          "257"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In laminar flow through a cylindrical tube, the radius increases by a factor of 6 at the same pressure difference. By what factor does volume flow increase?",
+        "options": [
+          "1296",
+          "36",
+          "6",
+          "24"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In laminar flow through a cylindrical tube, the radius increases by a factor of 7 at the same pressure difference. By what factor does volume flow increase?",
+        "options": [
+          "2401",
+          "49",
+          "7",
+          "28"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A relation is proposed as F = k m^(2) a, where F is force and a is acceleration. What exponent of mass must k carry?",
+        "options": [
+          "-1",
+          "2",
+          "3",
+          "0"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A relation is proposed as F = k m^(3) a, where F is force and a is acceleration. What exponent of mass must k carry?",
+        "options": [
+          "-2",
+          "3",
+          "4",
+          "-1"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A relation is proposed as F = k m^(5) a, where F is force and a is acceleration. What exponent of mass must k carry?",
+        "options": [
+          "-4",
+          "5",
+          "6",
+          "-3"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A relation is proposed as F = k m^(6) a, where F is force and a is acceleration. What exponent of mass must k carry?",
+        "options": [
+          "-5",
+          "6",
+          "7",
+          "-4"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "phy-107-source-practice",
+    "courseCode": "PHY 107",
+    "courseLabel": "General Practical Physics I",
+    "kind": "practice",
+    "title": "PHY 107 · Source-linked practice set",
+    "year": "",
+    "source": "Faculty of Science course practice bank",
+    "sourceReference": "supabase/migrations/20261110100100_fos_100_200_practice_banks.sql",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "A solid weighs 10 N in air and 5 N when fully submerged in water. Find the upthrust in N.",
+        "options": [
+          "5",
+          "10",
+          "15",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A solid weighs 11 N in air and 6 N when fully submerged in water. Find the upthrust in N.",
+        "options": [
+          "5",
+          "11",
+          "6",
+          "17"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A solid weighs 13 N in air and 8 N when fully submerged in water. Find the upthrust in N.",
+        "options": [
+          "5",
+          "13",
+          "8",
+          "21"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A solid weighs 14 N in air and 9 N when fully submerged in water. Find the upthrust in N.",
+        "options": [
+          "5",
+          "14",
+          "9",
+          "23"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object displaces 150 cm³ of water. Use ρ=1000 kg/m³ and g=10 m/s². Find the upthrust in N.",
+        "options": [
+          "1.5",
+          "15",
+          "0.15",
+          "3"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object displaces 200 cm³ of water. Use ρ=1000 kg/m³ and g=10 m/s². Find the upthrust in N.",
+        "options": [
+          "2",
+          "20",
+          "0.2",
+          "4"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object displaces 300 cm³ of water. Use ρ=1000 kg/m³ and g=10 m/s². Find the upthrust in N.",
+        "options": [
+          "3",
+          "30",
+          "0.3",
+          "6"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object displaces 350 cm³ of water. Use ρ=1000 kg/m³ and g=10 m/s². Find the upthrust in N.",
+        "options": [
+          "3.5",
+          "35",
+          "0.35",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object with true weight 13 N experiences upthrust 4 N in a fluid. What is its apparent weight in N?",
+        "options": [
+          "9",
+          "17",
+          "13",
+          "4"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object with true weight 15 N experiences upthrust 5 N in a fluid. What is its apparent weight in N?",
+        "options": [
+          "10",
+          "20",
+          "15",
+          "5"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object with true weight 19 N experiences upthrust 7 N in a fluid. What is its apparent weight in N?",
+        "options": [
+          "12",
+          "26",
+          "19",
+          "7"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An object with true weight 21 N experiences upthrust 8 N in a fluid. What is its apparent weight in N?",
+        "options": [
+          "13",
+          "29",
+          "21",
+          "8"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A fully immersed solid weighs 16 N in air and 12 N in water. Ignoring air buoyancy, find its density in kg/m³ if water is 1000 kg/m³.",
+        "options": [
+          "4000",
+          "3000",
+          "1000",
+          "750"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A fully immersed solid weighs 20 N in air and 15 N in water. Ignoring air buoyancy, find its density in kg/m³ if water is 1000 kg/m³.",
+        "options": [
+          "4000",
+          "3000",
+          "1000",
+          "750"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A fully immersed solid weighs 28 N in air and 21 N in water. Ignoring air buoyancy, find its density in kg/m³ if water is 1000 kg/m³.",
+        "options": [
+          "4000",
+          "3000",
+          "1000",
+          "750"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A fully immersed solid weighs 32 N in air and 24 N in water. Ignoring air buoyancy, find its density in kg/m³ if water is 1000 kg/m³.",
+        "options": [
+          "4000",
+          "3000",
+          "1000",
+          "750"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "bio-101-curated-practice",
+    "courseCode": "BIO 101",
+    "courseLabel": "General Biology I",
+    "kind": "practice",
+    "title": "BIO 101 · Biology practice bank",
+    "year": "",
+    "source": "bio-101-chapters-1-7-questions-20261101.json",
+    "sourceReference": "supabase/content/bio-101-chapters-1-7-questions-20261101.json",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Biology is best defined as the scientific study of:",
+        "options": [
+          "Only human disease",
+          "The weather",
+          "Life",
+          "Rocks and minerals"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Biology is best defined as the scientific study of:",
+        "options": [
+          "Life",
+          "The weather",
+          "Rocks and minerals",
+          "Only human disease"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which scientist grouped animals by visible traits in ancient Greece?",
+        "options": [
+          "Darwin",
+          "Aristotle",
+          "Harvey",
+          "Linnaeus"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Which scientist grouped animals by visible traits in ancient Greece?",
+        "options": [
+          "Linnaeus",
+          "Harvey",
+          "Aristotle",
+          "Darwin"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "William Harvey is linked in this course to:",
+        "options": [
+          "The structure of DNA",
+          "Blood circulation",
+          "The naming of cells",
+          "Natural selection"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "William Harvey is linked in this course to:",
+        "options": [
+          "The structure of DNA",
+          "Natural selection",
+          "Blood circulation",
+          "The naming of cells"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Who introduced the two-part naming system still used to name species?",
+        "options": [
+          "Carolus Linnaeus",
+          "Ibn Sina",
+          "Aristotle",
+          "Vesalius"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Who introduced the two-part naming system still used to name species?",
+        "options": [
+          "Vesalius",
+          "Aristotle",
+          "Carolus Linnaeus",
+          "Ibn Sina"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Darwin’s main contribution named in the notes is:",
+        "options": [
+          "The cell wall",
+          "Anaerobic respiration",
+          "Evolution by natural selection",
+          "The microscope"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Darwin’s main contribution named in the notes is:",
+        "options": [
+          "Evolution by natural selection",
+          "The cell wall",
+          "Anaerobic respiration",
+          "The microscope"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Watson and Crick described:",
+        "options": [
+          "The circulation of blood",
+          "The structure of DNA",
+          "Kingdom Fungi",
+          "Plant meristems"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Watson and Crick described:",
+        "options": [
+          "The circulation of blood",
+          "The structure of DNA",
+          "Plant meristems",
+          "Kingdom Fungi"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Botany is the study of:",
+        "options": [
+          "Fossils only",
+          "Plants",
+          "The immune system",
+          "Animals"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Botany is the study of:",
+        "options": [
+          "Animals",
+          "Plants",
+          "The immune system",
+          "Fossils only"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Zoology is the study of:",
+        "options": [
+          "Plants",
+          "Weather systems",
+          "Rocks",
+          "Animals"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Zoology is the study of:",
+        "options": [
+          "Animals",
+          "Rocks",
+          "Plants",
+          "Weather systems"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which branch studies how organisms interact with their environment?",
+        "options": [
+          "Immunology",
+          "Paleontology",
+          "Anatomy",
+          "Ecology"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Genetics is the study of:",
+        "options": [
+          "How traits are passed on",
+          "Star positions",
+          "Only ocean animals",
+          "Rock layers"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Genetics is the study of:",
+        "options": [
+          "Only ocean animals",
+          "How traits are passed on",
+          "Rock layers",
+          "Star positions"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Microbiology studies:",
+        "options": [
+          "Only flowering plants",
+          "Only whales",
+          "Bacteria, archaea, protists and fungi",
+          "The whole solar system"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Microbiology studies:",
+        "options": [
+          "Bacteria, archaea, protists and fungi",
+          "The whole solar system",
+          "Only whales",
+          "Only flowering plants"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A career field listed under the scope of biology is:",
+        "options": [
+          "Civil court procedure",
+          "Medicine",
+          "Astronomy of black holes",
+          "Pure number theory"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A career field listed under the scope of biology is:",
+        "options": [
+          "Astronomy of black holes",
+          "Civil court procedure",
+          "Medicine",
+          "Pure number theory"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Living things are made of microscopic structures called:",
+        "options": [
+          "Cells",
+          "Atoms only",
+          "Crystals",
+          "Sand grains"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Living things are made of microscopic structures called:",
+        "options": [
+          "Sand grains",
+          "Cells",
+          "Atoms only",
+          "Crystals"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Which extras distinguish a typical plant cell from an animal cell?",
+        "options": [
+          "Gills, lungs and kidneys",
+          "Flagellum, lysosome and centriole",
+          "Nucleoid, pili and capsule",
+          "Cell wall, chloroplast and large central vacuole"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Which extras distinguish a typical plant cell from an animal cell?",
+        "options": [
+          "Flagellum, lysosome and centriole",
+          "Cell wall, chloroplast and large central vacuole",
+          "Gills, lungs and kidneys",
+          "Nucleoid, pili and capsule"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Anabolism is:",
+        "options": [
+          "Breaking molecules to release energy",
+          "Building complex molecules using energy",
+          "A type of fossil",
+          "Death of an organism"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Anabolism is:",
+        "options": [
+          "Death of an organism",
+          "A type of fossil",
+          "Breaking molecules to release energy",
+          "Building complex molecules using energy"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Catabolism is:",
+        "options": [
+          "A kingdom of plants",
+          "Breaking complex molecules and releasing energy",
+          "Building proteins for storage",
+          "A type of chromosome"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Catabolism is:",
+        "options": [
+          "A kingdom of plants",
+          "A type of chromosome",
+          "Breaking complex molecules and releasing energy",
+          "Building proteins for storage"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Metabolism is:",
+        "options": [
+          "Only photosynthesis",
+          "Anabolism plus catabolism",
+          "A non-living process",
+          "Only excretion"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Metabolism is:",
+        "options": [
+          "Anabolism plus catabolism",
+          "A non-living process",
+          "Only photosynthesis",
+          "Only excretion"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Organisms that manufacture their own food are:",
+        "options": [
+          "Omnivores only",
+          "Autotrophs",
+          "Carnivores only",
+          "Heterotrophs"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Organisms that manufacture their own food are:",
+        "options": [
+          "Omnivores only",
+          "Carnivores only",
+          "Autotrophs",
+          "Heterotrophs"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "In the photosynthesis equation in the notes, the sugar produced is:",
+        "options": [
+          "Cellulose only",
+          "Ethanol",
+          "Urea",
+          "Glucose"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "In the photosynthesis equation in the notes, the sugar produced is:",
+        "options": [
+          "Urea",
+          "Glucose",
+          "Ethanol",
+          "Cellulose only"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The light (Hill) reaction of photosynthesis:",
+        "options": [
+          "Is only chewing of food",
+          "Absorbs light, splits water and makes reducing power",
+          "Needs no light",
+          "Occurs only in mitochondria"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The light (Hill) reaction of photosynthesis:",
+        "options": [
+          "Needs no light",
+          "Occurs only in mitochondria",
+          "Is only chewing of food",
+          "Absorbs light, splits water and makes reducing power"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "The dark phase of photosynthesis mainly:",
+        "options": [
+          "Makes urea in the kidney",
+          "Splits water using light",
+          "Copies DNA",
+          "Fixes carbon dioxide into organic compounds"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "The dark phase of photosynthesis mainly:",
+        "options": [
+          "Fixes carbon dioxide into organic compounds",
+          "Copies DNA",
+          "Splits water using light",
+          "Makes urea in the kidney"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Chemosynthesis uses:",
+        "options": [
+          "Only animal digestion",
+          "Chemical energy, not light, to make food",
+          "Sunlight only",
+          "Wind energy"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Chemosynthesis uses:",
+        "options": [
+          "Chemical energy, not light, to make food",
+          "Only animal digestion",
+          "Wind energy",
+          "Sunlight only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Herbivores, carnivores and omnivores are all:",
+        "options": [
+          "Consumers (heterotrophs)",
+          "Fungi",
+          "Prokaryotes",
+          "Autotrophs"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Herbivores, carnivores and omnivores are all:",
+        "options": [
+          "Autotrophs",
+          "Consumers (heterotrophs)",
+          "Fungi",
+          "Prokaryotes"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Aerobic respiration takes place:",
+        "options": [
+          "Only in dead cells",
+          "Only in viruses",
+          "In the presence of oxygen",
+          "Without oxygen"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Aerobic respiration takes place:",
+        "options": [
+          "In the presence of oxygen",
+          "Only in dead cells",
+          "Only in viruses",
+          "Without oxygen"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Anaerobic respiration in the notes yields:",
+        "options": [
+          "Ethanol, carbon dioxide and energy",
+          "DNA",
+          "Starch only",
+          "Only water"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Anaerobic respiration in the notes yields:",
+        "options": [
+          "Ethanol, carbon dioxide and energy",
+          "Starch only",
+          "Only water",
+          "DNA"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Organs of respiration in mammals, fish and amoeba are:",
+        "options": [
+          "Leaves, stomata and xylem",
+          "Kidneys, liver and skin only",
+          "Roots, stems and fruits",
+          "Lungs, gills and body surface"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Organs of respiration in mammals, fish and amoeba are:",
+        "options": [
+          "Lungs, gills and body surface",
+          "Kidneys, liver and skin only",
+          "Leaves, stomata and xylem",
+          "Roots, stems and fruits"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Excretion is:",
+        "options": [
+          "Taking in food",
+          "Cell division",
+          "Naming species",
+          "Removal of toxic metabolic wastes and excess substances"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Excretion is:",
+        "options": [
+          "Naming species",
+          "Taking in food",
+          "Cell division",
+          "Removal of toxic metabolic wastes and excess substances"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Sexual reproduction requires:",
+        "options": [
+          "Only budding",
+          "Only binary fission",
+          "Union of male and female cells to form a zygote",
+          "No parents"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Sexual reproduction requires:",
+        "options": [
+          "Only binary fission",
+          "Only budding",
+          "No parents",
+          "Union of male and female cells to form a zygote"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Asexual reproduction examples in the notes include:",
+        "options": [
+          "Pollination only",
+          "Meiosis I only",
+          "Only fertilisation",
+          "Binary fission, budding and vegetative propagation"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Asexual reproduction examples in the notes include:",
+        "options": [
+          "Pollination only",
+          "Binary fission, budding and vegetative propagation",
+          "Meiosis I only",
+          "Only fertilisation"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Senescence in this chapter means:",
+        "options": [
+          "Classification",
+          "Photosynthesis",
+          "Biological ageing ending in death",
+          "Seed germination"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Senescence in this chapter means:",
+        "options": [
+          "Biological ageing ending in death",
+          "Photosynthesis",
+          "Seed germination",
+          "Classification"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which is a non-living example from the comparison table?",
+        "options": [
+          "Insect",
+          "Rock",
+          "Human",
+          "Maize plant"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Which is a non-living example from the comparison table?",
+        "options": [
+          "Human",
+          "Maize plant",
+          "Insect",
+          "Rock"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Classification arranges organisms by:",
+        "options": [
+          "Only habitat temperature",
+          "Only colour of fur",
+          "Random page numbers",
+          "Similarities and differences"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Classification arranges organisms by:",
+        "options": [
+          "Only habitat temperature",
+          "Random page numbers",
+          "Only colour of fur",
+          "Similarities and differences"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "The study of classification principles is:",
+        "options": [
+          "Taxonomy (systematics)",
+          "Physiology",
+          "Forensics",
+          "Pharmacology"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The study of classification principles is:",
+        "options": [
+          "Taxonomy (systematics)",
+          "Pharmacology",
+          "Forensics",
+          "Physiology"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The smallest unit of classification is the:",
+        "options": [
+          "Kingdom",
+          "Species",
+          "Phylum",
+          "Family"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The smallest unit of classification is the:",
+        "options": [
+          "Kingdom",
+          "Phylum",
+          "Species",
+          "Family"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The hierarchy from largest to smallest begins:",
+        "options": [
+          "Family then kingdom",
+          "Kingdom, then phylum or division",
+          "Order then kingdom",
+          "Species then genus"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The hierarchy from largest to smallest begins:",
+        "options": [
+          "Species then genus",
+          "Kingdom, then phylum or division",
+          "Family then kingdom",
+          "Order then kingdom"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A scientific name has two parts:",
+        "options": [
+          "Family and order",
+          "Class then family",
+          "Kingdom then phylum",
+          "Genus then species"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A scientific name has two parts:",
+        "options": [
+          "Kingdom then phylum",
+          "Family and order",
+          "Genus then species",
+          "Class then family"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The five kingdoms in this course are:",
+        "options": [
+          "Virus, Algae, Moss, Fern, Pine",
+          "Fish, Bird, Mammal, Reptile, Amphibian",
+          "Monera, Protista, Fungi, Plantae, Animalia",
+          "Root, Stem, Leaf, Flower, Fruit"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The five kingdoms in this course are:",
+        "options": [
+          "Monera, Protista, Fungi, Plantae, Animalia",
+          "Virus, Algae, Moss, Fern, Pine",
+          "Root, Stem, Leaf, Flower, Fruit",
+          "Fish, Bird, Mammal, Reptile, Amphibian"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Kingdom Monera cell type is:",
+        "options": [
+          "Eukaryotic",
+          "Without DNA",
+          "Always multicellular",
+          "Prokaryotic"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Kingdom Monera cell type is:",
+        "options": [
+          "Without DNA",
+          "Prokaryotic",
+          "Eukaryotic",
+          "Always multicellular"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Nostoc and Spirulina are placed in:",
+        "options": [
+          "Plantae as trees",
+          "Fungi",
+          "Monera (cyanobacteria)",
+          "Animalia"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Nostoc and Spirulina are placed in:",
+        "options": [
+          "Monera (cyanobacteria)",
+          "Plantae as trees",
+          "Fungi",
+          "Animalia"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A bacterium’s DNA region without a nuclear envelope is the:",
+        "options": [
+          "Chloroplast",
+          "Golgi body",
+          "Mitochondrion",
+          "Nucleoid"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A bacterium’s DNA region without a nuclear envelope is the:",
+        "options": [
+          "Nucleoid",
+          "Golgi body",
+          "Chloroplast",
+          "Mitochondrion"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Mycoplasma is unusual among bacteria because it:",
+        "options": [
+          "Has chloroplasts",
+          "Lacks a cell wall",
+          "Is a mammal",
+          "Has a cellulose wall"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Mycoplasma is unusual among bacteria because it:",
+        "options": [
+          "Has a cellulose wall",
+          "Is a mammal",
+          "Lacks a cell wall",
+          "Has chloroplasts"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Protista comes from a word meaning:",
+        "options": [
+          "Only fungi",
+          "The very first",
+          "Last animals",
+          "No nucleus"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Protista comes from a word meaning:",
+        "options": [
+          "Only fungi",
+          "Last animals",
+          "The very first",
+          "No nucleus"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Most protists are:",
+        "options": [
+          "Eukaryotic and usually unicellular",
+          "Prokaryotic and multicellular trees",
+          "Rocks",
+          "Viruses"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Most protists are:",
+        "options": [
+          "Prokaryotic and multicellular trees",
+          "Eukaryotic and usually unicellular",
+          "Viruses",
+          "Rocks"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Trypanosoma is named as causing:",
+        "options": [
+          "Common cold",
+          "Malaria in birds only",
+          "Scurvy",
+          "Sleeping sickness in humans"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Trypanosoma is named as causing:",
+        "options": [
+          "Scurvy",
+          "Malaria in birds only",
+          "Common cold",
+          "Sleeping sickness in humans"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Giant kelp is used as an example of:",
+        "options": [
+          "A fungus spore",
+          "A multicellular protist",
+          "A prokaryote",
+          "A mammal"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Giant kelp is used as an example of:",
+        "options": [
+          "A multicellular protist",
+          "A mammal",
+          "A prokaryote",
+          "A fungus spore"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Fungi feed as:",
+        "options": [
+          "Heterotrophs without chlorophyll",
+          "Photosynthetic autotrophs",
+          "Chemosynthetic plants",
+          "Only carnivores"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Fungi feed as:",
+        "options": [
+          "Heterotrophs without chlorophyll",
+          "Only carnivores",
+          "Photosynthetic autotrophs",
+          "Chemosynthetic plants"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Fungi reproduce mainly by:",
+        "options": [
+          "Live birth",
+          "Eggs with shells",
+          "Seeds with fruit",
+          "Spores"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Fungi reproduce mainly by:",
+        "options": [
+          "Live birth",
+          "Spores",
+          "Seeds with fruit",
+          "Eggs with shells"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Chitin biosynthesis is listed as a feature of:",
+        "options": [
+          "Granite",
+          "Viruses only",
+          "Animal blood",
+          "Fungi"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Chitin biosynthesis is listed as a feature of:",
+        "options": [
+          "Animal blood",
+          "Viruses only",
+          "Fungi",
+          "Granite"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Kingdom Plantae members are:",
+        "options": [
+          "Heterotrophic and wall-less",
+          "Eukaryotic, multicellular autotrophs with chlorophyll",
+          "Always unicellular",
+          "Prokaryotic bacteria"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Kingdom Plantae members are:",
+        "options": [
+          "Prokaryotic bacteria",
+          "Always unicellular",
+          "Heterotrophic and wall-less",
+          "Eukaryotic, multicellular autotrophs with chlorophyll"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Animals differ from plants in this chapter because they:",
+        "options": [
+          "Lack chlorophyll and a cell wall and are heterotrophic",
+          "Have cellulose walls",
+          "Are always prokaryotes",
+          "Never move"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Animals differ from plants in this chapter because they:",
+        "options": [
+          "Are always prokaryotes",
+          "Have cellulose walls",
+          "Never move",
+          "Lack chlorophyll and a cell wall and are heterotrophic"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Chordata is listed as a phylum of:",
+        "options": [
+          "Monera",
+          "Protista only",
+          "Animalia",
+          "Fungi"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Chordata is listed as a phylum of:",
+        "options": [
+          "Animalia",
+          "Fungi",
+          "Protista only",
+          "Monera"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Who named cells after looking at cork in 1665?",
+        "options": [
+          "Virchow",
+          "Robert Hooke",
+          "Darwin",
+          "Mendel"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Who named cells after looking at cork in 1665?",
+        "options": [
+          "Robert Hooke",
+          "Virchow",
+          "Darwin",
+          "Mendel"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Leeuwenhoek called the tiny organisms he saw:",
+        "options": [
+          "Tissues",
+          "Animalcules",
+          "Chromosomes",
+          "Organs"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Leeuwenhoek called the tiny organisms he saw:",
+        "options": [
+          "Animalcules",
+          "Chromosomes",
+          "Tissues",
+          "Organs"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Schleiden studied _____ cells and Schwann studied _____ cells.",
+        "options": [
+          "plant; animal",
+          "bacterial; viral",
+          "animal; plant",
+          "fungal; algal"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Schleiden studied _____ cells and Schwann studied _____ cells.",
+        "options": [
+          "fungal; algal",
+          "bacterial; viral",
+          "animal; plant",
+          "plant; animal"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Virchow’s 1855 statement was that:",
+        "options": [
+          "All cells come from existing cells",
+          "Cells crystallise from body fluid",
+          "Plants have no cells",
+          "DNA is protein"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Virchow’s 1855 statement was that:",
+        "options": [
+          "Plants have no cells",
+          "All cells come from existing cells",
+          "Cells crystallise from body fluid",
+          "DNA is protein"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Cell theory states all of the following except:",
+        "options": [
+          "All cells have chloroplasts",
+          "New cells come from pre-existing cells",
+          "The cell is the smallest unit of a living thing",
+          "Living things are made of cells"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Cell theory states all of the following except:",
+        "options": [
+          "All cells have chloroplasts",
+          "The cell is the smallest unit of a living thing",
+          "New cells come from pre-existing cells",
+          "Living things are made of cells"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A unicellular example in the notes is:",
+        "options": [
+          "Amoeba",
+          "Spirogyra as a whole plant body of many specialised cells",
+          "Human",
+          "Cat"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A unicellular example in the notes is:",
+        "options": [
+          "Human",
+          "Spirogyra as a whole plant body of many specialised cells",
+          "Amoeba",
+          "Cat"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The four basic human tissue types are:",
+        "options": [
+          "Root, stem, leaf, flower",
+          "Epithelial, muscle, nervous, connective",
+          "Kingdom, phylum, class, order",
+          "Bone, blood, fat, hair"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The four basic human tissue types are:",
+        "options": [
+          "Root, stem, leaf, flower",
+          "Bone, blood, fat, hair",
+          "Kingdom, phylum, class, order",
+          "Epithelial, muscle, nervous, connective"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "An organ is:",
+        "options": [
+          "A whole ecosystem",
+          "One molecule",
+          "Two or more tissues performing a particular function",
+          "A single cell"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "An organ is:",
+        "options": [
+          "A whole ecosystem",
+          "A single cell",
+          "Two or more tissues performing a particular function",
+          "One molecule"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Prokaryotic means:",
+        "options": [
+          "Before a nucleus",
+          "Always a plant",
+          "Without DNA",
+          "True nucleus"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Prokaryotic means:",
+        "options": [
+          "True nucleus",
+          "Without DNA",
+          "Always a plant",
+          "Before a nucleus"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Four features common to all cells are:",
+        "options": [
+          "Cell wall, vacuole, centriole, cilium",
+          "Nucleus, mitochondria, Golgi, chloroplast",
+          "DNA, plasma membrane, cytoplasm, ribosomes",
+          "Gills, lungs, kidneys, skin"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Four features common to all cells are:",
+        "options": [
+          "Gills, lungs, kidneys, skin",
+          "Nucleus, mitochondria, Golgi, chloroplast",
+          "Cell wall, vacuole, centriole, cilium",
+          "DNA, plasma membrane, cytoplasm, ribosomes"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Prokaryotic DNA is typically:",
+        "options": [
+          "Absent",
+          "Linear with histones",
+          "Only RNA",
+          "Circular, in a nucleoid, often with plasmids"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Prokaryotic DNA is typically:",
+        "options": [
+          "Absent",
+          "Circular, in a nucleoid, often with plasmids",
+          "Linear with histones",
+          "Only RNA"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Eukaryotic cells compared with prokaryotes are:",
+        "options": [
+          "Without ribosomes",
+          "Without DNA",
+          "Always smaller and simpler",
+          "Larger and more complex, with membrane organelles"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Eukaryotic cells compared with prokaryotes are:",
+        "options": [
+          "Without ribosomes",
+          "Always smaller and simpler",
+          "Without DNA",
+          "Larger and more complex, with membrane organelles"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Plant cells typically store food as:",
+        "options": [
+          "Chitin only",
+          "Starch",
+          "Glycogen",
+          "Urea"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Plant cells typically store food as:",
+        "options": [
+          "Glycogen",
+          "Chitin only",
+          "Urea",
+          "Starch"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Animal cells typically have centrioles; plant cells in the table:",
+        "options": [
+          "Use them as cell walls",
+          "Use them as chloroplasts",
+          "Typically lack centrioles",
+          "Always have more centrioles"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Animal cells typically have centrioles; plant cells in the table:",
+        "options": [
+          "Always have more centrioles",
+          "Use them as cell walls",
+          "Use them as chloroplasts",
+          "Typically lack centrioles"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Osmosis is the movement of water through a membrane from:",
+        "options": [
+          "Low water to high water using ATP pumps only",
+          "Air into stone",
+          "High water (low solute) to low water (high solute)",
+          "Solute crystals only"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Osmosis is the movement of water through a membrane from:",
+        "options": [
+          "Solute crystals only",
+          "High water (low solute) to low water (high solute)",
+          "Low water to high water using ATP pumps only",
+          "Air into stone"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "In an isotonic solution, net water movement is:",
+        "options": [
+          "Strongly out of the cell",
+          "Only through the nucleus",
+          "Strongly into the cell",
+          "None; entry equals exit"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "In an isotonic solution, net water movement is:",
+        "options": [
+          "None; entry equals exit",
+          "Strongly out of the cell",
+          "Strongly into the cell",
+          "Only through the nucleus"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A hypotonic solution causes:",
+        "options": [
+          "Water to leave; plasmolysis",
+          "DNA to leave the cell",
+          "Water to enter; turgidity or possible lysis",
+          "No membrane to exist"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "A hypotonic solution causes:",
+        "options": [
+          "DNA to leave the cell",
+          "No membrane to exist",
+          "Water to enter; turgidity or possible lysis",
+          "Water to leave; plasmolysis"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Exosmosis in a hypertonic solution makes a plant cell:",
+        "options": [
+          "An autotroph",
+          "A bacterium",
+          "Turgid",
+          "Flaccid or plasmolysed"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Exosmosis in a hypertonic solution makes a plant cell:",
+        "options": [
+          "Flaccid or plasmolysed",
+          "An autotroph",
+          "Turgid",
+          "A bacterium"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Animal cells survive best in:",
+        "options": [
+          "Pure concentrated brine only",
+          "An isotonic solution",
+          "A vacuum",
+          "A strongly hypotonic bath"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Animal cells survive best in:",
+        "options": [
+          "A strongly hypotonic bath",
+          "An isotonic solution",
+          "Pure concentrated brine only",
+          "A vacuum"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Osmotic pressure is:",
+        "options": [
+          "A fungal spore",
+          "The pressure that copies DNA",
+          "The pressure required to stop osmosis",
+          "Blood type"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Osmotic pressure is:",
+        "options": [
+          "The pressure required to stop osmosis",
+          "The pressure that copies DNA",
+          "Blood type",
+          "A fungal spore"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Diffusion is movement of molecules:",
+        "options": [
+          "From low to high using ATP always",
+          "Only through a living kidney",
+          "From higher to lower concentration until even",
+          "Only of water through a membrane"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Diffusion is movement of molecules:",
+        "options": [
+          "From higher to lower concentration until even",
+          "From low to high using ATP always",
+          "Only through a living kidney",
+          "Only of water through a membrane"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Facilitated diffusion is:",
+        "options": [
+          "Active transport that spends ATP",
+          "Passive movement via a carrier from high to low concentration",
+          "A type of meiosis",
+          "Chemosynthesis"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Facilitated diffusion is:",
+        "options": [
+          "Chemosynthesis",
+          "Passive movement via a carrier from high to low concentration",
+          "Active transport that spends ATP",
+          "A type of meiosis"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A factor that speeds diffusion in the notes is:",
+        "options": [
+          "Lower temperature always",
+          "A thicker wall always",
+          "Larger particles always",
+          "A steeper concentration gradient"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A factor that speeds diffusion in the notes is:",
+        "options": [
+          "A thicker wall always",
+          "Larger particles always",
+          "Lower temperature always",
+          "A steeper concentration gradient"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Mitosis in humans keeps the chromosome number at:",
+        "options": [
+          "46",
+          "92",
+          "2",
+          "23"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Meiosis produces:",
+        "options": [
+          "Two identical body cells",
+          "Haploid gametes with half the chromosome number",
+          "Only cell walls",
+          "Starch grains"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Meiosis produces:",
+        "options": [
+          "Only cell walls",
+          "Two identical body cells",
+          "Starch grains",
+          "Haploid gametes with half the chromosome number"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "DNA is copied in which cell-cycle phase?",
+        "options": [
+          "Anaphase",
+          "S phase",
+          "Cytokinesis only",
+          "Telophase only"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "DNA is copied in which cell-cycle phase?",
+        "options": [
+          "S phase",
+          "Cytokinesis only",
+          "Anaphase",
+          "Telophase only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Interphase is:",
+        "options": [
+          "Only anaphase",
+          "Fertilisation",
+          "Only cytokinesis",
+          "G1 + S + G2"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Interphase is:",
+        "options": [
+          "Fertilisation",
+          "G1 + S + G2",
+          "Only anaphase",
+          "Only cytokinesis"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Chromosomes line up at the equator in:",
+        "options": [
+          "G1",
+          "Anaphase",
+          "Metaphase",
+          "Prophase"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Chromosomes line up at the equator in:",
+        "options": [
+          "Prophase",
+          "Anaphase",
+          "G1",
+          "Metaphase"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Sister chromatids separate in mitosis during:",
+        "options": [
+          "G2",
+          "Metaphase",
+          "Anaphase",
+          "Prophase"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Sister chromatids separate in mitosis during:",
+        "options": [
+          "Prophase",
+          "Metaphase",
+          "G2",
+          "Anaphase"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Plant cytokinesis forms a:",
+        "options": [
+          "Cleavage furrow only",
+          "Nucleoid",
+          "Cell plate",
+          "Plasmid"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Plant cytokinesis forms a:",
+        "options": [
+          "Cleavage furrow only",
+          "Nucleoid",
+          "Plasmid",
+          "Cell plate"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Crossing over occurs in:",
+        "options": [
+          "G0",
+          "S phase of bacteria only",
+          "Prophase of mitosis",
+          "Prophase I of meiosis"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Crossing over occurs in:",
+        "options": [
+          "G0",
+          "Prophase I of meiosis",
+          "Prophase of mitosis",
+          "S phase of bacteria only"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Meiosis I separates:",
+        "options": [
+          "Sister chromatids only",
+          "Homologous chromosome pairs",
+          "Ribosomes",
+          "Cell walls"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Meiosis I separates:",
+        "options": [
+          "Sister chromatids only",
+          "Homologous chromosome pairs",
+          "Cell walls",
+          "Ribosomes"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Independent assortment of 23 human pairs allows about:",
+        "options": [
+          "Over 8 million combinations",
+          "2 combinations",
+          "46 combinations",
+          "Exactly 23 combinations"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Independent assortment of 23 human pairs allows about:",
+        "options": [
+          "46 combinations",
+          "2 combinations",
+          "Exactly 23 combinations",
+          "Over 8 million combinations"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Uncontrolled cell division is linked in the notes to:",
+        "options": [
+          "Taxonomy",
+          "Serious disease such as cancer",
+          "Osmosis only",
+          "Better photosynthesis"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Uncontrolled cell division is linked in the notes to:",
+        "options": [
+          "Osmosis only",
+          "Better photosynthesis",
+          "Serious disease such as cancer",
+          "Taxonomy"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Heredity is:",
+        "options": [
+          "Only learned behaviour",
+          "Passing traits from parents to offspring through genes",
+          "Ageing of rocks",
+          "Diffusion of perfume"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Heredity is:",
+        "options": [
+          "Diffusion of perfume",
+          "Ageing of rocks",
+          "Only learned behaviour",
+          "Passing traits from parents to offspring through genes"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Aristotle’s blending idea failed because it could not explain:",
+        "options": [
+          "Why cells have walls",
+          "Why children exist",
+          "Why plants are green",
+          "Hidden traits that reappear in later generations"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Aristotle’s blending idea failed because it could not explain:",
+        "options": [
+          "Why plants are green",
+          "Hidden traits that reappear in later generations",
+          "Why cells have walls",
+          "Why children exist"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Mendel experimented mainly on:",
+        "options": [
+          "Fruit flies",
+          "Bacteria only",
+          "Humans in hospitals",
+          "Pea plants"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Mendel experimented mainly on:",
+        "options": [
+          "Humans in hospitals",
+          "Bacteria only",
+          "Pea plants",
+          "Fruit flies"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The law of segregation says alleles:",
+        "options": [
+          "Separate during gamete formation so each gamete gets one",
+          "Blend into paint",
+          "Sit only on mitochondria",
+          "Never separate"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The law of segregation says alleles:",
+        "options": [
+          "Sit only on mitochondria",
+          "Never separate",
+          "Blend into paint",
+          "Separate during gamete formation so each gamete gets one"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Independent assortment means:",
+        "options": [
+          "Alleles of different traits can segregate independently",
+          "Offspring are clones",
+          "DNA is RNA",
+          "All genes are on one chromosome only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Independent assortment means:",
+        "options": [
+          "DNA is RNA",
+          "All genes are on one chromosome only",
+          "Offspring are clones",
+          "Alleles of different traits can segregate independently"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A dominant allele in a heterozygote:",
+        "options": [
+          "Is destroyed",
+          "Cannot be inherited",
+          "Can mask a recessive allele",
+          "Is always lowercase"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "A dominant allele in a heterozygote:",
+        "options": [
+          "Can mask a recessive allele",
+          "Cannot be inherited",
+          "Is destroyed",
+          "Is always lowercase"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In a monohybrid tall × short cross, F1 plants are:",
+        "options": [
+          "All short",
+          "All medium height",
+          "Half seeds",
+          "All tall"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "In a monohybrid tall × short cross, F1 plants are:",
+        "options": [
+          "All tall",
+          "All short",
+          "Half seeds",
+          "All medium height"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The F2 phenotype ratio in that monohybrid is about:",
+        "options": [
+          "All short",
+          "3 tall : 1 short",
+          "1:1",
+          "9:3:3:1 only"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The F2 phenotype ratio in that monohybrid is about:",
+        "options": [
+          "All short",
+          "1:1",
+          "9:3:3:1 only",
+          "3 tall : 1 short"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Genotype means:",
+        "options": [
+          "The visible trait only",
+          "A type of tissue",
+          "The complete set of alleles an organism carries",
+          "The environment"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Genotype means:",
+        "options": [
+          "The environment",
+          "The visible trait only",
+          "A type of tissue",
+          "The complete set of alleles an organism carries"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Phenotype means:",
+        "options": [
+          "The expressed physical characteristics",
+          "A plasmid",
+          "The kingdom name",
+          "Only the DNA sequence hidden in a file"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Phenotype means:",
+        "options": [
+          "A plasmid",
+          "The kingdom name",
+          "The expressed physical characteristics",
+          "Only the DNA sequence hidden in a file"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "Heterozygous means:",
+        "options": [
+          "Both alleles the same",
+          "The two alleles of a gene are different",
+          "Only recessive alleles",
+          "No genes"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Heterozygous means:",
+        "options": [
+          "Only recessive alleles",
+          "No genes",
+          "The two alleles of a gene are different",
+          "Both alleles the same"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "A dihybrid cross follows:",
+        "options": [
+          "Only environment",
+          "Two pairs of contrasting characters",
+          "One trait pair",
+          "No genes"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A dihybrid cross follows:",
+        "options": [
+          "No genes",
+          "Two pairs of contrasting characters",
+          "One trait pair",
+          "Only environment"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Genes are:",
+        "options": [
+          "Whole organisms",
+          "DNA segments that carry hereditary instructions",
+          "Cell walls",
+          "Only sugar molecules"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A chromosome is:",
+        "options": [
+          "A type of lipid only",
+          "A kingdom",
+          "A single amino acid",
+          "A thread of DNA plus packaging proteins carrying many genes"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A chromosome is:",
+        "options": [
+          "A thread of DNA plus packaging proteins carrying many genes",
+          "A kingdom",
+          "A single amino acid",
+          "A type of lipid only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Human body cells have how many chromosome pairs?",
+        "options": [
+          "23",
+          "12",
+          "2",
+          "46 pairs"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Human body cells have how many chromosome pairs?",
+        "options": [
+          "46 pairs",
+          "12",
+          "2",
+          "23"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "The four DNA bases named are:",
+        "options": [
+          "Glucose, starch, glycogen, cellulose",
+          "Iron, zinc, copper, boron",
+          "Sodium, potassium, calcium, magnesium",
+          "Adenine, cytosine, thymine, guanine"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "The four DNA bases named are:",
+        "options": [
+          "Adenine, cytosine, thymine, guanine",
+          "Iron, zinc, copper, boron",
+          "Glucose, starch, glycogen, cellulose",
+          "Sodium, potassium, calcium, magnesium"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "About how many DNA bases are in a human, according to the notes?",
+        "options": [
+          "99",
+          "46",
+          "23",
+          "About 3 billion"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "About how many DNA bases are in a human, according to the notes?",
+        "options": [
+          "99",
+          "About 3 billion",
+          "46",
+          "23"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "The term ‘gene’ was coined by:",
+        "options": [
+          "Aristotle",
+          "Hooke in 1665",
+          "Wilhelm Johannsen in 1909",
+          "Darwin in 1859"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "The term ‘gene’ was coined by:",
+        "options": [
+          "Wilhelm Johannsen in 1909",
+          "Hooke in 1665",
+          "Aristotle",
+          "Darwin in 1859"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A locus is:",
+        "options": [
+          "A type of fungus",
+          "The fixed position of a gene on a chromosome",
+          "The whole genome",
+          "A hypotonic solution"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A locus is:",
+        "options": [
+          "The fixed position of a gene on a chromosome",
+          "A type of fungus",
+          "A hypotonic solution",
+          "The whole genome"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The genome is:",
+        "options": [
+          "The entire set of chromosomes / genetic material",
+          "The cell wall",
+          "One codon",
+          "Only mRNA"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The genome is:",
+        "options": [
+          "Only mRNA",
+          "The entire set of chromosomes / genetic material",
+          "The cell wall",
+          "One codon"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "A codon is:",
+        "options": [
+          "A tissue",
+          "A histone only",
+          "A whole chromosome",
+          "Three bases that specify an amino acid"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A codon is:",
+        "options": [
+          "Three bases that specify an amino acid",
+          "A tissue",
+          "A whole chromosome",
+          "A histone only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Transcription is:",
+        "options": [
+          "mRNA to protein",
+          "Cell bursting",
+          "Osmosis",
+          "DNA copied into mRNA"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Translation is:",
+        "options": [
+          "Mitosis",
+          "mRNA to protein at ribosomes",
+          "Classification",
+          "DNA to mRNA"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Translation is:",
+        "options": [
+          "mRNA to protein at ribosomes",
+          "DNA to mRNA",
+          "Mitosis",
+          "Classification"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Haemoglobin is given as a protein that:",
+        "options": [
+          "Carries oxygen in the blood",
+          "Copies osmosis",
+          "Builds cell walls",
+          "Names species"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Haemoglobin is given as a protein that:",
+        "options": [
+          "Copies osmosis",
+          "Builds cell walls",
+          "Names species",
+          "Carries oxygen in the blood"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Histones are:",
+        "options": [
+          "Plant vacuoles",
+          "Proteins that pack eukaryotic DNA",
+          "Types of osmosis",
+          "DNA bases"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "Histones are:",
+        "options": [
+          "Types of osmosis",
+          "Plant vacuoles",
+          "DNA bases",
+          "Proteins that pack eukaryotic DNA"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Two chromosomal disorders named are:",
+        "options": [
+          "Down syndrome and Turner syndrome",
+          "Starch and glycogen",
+          "Botany and zoology",
+          "Osmosis and diffusion"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Two chromosomal disorders named are:",
+        "options": [
+          "Osmosis and diffusion",
+          "Starch and glycogen",
+          "Botany and zoology",
+          "Down syndrome and Turner syndrome"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "A gene compared with a chromosome is:",
+        "options": [
+          "A type of tissue",
+          "A whole pack of many chromosomes",
+          "A coded segment on a chromosome, not visible as an X shape",
+          "Larger and always visible"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "A gene compared with a chromosome is:",
+        "options": [
+          "A type of tissue",
+          "A whole pack of many chromosomes",
+          "Larger and always visible",
+          "A coded segment on a chromosome, not visible as an X shape"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Large chromosomal changes listed include:",
+        "options": [
+          "Duplication, deletion, inversion and rearrangement",
+          "Only point mutations of one base",
+          "Only osmosis",
+          "Only budding"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Large chromosomal changes listed include:",
+        "options": [
+          "Only budding",
+          "Only osmosis",
+          "Duplication, deletion, inversion and rearrangement",
+          "Only point mutations of one base"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "cos-102-curated-practice",
+    "courseCode": "COS 102",
+    "courseLabel": "Problem Solving",
+    "kind": "practice",
+    "title": "COS 102 · Source-linked practice set",
+    "year": "",
+    "source": "questions.json",
+    "sourceReference": "imports/level-100-200/prepared/questions.json",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "What is computerization in these notes?",
+        "options": [
+          "Using computers to develop software that automates routine human tasks",
+          "Replacing every algorithm with a flowchart symbol",
+          "Storing data only in ROM",
+          "Printing without a program"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which question checks that you can tell the solution has been found?",
+        "options": [
+          "How will I recognize that the solution is found?",
+          "What colour is the case?",
+          "Which port is HTTPS?",
+          "How many bytes are in a bit?"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Computer science is compared with which subject because both use models?",
+        "options": [
+          "Mathematics",
+          "Only painting",
+          "Only music",
+          "Only geography"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "K-I-L-S-R is the mnemonic for what?",
+        "options": [
+          "The five questions asked before solving a problem",
+          "The five generations of computers",
+          "Five OOP pillars only",
+          "Five network types"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Computerization in this module means what?",
+        "options": [
+          "Using computers to automate routine tasks with software",
+          "Measuring analog voltage only",
+          "Registering a company at CAC",
+          "Sending a phishing message"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What converts assembly language into machine code?",
+        "options": [
+          "An assembler",
+          "A compiler used only for English prose",
+          "A printer",
+          "ROM"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which level is described as closer to human language?",
+        "options": [
+          "High level",
+          "Machine level",
+          "Only assembly level",
+          "Only binary with no language"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A program is defined as what?",
+        "options": [
+          "A sequence of instructions a computer executes to solve a problem",
+          "Any spoken language",
+          "Only a flowchart diamond",
+          "A hardware resistor"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Assembly language's relationship to machine code is described as what?",
+        "options": [
+          "One-to-one correspondence",
+          "No relationship",
+          "Only a graphical user interface",
+          "A network packet"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which statement matches the exam note?",
+        "options": [
+          "An assembler is the tool; assembly is the language",
+          "They are the same word for binary",
+          "Assembly is only a high-level language",
+          "An assembler is a printer"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A missing semicolon is which kind of error in these notes?",
+        "options": [
+          "A syntax error",
+          "A logical error",
+          "A runtime hardware fault only",
+          "A correct program"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A program that runs but gives the wrong result has what?",
+        "options": [
+          "A logical error",
+          "No error",
+          "Only a syntax error",
+          "An assembler"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What should be clear during analysis?",
+        "options": [
+          "The inputs the program accepts and the outputs it produces",
+          "Only the monitor brand",
+          "Only the student's matric number",
+          "The colour of the case"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which order matches the four key steps?",
+        "options": [
+          "Analyse, develop an algorithm, code, then test and debug",
+          "Code first, then decide the inputs",
+          "Test, then invent the problem",
+          "Print, then delete the algorithm"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An algorithm at this stage is written as what?",
+        "options": [
+          "A recipe in natural language",
+          "Only Java bytecode",
+          "Only a punch card",
+          "A business registration form"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Finiteness means an algorithm must do what?",
+        "options": [
+          "Stop after a set number of steps",
+          "Run forever",
+          "Avoid all input",
+          "Use only binary comments"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What is a flowchart?",
+        "options": [
+          "A visual representation using boxes, diamonds, and arrows",
+          "A programming language",
+          "A type of ROM",
+          "A business plan"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Pseudocode is described as what?",
+        "options": [
+          "A non-formal human-readable description, not real code",
+          "Machine code",
+          "A Java class file",
+          "A certificate of incorporation"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "P-U-F-I-O stands for which set?",
+        "options": [
+          "Precision, uniqueness, finiteness, input, and output",
+          "Python, UNIX, files, internet, and objects",
+          "PAN, UDP, FTP, IP, and OSI",
+          "Patents, utilities, firms, investors, and offices"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An algorithm in this module is what?",
+        "options": [
+          "A finite sequence of steps to a desired output",
+          "An infinite loop by definition",
+          "Only a hardware chip",
+          "A religious dialogue"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Encapsulation in these notes means what?",
+        "options": [
+          "Wrapping data and functions into one unit so they are hidden from the outside",
+          "Writing steps with no data",
+          "Only using machine code",
+          "Registering a company"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Inheritance is said to promote what?",
+        "options": [
+          "Reusability",
+          "Deleting all classes",
+          "Analog measurement",
+          "Packet loss"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Dynamic binding links a procedure call to code at what time?",
+        "options": [
+          "Run time",
+          "Before the problem is identified",
+          "Only on paper",
+          "Only during company registration"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "How do the notes contrast OOP with procedure-oriented programming?",
+        "options": [
+          "OOP uses objects that hold data and functions; procedure-oriented programming is a sequence of actions",
+          "They are identical",
+          "OOP forbids classes",
+          "Procedure-oriented programming uses only classes"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A class is described as what?",
+        "options": [
+          "A template for objects that share properties",
+          "A single running bank account only",
+          "A flowchart diamond",
+          "A syntax error"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Why do the notes say #include <iostream> is needed?",
+        "options": [
+          "It provides the input/output tools used by std::cout",
+          "It creates a class template",
+          "It is a logical error",
+          "It registers a business name"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which mark is a single-line comment?",
+        "options": [
+          "//",
+          "<<",
+          ";",
+          "#include"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What does return 0 indicate in the sample?",
+        "options": [
+          "The exit status that ends the program",
+          "A syntax error",
+          "The start of a comment",
+          "An infinite algorithm"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The notes say C++ was originally called what?",
+        "options": [
+          "C with Classes",
+          "C with Punch Cards",
+          "Java Virtual Machine",
+          "Write Once, Run Anywhere"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which operator is used with cout?",
+        "options": [
+          "The insertion operator <<",
+          "The comment mark //",
+          "Only a semicolon",
+          "A flowchart arrow"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "aue-csc-104-curated-practice",
+    "courseCode": "AUE-CSC 104",
+    "courseLabel": "Computer Hardware",
+    "kind": "practice",
+    "title": "AUE-CSC 104 · Source-linked practice set",
+    "year": "",
+    "source": "questions.json",
+    "sourceReference": "imports/level-100-200/prepared/questions.json",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Which part lets current flow in only one direction?",
+        "options": [
+          "A diode",
+          "A resistor",
+          "An inductor",
+          "A keyboard"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Transistors are described as what?",
+        "options": [
+          "Electronic switches or amplifiers and the building blocks of digital circuits",
+          "Only magnetic tapes",
+          "Only printers",
+          "Only operating systems"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "What does a PIA connect?",
+        "options": [
+          "The CPU and peripheral devices",
+          "Two religions in dialogue",
+          "Only RAM and ROM names",
+          "A business and the CAC"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which component stores and releases electrical energy for filtering and timing?",
+        "options": [
+          "A capacitor",
+          "A resistor",
+          "A printer",
+          "A magnetic tape"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A diode's listed uses include what?",
+        "options": [
+          "Rectification, voltage regulation, and signal clipping",
+          "Only printing",
+          "Only file storage",
+          "Only user stories"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An integrated circuit is fabricated on what material in the notes?",
+        "options": [
+          "A small semiconductor, usually silicon",
+          "Magnetic tape",
+          "Paper punch cards",
+          "A CRT screen"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Logic gates and flip-flops are which level?",
+        "options": [
+          "SSI",
+          "MSI",
+          "LSI",
+          "VLSI"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Modern CPUs and systems on a chip are which level?",
+        "options": [
+          "VLSI",
+          "SSI",
+          "MSI",
+          "Only core memory"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which sequence matches the start of the fabrication list?",
+        "options": [
+          "Crystal growth, wafer slicing, oxidation, photolithography",
+          "Packaging first, then crystal growth",
+          "Printing, then etching paper",
+          "Booting, then a GUI"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "MSI examples in the notes are what?",
+        "options": [
+          "Adders, counters, and multiplexers",
+          "Only modern CPUs",
+          "Only resistors",
+          "Only CRTs"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which memory is volatile and used for active processes?",
+        "options": [
+          "RAM",
+          "ROM",
+          "Secondary memory",
+          "Core memory"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "ROM is said to store what?",
+        "options": [
+          "Permanent instructions such as firmware",
+          "Only active unsaved documents",
+          "Only magnetic tape backups",
+          "Only printed output"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Core memory stored bits using what?",
+        "options": [
+          "Magnetic cores",
+          "Vacuum tubes only",
+          "Punch-card looms",
+          "Hyperlinks"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Why do the notes say core memory fell out of ordinary use?",
+        "options": [
+          "It was bulky and expensive, even though it was non-volatile",
+          "It was volatile",
+          "It could not store binary",
+          "It was a programming language"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Secondary memory is for what?",
+        "options": [
+          "Long-term non-volatile retention",
+          "Only the current CPU instruction",
+          "Only firmware",
+          "Only analog signals"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Hard disks are described as what kind of access?",
+        "options": [
+          "Random access",
+          "Sequential access only",
+          "Write-only",
+          "Analog only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Magnetic tape is used for what in the notes?",
+        "options": [
+          "Backups and archives, with sequential access",
+          "CPU arithmetic",
+          "Only firmware",
+          "Only GUIs"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "OCR and MICR are examples of what?",
+        "options": [
+          "Character-recognition input devices",
+          "Operating systems",
+          "Integration levels",
+          "Output printers"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which display is named as an early visual output device?",
+        "options": [
+          "The cathode ray tube",
+          "Blu-ray",
+          "A resistor",
+          "A diode array"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "CDs, DVDs, and Blu-ray are grouped as what?",
+        "options": [
+          "Video-disk examples, optical and magnetic storage",
+          "CPU parts",
+          "Only RAM types",
+          "Only programming languages"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An ADC converts what into what?",
+        "options": [
+          "A continuous analog signal into discrete digital values",
+          "Digital data into analog sound only",
+          "Text into a flowchart",
+          "A program into a class"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which trait is listed for an op-amp?",
+        "options": [
+          "High input impedance and high voltage gain",
+          "Low voltage gain only",
+          "Sequential tape access",
+          "Volatile firmware"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Analog computers represent data by what?",
+        "options": [
+          "Continuous physical quantities such as voltage or current",
+          "Only punch cards",
+          "Only classes",
+          "Only TCP packets"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The notes say analog computers have what limitation?",
+        "options": [
+          "Limited accuracy",
+          "No speed",
+          "No applications",
+          "They cannot use voltage"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A DAC is used when you need to do what?",
+        "options": [
+          "Turn digital data into an analog signal",
+          "Turn analog sound into binary only",
+          "Store firmware in ROM",
+          "Assemble assembly language"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "mth-102-curated-practice",
+    "courseCode": "MTH 102",
+    "courseLabel": "Elementary Mathematics II",
+    "kind": "practice",
+    "title": "MTH 102 · Source-linked practice set",
+    "year": "",
+    "source": "questions.json",
+    "sourceReference": "supabase/content/computer-science-20261018/questions.json",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Which relation defines an even function?",
+        "options": [
+          "f(x) is never defined at zero",
+          "f(x) = x for all x",
+          "f(-x) = -f(x) always",
+          "f(-x) = f(x)"
+        ],
+        "correct": 3
+      },
+      {
+        "prompt": "Which relation defines an odd function?",
+        "options": [
+          "f(-x) = f(x) always",
+          "f(x) must be constant and nonzero",
+          "f(-x) = -f(x)",
+          "f(x) is always positive"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "What is the limit of 2x + 1 as x approaches 3?",
+        "options": [
+          "1",
+          "7",
+          "3",
+          "6"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "What is the derivative of x squared?",
+        "options": [
+          "x cubed",
+          "x",
+          "2x",
+          "2"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "What is the derivative of the constant 7?",
+        "options": [
+          "1",
+          "7",
+          "0",
+          "7x"
+        ],
+        "correct": 2
+      },
+      {
+        "prompt": "For f(x) = x + 2, what is f(3)?",
+        "options": [
+          "5",
+          "6",
+          "9",
+          "1"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which function is even?",
+        "options": [
+          "f(x) = x squared",
+          "f(x) = x",
+          "f(x) = x + 1",
+          "f(x) = x cubed"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which function is odd?",
+        "options": [
+          "f(x) = x cubed",
+          "f(x) = 2",
+          "f(x) = x squared",
+          "f(x) = x squared + 1"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "For a function continuous at x = a, the limit as x approaches a equals what?",
+        "options": [
+          "Always infinity",
+          "f(a)",
+          "Always zero",
+          "Always one"
+        ],
+        "correct": 1
+      },
+      {
+        "prompt": "What is the derivative of 3x?",
+        "options": [
+          "3",
+          "0",
+          "x",
+          "3x squared"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "aue-gst-100-original-practice",
+    "courseCode": "AUE-GST 100",
+    "courseLabel": "Students Life Seminar",
+    "kind": "practice",
+    "title": "AUE-GST 100 · Original practice set",
+    "year": "",
+    "source": "ScholAu original practice set (not a past examination)",
+    "sourceReference": "Original practice questions written for ScholAu; not an archived past paper.",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Which habit best supports steady progress in a new semester?",
+        "options": [
+          "Planning regular study time each week",
+          "Waiting until every deadline is near",
+          "Skipping feedback on assignments",
+          "Studying only when friends are free"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Academic integrity means…",
+        "options": [
+          "Doing and presenting academic work honestly",
+          "Copying work if the deadline is close",
+          "Sharing answers during a closed exam",
+          "Removing citations from borrowed ideas"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If a student is struggling with a course, a useful first step is to…",
+        "options": [
+          "Ask the lecturer or an appropriate student-support service for help",
+          "Stop attending every class",
+          "Submit another student’s work",
+          "Ignore the course until exams"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A realistic weekly study plan should include…",
+        "options": [
+          "Classes, study periods, breaks, and deadlines",
+          "Only leisure activities",
+          "One study session for the entire semester",
+          "Deadlines without any preparation time"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Constructive group work depends most on…",
+        "options": [
+          "Clear roles and respectful communication",
+          "One member doing every task secretly",
+          "Avoiding agreed deadlines",
+          "Withholding useful information"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "When using a classmate’s idea in an assignment, a student should…",
+        "options": [
+          "Acknowledge the contribution and follow the course rules",
+          "Present it as entirely their own",
+          "Delete the original notes",
+          "Use it only if the classmate is absent"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A student ID is primarily used to…",
+        "options": [
+          "Identify a student when accessing university services",
+          "Replace every course registration",
+          "Record a student’s private passwords",
+          "Guarantee a particular grade"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which action is a responsible way to manage a deadline?",
+        "options": [
+          "Break the work into steps and start early",
+          "Wait until the last hour to begin",
+          "Submit an unrelated file",
+          "Ignore instructions about submission"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A respectful classroom discussion should…",
+        "options": [
+          "Allow others to speak and respond to ideas politely",
+          "Interrupt every different opinion",
+          "Mock questions from classmates",
+          "Prevent students from asking for clarification"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "If a student is unsure about a university rule, they should…",
+        "options": [
+          "Check an official handbook or ask the relevant office",
+          "Rely only on an old rumour",
+          "Assume the rule does not apply",
+          "Ask an unrelated social media account"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "aue-gst-101-original-practice",
+    "courseCode": "AUE-GST 101",
+    "courseLabel": "Use of Library",
+    "kind": "practice",
+    "title": "AUE-GST 101 · Original practice set",
+    "year": "",
+    "source": "ScholAu original practice set (not a past examination)",
+    "sourceReference": "Original practice questions written for ScholAu; not an archived past paper.",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "What is the main purpose of a library catalogue?",
+        "options": [
+          "To help users find library resources",
+          "To record students’ attendance",
+          "To issue examination results",
+          "To replace every textbook"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "An OPAC is a library catalogue that can be searched…",
+        "options": [
+          "Online through a computer or device",
+          "Only by asking a security officer",
+          "Only from printed newspapers",
+          "After a book has been withdrawn"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A call number on a book mainly helps a reader to…",
+        "options": [
+          "Locate the item on the shelves",
+          "Know its purchase price",
+          "Identify the author’s address",
+          "Check the library opening hours"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which source is most likely to be a primary source?",
+        "options": [
+          "A researcher’s original report of an experiment",
+          "A textbook summarising several studies",
+          "An encyclopedia entry",
+          "A review article describing other work"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A journal is usually published as…",
+        "options": [
+          "A periodical with issues or volumes",
+          "A single library membership card",
+          "A shelf classification number",
+          "A list of overdue books"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Why should a student cite a source?",
+        "options": [
+          "To identify the source of borrowed ideas or evidence",
+          "To make the essay longer",
+          "To avoid reading the source",
+          "To replace the bibliography"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Using another person’s words or ideas without acknowledgement is…",
+        "options": [
+          "Plagiarism",
+          "Classification",
+          "Circulation",
+          "Abstracting"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "Which reference source is best for checking a word’s meaning?",
+        "options": [
+          "Dictionary",
+          "Atlas",
+          "Yearbook",
+          "Directory"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A keyword search is useful when a student wants to…",
+        "options": [
+          "Find resources containing a subject term",
+          "Borrow a book without a library record",
+          "Change a book’s call number",
+          "Renew every item automatically"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The bibliography of an academic paper usually lists…",
+        "options": [
+          "Sources consulted or cited in the work",
+          "All students in the class",
+          "The library’s opening schedule",
+          "The author’s examination marks"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "phy-108-original-practice",
+    "courseCode": "PHY 108",
+    "courseLabel": "General Practical Physics II",
+    "kind": "practice",
+    "title": "PHY 108 · Original practice set",
+    "year": "",
+    "source": "ScholAu original practice set (not a past examination)",
+    "sourceReference": "Original practice questions written for ScholAu; not an archived past paper.",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "prompt": "Why should a student repeat a measurement several times?",
+        "options": [
+          "To reduce the effect of random variation",
+          "To change the unit",
+          "To make the instrument more precise",
+          "To remove the need to record results"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The gradient of a graph of voltage V against current I for an ohmic resistor represents…",
+        "options": [
+          "Resistance",
+          "Charge",
+          "Power only",
+          "Frequency"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "For a pendulum experiment, the period is found by…",
+        "options": [
+          "Dividing the total time for several oscillations by their number",
+          "Multiplying the length by the number of oscillations",
+          "Adding the mass to the stopwatch reading",
+          "Dividing the number of oscillations by the length"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A zero error is present when an instrument…",
+        "options": [
+          "Shows a non-zero reading when the true quantity is zero",
+          "Has been used more than once",
+          "Measures a quantity in SI units",
+          "Is placed on a level bench"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The SI unit of length is the…",
+        "options": [
+          "Metre",
+          "Litre",
+          "Second",
+          "Newton"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "When drawing an experimental graph, the independent variable is usually placed on the…",
+        "options": [
+          "Horizontal axis",
+          "Vertical axis",
+          "Title line",
+          "Legend only"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A best-fit line should generally…",
+        "options": [
+          "Show the overall trend of the plotted data",
+          "Join every point with sharp corners",
+          "Be forced through every outlier",
+          "Be drawn without using the measured points"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "The least count of a measuring instrument describes its…",
+        "options": [
+          "Smallest scale interval it can resolve",
+          "Largest value ever measured",
+          "Mass",
+          "Power source"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "In an experiment, recording units beside measured values helps to…",
+        "options": [
+          "Make the quantities and calculations interpretable",
+          "Increase the measured value",
+          "Remove experimental uncertainty",
+          "Replace the apparatus"
+        ],
+        "correct": 0
+      },
+      {
+        "prompt": "A suitable way to report a measured value is to include…",
+        "options": [
+          "A numerical result with its unit and appropriate precision",
+          "A number without a unit in every case",
+          "Only the apparatus brand",
+          "An estimate unrelated to the readings"
+        ],
+        "correct": 0
+      }
+    ]
   }
 ]

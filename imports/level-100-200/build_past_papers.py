@@ -6,6 +6,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TEXT = Path(__file__).parent / "text"
 OUT = ROOT / "apps/web/data/past-papers.json"
+LEVEL_100 = {
+    "AUE-CSC 104", "AUE-GST 100", "AUE-GST 101", "AUE-GST 102", "BIO 101", "CHM 101",
+    "COS 101", "COS 102", "GST 111", "GST 112", "MTH 101", "MTH 102", "PHY 101",
+    "PHY 102", "PHY 107", "PHY 108", "STA 111", "STA 112",
+}
 HEADER = re.compile(r"^(?:questions? for\b|section\s+[a-z0-9]+\b|week\s+\d+\b|glad you liked it\b|---\s*(?:page\s+\d+)?\s*$|statistics mcq questions\b|adeleke university\b|faculty of\b|department of\b|course code\b|course title\b|duration\b|instruction\b|complete multiple choice\b|ges 112 \(god in modern society\)|\d(?:st|nd|rd|th) semester examinations?\b|[A-Z]{2,}(?:-[A-Z]+)?\s+\d{3}\s+[–:-])", re.I)
 NON_QUESTION = re.compile(r"\b(?:answers?\s+\d|correct answer|explanation:?)\b", re.I)
 
@@ -137,6 +142,131 @@ def parse_inline_probability(path):
     return questions
 
 
+def normalize_bank_question(item, *, first_option_is_key=False):
+    prompt = " ".join(str(item.get("prompt", "")).split())
+    raw_options = item.get("options")
+    if isinstance(raw_options, list) and raw_options and isinstance(raw_options[0], dict):
+        raw_options = [option.get("body", "") for option in sorted(raw_options, key=lambda option: option.get("label", ""))]
+    if not isinstance(raw_options, list):
+        raw_options = [item.get(f"option_{letter}") for letter in "abcd"]
+    options = [" ".join(str(option or "").split()) for option in raw_options]
+    if len(options) != 4 or not prompt or any(not option for option in options):
+        return None
+    key = item.get("correct_option", item.get("correct"))
+    if isinstance(key, str):
+        key = key.strip().upper()
+        key = "ABCD".index(key) if key in "ABCD" else None
+    elif isinstance(key, int) and key not in range(4):
+        key = None
+    if key is None and first_option_is_key:
+        key = 0
+    return {"prompt": prompt, "options": options, "correct": key}
+
+
+def append_practice(papers, *, course_code, course_label, paper_id, title, source, source_reference, rows, first_option_is_key=False):
+    if not isinstance(rows, list):
+        return
+    questions = []
+    seen = set()
+    for item in rows:
+        question = normalize_bank_question(item, first_option_is_key=first_option_is_key)
+        if question is None:
+            continue
+        identity = (question["prompt"].casefold(), tuple(option.casefold() for option in question["options"]))
+        if identity in seen:
+            continue
+        seen.add(identity)
+        questions.append(question)
+    if not questions:
+        return
+    papers.append({
+        "id": paper_id, "courseCode": course_code, "courseLabel": course_label, "kind": "practice",
+        "title": title, "year": "", "source": source, "sourceReference": source_reference,
+        "answerKeyAvailable": any(question["correct"] is not None for question in questions),
+        "durationMinutes": None, "questions": questions,
+    })
+
+
+def fos_bank_rows(path):
+    sql = path.read_text(encoding="utf-8")
+    marker = "$questions$["
+    start = sql.index(marker) + len("$questions$")
+    end = sql.index("]$questions$", start) + 1
+    return json.loads(sql[start:end])
+
+
+def load_json_rows(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, list) else []
+
+
+def generated_practice(course_code, course_label, questions):
+    return {
+        "id": f"{re.sub(r'[^a-z0-9]+', '-', course_code.lower()).strip('-')}-original-practice",
+        "courseCode": course_code,
+        "courseLabel": course_label,
+        "kind": "practice",
+        "title": f"{course_code} · Original practice set",
+        "year": "",
+        "source": "ScholAu original practice set (not a past examination)",
+        "sourceReference": "Original practice questions written for ScholAu; not an archived past paper.",
+        "answerKeyAvailable": True,
+        "durationMinutes": None,
+        "questions": questions,
+    }
+
+
+def original_question(prompt, options, correct):
+    return {"prompt": prompt, "options": options, "correct": correct}
+
+
+def append_missing_course_practice(papers):
+    library = [
+        original_question("What is the main purpose of a library catalogue?", ["To help users find library resources", "To record students’ attendance", "To issue examination results", "To replace every textbook"], 0),
+        original_question("An OPAC is a library catalogue that can be searched…", ["Online through a computer or device", "Only by asking a security officer", "Only from printed newspapers", "After a book has been withdrawn"], 0),
+        original_question("A call number on a book mainly helps a reader to…", ["Locate the item on the shelves", "Know its purchase price", "Identify the author’s address", "Check the library opening hours"], 0),
+        original_question("Which source is most likely to be a primary source?", ["A researcher’s original report of an experiment", "A textbook summarising several studies", "An encyclopedia entry", "A review article describing other work"], 0),
+        original_question("A journal is usually published as…", ["A periodical with issues or volumes", "A single library membership card", "A shelf classification number", "A list of overdue books"], 0),
+        original_question("Why should a student cite a source?", ["To identify the source of borrowed ideas or evidence", "To make the essay longer", "To avoid reading the source", "To replace the bibliography"], 0),
+        original_question("Using another person’s words or ideas without acknowledgement is…", ["Plagiarism", "Classification", "Circulation", "Abstracting"], 0),
+        original_question("Which reference source is best for checking a word’s meaning?", ["Dictionary", "Atlas", "Yearbook", "Directory"], 0),
+        original_question("A keyword search is useful when a student wants to…", ["Find resources containing a subject term", "Borrow a book without a library record", "Change a book’s call number", "Renew every item automatically"], 0),
+        original_question("The bibliography of an academic paper usually lists…", ["Sources consulted or cited in the work", "All students in the class", "The library’s opening schedule", "The author’s examination marks"], 0),
+    ]
+    student_life = [
+        original_question("Which habit best supports steady progress in a new semester?", ["Planning regular study time each week", "Waiting until every deadline is near", "Skipping feedback on assignments", "Studying only when friends are free"], 0),
+        original_question("Academic integrity means…", ["Doing and presenting academic work honestly", "Copying work if the deadline is close", "Sharing answers during a closed exam", "Removing citations from borrowed ideas"], 0),
+        original_question("If a student is struggling with a course, a useful first step is to…", ["Ask the lecturer or an appropriate student-support service for help", "Stop attending every class", "Submit another student’s work", "Ignore the course until exams"], 0),
+        original_question("A realistic weekly study plan should include…", ["Classes, study periods, breaks, and deadlines", "Only leisure activities", "One study session for the entire semester", "Deadlines without any preparation time"], 0),
+        original_question("Constructive group work depends most on…", ["Clear roles and respectful communication", "One member doing every task secretly", "Avoiding agreed deadlines", "Withholding useful information"], 0),
+        original_question("When using a classmate’s idea in an assignment, a student should…", ["Acknowledge the contribution and follow the course rules", "Present it as entirely their own", "Delete the original notes", "Use it only if the classmate is absent"], 0),
+        original_question("A student ID is primarily used to…", ["Identify a student when accessing university services", "Replace every course registration", "Record a student’s private passwords", "Guarantee a particular grade"], 0),
+        original_question("Which action is a responsible way to manage a deadline?", ["Break the work into steps and start early", "Wait until the last hour to begin", "Submit an unrelated file", "Ignore instructions about submission"], 0),
+        original_question("A respectful classroom discussion should…", ["Allow others to speak and respond to ideas politely", "Interrupt every different opinion", "Mock questions from classmates", "Prevent students from asking for clarification"], 0),
+        original_question("If a student is unsure about a university rule, they should…", ["Check an official handbook or ask the relevant office", "Rely only on an old rumour", "Assume the rule does not apply", "Ask an unrelated social media account"], 0),
+    ]
+    practical_physics = [
+        original_question("Why should a student repeat a measurement several times?", ["To reduce the effect of random variation", "To change the unit", "To make the instrument more precise", "To remove the need to record results"], 0),
+        original_question("The gradient of a graph of voltage V against current I for an ohmic resistor represents…", ["Resistance", "Charge", "Power only", "Frequency"], 0),
+        original_question("For a pendulum experiment, the period is found by…", ["Dividing the total time for several oscillations by their number", "Multiplying the length by the number of oscillations", "Adding the mass to the stopwatch reading", "Dividing the number of oscillations by the length"], 0),
+        original_question("A zero error is present when an instrument…", ["Shows a non-zero reading when the true quantity is zero", "Has been used more than once", "Measures a quantity in SI units", "Is placed on a level bench"], 0),
+        original_question("The SI unit of length is the…", ["Metre", "Litre", "Second", "Newton"], 0),
+        original_question("When drawing an experimental graph, the independent variable is usually placed on the…", ["Horizontal axis", "Vertical axis", "Title line", "Legend only"], 0),
+        original_question("A best-fit line should generally…", ["Show the overall trend of the plotted data", "Join every point with sharp corners", "Be forced through every outlier", "Be drawn without using the measured points"], 0),
+        original_question("The least count of a measuring instrument describes its…", ["Smallest scale interval it can resolve", "Largest value ever measured", "Mass", "Power source"], 0),
+        original_question("In an experiment, recording units beside measured values helps to…", ["Make the quantities and calculations interpretable", "Increase the measured value", "Remove experimental uncertainty", "Replace the apparatus"], 0),
+        original_question("A suitable way to report a measured value is to include…", ["A numerical result with its unit and appropriate precision", "A number without a unit in every case", "Only the apparatus brand", "An estimate unrelated to the readings"], 0),
+    ]
+    existing = {paper["courseCode"] for paper in papers}
+    for code, label, questions in [
+        ("AUE-GST 100", "Students Life Seminar", student_life),
+        ("AUE-GST 101", "Use of Library", library),
+        ("PHY 108", "General Practical Physics II", practical_physics),
+    ]:
+        if code not in existing:
+            papers.append(generated_practice(code, label, questions))
+
+
 def main():
     papers = []
     sources = [
@@ -174,9 +304,51 @@ def main():
             "durationMinutes": duration,
             "questions": questions,
         })
+
+    source_path = "supabase/migrations/20261110100100_fos_100_200_practice_banks.sql"
+    fos_rows = fos_bank_rows(ROOT / source_path)
+    course_labels = {
+        "BIO 101": "General Biology I", "CHM 101": "General Chemistry I", "COS 102": "Problem Solving",
+        "MTH 101": "Elementary Mathematics I", "MTH 102": "Elementary Mathematics II",
+        "PHY 101": "General Physics I", "PHY 107": "General Practical Physics I",
+        "AUE-CSC 104": "Computer Hardware", "STA 111": "Descriptive Statistics", "STA 112": "Probability and Statistics II",
+    }
+    for code in ("CHM 101", "MTH 101", "PHY 101", "PHY 107"):
+        rows = [row for row in fos_rows if row.get("course") == code]
+        append_practice(
+            papers, course_code=code, course_label=course_labels[code],
+            paper_id=f"{code.lower().replace(' ', '-')}-source-practice", title=f"{code} · Source-linked practice set",
+            source="Faculty of Science course practice bank", source_reference=source_path,
+            rows=rows, first_option_is_key=True,
+        )
+
+    bank_specs = [
+        ("BIO 101", "supabase/content/bio-101-chapters-1-7-questions-20261101.json", "supabase/content/bio-101-chapters-1-7-questions-20261101.json", "BIO 101 · Biology practice bank"),
+        ("COS 102", "imports/level-100-200/prepared/questions.json", "imports/level-100-200/prepared/questions.json", "COS 102 · Source-linked practice set"),
+        ("AUE-CSC 104", "imports/level-100-200/prepared/questions.json", "imports/level-100-200/prepared/questions.json", "AUE-CSC 104 · Source-linked practice set"),
+        ("MTH 102", "supabase/content/computer-science-20261018/questions.json", "supabase/content/computer-science-20261018/questions.json", "MTH 102 · Source-linked practice set"),
+    ]
+    for code, filename, source_reference, title in bank_specs:
+        rows = [row for row in load_json_rows(ROOT / filename) if row.get("course_code", code) == code]
+        append_practice(
+            papers, course_code=code, course_label=course_labels[code],
+            paper_id=f"{code.lower().replace(' ', '-')}-curated-practice", title=title,
+            source=filename.rsplit("/", 1)[-1], source_reference=source_reference, rows=rows,
+        )
+
+    append_missing_course_practice(papers)
+    covered = {paper["courseCode"] for paper in papers}
+    missing = sorted(LEVEL_100 - covered)
+    if missing:
+        raise ValueError(f"No past-question or practice set is configured for 100 Level courses: {', '.join(missing)}")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(papers, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"papers": len(papers), "questions": {paper["year"]: len(paper["questions"]) for paper in papers}, "output": str(OUT)}))
+    print(json.dumps({
+        "papers": len(papers),
+        "courses": len({paper["courseCode"] for paper in papers}),
+        "questions": sum(len(paper["questions"]) for paper in papers),
+        "output": str(OUT),
+    }))
 
 
 if __name__ == "__main__":

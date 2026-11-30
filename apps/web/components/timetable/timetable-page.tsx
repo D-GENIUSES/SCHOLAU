@@ -25,16 +25,19 @@ const emptySlot = (courseId: string, day: Day): Slot => ({ id: `${courseId}:${da
 const storagePrefix = "scholau:timetable:v1:";
 
 function minute(value: string) {
-  const [hour, min] = value.split(":").map(Number);
+  const [hour = 0, min = 0] = value.split(":").map(Number);
   return hour * 60 + min;
 }
 
 function isValidSlot(slot: Slot) {
-  return /^\d{2}:\d{2}$/.test(slot.start) && /^\d{2}:\d{2}$/.test(slot.end) && minute(slot.end) > minute(slot.start);
+  if (!/^\d{2}:\d{2}$/.test(slot.start) || !/^\d{2}:\d{2}$/.test(slot.end)) return false;
+  const [startHour = 0, startMinute = 0] = slot.start.split(":").map(Number);
+  const [endHour = 0, endMinute = 0] = slot.end.split(":").map(Number);
+  return startHour < 24 && startMinute < 60 && endHour < 24 && endMinute < 60 && minute(slot.end) > minute(slot.start);
 }
 
 function displayTime(value: string) {
-  const [hour, min] = value.split(":").map(Number);
+  const [hour = 0, min = 0] = value.split(":").map(Number);
   const suffix = hour >= 12 ? "PM" : "AM";
   return `${hour % 12 || 12}:${String(min).padStart(2, "0")} ${suffix}`;
 }
@@ -61,7 +64,7 @@ export function TimetablePage() {
     if (!storageKey || loadedKey === storageKey) return;
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
-      const valid = Array.isArray(saved) ? saved.filter((slot): slot is Slot => slot && typeof slot.id === "string" && typeof slot.courseId === "string" && typeof slot.day === "number" && typeof slot.start === "string" && typeof slot.end === "string" && typeof slot.notes === "string") : [];
+      const valid = Array.isArray(saved) ? saved.filter((slot): slot is Slot => slot && typeof slot.id === "string" && typeof slot.courseId === "string" && typeof slot.day === "number" && slot.day >= 0 && slot.day <= 6 && typeof slot.start === "string" && typeof slot.end === "string" && typeof slot.notes === "string" && isValidSlot(slot as Slot)) : [];
       setSlots(valid);
     } catch {
       setSlots([]);
@@ -70,7 +73,7 @@ export function TimetablePage() {
   }, [loadedKey, storageKey]);
 
   useEffect(() => {
-    if (!courseId && courses.length) setCourseId(courses[0].offering_id);
+    if (!courseId && courses.length) setCourseId(courses[0]?.offering_id ?? "");
   }, [courseId, courses]);
 
   const activeCourse = courses.find(course => course.offering_id === courseId) ?? courses[0];
@@ -142,6 +145,7 @@ export function TimetablePage() {
   </div>;
 
   if (summary.isPending || profile.isPending) return <main className={styles.page}><p className={styles.loading}>Loading timetable…</p></main>;
+  if (summary.isError || profile.isError) return <main className={styles.page}><div className={styles.empty}><p>Could not load your courses and timetable.</p><button className={styles.retry} type="button" onClick={() => void Promise.all([summary.refetch(), profile.refetch()])}>Try again</button></div></main>;
 
   if (editing) return <main className={styles.page}>
     <header className={styles.header}>

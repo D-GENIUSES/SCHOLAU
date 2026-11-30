@@ -19,7 +19,7 @@ export default function PastPaperExamPage() {
   return <main className={styles.page}>
     <header className={styles.header}>
       <Link href={`/study/courses/${offeringId}/past-questions`} aria-label="Back to past questions" className={styles.back}><ArrowLeft size={20} /></Link>
-      <div><h1>{matchesCourse ? paper.title : "Past paper"}</h1><p>{matchesCourse ? `${paper.courseCode} · Practice exam` : ""}</p></div>
+      <div><h1>{matchesCourse ? paper.title : "Past paper"}</h1><p>{matchesCourse ? `${paper.courseCode} · ${paper.kind === "past" ? "Past examination" : "Practice exam"}` : ""}</p></div>
     </header>
     {!paper || (overview.data && !matchesCourse) ? <div className={styles.state}>This past paper is unavailable for this course.</div>
       : overview.isError ? <div className={styles.state}>Your course could not be verified. Return to Study and open this paper from the course page.</div>
