@@ -1,0 +1,65 @@
+# Play: compact solo puzzles and Battles
+
+Play remains at `/battles`. The original battle lobby lives at `/battles/lobby`;
+legacy `?offering=` and `?friend=` entry links still open it. Match, queue and
+invitation URLs retain their existing behavior. Solo routes are `/play/arrows`
+and `/play/pairs`, optionally accepting `?level=<published-level-id>`.
+
+The first release includes 12 curated Arrows levels (4×4, then 5×5), 12 Pairs
+levels (six pairs in a 4×3 grid), personal bests and resumable games. Sudoku,
+Lights Out, daily challenges and puzzle XP are deferred. Puzzles never write
+to academic attempts, battle tables, the XP ledger or global rankings.
+
+## Persistence and validation
+
+`get_puzzle_library_v1()` returns enabled immutable levels, the latest run per
+level and best completed move counts. `save_puzzle_run_v1(id, level_id, moves)`
+replays up to 256 moves and derives completion in PostgreSQL. UUID run IDs make
+identical saves idempotent; accepted move logs can only be extended. Stale or
+divergent updates fail instead of replacing another tab's state. All writes
+are authenticated security-definer RPCs with an empty search path. Private
+tables have RLS and no browser grants. Account deletion cascades to runs.
+
+The player responds locally, saves each accepted move to account-scoped local
+storage, and syncs at five-second checkpoints, pause, visibility changes,
+navigation, completion and reconnect. Local state is replayed before restoration.
+Pending saves remain on-device; network retries are bounded by checkpoints.
+Do not promise delivery during browser shutdown. Cloud conflicts require reload;
+local storage failure is displayed. A loaded game can continue offline; first
+loading a level still requires the backend. Pairs cards are client-visible, so
+records are personal and carry no competitive rewards.
+
+Published level IDs, rules versions and cell data must never be edited in place.
+Publish a new ID for changed content. `enabled=false` removes a level; disabling
+all levels for a game removes its catalogue card and prevents further saves.
+Existing records stay retained. Do not delete migration history for rollback.
+
+## Verification and release
+
+- `node scripts/test-play-puzzles.mjs`: engine/SQL parity, solvability, invalid
+  moves, ownership, idempotency, conflicts, limits and record preservation.
+  Uses PGlite from `XP_TEST_RUNTIME` or `../.xp-test-runtime`.
+- `node scripts/test-per-answer-xp.mjs`: complete migration compatibility and
+  existing assessment/battle/reward regressions in isolated PostgreSQL.
+- `node scripts/test-play-ui.mjs`: development-only fixture at
+  `/design-preview/play`, real player, intercepted API, mobile widths, pause,
+  refresh, offline sync, completion and restart. Requires Playwright and Edge;
+  set `PLAY_TEST_RUNTIME` and `PLAY_TEST_ORIGIN` when using different locations.
+- Run workspace typechecks, changed-screen ESLint and the production build.
+
+Apply `20261130000100_play_puzzles.sql` before deploying the frontend. Keep the
+existing project and credentials. Verify the migration plan contains only
+reviewed pending migrations. Monitor puzzle RPC failures and ensure existing
+Battles links remain usable if puzzle loading fails. Production release status
+must be recorded separately from local verification.
+
+The historical migration `20261123000000_fix_classroom_quiz_student_access.sql`
+was recovered verbatim from the linked project's migration statements to
+reconcile an existing missing local file; remote history was not repaired or reset.
+
+30 November 2026: applied only the Play migration to the existing linked Supabase
+project using an isolated migration directory. Verified 12 levels per game,
+anonymous RPC execution denied and direct authenticated table writes denied.
+Other pending quiz/league migrations were excluded. Future deployments of older
+pending migrations must review the CLI migration plan and any `--include-all`
+requirement; they were not silently applied as part of Play.

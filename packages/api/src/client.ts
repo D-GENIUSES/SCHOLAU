@@ -66,6 +66,9 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
   return {
     supabase,
     clock,
+    getPuzzleLibrary: () => rpc<import("@scholau/core").PuzzleLibrary>("get_puzzle_library_v1"),
+    savePuzzleRun: (a: { id: string; levelId: string; moves: number[] }) =>
+      rpc<import("@scholau/core").PuzzleRun>("save_puzzle_run_v1", { p_id: a.id, p_level_id: a.levelId, p_moves: a.moves }),
 
     /* ---------------------------------- Profile & onboarding ---------------------------------- */
     getPublicProfile: (userId: string) => rpc<T.PublicProfile>("get_public_profile_v1", { p_user_id: userId }),

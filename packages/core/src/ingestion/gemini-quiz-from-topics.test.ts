@@ -22,7 +22,7 @@ const sources = [
   },
 ];
 
-test("generation input enforces 10–30 questions and at least one source", () => {
+test("generation input enforces 10–200 questions and at least one source", () => {
   assert.throws(() => quizGenerateFromTopicsInputSchema.parse({
     courseCode: "CSC 203",
     sources,
@@ -31,7 +31,7 @@ test("generation input enforces 10–30 questions and at least one source", () =
   assert.throws(() => quizGenerateFromTopicsInputSchema.parse({
     courseCode: "CSC 203",
     sources,
-    questionCount: 31,
+    questionCount: 201,
   }));
   assert.throws(() => quizGenerateFromTopicsInputSchema.parse({
     courseCode: "CSC 203",
@@ -61,12 +61,12 @@ test("topic prompt asks for exact count and grounds in sources", () => {
 
 test("assessQuizTopicSources flags thin lessons before large batches", () => {
   const short = assessQuizTopicSources(
-    [{ lesson_title: "Intro", text: "x".repeat(400), module_title: "M", objective: "" }],
+    [{ lesson_title: "Intro", text: "x".repeat(400) }],
     20,
   );
   assert.ok(short.warning);
   const healthy = assessQuizTopicSources(
-    [{ lesson_title: "Intro", text: "x".repeat(2000), module_title: "M", objective: "" }],
+    [{ lesson_title: "Intro", text: "x".repeat(2000) }],
     20,
   );
   assert.equal(healthy.warning, null);

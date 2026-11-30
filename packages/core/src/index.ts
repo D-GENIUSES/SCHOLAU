@@ -1,5 +1,6 @@
 export * from "./domain";
 export * from "./xp";
+export * from "./play";
 export * from "./errors";
 export * from "./schemas";
 export * from "./format";

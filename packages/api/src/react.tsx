@@ -32,6 +32,11 @@ export function useScholauApi(): ScholauApi {
   return api;
 }
 
+export function usePuzzleLibrary(userId: string) {
+  const api = useScholauApi();
+  return useQuery({ queryKey: qk.puzzles(userId), queryFn: api.getPuzzleLibrary, enabled: !!userId, staleTime: 60_000, retry: shouldRetry });
+}
+
 /** Retry only transport failures and explicitly retryable codes (never STALE_REVISION blindly). */
 export function shouldRetry(failureCount: number, error: unknown): boolean {
   // Supabase/Vercel cold starts and short-lived transport drops can outlast

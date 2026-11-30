@@ -2,6 +2,7 @@ import type { LeaderboardScope } from "@scholau/core";
 
 export const qk = {
   all: ["scholau"] as const,
+  puzzles: (userId: string) => ["scholau", "puzzles", userId] as const,
   profile: () => ["scholau", "profile"] as const,
   home: () => ["scholau", "home"] as const,
   catalog: () => ["scholau", "catalog"] as const,
