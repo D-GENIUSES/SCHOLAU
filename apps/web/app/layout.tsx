@@ -9,19 +9,19 @@ import { startupImages } from "@/lib/startup-images";
 import { Providers } from "./providers";
 import "./globals.css";
 import { adsensePublisher } from "@/lib/adsense";
-import { SITE_URL } from "@/lib/seo";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/seo";
 import { socialMetadata } from "@/lib/social-preview";
 
 export const metadata: Metadata = {
   title: { default: "ScholAu", template: "%s · ScholAu" },
-  description: "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools",
+  description: SITE_DESCRIPTION,
   applicationName: "ScholAu",
   manifest: "/manifest.webmanifest",
   metadataBase: new URL(SITE_URL),
   verification: { google: "-pTEF3WmHVIBlSQ5aZ7fS2rEyPDtTjB1iO8KpiGIYjY" },
   other: adsensePublisher ? { "google-adsense-account": adsensePublisher } : undefined,
   robots: { index: false, follow: true },
-  ...socialMetadata("ScholAu", "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools", "/"),
+  ...socialMetadata("ScholAu", SITE_DESCRIPTION, "/"),
   appleWebApp: {
     capable: true,
     title: "ScholAu",

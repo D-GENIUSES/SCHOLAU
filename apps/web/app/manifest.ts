@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
+import { SITE_DESCRIPTION } from "@/lib/seo";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "ScholAu",
     short_name: "ScholAu",
-    description: "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools",
+    description: SITE_DESCRIPTION,
     start_url: "/home",
     scope: "/",
     display: "standalone",
