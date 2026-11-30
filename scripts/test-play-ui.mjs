@@ -38,6 +38,14 @@ try {
   await visit("arrows");
   await page.locator(".puzzle-cell").first().waitFor();
   const level = levels.find(l => l.id === "arrows-01");
+  assert.equal(await page.locator(".arrow-maze-board").count(), 1);
+  assert.equal(await page.locator(".arrow-maze-cell").count(), level.cells.length);
+  assert.ok(await page.locator(".arrow-maze-head").count() > 40, "maze has a dense directional path network");
+  await page.screenshot({ path: path.join(output, "arrows-mobile.png") });
+  await page.setViewportSize({ width: 676, height: 1024 });
+  assert.ok((await page.locator(".arrow-maze-board").boundingBox()).width >= 500, "maze scales up on desktop");
+  await page.screenshot({ path: path.join(output, "arrows-desktop.png") });
+  await page.setViewportSize({ width: 390, height: 844 });
   const removed = new Set();
   while (removed.size < level.cells.length) {
     let choice;

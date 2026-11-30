@@ -14,14 +14,14 @@ import { socialMetadata } from "@/lib/social-preview";
 
 export const metadata: Metadata = {
   title: { default: "ScholAu", template: "%s · ScholAu" },
-  description: "Study your university courses, practise with feedback and compete in 1v1 quiz battles.",
+  description: "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools",
   applicationName: "ScholAu",
   manifest: "/manifest.webmanifest",
   metadataBase: new URL(SITE_URL),
   verification: { google: "-pTEF3WmHVIBlSQ5aZ7fS2rEyPDtTjB1iO8KpiGIYjY" },
   other: adsensePublisher ? { "google-adsense-account": adsensePublisher } : undefined,
   robots: { index: false, follow: true },
-  ...socialMetadata("ScholAu", "Study your university courses, practise with feedback and compete in 1v1 quiz battles.", "/"),
+  ...socialMetadata("ScholAu", "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools", "/"),
   appleWebApp: {
     capable: true,
     title: "ScholAu",

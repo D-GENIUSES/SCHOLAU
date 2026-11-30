@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "ScholAu",
     short_name: "ScholAu",
-    description: "Study your university courses, practise with feedback and compete in 1v1 quiz battles.",
+    description: "Explore free Adeleke university study notes and past questions for all your courses, alongside other tools",
     start_url: "/home",
     scope: "/",
     display: "standalone",
