@@ -7,145 +7,82 @@ import { useScholauApi, usePuzzleLibrary } from "@scholau/api/react";
 import { replayPuzzle, type PuzzleGame, type PuzzleLevel, type PuzzleRun } from "@scholau/core";
 import { Button } from "@/components/ui/button";
 import "./play.css";
+import { ArrowPathBoard } from "./arrow-path-board";
 
 const symbols = ["●", "▲", "◆", "★", "☀", "♥"];
 const directions = ["↑", "→", "↓", "←"];
 const names = ["up", "right", "down", "left"];
 const storageKey = (user: string, level: string) => `scholau:puzzle:v1:${user}:${level}`;
 type LocalRun = PuzzleRun & { replaces_id?: string };
-const mazeColumns = 18;
-const mazeRows = 24;
 const mazeDirections = [
   { dx: 0, dy: -1, opposite: 2 },
   { dx: 1, dy: 0, opposite: 3 },
   { dx: 0, dy: 1, opposite: 0 },
   { dx: -1, dy: 0, opposite: 1 },
 ] as const;
-type MazeCell = { walls: boolean[] };
-type MazeRoute = { index: number; start: number; direction: number; path: number[]; exitDirection: number };
+type MazeRoute = { index: number; direction: number; path: number[]; exitDirection: number };
 
 function createArrowMaze(level: PuzzleLevel) {
-  const size = mazeColumns * mazeRows;
-  const cells: MazeCell[] = Array.from({ length: size }, () => ({ walls: [true, true, true, true] }));
-  let seed = 2166136261;
-  for (const char of level.id) seed = Math.imul(seed ^ char.charCodeAt(0), 16777619);
-  const random = () => {
-    seed += 0x6d2b79f5;
-    let value = seed;
-    value = Math.imul(value ^ (value >>> 15), value | 1);
-    value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
-    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
-  };
+  const columns = level.width;
+  const rows = level.cells.length / columns;
+  const walls = Array.from({ length: level.cells.length }, () => [true, true, true, true]);
   const neighbor = (index: number, direction: number) => {
-    const x = index % mazeColumns + mazeDirections[direction]!.dx;
-    const y = Math.floor(index / mazeColumns) + mazeDirections[direction]!.dy;
-    return x < 0 || x >= mazeColumns || y < 0 || y >= mazeRows ? -1 : y * mazeColumns + x;
+    const x = index % columns + mazeDirections[direction]!.dx;
+    const y = Math.floor(index / columns) + mazeDirections[direction]!.dy;
+    return x < 0 || x >= columns || y < 0 || y >= rows ? -1 : y * columns + x;
   };
-
-  const visited = new Set([0]);
-  const stack = [0];
-  while (stack.length) {
-    const current = stack[stack.length - 1]!;
-    const options = mazeDirections.map((_, direction) => ({ direction, next: neighbor(current, direction) }))
-      .filter(option => option.next >= 0 && !visited.has(option.next));
-    if (!options.length) {
-      stack.pop();
-      continue;
-    }
-    const { direction, next } = options[Math.floor(random() * options.length)]!;
-    cells[current]!.walls[direction] = false;
-    cells[next]!.walls[mazeDirections[direction]!.opposite] = false;
-    visited.add(next);
-    stack.push(next);
-  }
-
-  const rows = Math.ceil(level.cells.length / level.width);
   const routes: MazeRoute[] = level.cells.map((direction, index) => {
-    const row = Math.floor(index / level.width);
-    const column = index % level.width;
-    const x = Math.round(1 + column / Math.max(1, level.width - 1) * (mazeColumns - 3));
-    const y = Math.round(1 + row / Math.max(1, rows - 1) * (mazeRows - 3));
-    const start = y * mazeColumns + x;
-    const path = [start];
-    let current = start;
-    let next = neighbor(current, direction);
-    while (next >= 0) {
-      cells[current]!.walls[direction] = false;
-      cells[next]!.walls[mazeDirections[direction]!.opposite] = false;
+    const path = [index];
+    const visited = new Set(path);
+    let current = index;
+    let exitDirection = direction;
+    while (true) {
+      const currentDirection = level.cells[current]!;
+      const next = neighbor(current, currentDirection);
+      if (next < 0) {
+        exitDirection = currentDirection;
+        break;
+      }
+      if (visited.has(next)) throw new Error(`Arrow route loops in ${level.id}.`);
+      walls[current]![currentDirection] = false;
+      walls[next]![mazeDirections[currentDirection]!.opposite] = false;
       path.push(next);
+      visited.add(next);
       current = next;
-      next = neighbor(current, direction);
     }
-    return { index, start, direction, path, exitDirection: direction };
+    return { index, direction, path, exitDirection };
   });
 
   const exits = new Set(routes.map(route => `${route.path[route.path.length - 1]}:${route.exitDirection}`));
-  const walls: string[] = [];
-  for (let y = 0; y < mazeRows; y++) {
-    for (let x = 0; x < mazeColumns; x++) {
-      const index = y * mazeColumns + x;
-      const cell = cells[index]!;
-      if (y === 0 && !exits.has(`${index}:0`)) walls.push(`M${x} ${y}h1`);
-      if (x === 0 && !exits.has(`${index}:3`)) walls.push(`M${x} ${y}v1`);
-      if (x === mazeColumns - 1 && !exits.has(`${index}:1`)) walls.push(`M${x + 1} ${y}v1`);
-      if (y === mazeRows - 1 && !exits.has(`${index}:2`)) walls.push(`M${x} ${y + 1}h1`);
-      if (x < mazeColumns - 1 && cell.walls[1]) walls.push(`M${x + 1} ${y}v1`);
-      if (y < mazeRows - 1 && cell.walls[2]) walls.push(`M${x} ${y + 1}h1`);
+  const wallSegments: string[] = [];
+  for (let y = 0; y < rows; y++) {
+    for (let x = 0; x < columns; x++) {
+      const index = y * columns + x;
+      if (y === 0 && !exits.has(`${index}:0`)) wallSegments.push(`M${x} ${y}h1`);
+      if (x === 0 && !exits.has(`${index}:3`)) wallSegments.push(`M${x} ${y}v1`);
+      if (x === columns - 1 && !exits.has(`${index}:1`)) wallSegments.push(`M${x + 1} ${y}v1`);
+      if (y === rows - 1 && !exits.has(`${index}:2`)) wallSegments.push(`M${x} ${y + 1}h1`);
+      if (x < columns - 1 && walls[index]![1]) wallSegments.push(`M${x + 1} ${y}v1`);
+      if (y < rows - 1 && walls[index]![2]) wallSegments.push(`M${x} ${y + 1}h1`);
     }
   }
 
   const pathData = (route: MazeRoute) => {
-    const points = route.path.map(cell => `${cell % mazeColumns + 0.5} ${Math.floor(cell / mazeColumns) + 0.5}`);
+    const points = route.path.map(cell => `${cell % columns + 0.5} ${Math.floor(cell / columns) + 0.5}`);
     const last = route.path[route.path.length - 1]!;
-    const x = last % mazeColumns + 0.5 + mazeDirections[route.exitDirection]!.dx * 0.5;
-    const y = Math.floor(last / mazeColumns) + 0.5 + mazeDirections[route.exitDirection]!.dy * 0.5;
+    const x = last % columns + 0.5 + mazeDirections[route.exitDirection]!.dx * 0.5;
+    const y = Math.floor(last / columns) + 0.5 + mazeDirections[route.exitDirection]!.dy * 0.5;
     points.push(`${x} ${y}`);
     return `M${points.join("L")}`;
   };
-  const arrowheads = new Map<string, { x: number; y: number; direction: number }>();
-  const activeCells = new Set(routes.map(route => route.start));
-  const directionToExit = new Int8Array(size).fill(-1);
-  const queue: number[] = [];
-  for (const route of routes) {
-    const exit = route.path[route.path.length - 1]!;
-    if (directionToExit[exit] === -1) {
-      directionToExit[exit] = route.exitDirection;
-      queue.push(exit);
-    }
-  }
-  for (let cursor = 0; cursor < queue.length; cursor++) {
-    const current = queue[cursor]!;
-    for (let direction = 0; direction < mazeDirections.length; direction++) {
-      const next = neighbor(current, direction);
-      if (next >= 0 && !cells[current]!.walls[direction] && directionToExit[next] === -1) {
-        directionToExit[next] = mazeDirections[direction]!.opposite;
-        queue.push(next);
-      }
-    }
-  }
-  for (let cell = 0; cell < size; cell++) {
-    const direction = directionToExit[cell]!;
-    if (direction >= 0 && !activeCells.has(cell) && (Math.imul(cell ^ seed, 2654435761) >>> 0) % 3 === 0) {
-      arrowheads.set(`${cell}:${direction}`, {
-        x: cell % mazeColumns + 0.5,
-        y: Math.floor(cell / mazeColumns) + 0.5,
-        direction,
-      });
-    }
-  }
-  for (const route of routes) {
-    for (let i = 0; i < route.path.length - 1; i++) {
-      const from = route.path[i]!;
-      const to = route.path[i + 1]!;
-      const direction = mazeDirections.findIndex((_, direction) => neighbor(from, direction) === to);
-      if (i > 0) arrowheads.set(`${from}:${direction}`, {
-        x: from % mazeColumns + 0.5,
-        y: Math.floor(from / mazeColumns) + 0.5,
-        direction,
-      });
-    }
-  }
-  return { routes, walls: walls.join(" "), pathData, arrowheads: [...arrowheads.values()] };
+  return { columns, rows, routes, walls: wallSegments.join(" "), pathData };
+}
+
+function arrowDifficulty(ordinal: number) {
+  if (ordinal <= 3) return "Easy";
+  if (ordinal <= 6) return "Medium";
+  if (ordinal <= 9) return "Hard";
+  return "Expert";
 }
 
 export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame; userId: string; initialLevel?: string }) {
@@ -156,12 +93,13 @@ export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame;
   const levels = library.data.levels.filter(l => l.game === game);
   const level = levels.find(l => l.id === selected) ?? levels[0];
   if (!level) return <div className="puzzle-shell"><Link href="/battles">← Play</Link><p>This game is not available yet.</p></div>;
+  const nextLevel = levels[levels.indexOf(level) + 1];
   return <div className={`puzzle-shell${game === "arrows" ? " puzzle-shell--arrows" : ""}`}>
     <div className="puzzle-toolbar"><Link href="/battles" className="text-sm text-brand-primary">← Play</Link><span className="text-xs text-ink-muted">Solo · No XP</span></div>
-    <header><h1 className="text-xl font-semibold">{game === "arrows" ? "Arrows" : "Pairs"}</h1><p className="text-xs text-ink-muted">{game === "arrows" ? "Tap an arrow with a clear path to the edge." : "Turn over two cards. Find all six matching pairs."}</p></header>
-    <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
-    {library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
-    <Game key={level.id} level={level} userId={userId} cloud={library.data.runs.find(r => r.level_id === level.id)} next={() => setSelected(levels[(levels.indexOf(level) + 1) % levels.length]!.id)} />
+    <header><h1 className="text-xl font-semibold">{game === "arrows" ? "Arrows" : "Pairs"}</h1><p className="text-xs text-ink-muted">{game === "arrows" ? "Tap an arrow with a clear path ahead." : "Turn over two cards. Find all six matching pairs."}</p></header>
+    <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{game === "arrows" ? ` · ${arrowDifficulty(l.ordinal)}` : ""}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
+    {game !== "arrows" && library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
+    <Game key={level.id} level={level} userId={userId} cloud={library.data.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) setSelected(nextLevel.id); }} />
   </div>;
 }
 
@@ -169,33 +107,21 @@ function ArrowMazeBoard({ level, state, move }: { level: PuzzleLevel; state: Ret
   const maze = useMemo(() => createArrowMaze(level), [level]);
   const trailId = `arrow-maze-trail-${level.id.replace(/[^a-zA-Z0-9_-]/g, "")}`;
   const removed = new Set(state.removed);
-  return <div className="arrow-maze-board" role="group" aria-label="Arrow maze">
-    <svg className="arrow-maze-art" viewBox={`0 0 ${mazeColumns} ${mazeRows}`} preserveAspectRatio="none" aria-hidden="true">
+  return <div className="arrow-maze-board" role="group" aria-label="Arrow maze" style={{ aspectRatio: `${maze.columns} / ${maze.rows}` }}>
+    <svg className="arrow-maze-art" viewBox={`0 0 ${maze.columns} ${maze.rows}`} preserveAspectRatio="none" aria-hidden="true">
       <defs>
         <linearGradient id={trailId} x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#35b8ad" />
           <stop offset="100%" stopColor="#f2ae3d" />
         </linearGradient>
       </defs>
-      <rect width={mazeColumns} height={mazeRows} fill="#f6eddc" />
-      {maze.routes.map(route => <path key={`route-${route.index}`} className="arrow-maze-route" d={maze.pathData(route)} />)}
+      <rect width={maze.columns} height={maze.rows} fill="#f6eddc" />
       {maze.routes.filter(route => removed.has(route.index)).map(route => <path key={`trail-${route.index}`} className="arrow-maze-cleared-route" d={maze.pathData(route)} stroke={`url(#${trailId})`} />)}
       <path className="arrow-maze-walls" d={maze.walls} />
-      {maze.arrowheads.map((arrow, index) => {
-        const { dx, dy } = mazeDirections[arrow.direction]!;
-        const perpendicularX = -dy;
-        const perpendicularY = dx;
-        const tipX = arrow.x + dx * 0.18;
-        const tipY = arrow.y + dy * 0.18;
-        const baseX = arrow.x - dx * 0.08;
-        const baseY = arrow.y - dy * 0.08;
-        const points = `${tipX},${tipY} ${baseX + perpendicularX * 0.085},${baseY + perpendicularY * 0.085} ${baseX - perpendicularX * 0.085},${baseY - perpendicularY * 0.085}`;
-        return <polygon key={`arrow-${index}`} className="arrow-maze-head" points={points} />;
-      })}
     </svg>
     {maze.routes.map(route => {
-      const x = route.start % mazeColumns;
-      const y = Math.floor(route.start / mazeColumns);
+      const x = route.index % maze.columns;
+      const y = Math.floor(route.index / maze.columns);
       return <button
         key={route.index}
         type="button"
@@ -203,14 +129,14 @@ function ArrowMazeBoard({ level, state, move }: { level: PuzzleLevel; state: Ret
         data-cleared={removed.has(route.index)}
         disabled={removed.has(route.index) || state.complete}
         aria-label={`Row ${Math.floor(route.index / level.width) + 1}, column ${route.index % level.width + 1}, arrow ${names[route.direction]}`}
-        style={{ left: `${(x - 0.5) / mazeColumns * 100}%`, top: `${(y - 0.5) / mazeRows * 100}%`, width: `${200 / mazeColumns}%`, height: `${200 / mazeRows}%` }}
+        style={{ left: `${x / maze.columns * 100}%`, top: `${y / maze.rows * 100}%`, width: `${100 / maze.columns}%`, height: `${100 / maze.rows}%` }}
         onClick={() => move(route.index)}
       >{directions[route.direction]}</button>;
     })}
   </div>;
 }
 
-function Game({ level, userId, cloud, next }: { level: PuzzleLevel; userId: string; cloud?: PuzzleRun; next: () => void }) {
+function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; userId: string; cloud?: PuzzleRun; hasNext: boolean; next: () => void }) {
   const api = useScholauApi();
   const qc = useQueryClient();
   const [run, setRun] = useState<LocalRun | null>(null);
@@ -315,8 +241,8 @@ function Game({ level, userId, cloud, next }: { level: PuzzleLevel; userId: stri
     } catch (error) { setNotice(error instanceof Error ? error.message : "Try another cell."); }
   }
   return <>
-    <div className="puzzle-toolbar"><span className="text-xs text-ink-muted">Level {level.ordinal} · {level.game === "pairs" ? Math.floor(run.moves.length / 2) : run.moves.length} moves</span><Button size="sm" variant="ghost" onClick={() => { setPaused(!paused); void sync(); }} disabled={state.complete}>{paused ? "Continue" : "Pause"}</Button></div>
-    {paused ? <div className="puzzle-result"><p className="text-sm">Take your time. Your game is saved.</p><Button onClick={() => setPaused(false)}>Continue</Button></div> : level.game === "arrows" ? <ArrowMazeBoard level={level} state={state} move={move} /> : <div className="puzzle-board" style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
+    <div className="puzzle-toolbar">{level.game !== "arrows" && <span className="text-xs text-ink-muted">Level {level.ordinal}</span>}<span className="text-xs text-ink-muted">{level.game === "pairs" ? `${Math.floor(run.moves.length / 2)} moves` : `${level.cells.length - state.removed.length} arrows left`}</span><Button size="sm" variant="ghost" onClick={() => { setPaused(!paused); void sync(); }} disabled={state.complete}>{paused ? "Continue" : "Pause"}</Button></div>
+    {paused ? <div className="puzzle-result"><p className="text-sm">Take your time. Your game is saved.</p><Button onClick={() => setPaused(false)}>Continue</Button></div> : level.game === "arrows" && level.version >= 3 ? <ArrowPathBoard level={level} state={state} move={move} /> : level.game === "arrows" ? <ArrowMazeBoard level={level} state={state} move={move} /> : <div className="puzzle-board" style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
       {level.cells.map((cell, i) => {
         const matched = state.matched.includes(i);
         const faceUp = matched || state.open === i || revealed.includes(i);
@@ -324,7 +250,7 @@ function Game({ level, userId, cloud, next }: { level: PuzzleLevel; userId: stri
       })}
     </div>}
     <p className="puzzle-status" role="status">{notice || status}</p>
-    {state.complete && <div className="puzzle-result"><strong>Nicely done!</strong><p className="text-xs text-ink-muted">Level cleared. {status.includes("verified") ? "Your result is verified." : "Your result will be verified when synced."}</p><Button onClick={next}>Next level</Button></div>}
+    {state.complete && <div className="puzzle-result"><strong>Nicely done!</strong><p className="text-xs text-ink-muted">Level cleared. {status.includes("verified") ? "Your result is verified." : "Your result will be verified when synced."}</p><Button onClick={next} disabled={!hasNext}>{hasNext ? "Next level" : "All levels complete"}</Button></div>}
     <div className="puzzle-toolbar"><Button size="sm" variant="outline" onClick={restart}>Restart</Button><Button size="sm" variant="ghost" onClick={() => void sync()}>Sync</Button></div>
   </>;
 }

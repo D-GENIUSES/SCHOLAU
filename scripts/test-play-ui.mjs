@@ -3,9 +3,15 @@ import { createRequire } from "node:module";
 import { readFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import os from "node:os";
+import { createArrowPathLevels } from "./arrow-path-levels.mjs";
 const runtime = createRequire(path.join(process.env.PLAY_TEST_RUNTIME ?? path.join(os.tmpdir(), "scholau-play-test-runtime"), "package.json"));
 const { chromium } = runtime("playwright");
-const levels = [...readFileSync("supabase/migrations/20261130000100_play_puzzles.sql", "utf8").matchAll(/\('([^']+)','(arrows|pairs)',(\d+),1,(\d+),'(\[[^']+\])'::jsonb\)/g)].map(m => ({ id: m[1], game: m[2], ordinal: +m[3], version: 1, width: +m[4], cells: JSON.parse(m[5]) }));
+const local = createRequire(path.resolve("packages/core/package.json"));
+const ts = local("typescript");
+const compiled = ts.transpileModule(readFileSync("packages/core/src/play.ts", "utf8"), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext } }).outputText;
+const { replayPuzzle } = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString("base64")}`);
+const legacyLevels = [...readFileSync("supabase/migrations/20261130000100_play_puzzles.sql", "utf8").matchAll(/\('([^']+)','(arrows|pairs)',(\d+),1,(\d+),'(\[[^']+\])'::jsonb\)/g)].map(m => ({ id: m[1], game: m[2], ordinal: +m[3], version: 1, width: +m[4], cells: JSON.parse(m[5]) }));
+const levels = [...createArrowPathLevels(), ...legacyLevels.filter(level => level.game === "pairs")];
 const runs = new Map();
 const progress = new Map();
 let offline = false, saves = 0;
@@ -24,7 +30,7 @@ try {
     if (offline) return route.abort("failed");
     const a = route.request().postDataJSON();
     const level = levels.find(l => l.id === a.levelId);
-    const completed = level.game === "arrows" ? a.moves.length === level.cells.length : new Set(a.moves.filter((_, i) => i % 2 === 0 && level.cells[a.moves[i]] === level.cells[a.moves[i + 1]])).size === 6;
+    const completed = replayPuzzle(level, a.moves).complete;
     const run = { id: a.id, level_id: a.levelId, moves: a.moves, completed, updated_at: new Date().toISOString() };
     saves++; runs.set(run.level_id, run);
     if (completed) progress.set(run.level_id, { level_id: run.level_id, best_moves: a.moves.length });
@@ -36,34 +42,42 @@ try {
   assert.equal(await page.locator(".play-game-card").count(), 3);
   await page.screenshot({ path: path.join(output, "catalog-mobile.png") });
   await visit("arrows");
-  await page.locator(".puzzle-cell").first().waitFor();
-  const level = levels.find(l => l.id === "arrows-01");
-  assert.equal(await page.locator(".arrow-maze-board").count(), 1);
-  assert.equal(await page.locator(".arrow-maze-cell").count(), level.cells.length);
-  assert.ok(await page.locator(".arrow-maze-head").count() > 40, "maze has a dense directional path network");
-  await page.screenshot({ path: path.join(output, "arrows-mobile.png") });
-  await page.setViewportSize({ width: 676, height: 1024 });
-  assert.ok((await page.locator(".arrow-maze-board").boundingBox()).width >= 500, "maze scales up on desktop");
-  await page.screenshot({ path: path.join(output, "arrows-desktop.png") });
-  await page.setViewportSize({ width: 390, height: 844 });
-  const removed = new Set();
-  while (removed.size < level.cells.length) {
-    let choice;
+  await page.locator(".arrow-path-control").first().waitFor();
+  const level = levels.find(l => l.id === "arrows-path-01");
+  assert.equal(await page.locator(".arrow-path-control").count(), level.paths.length);
+  await page.locator("select").selectOption("arrows-path-12");
+  await page.locator(".arrow-path-control").last().waitFor();
+  assert.match(await page.locator("select option:checked").innerText(), /Expert/);
+  assert.ok((await page.locator(".arrow-path-viewport").boundingBox()).width<=400,"board stays compact");
+  await page.screenshot({path:path.join(output,"arrows-expert-mobile.png")});
+  await page.getByRole("button",{name:"Zoom in",exact:true}).click();
+  assert.ok(await page.locator(".arrow-path-viewport").evaluate(el=>el.scrollWidth>el.clientWidth),"zoom remains inside the board");
+  await page.getByRole("button",{name:"Zoom out",exact:true}).click();
+  await page.locator("select").selectOption(level.id);
+  await page.locator(".arrow-path-control").last().waitFor();
+  await page.screenshot({path:path.join(output,"arrows-mobile.png")});
+  const moves = [];
+  while (!replayPuzzle(level, moves).complete) {
+    let choice = -1;
     for (let i = 0; i < level.cells.length; i++) {
-      if (removed.has(i)) continue;
-      const d = level.cells[i], dx = [0, 1, 0, -1][d], dy = [-1, 0, 1, 0][d];
-      let x = i % level.width + dx, y = Math.floor(i / level.width) + dy, clear = true;
-      while (x >= 0 && x < level.width && y >= 0 && y < level.width) { if (!removed.has(y * level.width + x)) clear = false; x += dx; y += dy; }
-      if (clear) { choice = i; break; }
+      try { replayPuzzle(level, [...moves, i]); choice = i; break; } catch { /* blocked */ }
     }
-    assert.notEqual(choice, undefined);
-    await page.locator(".puzzle-cell").nth(choice).click(); removed.add(choice);
-    if (removed.size === 1) {
+    assert.notEqual(choice, -1, "every arrow level remains solvable");
+    moves.push(choice);
+  }
+  for (const [moveIndex, choice] of moves.entries()) {
+    if(moveIndex===0)await page.getByRole("button",{name:`Arrow ${choice+1}`,exact:true}).press("Enter");
+    else {
+      const head=level.paths[choice].at(-1);
+      const point=await page.locator(".arrow-path-art").evaluate((svg,{head,width})=>{const p=svg.createSVGPoint();p.x=head%width+.5;p.y=Math.floor(head/width)+.5;const q=p.matrixTransform(svg.getScreenCTM());return {x:q.x,y:q.y};},{head,width:level.width});
+      await page.mouse.click(point.x,point.y);
+    }
+    if (moveIndex === 0) {
       await page.getByRole("button", { name: "Pause", exact: true }).click();
-      assert.equal(await page.locator(".puzzle-board").count(), 0);
+      assert.equal(await page.locator(".arrow-path-viewport").count(), 0);
       await page.getByRole("button", { name: "Continue", exact: true }).last().click();
       await page.reload({ waitUntil: "networkidle" });
-      await page.locator('.puzzle-cell[data-cleared="true"]').waitFor({ state: "attached" });
+      await page.waitForFunction(count=>document.querySelectorAll(".arrow-path-control").length===count,level.paths.length-1);
     }
   }
   await page.getByText("Result verified and saved", { exact: true }).waitFor();
