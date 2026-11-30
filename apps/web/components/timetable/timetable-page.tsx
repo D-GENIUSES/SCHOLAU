@@ -21,7 +21,7 @@ const days: { key: Day; name: string; short: string }[] = [
 const firstHour = 0;
 const lastHour = 24;
 const hourHeight = 54;
-const emptySlot = (courseId: string, day: Day): Slot => ({ id: `${courseId}:${day}`, courseId, day, start: "08:00", end: "09:00", notes: "" });
+const emptySlot = (courseId: string, day: Day): Slot => ({ id: `${courseId}:${day}`, courseId, day, start: "", end: "", notes: "" });
 const storagePrefix = "scholau:timetable:v1:";
 
 function minute(value: string) {
@@ -80,6 +80,7 @@ export function TimetablePage() {
   const selectedDays = useMemo(() => new Map(draft.filter(slot => slot.courseId === activeCourse?.offering_id).map(slot => [slot.day, slot])), [draft, activeCourse?.offering_id]);
 
   function startEditing() {
+    setCourseId(courses[0]?.offering_id ?? "");
     setDraft(slots.map(slot => ({ ...slot })));
     setSaveError("");
     setEditing(true);
@@ -87,6 +88,7 @@ export function TimetablePage() {
 
   function toggleDay(day: Day) {
     if (!activeCourse) return;
+    setSaveError("");
     const id = `${activeCourse.offering_id}:${day}`;
     setDraft(current => current.some(slot => slot.id === id)
       ? current.filter(slot => slot.id !== id)
@@ -95,14 +97,20 @@ export function TimetablePage() {
 
   function updateSlot(day: Day, patch: Partial<Slot>) {
     if (!activeCourse) return;
+    setSaveError("");
     const id = `${activeCourse.offering_id}:${day}`;
     setDraft(current => current.map(slot => slot.id === id ? { ...slot, ...patch } : slot));
   }
 
   function save() {
     if (!storageKey) return;
-    if (draft.some(slot => !isValidSlot(slot))) {
-      setSaveError("Set an end time later than the start time for each selected day.");
+    const invalid = draft.find(slot => !isValidSlot(slot));
+    if (invalid) {
+      const code = courses.find(course => course.offering_id === invalid.courseId)?.code ?? "Course";
+      const day = days.find(item => item.key === invalid.day)?.name;
+      setCourseId(invalid.courseId);
+      setSaveError(`${code}, ${day}: enter both times and choose an end later than the start.`);
+      requestAnimationFrame(() => document.getElementById(`slot-${invalid.day}`)?.scrollIntoView({ block: "center" }));
       return;
     }
     const valid = draft;
@@ -156,25 +164,26 @@ export function TimetablePage() {
     {courses.length ? <>
       <div className={styles.courseTabs} role="tablist" aria-label="Choose course">{courses.map(course => <button key={course.offering_id} type="button" role="tab" aria-selected={activeCourse?.offering_id === course.offering_id} className={styles.courseTab} onClick={() => setCourseId(course.offering_id)}>{course.code}</button>)}</div>
       <h2 className={styles.instruction}>Set the schedule for {activeCourse?.code}</h2>
+      {saveError && <p className={styles.saveError} role="alert">{saveError}</p>}
       <div className={styles.dayList}>{days.map(day => {
         const slot = selectedDays.get(day.key);
-        return <section className={`${styles.dayCard} ${slot ? styles.dayCardActive : ""}`} key={day.key}>
+        return <section id={`slot-${day.key}`} className={`${styles.dayCard} ${slot ? styles.dayCardActive : ""}`} key={day.key}>
           <label className={styles.dayToggle}>
             <span>{day.name} <span className={styles.repeat}>(Repeats weekly)</span></span>
             <input type="checkbox" checked={Boolean(slot)} onChange={() => toggleDay(day.key)} />
           </label>
           {slot ? <div className={styles.dayFields}>
             <div className={styles.timeFields}>
-              <label><span className={styles.visuallyHidden}>Starts</span><input aria-label={`${day.name} starts`} required type="time" value={slot.start} onChange={event => updateSlot(day.key, { start: event.target.value })} /></label>
+              <label><span className={styles.timeLabel}>Starts</span><input aria-label={`${day.name} starts`} required type="time" value={slot.start} onChange={event => updateSlot(day.key, { start: event.target.value })} /></label>
               <span className={styles.connector} />
-              <label><span className={styles.visuallyHidden}>Ends</span><input aria-label={`${day.name} ends`} required type="time" value={slot.end} onChange={event => updateSlot(day.key, { end: event.target.value })} /></label>
+              <label><span className={styles.timeLabel}>Ends</span><input aria-label={`${day.name} ends`} required type="time" value={slot.end} onChange={event => updateSlot(day.key, { end: event.target.value })} /></label>
             </div>
             <label><span className={styles.visuallyHidden}>Venue or notes</span><input className={styles.notes} type="text" placeholder="Venue/Notes" value={slot.notes} onChange={event => updateSlot(day.key, { notes: event.target.value })} /></label>
-            {!isValidSlot(slot) ? <p className={styles.validation}>End time must be later than start time.</p> : null}
+            {slot.start && slot.end && !isValidSlot(slot) ? <p className={styles.validation}>End time must be later than start time.</p> : null}
           </div> : null}
         </section>;
       })}</div>
-      {saveError ? <p className={styles.saveError} role="alert">{saveError}</p> : null}
+      
     </> : <div className={styles.empty}><p>No enrolled courses are available yet.</p><Link href="/onboarding/courses">Choose courses</Link></div>}
   </main>;
 

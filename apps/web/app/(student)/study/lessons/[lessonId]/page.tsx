@@ -123,69 +123,11 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
 
   return (
     <article className="lesson-study mx-auto flex max-w-reading flex-col pb-28 sm:pb-8">
-      <header className="lesson-study-header">
-        <nav aria-label="Breadcrumb" className="mb-3">
-          <ol className="flex flex-wrap items-center gap-1 text-sm text-ink-muted">
-            <li>
-              <Link href="/home" className="font-semibold text-brand-primary hover:underline">
-                Home
-              </Link>
-            </li>
-            <li aria-hidden>
-              <ChevronRight className="size-4" />
-            </li>
-            <li>
-              <Link href={`/study/courses/${lesson.offering_id}`} className="font-semibold text-brand-primary hover:underline">
-                {courseTitle}
-              </Link>
-            </li>
-            {lesson.module ? (
-              <>
-                <li aria-hidden>
-                  <ChevronRight className="size-4" />
-                </li>
-                <li aria-current="page" className="truncate">
-                  {lesson.module.title}
-                </li>
-              </>
-            ) : null}
-          </ol>
-        </nav>
-
-        <h1 className="text-balance text-2xl font-bold tracking-tight sm:text-[1.75rem]">{lesson.title}</h1>
-
-        <div className="mt-3 flex flex-col gap-2">
-          {lesson.objective ? (
-            <p className="flex items-start gap-2 text-sm text-ink-muted">
-              <Target className="mt-0.5 size-4 shrink-0 text-brand-primary" aria-hidden />
-              <span className="line-clamp-2">
-                <span className="font-semibold text-ink">Objective: </span>
-                {lesson.objective}
-              </span>
-            </p>
-          ) : null}
-          <div className="flex flex-wrap items-center gap-2 text-sm text-ink-muted">
-            <span className="inline-flex items-center gap-1">
-              <Clock className="size-4" aria-hidden /> About {pluralize(lesson.estimated_minutes, "minute")}
-            </span>
-            {isCompleted ? (
-              <Badge tone="success">
-                <CheckCircle2 className="size-3.5" aria-hidden /> Completed
-                {completedAt ? ` ${formatDate(completedAt)}` : ""}
-              </Badge>
-            ) : null}
-          </div>
-        </div>
-        {examCards.length ? <Link className="lesson-flashcards-link" href={`/study/courses/${lesson.offering_id}/flashcards`}><Layers size={16} aria-hidden/> Study flashcards <ArrowRight size={15} aria-hidden/></Link> : null}
-      </header>
+      <header className="document-toolbar"><Link aria-label="Back to materials" href={`/study/courses/${lesson.offering_id}/materials`}><ArrowLeft size={18}/></Link><h1 title={lesson.title}>{lesson.title}</h1>{examCards.length > 0 && <Link aria-label="Flashcards" href={`/study/courses/${lesson.offering_id}/flashcards`}><Layers size={18}/></Link>}<details><summary aria-label="Material details">...</summary><div><strong>{courseTitle}</strong><p>{lesson.objective}</p><small>{lesson.estimated_minutes} min</small></div></details></header>
 
       {hasBlockContent ? (
         <>
-          <section className="lesson-study-phase" aria-labelledby="lesson-read-heading">
-            <p id="lesson-read-heading" className="lesson-phase-label">
-              Read
-            </p>
-            <LessonStepper key={lesson.lesson_version_id} blocks={lesson.blocks} lessonId={lesson.lesson_id} version={lesson.lesson_version_id} />
+          <section aria-label="Document pages"><LessonStepper key={lesson.lesson_version_id} blocks={lesson.blocks} lessonId={lesson.lesson_id} version={lesson.lesson_version_id} />
           </section>
 
           <details className="lesson-study-videos">
