@@ -20,17 +20,20 @@ export function ProfileEditForm({ profile }: { profile: Profile }) {
   const [suggestions, setSuggestions] = useState<string[]>([]);
   const form = useForm<UpdateProfileInput>({
     resolver: zodResolver(updateProfileSchema),
-    defaultValues: { username: profile.username, leaderboardVisible: profile.leaderboard_visible },
+    defaultValues: { displayName: profile.display_name, username: profile.username, leaderboardVisible: profile.leaderboard_visible },
   });
   const { errors, isDirty } = form.formState;
 
   const onSubmit = form.handleSubmit((values) => {
     update.mutate(values, {
       onSuccess: (data) => {
-        form.reset({ username: data.username, leaderboardVisible: data.leaderboard_visible });
+        form.reset({ displayName: data.display_name, username: data.username, leaderboardVisible: data.leaderboard_visible });
         setSuggestions([]);
       },
       onError: (err) => {
+        if (err.field_errors?.display_name !== undefined) {
+          form.setError("displayName", { message: fieldErrorMessage(err.field_errors.display_name) });
+        }
         const nameError = err.field_errors?.username;
         if (nameError !== undefined) {
           form.setError("username", { message: fieldErrorMessage(nameError) });
@@ -50,6 +53,9 @@ export function ProfileEditForm({ profile }: { profile: Profile }) {
       <CardContent>
         <div className="mb-6 border-b border-line pb-6"><ProfilePhotoEditor profile={profile} /></div>
         <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+          <Field id="profile-display-name" label="Display name" hint="Your name or nickname, shown on your profile. 2–60 characters." error={errors.displayName?.message}>
+            <Input autoComplete="name" maxLength={60} {...form.register("displayName", { onChange: () => update.reset() })} />
+          </Field>
           <Field id="profile-name" label="Username" hint="You can change your public username here. Used in battles, rankings and friends. 3–24 letters, numbers or underscores." error={errors.username?.message}>
             <Input autoComplete="username" autoCapitalize="none" spellCheck={false} maxLength={24} {...form.register("username", { onChange: () => update.reset() })} />
           </Field>

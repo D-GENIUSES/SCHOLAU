@@ -40,7 +40,7 @@ const server = http.createServer(async (req, res) => {
       const { name, args, empty } = JSON.parse(body); calls.push(name);
       let result = structuredClone(data[name]);
       if (name === "start_topic_review_v1") result = { attempt_id: "scheduled-review" };
-      if (name === "update_profile_v2") { profile.username = args.p_username; profile.leaderboard_visible = args.p_leaderboard_visible; result = profile; }
+      if (name === "update_profile_v2") { profile.username = args.p_username; profile.display_name = args.p_display_name ?? profile.display_name; profile.leaderboard_visible = args.p_leaderboard_visible; result = profile; }
       if (!result) throw Error(`Unexpected RPC: ${name}`);
       if (empty) {
         if (name === "get_my_profile_v1") { result.xp_total = 0; result.display_name = "A student with an exceptionally long profile name that must wrap safely"; result.streak.current = 0; result.learning_totals = { lessons_completed: 0, battles_completed: 0 }; result.academic = null; }
@@ -101,10 +101,20 @@ try {
   await page.getByRole("button", { name: "Back to settings", exact: true }).click();
   await page.getByRole("button", { name: "Security & privacy", exact: true }).click(); eq(await page.getByRole("link", { name: "Change password", exact: true }).getAttribute("href"), "/change-password");
   await page.getByRole("button", { name: "Manage visibility", exact: true }).click();
-  const dialog = page.getByRole("dialog"); await dialog.getByLabel("Username", { exact: true }).fill("amara_updated"); await dialog.getByRole("button", { name: "Save changes", exact: true }).click(); await dialog.getByText("Saved", { exact: true }).waitFor(); checks++;
+  const dialog = page.getByRole("dialog");
+  await dialog.getByLabel("Display name", { exact: true }).fill("a");
+  await dialog.getByRole("button", { name: "Save changes", exact: true }).click();
+  await dialog.getByText("Use at least 2 characters.", { exact: true }).waitFor();
+  eq(calls.includes("update_profile_v2"), false);
+  await dialog.getByLabel("Display name", { exact: true }).fill("Amara Updated");
+  await dialog.getByLabel("Username", { exact: true }).fill("amara_updated"); await dialog.getByRole("button", { name: "Save changes", exact: true }).click(); await dialog.getByText("Saved", { exact: true }).waitFor(); checks++;
+  eq(profile.display_name, "Amara Updated");
   await page.keyboard.press("Escape"); await page.getByRole("button", { name: "Back to settings", exact: true }).click();
   await page.getByRole("button", { name: "Support", exact: true }).click(); eq(await page.getByRole("link", { name: "Admin", exact: true }).count(), 1);
   await page.getByRole("button", { name: "Back to settings", exact: true }).click(); await page.getByRole("button", { name: "Back to profile", exact: true }).click(); await page.getByRole("button", { name: "Settings", exact: true }).waitFor(); eq(await page.getByRole("button", { name: "Settings", exact: true }).evaluate(el => el === document.activeElement), true);
+  await page.getByRole("heading", { name: "Amara Updated", exact: true }).waitFor();
+  await page.reload();
+  await page.getByRole("heading", { name: "Amara Updated", exact: true }).waitFor(); checks++;
   await page.setViewportSize({ width: 320, height: 900 }); await page.goto(url + "?empty=1"); await page.getByRole("heading", { name: /exceptionally long/ }).waitFor();
   eq(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await page.getByText("Your learning activity will appear here.", { exact: true }).waitFor(); checks++;

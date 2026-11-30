@@ -90,6 +90,7 @@ export function academicDescendants(field: keyof AcademicProfileInput): (keyof A
 }
 
 export const updateProfileSchema = z.object({
+  displayName: displayNameSchema,
   username: usernameSchema,
   leaderboardVisible: z.boolean(),
 });
