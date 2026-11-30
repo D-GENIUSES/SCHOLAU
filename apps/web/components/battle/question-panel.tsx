@@ -146,7 +146,7 @@ function StatusLine({ status, revealed }: { status: AnswerStatus; revealed: bool
       return (
         <Alert tone="warning" title="Answer not sent yet">
           <span className="inline-flex items-center gap-1">
-            <WifiOff className="size-4" aria-hidden /> We couldn&apos;t reach ScholAu. Your choice is kept — retry before the timer ends.
+            <WifiOff className="size-4" aria-hidden /> We couldn&apos;t reach ScholAu. Your choice is saved. Try again before the timer ends.
           </span>
         </Alert>
       );

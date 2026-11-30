@@ -95,7 +95,7 @@ function appendTopicNotes(
   splitFlashcardBack(back).forEach((part, partIndex) => {
     pushUnique(cards, {
       id: `${lessonId}-${idPrefix}-${partIndex + 1}`,
-      front: partIndex ? `${topic} — continued` : topic,
+      front: partIndex ? `${topic}: continued` : topic,
       back: part,
       tag,
     });

@@ -127,7 +127,7 @@ export function MaterialUploadPage({
               <option value="">Select course…</option>
               {courseOptions.map((o) => (
                 <option key={o.code} value={o.id}>
-                  {o.code} — {o.title}
+                  {o.code}: {o.title}
                 </option>
               ))}
             </NativeSelect>
@@ -145,7 +145,7 @@ export function MaterialUploadPage({
             </NativeSelect>
           </Field>
           <Field id="module-title" label="Module / topic title">
-            <Input id="module-title" value={moduleTitle} onChange={(e) => setModuleTitle(e.target.value)} placeholder="e.g. Unit 7 — Entrepreneurship in Nigeria" />
+            <Input id="module-title" value={moduleTitle} onChange={(e) => setModuleTitle(e.target.value)} placeholder="e.g. Unit 7: Entrepreneurship in Nigeria" />
           </Field>
           <Field id="source-file" label="File">
             <Input id="source-file" type="file" accept=".pdf,.docx,.pptx,.txt,.jpg,.jpeg,.png,.webp" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
@@ -154,7 +154,7 @@ export function MaterialUploadPage({
           <Button size="sm" onClick={() => void upload()} disabled={uploading || !offeringId || !file || courseOptions.length === 0} loading={uploading}>
             <Upload className="size-4" aria-hidden /> Upload and process
           </Button>
-          {jobId ? <p className="text-xs text-ink-muted">Job {jobId} — {status ?? "…"}</p> : null}
+          {jobId ? <p className="text-xs text-ink-muted">Job {jobId}: {status ?? "…"}</p> : null}
           {workspace === "admin" ? (
             <Button asChild variant="outline" size="sm">
               <Link href="/admin/review?tab=lessons&status=draft">Review drafts</Link>

@@ -300,7 +300,7 @@ export function PracticePlayer({ attempt, onRefetch }: { attempt: Attempt; onRef
           </li>
           {pending.length > 0 ? (
             <li>
-              {pluralize(pending.length, "answer")} not saved yet — we&apos;ll send {pending.length === 1 ? "it" : "them"} with your
+              {pluralize(pending.length, "answer")} not saved yet. We&apos;ll send {pending.length === 1 ? "it" : "them"} with your
               submission.
             </li>
           ) : null}

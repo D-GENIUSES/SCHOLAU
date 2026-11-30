@@ -35,7 +35,7 @@ function stringifySteps(steps: unknown): string[] | undefined {
     if (!step) continue;
     const calc = asString(step.calculation) ?? asString(step.text);
     const expl = asString(step.explanation);
-    if (calc && expl) out.push(`${calc} — ${expl}`);
+    if (calc && expl) out.push(`${calc}: ${expl}`);
     else if (calc) out.push(calc);
     else if (expl) out.push(expl);
   }
@@ -220,7 +220,7 @@ function normalizeBattle(raw: unknown): Record<string, unknown> | null {
       ? (q.steps as unknown[])
           .map((s) => {
             const step = asRecord(s);
-            return step ? `${asString(step.calculation) ?? ""} — ${asString(step.explanation) ?? ""}` : "";
+            return step ? `${asString(step.calculation) ?? ""}: ${asString(step.explanation) ?? ""}` : "";
           })
           .filter(Boolean)
           .join(" ")

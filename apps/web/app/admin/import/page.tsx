@@ -118,7 +118,7 @@ function parseInput(text: string, kind: Kind): Parsed {
   if (rows.length > ROW_LIMIT[kind]) {
     return {
       ok: false,
-      message: `This import has ${formatNumber(rows.length)} rows. The limit is ${formatNumber(ROW_LIMIT[kind])} ${kind === "questions" ? "question" : "lesson"} rows per import — split it into smaller files.`,
+      message: `This import has ${formatNumber(rows.length)} rows. The limit is ${formatNumber(ROW_LIMIT[kind])} ${kind === "questions" ? "question" : "lesson"} rows per import. Split it into smaller files.`,
     };
   }
   return { ok: true, rows, format };
@@ -365,7 +365,7 @@ export default function AdminImportPage() {
                 Upload a file
               </label>
               <p id={`${fileId}-hint`} className="text-sm text-ink-muted">
-                {kind === "questions" ? ".csv or .json" : ".json"} — or paste the contents below.
+                {kind === "questions" ? ".csv or .json" : ".json"}. You can also paste the contents below.
               </p>
               <div className="flex flex-wrap items-center gap-3">
                 <input

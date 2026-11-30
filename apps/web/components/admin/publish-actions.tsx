@@ -108,7 +108,7 @@ export function PublishActions({
               {
                 onSuccess: (r) => {
                   setDialog(null);
-                  onDone(r.retired ? `${label} retired.` : `${label} was not changed — it may already be retired.`);
+                  onDone(r.retired ? `${label} retired.` : `${label} was not changed. It may already be retired.`);
                 },
               },
             )

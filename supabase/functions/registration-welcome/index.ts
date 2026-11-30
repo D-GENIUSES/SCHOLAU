@@ -8,7 +8,7 @@ const messages = {
     subject: "Welcome to ScholAu",
     title: "We’re glad you’re here",
     body: (name: string) =>
-      `Hi ${name}, welcome to ScholAu—we’re really happy to have you with us. We hope you enjoy using the app, find studying a little easier and a little more fun, and have a great experience from your first day onward. Whenever you’re ready, jump in and explore at your own pace.`,
+      `Hi ${name},\n\nWelcome to ScholAu! Your account is ready. Find your courses, try a lesson or challenge a friend to a battle. Take a look around whenever you’re ready.`,
     path: "/home",
     button: "Open ScholAu",
   },
@@ -16,7 +16,7 @@ const messages = {
     subject: "Welcome to ScholAu",
     title: "We’re glad you’re here",
     body: (name: string) =>
-      `Hi ${name}, welcome to ScholAu—we’re delighted you’ve joined as a lecturer. We hope this workspace makes teaching smoother for you and helps you support your students well. Thank you for being part of what we’re building; we’re excited to see what you do with your courses.`,
+      `Hi ${name},\n\nWelcome to ScholAu! Open your lecturer dashboard to manage your courses, share materials and see how your students are doing. We’re glad to have you here.`,
     path: "/lecturer",
     button: "Go to your courses",
   },
@@ -56,7 +56,7 @@ function provisionCopy(name: string, email: string, password: string) {
   const title = `Welcome to ScholAu, ${name}!`;
   const intro = [
     `Hi ${name},`,
-    "We’re glad to welcome you to ScholAu. Your lecturer account is ready, and you can sign in right away.",
+    "Your lecturer account is ready. You can sign in now with the details below.",
     "From your lecturer dashboard, you can manage your assigned courses, share materials and announcements, create quizzes, and review your students’ results.",
   ].join("\n\n");
   const destination = `${app}/sign-in?next=${encodeURIComponent("/lecturer")}`;

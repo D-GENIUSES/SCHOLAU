@@ -416,7 +416,7 @@ export async function buildQuizResultsDocx(data: LecturerQuizExport): Promise<Bl
   ];
 
   const doc = new Document({
-    title: `${data.quiz.title} — results`,
+    title: `${data.quiz.title}: results`,
     sections: [{ properties: {}, children: [...metaParagraphs, table, ...closing] }],
   });
 

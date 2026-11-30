@@ -5,7 +5,7 @@ export const COPY = {
     unlimited: "Unlimited battles | Earn XP for accuracy and results.",
     rewards: "2 XP per correct answer for both players · Win bonus +20 · No draw bonus",
     rewardsNote: "XP applies to your first 10 completed matches daily, at most 2 against the same opponent. Resets at midnight Africa/Lagos.",
-    format: "5–30 questions · reading time, then 5–15 seconds to answer · accuracy only — equal scores draw.",
+    format: "5–30 questions · reading time, then 5–15 seconds to answer · accuracy decides the winner. Equal scores draw.",
     noOpponent: "No opponent found yet.",
     reconnecting: "Reconnecting. The round timer continues.",
     finalizing: "Your battle has ended. Results are being finalized.",

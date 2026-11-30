@@ -3,14 +3,14 @@ const app = "https://scholau.com";
 const messages = {
   notifications: {
     subject: "Stay up to date with ScholAu",
-    title: "Keep up with what matters",
-    body: "Turn on notifications to get study reminders and updates from your courses. You can enable them in the app whenever you’re ready.",
+    title: "Get reminders from your courses",
+    body: "Want a reminder when it’s time to study? Turn on notifications in ScholAu to get study reminders and course updates.",
     path: "/notification-settings",
   },
   streak: {
     subject: "Ready to get back to studying?",
     title: "Pick up where you left off",
-    body: "It’s been a couple of days since your last visit. One short lesson is enough to get back into your routine and start a new streak.",
+    body: "It’s been a couple of days. Your courses are still here whenever you’re ready. Try a short lesson to start a new streak.",
     path: "/home",
   },
 };

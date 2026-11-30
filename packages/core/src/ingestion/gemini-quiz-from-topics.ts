@@ -40,7 +40,7 @@ export function assessQuizTopicSources(
   const single = sources.length === 1;
   let warning: string | null = null;
   if (single && questionCount >= 20 && perLesson[0]!.chars < QUIZ_GEN_MIN_CHARS_FOR_20) {
-    warning = `"${perLesson[0]!.lesson_title}" has about ${perLesson[0]!.chars.toLocaleString()} characters of teaching text — thin for ${questionCount} questions. Add lesson content or lower the count.`;
+    warning = `"${perLesson[0]!.lesson_title}" has about ${perLesson[0]!.chars.toLocaleString()} characters of teaching text: thin for ${questionCount} questions. Add lesson content or lower the count.`;
   } else if (perLesson.some((row) => row.chars < QUIZ_GEN_VERY_THIN_CHARS)) {
     const thin = perLesson.filter((row) => row.chars < QUIZ_GEN_VERY_THIN_CHARS).map((row) => row.lesson_title);
     warning = `${thin.join(", ")} has very little published text. Expect repetitive or shallow questions.`;
@@ -76,7 +76,7 @@ export function buildQuizFromTopicsPrompt(input: QuizGenerateFromTopicsInput): s
 
   const singleLesson = input.sources.length === 1;
   const coverageLine = singleLesson
-    ? "One published lesson is supplied — it should support many distinct questions. Vary stems, subtopics, definitions, applications, and difficulty while staying strictly inside that lesson text."
+    ? "One published lesson is supplied: it should support many distinct questions. Vary stems, subtopics, definitions, applications, and difficulty while staying strictly inside that lesson text."
     : "Balance coverage across the listed sources when possible.";
 
   const questionTypes = input.questionTypes ?? ["mcq"];

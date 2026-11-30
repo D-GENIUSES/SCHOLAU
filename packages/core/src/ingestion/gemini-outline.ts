@@ -37,7 +37,7 @@ export function buildOutlineSystemPrompt(input: OutlineGenerateInput): string {
   return `You segment an uploaded study source into lessons for one course topic. Return JSON only.
 Course: ${input.courseCode}. Topic: ${input.moduleTitle}. Source file: ${input.filename}.
 Existing lesson slots in this topic (use these positions and align titles when the source supports it):
-${slots || "- (no lessons yet — propose up to 8 new lesson titles from the source)"}
+${slots || "- (no lessons yet: propose up to 8 new lesson titles from the source)"}
 
 Rules:
 - Ground every segment in the uploaded file. Do not invent unrelated lessons.

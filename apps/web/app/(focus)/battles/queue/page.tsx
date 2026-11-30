@@ -49,7 +49,7 @@ function Queue() {
   const retryOffering = params.get("offering") ?? lastOffering;
   const offeringId = queue?.offering_id ?? retryOffering;
   const course = home.data?.enrolled_courses.find((c) => c.offering_id === offeringId);
-  const courseLabel = course ? `${course.code} — ${course.title}` : null;
+  const courseLabel = course ? `${course.code}: ${course.title}` : null;
 
   const tryAgain = () => {
     const target = retryOffering;

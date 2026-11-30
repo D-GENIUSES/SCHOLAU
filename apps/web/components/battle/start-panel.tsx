@@ -212,7 +212,7 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
                   </p>
                   {opponentBusy ? (
                     <p className="text-sm font-semibold text-warning" role="status">
-                      {opponentBattleBusyLabel(opponentBusy)} — pick someone else before sending a challenge.
+                      {opponentBattleBusyLabel(opponentBusy)}. Choose someone else to challenge.
                     </p>
                   ) : null}
                   {shared.isPending ? <p className="text-xs text-ink-muted">Checking shared subjects…</p> : null}

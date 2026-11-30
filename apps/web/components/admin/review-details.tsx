@@ -35,7 +35,7 @@ function parseSourceSha(value: string | null): string | null {
 }
 
 function SourceReference({ value, courseId }: { value: string | null; courseId?: string | null }) {
-  if (!value?.trim()) return <span className="font-semibold text-danger">Missing — required before publishing</span>;
+  if (!value?.trim()) return <span className="font-semibold text-danger">Please add this before publishing</span>;
   const shaPrefix = parseSourceSha(value);
   const fullShaMatch = value.match(/SHA-256 ([a-f0-9]{64})/i);
   const sha256 = fullShaMatch?.[1] ?? null;

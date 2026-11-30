@@ -93,7 +93,7 @@ function OfferingsBrowser() {
     { key: "semester", header: "Semester", cell: row => <>{row.semester?.label ?? "Unavailable"}<span className="block text-xs text-ink-muted">{row.semester?.period?.label}</span></> },
     { key: "status", header: "Status", cell: row => <StatusBadge status={row.status} /> },
     { key: "created", header: "Created", cell: row => formatDate(row.created_at) },
-    { key: "actions", header: "Actions", action: true, cell: row => <PublishActions size="sm" entityType="course_offering" id={row.id} status={row.status} label={courseLabel(row)} canRetire={row.status !== "retired"} publishDescription="The offering becomes visible in the catalog to students whose department, level and semester match." publishDetails={<p>Only its published lessons and assessments are shown to students.</p>} retireDescription="Students can no longer find or enroll in this offering. A retired offering can't be republished." retiredNote="Retired — can't be republished." onDone={setNotice} /> },
+    { key: "actions", header: "Actions", action: true, cell: row => <PublishActions size="sm" entityType="course_offering" id={row.id} status={row.status} label={courseLabel(row)} canRetire={row.status !== "retired"} publishDescription="The offering becomes visible in the catalog to students whose department, level and semester match." publishDetails={<p>Only its published lessons and assessments are shown to students.</p>} retireDescription="Students can no longer find or enroll in this offering. A retired offering can't be republished." retiredNote="This offering is retired and can't be republished." onDone={setNotice} /> },
   ];
 
   return <>

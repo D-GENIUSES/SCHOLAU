@@ -358,7 +358,7 @@ export function CourseContentWorkspace({
                   {proposedOutline.segments.map((seg, i) => (
                     <li key={i}>
                       <strong>{seg.lesson_position}. {seg.lesson_title}</strong>
-                      <span className="text-ink-muted"> — {seg.source_hint}</span>
+                      <span className="text-ink-muted">: {seg.source_hint}</span>
                     </li>
                   ))}
                 </ul>
@@ -371,7 +371,7 @@ export function CourseContentWorkspace({
               <Button size="sm" onClick={() => void upload()} disabled={uploading || !file} loading={uploading}>Process file</Button>
               <Button size="sm" variant="ghost" onClick={() => setUploadTarget(null)}>Cancel</Button>
             </div>
-            {jobId ? <p className="text-xs text-ink-muted">Job {jobId} — {jobStatus ?? "…"}</p> : null}
+            {jobId ? <p className="text-xs text-ink-muted">Job {jobId}: {jobStatus ?? "…"}</p> : null}
           </CardContent>
         </Card>
       ) : null}

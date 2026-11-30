@@ -337,7 +337,7 @@ export function QuizRoster({ offering, quizId }: { offering: string; quizId: str
           />
         </label>
         <p className="text-[11px] leading-snug text-ink-muted sm:max-w-[14rem]">
-          Flags are browser signals for review — they do not change scores.
+          These flags show browser activity you may want to review. They do not change scores.
         </p>
       </div>
       {integrity.isError ? (

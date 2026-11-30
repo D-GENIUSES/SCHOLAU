@@ -80,10 +80,10 @@ export function MaterialQuiz() {
       <p className="text-ink-muted">Try science, maths and geography at your own pace. Course practice also includes {questions.length} questions across {guestQuizCourses.length} courses. Every answer has an explanation.</p>
       <Field id="guest-quiz-course" label="Quiz"><NativeSelect value={course} onChange={e => setCourse(e.target.value)}>
         <option value="starter">Simple general knowledge · 5 questions</option>
-        <option value="STA 111">STA 111 — optional course sample</option>
-        <option value="BIO 101">BIO 101 — optional course sample</option>
+        <option value="STA 111">STA 111: optional course sample</option>
+        <option value="BIO 101">BIO 101: optional course sample</option>
         <option value="mixed">Mixed course quiz</option>
-        {[100, 200, 300, 400].map(level => <optgroup key={level} label={`${level} level`}>{guestQuizCourses.filter(c => c.level === level).map(c => <option key={c.code} value={c.code}>{c.code} — {c.title}</option>)}</optgroup>)}
+        {[100, 200, 300, 400].map(level => <optgroup key={level} label={`${level} level`}>{guestQuizCourses.filter(c => c.level === level).map(c => <option key={c.code} value={c.code}>{c.code}: {c.title}</option>)}</optgroup>)}
       </NativeSelect></Field>
       <Button onClick={start} className="self-start">Start quiz</Button>
     </div> : finished ? <div className="practice-result" role="status">

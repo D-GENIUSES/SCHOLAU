@@ -36,7 +36,7 @@ export default function InvitePage() {
           {preview.data ? <p className="font-semibold">{preview.data.courses.join(" + ")} · {preview.data.round_count} questions · Reading time, then 5–15 seconds each</p> : null}
           <InlineError error={preview.error} />
           <BattleRulesList />
-          <p className="text-sm text-ink-muted">Invitations last 5 minutes. Battles are unlimited — there&apos;s no daily quota.</p>
+          <p className="text-sm text-ink-muted">Invitations last 5 minutes. Play as many battles as you like. There&apos;s no daily limit.</p>
           <InviteError error={accept.error} onRetry={accept.retryLast} />
         </CardContent>
         <CardFooter>

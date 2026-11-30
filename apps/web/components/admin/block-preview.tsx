@@ -65,7 +65,7 @@ function Block({ block }: { block: RawBlock }) {
           <span>
             Storage path: <code className="break-all font-mono">{str(block.path) || "(missing)"}</code>
           </span>
-          <span>Alt text: {str(block.alt) || <em>(missing — required for accessibility)</em>}</span>
+          <span>Alt text: {str(block.alt) || <em>(please add a description for accessibility)</em>}</span>
           {str(block.caption) ? <figcaption className="text-ink-muted">Caption: {str(block.caption)}</figcaption> : null}
         </figure>
       );

@@ -79,7 +79,7 @@ export function ReportDialog({
         <DialogTitle>{title}</DialogTitle>
         {report.isSuccess ? (
           <>
-            <Alert tone="success" title="Thanks — your report was sent" role="status">
+            <Alert tone="success" title="Thanks: your report was sent" role="status">
               Our content team reviews every report. You can keep going.
             </Alert>
             <DialogFooter>

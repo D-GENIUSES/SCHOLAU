@@ -9,8 +9,8 @@ import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/comp
 const LIVE_STATE_COPY: Partial<Record<BattleState, { title: string; body: string; cta: string }>> = {
   waiting: { title: "Your challenge is open", body: "Share the invitation link with a classmate.", cta: "View challenge" },
   ready: { title: "Your battle is about to start", body: "Confirm you're ready before the window closes.", cta: "Go to battle" },
-  countdown: { title: "Your battle is starting", body: "Rejoin now — the timer is already running.", cta: "Rejoin battle" },
-  active: { title: "Your battle is in progress", body: "Rejoin now — the round timer continues.", cta: "Rejoin battle" },
+  countdown: { title: "Your battle is starting", body: "The timer is running. Rejoin to keep playing.", cta: "Rejoin battle" },
+  active: { title: "Your battle is in progress", body: "The round is still running. Rejoin to keep playing.", cta: "Rejoin battle" },
 };
 
 /** Resume entry for the user's single live battle or queue slot. */

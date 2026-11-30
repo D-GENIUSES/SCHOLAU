@@ -98,7 +98,7 @@ function describeFieldError(value: unknown): string {
       if (k === "message") continue;
       parts.push(`${humanize(k)}: ${Array.isArray(v) ? v.join(", ") : String(v)}`);
     }
-    return parts.join(" — ");
+    return parts.join(": ");
   }
   return fieldErrorMessage(value);
 }

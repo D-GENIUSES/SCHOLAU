@@ -47,7 +47,7 @@ export const ERROR_COPY: Record<ErrorCode, string> = {
   ATTEMPT_ACTIVE: "You already have an attempt in progress.",
   ATTEMPT_LIMIT: "You have used all allowed attempts.",
   DEADLINE_PASSED: "The time for this has ended.",
-  STALE_REVISION: "Your data is out of date. We refreshed it — please try again.",
+  STALE_REVISION: "Your data is out of date. We refreshed it. Please try again.",
   BATTLE_FULL: "This battle can no longer be joined.",
   QUEUE_EXPIRED: "This invitation or queue entry has expired.",
   VERSION_UNSUPPORTED: "Please refresh to get the latest version of ScholAu.",

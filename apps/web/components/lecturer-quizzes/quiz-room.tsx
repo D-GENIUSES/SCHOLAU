@@ -130,7 +130,7 @@ export function QuizRoom({ id, initialDetail }: { id: string; initialDetail?: Le
       {q.state === "cancelled" ? <p>This quiz was cancelled.</p> : asStudent ? (
         <>
           {studentPreview ? (
-            <p className="text-xs text-ink-muted" role="status">Preview only — students start and submit from this screen. Live results stay in your lecturer workspace.</p>
+            <p className="text-xs text-ink-muted" role="status">This is a preview. Students start and submit from this screen. Live results stay in your lecturer workspace.</p>
           ) : null}
           <QuizStudentStatus
             state={q.state}

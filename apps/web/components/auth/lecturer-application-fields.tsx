@@ -60,7 +60,7 @@ export function LecturerApplicationFields({ nativeAcademicSelects = false }: { n
       return lecturerCoursesSchema.parse(data);
     },
   });
-  const courseOptions = (canLoadCourses ? courses.data ?? [] : []).map(item => ({ value: item.id, label: `${item.code} — ${item.title}` }));
+  const courseOptions = (canLoadCourses ? courses.data ?? [] : []).map(item => ({ value: item.id, label: `${item.code}: ${item.title}` }));
   const setText = (name: AcademicName | "requested_courses", value: string) => form.setValue(name, value, { shouldDirty: true, shouldValidate: Boolean(form.formState.isSubmitted) });
   const resetCourses = () => { setSelectedCourses([]); setManualCourses(null); setText("requested_courses", ""); };
   const clearChildren = (name: AcademicName) => {

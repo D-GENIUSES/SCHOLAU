@@ -516,7 +516,7 @@ export function QuizEditor({ offering, initial, classroomId }: { offering: strin
                 className="min-h-10"
               >
                 <option value="after_submit">Show correct answers and explanations</option>
-                <option value="immediate">Score only — hide correct answers</option>
+                <option value="immediate">Show the score and hide correct answers</option>
               </NativeSelect>
             </label>
             <div className="flex flex-wrap items-center justify-end gap-2 border-t border-line pt-3">
@@ -634,7 +634,7 @@ export function QuizEditor({ offering, initial, classroomId }: { offering: strin
                           />
                         </label>
                         {(q.type ?? "mcq") === "mcq" ? <fieldset className="space-y-1.5">
-                          <legend className={fieldLabel}>Options — select the correct answer</legend>
+                          <legend className={fieldLabel}>Options (select the correct answer)</legend>
                           {(q.options ?? []).map((option, n) => {
                             const letter = OPTION_LETTERS[n] ?? String(n + 1);
                             const isCorrect = (q.correct ?? 0) === n;

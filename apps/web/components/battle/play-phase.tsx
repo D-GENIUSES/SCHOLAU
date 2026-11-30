@@ -90,7 +90,7 @@ export function FinalizingPanel({ battleId, refetch }: { battleId: string; refet
             tone="warning"
             role="status"
             className="w-full text-left"
-            title="Still finalizing — refresh or contact support"
+            title="Your results are taking a little longer. Refresh or contact support."
             action={
               <>
                 <Button size="sm" variant="secondary" onClick={() => void refetch()}>

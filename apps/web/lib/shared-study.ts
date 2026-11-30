@@ -28,7 +28,7 @@ export type StudyShareErrorCode = "unauthenticated" | "not_enrolled" | "not_shar
 export function studyShareErrorMessage(code: StudyShareErrorCode) {
   switch (code) {
     case "unauthenticated":
-      return "You're signed out — log in and try sharing again.";
+      return "You're signed out. Log in and try sharing again.";
     case "not_enrolled":
       return "You need to be on this course before you can share its questions.";
     case "not_shareable":
@@ -38,8 +38,8 @@ export function studyShareErrorMessage(code: StudyShareErrorCode) {
 
 export function studyInvitation(topic: string) {
   return topic
-    ? `Stuck on ${topic}? Try this question on ScholAu — bet your friend can't beat you.`
-    : "Try this question on ScholAu — bet your friend can't beat you.";
+    ? `Stuck on ${topic}? Try this question on ScholAu. Think your friend can beat you?`
+    : "Try this question on ScholAu. Think your friend can beat you?";
 }
 
 export function studyShareText(topic: string, url: string) {

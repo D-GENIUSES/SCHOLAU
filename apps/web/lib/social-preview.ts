@@ -5,7 +5,7 @@ export const BRAND_PREVIEW = {
   url: `${SITE_URL}/opengraph-image?v=2`,
   width: 1200,
   height: 630,
-  alt: "ScholAu — Study. Compete. Rise.",
+  alt: "ScholAu: Study. Compete. Rise.",
 };
 
 export function socialMetadata(title: string, description: string, path: string, image = BRAND_PREVIEW): Pick<Metadata, "openGraph" | "twitter"> {

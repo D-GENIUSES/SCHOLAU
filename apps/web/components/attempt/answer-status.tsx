@@ -17,7 +17,7 @@ export function AnswerStatusLabel({ status, saving }: { status: AnswerStatus; sa
   return (
     <span className={cn("inline-flex items-center gap-1.5 text-sm font-semibold", s.className)}>
       <Icon className={cn("size-4", saving && status === "selected" && "opacity-50")} aria-hidden />
-      {saving && status === "selected" ? `${COPY.learning.selected} — saving…` : s.label}
+      {saving && status === "selected" ? `${COPY.learning.selected}. Saving…` : s.label}
     </span>
   );
 }

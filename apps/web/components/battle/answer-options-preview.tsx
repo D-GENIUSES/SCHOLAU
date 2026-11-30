@@ -35,7 +35,7 @@ export function AnswerOptionsPreview() {
     <p className="text-sm text-ink-muted">Development preview · local sample questions · no production content</p>
     <Card><CardHeader><CardTitle>Quick question · 5 seconds to answer</CardTitle></CardHeader><CardContent className="flex flex-col gap-4">
       <Button variant="outline" onClick={() => { const now = Date.now(); setNormal(null); setTiming({ opened_at: new Date(now + 3000).toISOString(), deadline: new Date(now + 8000).toISOString() }); }}>Try reading + 5 seconds</Button>
-      {timing ? <CountdownBar remainingMs={reading ? untilOpen : untilEnd} totalMs={reading ? 3000 : 5000} warnBelowMs={reading ? 0 : 2000} label={reading ? "Read first — answering starts shortly" : untilEnd > 0 ? "Time to answer" : "Time is up"} /> : <p className="text-sm text-ink-muted">Read the question and all four options first. Then the 5-second answer timer starts.</p>}
+      {timing ? <CountdownBar remainingMs={reading ? untilOpen : untilEnd} totalMs={reading ? 3000 : 5000} warnBelowMs={reading ? 0 : 2000} label={reading ? "Read the question. You can answer shortly." : untilEnd > 0 ? "Time to answer" : "Time is up"} /> : <p className="text-sm text-ink-muted">Read the question and all four options first. Then the 5-second answer timer starts.</p>}
       <BattleAnswerOptions question={standard} selected={normal} disabled={Boolean(timing && (reading || untilEnd <= 0))} received={false} onSelect={setNormal} />
     </CardContent></Card>
     <Card><CardHeader><CardTitle>Worked solution · 15 seconds</CardTitle></CardHeader><CardContent>

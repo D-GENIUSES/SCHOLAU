@@ -47,7 +47,7 @@ export function ResultPanel({ battle, celebrate = false }: { battle: Battle; cel
           <CardTitle as="h2" className="text-2xl">
             {headline?.text ?? "Battle complete"}
           </CardTitle>
-          {battle.courses?.length ? <p className="text-ink-muted">{battle.courses.map((c) => c.code).join(" + ")}</p> : battle.course ? <p className="text-ink-muted">{battle.course.code} — {battle.course.title}</p> : null}
+          {battle.courses?.length ? <p className="text-ink-muted">{battle.courses.map((c) => c.code).join(" + ")}</p> : battle.course ? <p className="text-ink-muted">{battle.course.code}: {battle.course.title}</p> : null}
         </CardHeader>
         <CardContent className="flex flex-col gap-4 pt-5 sm:pt-5">
           {!voided && battle.result_kind === "forfeit" ? <p className="text-center font-medium text-ink-muted">{me?.forfeited ? "You forfeited. Your opponent wins." : "Your opponent forfeited. You win."}</p> : null}
