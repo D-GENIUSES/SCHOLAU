@@ -1,0 +1,282 @@
+{
+  "course_code": "CSC 308",
+  "materials": [
+    {
+      "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+      "object_key": "course-materials/ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc.pdf",
+      "filename": "ASSIGNMENT OS.pdf",
+      "bytes": 163208
+    },
+    {
+      "sha256": "13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20",
+      "object_key": "course-materials/13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20.pptx",
+      "filename": "OPERATING SYSTEMMM.pptx",
+      "bytes": 524224
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-csc-308-1",
+      "source_sha256": "13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20",
+      "title": "Operating systems as resource managers",
+      "objective": "Connect user convenience with resource management and control.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Operating systems as resource managers"
+        },
+        {
+          "type": "paragraph",
+          "text": "An operating system manages hardware resources and provides services for programs. It coordinates processor time, memory and input/output so that applications can run. Treating the OS only as a graphical interface misses its scheduling, protection and resource-allocation responsibilities."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "When a browser and editor run together, the OS schedules their execution, manages memory and coordinates file access. Closing a window is only one visible interaction."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Connect user convenience with resource management and control."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which responsibility belongs to an operating system?",
+          "options": [
+            "Only create presentation slides",
+            "Replace all application logic",
+            "Guarantee that hardware never fails",
+            "Coordinate CPU, memory and I/O resources"
+          ],
+          "correct_index": 3,
+          "explanation": "Connect user convenience with resource management and control."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on OPERATING SYSTEMMM.pptx, page/slide 2 [SHA-256 13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "OPERATING SYSTEMMM.pptx, page/slide 2 [SHA-256 13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-308-2",
+      "source_sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+      "title": "Processes, threads and scheduling",
+      "objective": "Distinguish a program, a running process and its threads.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Processes, threads and scheduling"
+        },
+        {
+          "type": "paragraph",
+          "text": "A process is a running program with an execution context and resources. Threads are execution paths within a process and can share its resources. Scheduling chooses which runnable work receives CPU time. A process control block stores management information needed to track and resume a process."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "An application can use one thread for user interaction and another for background work. The scheduler decides when runnable threads execute; shared memory still requires coordination."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Distinguish a program, a running process and its threads."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What is a process control block used for?",
+          "options": [
+            "Replace every executable file",
+            "Guarantee that a process is never interrupted",
+            "Store process-management state",
+            "Store only the monitor brightness"
+          ],
+          "correct_index": 2,
+          "explanation": "Distinguish a program, a running process and its threads."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-308-3",
+      "source_sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+      "title": "Deadlocks and resource allocation",
+      "objective": "Name the waiting cycle and identify which necessary condition a policy breaks.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Deadlocks and resource allocation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deadlock occurs when a set of processes waits indefinitely for resources held within the set. The classic necessary conditions are mutual exclusion, hold and wait, no preemption and circular wait. A prevention strategy breaks at least one of these conditions. Prevention, avoidance and detection are different approaches."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Process A holds printer access and waits for a scanner, while B holds the scanner and waits for printer access. A consistent global order for acquiring both resources can break circular wait."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Name the waiting cycle and identify which necessary condition a policy breaks."
+        },
+        {
+          "type": "checkpoint",
+          "question": "A global resource-acquisition order primarily prevents which deadlock condition?",
+          "options": [
+            "Every context switch",
+            "Circular wait",
+            "All execution of processes",
+            "The existence of RAM"
+          ],
+          "correct_index": 1,
+          "explanation": "Name the waiting cycle and identify which necessary condition a policy breaks."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "CSC 308",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-csc-308-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which responsibility belongs to an operating system?",
+      "explanation": "Connect user convenience with resource management and control. When a browser and editor run together, the OS schedules their execution, manages memory and coordinates file access. Closing a window is only one visible interaction.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Only create presentation slides"
+        },
+        {
+          "label": "B",
+          "body": "Replace all application logic"
+        },
+        {
+          "label": "C",
+          "body": "Guarantee that hardware never fails"
+        },
+        {
+          "label": "D",
+          "body": "Coordinate CPU, memory and I/O resources"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "OPERATING SYSTEMMM.pptx, page/slide 2 [SHA-256 13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20]"
+    },
+    {
+      "course_code": "CSC 308",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-csc-308-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What is a process control block used for?",
+      "explanation": "Distinguish a program, a running process and its threads. An application can use one thread for user interaction and another for background work. The scheduler decides when runnable threads execute; shared memory still requires coordination.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Replace every executable file"
+        },
+        {
+          "label": "B",
+          "body": "Guarantee that a process is never interrupted"
+        },
+        {
+          "label": "C",
+          "body": "Store process-management state"
+        },
+        {
+          "label": "D",
+          "body": "Store only the monitor brightness"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]"
+    },
+    {
+      "course_code": "CSC 308",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-csc-308-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "A global resource-acquisition order primarily prevents which deadlock condition?",
+      "explanation": "Name the waiting cycle and identify which necessary condition a policy breaks. Process A holds printer access and waits for a scanner, while B holds the scanner and waits for printer access. A consistent global order for acquiring both resources can break circular wait.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Every context switch"
+        },
+        {
+          "label": "B",
+          "body": "Circular wait"
+        },
+        {
+          "label": "C",
+          "body": "All execution of processes"
+        },
+        {
+          "label": "D",
+          "body": "The existence of RAM"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]"
+    }
+  ]
+}

@@ -10248,5 +10248,2228 @@
         "correct": 0
       }
     ]
+  },
+  {
+    "id": "computing-20261130-csc-301-practice",
+    "courseCode": "CSC 301",
+    "courseLabel": "CSC 301",
+    "kind": "practice",
+    "title": "CSC 301 — Source-linked topic practice",
+    "year": "",
+    "source": "DATA STRUCTURE AU LECTURE NOTE.pdf, Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+    "sourceReference": "computing-20261130/csc-301",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which operation can directly access a conventional array element without searching?",
+        "options": [
+          "Find an unknown value",
+          "Insert at the front without moving elements",
+          "Sort the entire array",
+          "Read by a known index"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+          "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+          "page": 4
+        },
+        "solution": {
+          "text": "Separate direct indexed access from searching and insertion. For [10, 20, 30], zero-based index 1 contains 20. Inserting 15 at index 1 shifts 20 and 30 one place to the right.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+            "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+            "page": 4
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What connects successive nodes in a singly linked list?",
+        "options": [
+          "An automatic sorted order",
+          "A requirement that all nodes share one address",
+          "A next-node reference",
+          "Contiguous array indices only"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+          "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+          "page": 10
+        },
+        "solution": {
+          "text": "Preserve the next link before changing the chain. To insert B between A and C, set B.next to C before setting A.next to B. Reversing the order carelessly can lose the reference to C.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+            "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+            "page": 10
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "A queue receives A, B and C in that order. Which leaves first?",
+        "options": [
+          "All three must leave together",
+          "A",
+          "B",
+          "C"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+          "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+          "page": 3
+        },
+        "solution": {
+          "text": "Choose LIFO for reversing recent actions and FIFO for arrival order. Add A, then B, then C. A stack removes C first; a queue removes A first. Undo history therefore naturally follows stack order.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+            "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+            "page": 3
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which condition is needed for ordinary binary search?",
+        "options": [
+          "The elements are sorted",
+          "Every element has the same value",
+          "The collection is a stack",
+          "There are no numeric keys"
+        ],
+        "correct": 0,
+        "source": {
+          "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+          "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+          "page": 26
+        },
+        "solution": {
+          "text": "Binary search needs order; hashing needs collision handling. In [2, 4, 6, 8, 10], searching for 10 first compares with 6 and then keeps the upper half. With h(k)=k mod 5, keys 7 and 12 collide at location 2.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+            "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+            "page": 26
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-aue-csc-301-practice",
+    "courseCode": "AUE-CSC 301",
+    "courseLabel": "AUE-CSC 301",
+    "kind": "practice",
+    "title": "AUE-CSC 301 — Source-linked topic practice",
+    "year": "",
+    "source": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, Automata note. .pdf",
+    "sourceReference": "computing-20261130/aue-csc-301",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What is a formal language?",
+        "options": [
+          "One mandatory infinite string",
+          "A single state of every automaton",
+          "A synonym for a transition arrow",
+          "A set of strings over an alphabet"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "Distinguish a symbol, a string and a set of strings. For alphabet {0,1}, 010 is a string of length 3. The language of strings ending in 1 contains 1 and 001, but not 010.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "How many next states does a DFA specify for a state and one input symbol?",
+        "options": [
+          "Any number including none",
+          "One accepting state regardless of input",
+          "Exactly one",
+          "Exactly two"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 12
+        },
+        "solution": {
+          "text": "Trace the complete input and inspect the final state. Track the parity of the number of 1s using even and odd states. Input 1 switches states; input 0 leaves parity unchanged. Starting and accepting in even recognises an even number of 1s.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 12
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "An NFA accepts a string when which condition holds?",
+        "options": [
+          "No accepting state is reachable",
+          "At least one complete path accepts",
+          "Every possible path must accept",
+          "A path accepts before all input is consumed"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 18
+        },
+        "solution": {
+          "text": "NFA acceptance is existential over complete paths. When an NFA branches into two paths, one rejecting path does not force rejection if another complete path accepts. A DFA simulation tracks the set of possible NFA states.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 18
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What extra memory distinguishes a pushdown automaton from a finite automaton?",
+        "options": [
+          "A stack",
+          "Only one extra accepting state",
+          "A fixed input alphabet with no storage",
+          "A compulsory database"
+        ],
+        "correct": 0,
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "Compare models by their memory and permitted operations. For strings a^n b^n, push one marker for each a and pop one for each b. Accept only when the phases and counts match. A tape machine can revisit and rewrite marked positions.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+            "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+            "page": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-309-practice",
+    "courseCode": "CSC 309",
+    "courseLabel": "CSC 309",
+    "kind": "practice",
+    "title": "CSC 309 — Source-linked topic practice",
+    "year": "",
+    "source": "CSC 309 - Mid Semester Test - Marking Guide.pdf, CSC 309 - Mid Semester Test.pdf, CSC 309 - Sample Questions.pdf, CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf, CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf, CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf",
+    "sourceReference": "computing-20261130/csc-309",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which component improves performance using experience?",
+        "options": [
+          "Actuation alone",
+          "Storing an unchanged file",
+          "Displaying a fixed heading",
+          "Learning"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8",
+          "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf",
+          "page": 4
+        },
+        "solution": {
+          "text": "Explain what each component does and connect it to an observable example. A spam filter reads message features, estimates whether a message is unwanted, updates its model from feedback, and moves a detected spam message to a separate folder.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8",
+            "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf",
+            "page": 4
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What defines the success criteria used to evaluate an agent?",
+        "options": [
+          "Only its number of sensors",
+          "The name of its programmer",
+          "Its performance measure",
+          "Its colour"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9",
+          "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "Identify sensors, actuators, environment and performance measure separately. A cleaning robot senses obstacles and dirt, then moves or vacuums. A performance measure might reward cleaned area while penalising energy use and collisions.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9",
+            "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "In a semantic network, what does an ISA link commonly express?",
+        "options": [
+          "A prohibition on inheritance",
+          "A classification relationship",
+          "The duration of an exam",
+          "An arbitrary memory address"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9",
+          "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf",
+          "page": 3
+        },
+        "solution": {
+          "text": "Use labelled relationships and distinguish instances from classes. Tweety ISA Bird and Bird ISA Animal form a classification chain. A separate has-part link from Bird to Wing expresses a different relationship.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9",
+            "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf",
+            "page": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-cyb-305-practice",
+    "courseCode": "CYB 305",
+    "courseLabel": "CYB 305",
+    "kind": "practice",
+    "title": "CYB 305 — Source-linked topic practice",
+    "year": "",
+    "source": "Digital Investigations and Forensic Analysis Slide.pdf, Digital_Evidence_and_Challenges.pdf, Notes on Digital Forensics.pdf, SLR of Digital Forensics and Investigative Methods.pdf, Week1 Introduction to Digital Forensics.pdf",
+    "sourceReference": "computing-20261130/cyb-305",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which action best supports evidence integrity before analysis?",
+        "options": [
+          "Edit the original files to make them clearer",
+          "Delete logs that appear irrelevant",
+          "Skip collection records",
+          "Preserve and document the evidence"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c",
+          "filename": "Week1 Introduction to Digital Forensics.pdf",
+          "page": 3
+        },
+        "solution": {
+          "text": "Preserve first, document handling and make the analysis reproducible. In a suspected financial fraud, document the workstation, secure the device, create an appropriate forensic copy and record the collection process before investigating the copy.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c",
+            "filename": "Week1 Introduction to Digital Forensics.pdf",
+            "page": 3
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which source is particularly volatile?",
+        "options": [
+          "A sealed paper envelope",
+          "An unchanged photograph on paper",
+          "The contents of working RAM",
+          "A printed report already archived"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2",
+          "filename": "Digital_Evidence_and_Challenges.pdf",
+          "page": 7
+        },
+        "solution": {
+          "text": "Match collection priorities to volatility and document limitations. RAM contents and active network connections can disappear after shutdown. A collection plan considers their volatility alongside the need to preserve other evidence.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2",
+            "filename": "Digital_Evidence_and_Challenges.pdf",
+            "page": 7
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which reporting practice is strongest?",
+        "options": [
+          "Replace evidence with speculation",
+          "Explain findings, methods and limitations",
+          "Present an inference as a directly observed fact",
+          "Omit contradictory artefacts"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36",
+          "filename": "Digital Investigations and Forensic Analysis Slide.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Separate what an artefact shows from what an investigator infers. A login timestamp is an observed artefact. Concluding which person used the account requires supporting evidence and consideration of shared credentials or clock differences.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36",
+            "filename": "Digital Investigations and Forensic Analysis Slide.pdf",
+            "page": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-aue-csc-303-practice",
+    "courseCode": "AUE-CSC 303",
+    "courseLabel": "AUE-CSC 303",
+    "kind": "practice",
+    "title": "AUE-CSC 303 — Source-linked topic practice",
+    "year": "",
+    "source": "E-COMMERCE CLASS ONE.pdf",
+    "sourceReference": "computing-20261130/aue-csc-303",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "A manufacturer sells inventory online to a retailer. What model is this?",
+        "options": [
+          "B2C",
+          "C2C",
+          "A transaction with no business participant",
+          "B2B"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+          "filename": "E-COMMERCE CLASS ONE.pdf",
+          "page": 4
+        },
+        "solution": {
+          "text": "Classify the participants rather than the appearance of the storefront. A wholesaler selling stock to a retailer is B2B. That retailer selling one item online to an individual customer is B2C.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+            "filename": "E-COMMERCE CLASS ONE.pdf",
+            "page": 4
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which statement is correct after an online payment succeeds?",
+        "options": [
+          "Customer support is no longer needed",
+          "No transaction record is useful",
+          "The order still needs fulfilment",
+          "Delivery has necessarily occurred"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+          "filename": "E-COMMERCE CLASS ONE.pdf",
+          "page": 5
+        },
+        "solution": {
+          "text": "Track payment, order and delivery as related but distinct stages. A customer pays for a book online. The system records payment, creates the order and later updates dispatch status; payment alone is not proof of delivery.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+            "filename": "E-COMMERCE CLASS ONE.pdf",
+            "page": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-ict-305-practice",
+    "courseCode": "ICT 305",
+    "courseLabel": "ICT 305",
+    "kind": "practice",
+    "title": "ICT 305 — Source-linked topic practice",
+    "year": "",
+    "source": "ICT 305 MATERIAL-1-Converted.pdf, ICT 305 MATERIAL-3.pdf",
+    "sourceReference": "computing-20261130/ict-305",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which mode allows both directions, but only one at a time?",
+        "options": [
+          "Simplex",
+          "Full-duplex",
+          "A mode with no transmission",
+          "Half-duplex"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+          "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Ask whether communication is one-way, alternating or simultaneous. A walkie-talkie conversation alternates between speakers and illustrates half-duplex. A telephone conversation can support both speakers at the same time.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+            "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Eight data bits plus one start and one stop bit give what payload efficiency?",
+        "options": [
+          "20 percent",
+          "10 percent",
+          "80 percent",
+          "100 percent"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+          "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Separate payload bits from framing overhead. If eight data bits are sent with one start bit and one stop bit, ten transmitted bits carry eight data bits. Useful-data efficiency is 8/10, or 80 percent, before any additional overhead.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+            "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the primary purpose of an error-detection code?",
+        "options": [
+          "Replace every network protocol",
+          "Detect likely data corruption",
+          "Guarantee secrecy of all traffic",
+          "Allocate IP addresses"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927",
+          "filename": "ICT 305 MATERIAL-3.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "A failed check detects a problem; a passed check does not prove that every possible error is absent. With even parity, 101 has two one-bits, so its parity bit is 0. If a single bit changes, the parity check fails. An even number of changes can escape simple parity.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927",
+            "filename": "ICT 305 MATERIAL-3.pdf",
+            "page": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-dts-304-practice",
+    "courseCode": "DTS 304",
+    "courseLabel": "DTS 304",
+    "kind": "practice",
+    "title": "DTS 304 — Source-linked topic practice",
+    "year": "",
+    "source": "dbms class one.pptx",
+    "sourceReference": "computing-20261130/dts-304",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What best describes information?",
+        "options": [
+          "Any number without context",
+          "Only a printed document",
+          "An operating-system process",
+          "Data organised into a meaningful result"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+          "filename": "dbms class one.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Identify the facts and the decision the processed result supports. Individual sales amounts are data. A monthly sales total grouped by product provides information that a manager can use when planning stock.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+            "filename": "dbms class one.pptx",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which problem can uncontrolled duplicate records create?",
+        "options": [
+          "Automatic data encryption",
+          "A requirement that no data can be shared",
+          "Inconsistent values after updates",
+          "Guaranteed elimination of all errors"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+          "filename": "dbms class one.pptx",
+          "page": 3
+        },
+        "solution": {
+          "text": "Reduce uncontrolled duplication and enforce consistent updates. If a student address is copied into three unrelated files, changing only one creates disagreement. A shared student record gives applications one managed source for that fact.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+            "filename": "dbms class one.pptx",
+            "page": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-308-practice",
+    "courseCode": "CSC 308",
+    "courseLabel": "CSC 308",
+    "kind": "practice",
+    "title": "CSC 308 — Source-linked topic practice",
+    "year": "",
+    "source": "ASSIGNMENT OS.pdf, OPERATING SYSTEMMM.pptx",
+    "sourceReference": "computing-20261130/csc-308",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which responsibility belongs to an operating system?",
+        "options": [
+          "Only create presentation slides",
+          "Replace all application logic",
+          "Guarantee that hardware never fails",
+          "Coordinate CPU, memory and I/O resources"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20",
+          "filename": "OPERATING SYSTEMMM.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Connect user convenience with resource management and control. When a browser and editor run together, the OS schedules their execution, manages memory and coordinates file access. Closing a window is only one visible interaction.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20",
+            "filename": "OPERATING SYSTEMMM.pptx",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is a process control block used for?",
+        "options": [
+          "Replace every executable file",
+          "Guarantee that a process is never interrupted",
+          "Store process-management state",
+          "Store only the monitor brightness"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Distinguish a program, a running process and its threads. An application can use one thread for user interaction and another for background work. The scheduler decides when runnable threads execute; shared memory still requires coordination.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+            "filename": "ASSIGNMENT OS.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "A global resource-acquisition order primarily prevents which deadlock condition?",
+        "options": [
+          "Every context switch",
+          "Circular wait",
+          "All execution of processes",
+          "The existence of RAM"
+        ],
+        "correct": 1,
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Name the waiting cycle and identify which necessary condition a policy breaks. Process A holds printer access and waits for a scanner, while B holds the scanner and waits for printer access. A consistent global order for acquiring both resources can break circular wait.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+            "filename": "ASSIGNMENT OS.pdf",
+            "page": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-aue-csc-202-practice",
+    "courseCode": "AUE-CSC 202",
+    "courseLabel": "AUE-CSC 202",
+    "kind": "practice",
+    "title": "AUE-CSC 202 — Source-linked topic practice",
+    "year": "",
+    "source": "Object-Oriented System Analysis.pptx, Process Description Tools.pptx",
+    "sourceReference": "computing-20261130/aue-csc-202",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What is an object in relation to a class?",
+        "options": [
+          "A synonym for every class in a system",
+          "Only an inheritance arrow",
+          "Always a database table",
+          "An instance of the class"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+          "filename": "Object-Oriented System Analysis.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Distinguish the class definition from the state of one instance. A Book class defines title and loan status. One library copy is an object with its own values; borrowing it changes that object rather than every book.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+            "filename": "Object-Oriented System Analysis.pptx",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which tool is especially useful for checking combinations of business conditions?",
+        "options": [
+          "A CPU register dump",
+          "A random list of class names",
+          "A decision table",
+          "An unlabelled photograph"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+          "filename": "Process Description Tools.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Use tables for condition combinations and diagrams for the relevant flow. For a discount rule, use conditions member and order above threshold. Four truth combinations expose whether each combination has a defined discount action.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+            "filename": "Process Description Tools.pptx",
+            "page": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-322-practice",
+    "courseCode": "CSC 322",
+    "courseLabel": "CSC 322",
+    "kind": "practice",
+    "title": "CSC 322 — Source-linked topic practice",
+    "year": "",
+    "source": "Solution to the Test CSC 322.pdf",
+    "sourceReference": "computing-20261130/csc-322",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What best supports a product-development decision?",
+        "options": [
+          "Assuming every new idea must succeed",
+          "Avoiding all user feedback",
+          "Launching without identifying a problem",
+          "Testing the idea against customer needs"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Connect the idea, customer need, prototype and evidence from testing. A team prototypes a campus payment tool, tests it with students and revises its workflow before launch. Testing checks whether the proposed improvement actually helps users.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the purpose of a feasibility study?",
+        "options": [
+          "Replace all market research with a logo",
+          "Avoid considering costs",
+          "Assess whether a proposed venture is practical and viable",
+          "Guarantee profit under every condition"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Use feasibility evidence to revise a proposal before committing major resources. Before launching an online service, estimate costs, investigate demand, check technical capability and identify registration or data-handling obligations. Change the proposal if the evidence shows an unmet constraint.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-ins-204-practice",
+    "courseCode": "INS 204",
+    "courseLabel": "INS 204",
+    "kind": "practice",
+    "title": "INS 204 — Source-linked topic practice",
+    "year": "",
+    "source": "Object-Oriented System Analysis.pptx, Process Description Tools.pptx",
+    "sourceReference": "computing-20261130/ins-204",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What is an object in relation to a class?",
+        "options": [
+          "A synonym for every class in a system",
+          "Only an inheritance arrow",
+          "Always a database table",
+          "An instance of the class"
+        ],
+        "correct": 3,
+        "source": {
+          "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+          "filename": "Object-Oriented System Analysis.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Distinguish the class definition from the state of one instance. A Book class defines title and loan status. One library copy is an object with its own values; borrowing it changes that object rather than every book.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+            "filename": "Object-Oriented System Analysis.pptx",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which tool is especially useful for checking combinations of business conditions?",
+        "options": [
+          "A CPU register dump",
+          "A random list of class names",
+          "A decision table",
+          "An unlabelled photograph"
+        ],
+        "correct": 2,
+        "source": {
+          "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+          "filename": "Process Description Tools.pptx",
+          "page": 2
+        },
+        "solution": {
+          "text": "Use tables for condition combinations and diagrams for the relevant flow. For a discount rule, use conditions member and order above threshold. Four truth combinations expose whether each combination has a defined discount action.",
+          "provenance": "authored",
+          "source": {
+            "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+            "filename": "Process Description Tools.pptx",
+            "page": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-309-midsemester-2025",
+    "courseCode": "CSC 309",
+    "courseLabel": "CSC 309",
+    "kind": "past",
+    "title": "CSC 309 — Mid-semester examination — 2025/2026",
+    "year": "2025/2026",
+    "source": "CSC 309 - Mid Semester Test.pdf",
+    "sourceReference": "CSC 309 - Mid Semester Test.pdf, page/slide 1 [SHA-256 8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Define Artificial Intelligence (AI) and discuss its fundamental components.",
+        "source": {
+          "sha256": "8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559",
+          "filename": "CSC 309 - Mid Semester Test.pdf",
+          "page": 1
+        },
+        "marks": 4,
+        "solution": {
+          "text": "1.  Define Artificial Intelligence (AI) and discuss its fundamental components.\n     a.  Definition of AI – 1 mark\n       Clear definition such as: AI is the simulation of human intelligence in machines designed to think,\n       reason, and act like humans.\n     b.  Fundamental components – 3 marks\n      Award 0.75 mark each for any four of the following components (or closely related explanations):\n                 i.   Perception (sensing the environment)\n                ii.   Reasoning (logical inference/decision-making)\n               iii.   Learning (improving performance through experience)\n            iv.   Knowledge Representation\n            v.   Problem-Solving\n            vi.    Action/Actuation\n            vii.    Natural Language Processing\n           viii.   Planning\nNote:\nFull marks require correctness + brief explanation.",
+          "provenance": "official",
+          "source": {
+            "sha256": "834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d",
+            "filename": "CSC 309 - Mid Semester Test - Marking Guide.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Use the source-provided guide for self-assessment."
+      },
+      {
+        "type": "written",
+        "prompt": "Explain how perception, reasoning, learning, and action contribute to intelligent system behaviour, using a real-world example to illustrate your points.",
+        "source": {
+          "sha256": "8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559",
+          "filename": "CSC 309 - Mid Semester Test.pdf",
+          "page": 1
+        },
+        "marks": 6,
+        "solution": {
+          "text": "2.  Explain how perception, reasoning, learning, and action contribute to intelligent system behaviour,\n       using a real-world example.\n\nAllocate based on the four components + example:\n     a.  Perception – 1.5 marks\n       Correct explanation that AI gathers data from sensors or environment.\n     b.  Reasoning – 1.5 marks\n       Explanation of drawing conclusions or making decisions based on input.\n     c.  Learning – 1.5 marks\n      AI improves its performance with experience, data, or feedback.\n     d.  Action – 1.5 marks\n      System takes physical or digital actions based on processed information.\nReal-world example requirement – Integrated into marking\nExample integrated anywhere (e.g., self-driving car, spam filter, medical diagnosis).\n     a.  Award up to 2 marks for a clear example demonstrating all four components working together.\n     b.   If example is vague or incomplete → 1 mark.\n     c. No example → deduct 2 marks from the total.",
+          "provenance": "official",
+          "source": {
+            "sha256": "834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d",
+            "filename": "CSC 309 - Mid Semester Test - Marking Guide.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Use the source-provided guide for self-assessment. Editorial note: the four component allocations already total 6 marks, but the guide additionally mentions up to 2 marks for the example. The paper maximum remains 6; no automatic total is inferred."
+      },
+      {
+        "type": "written",
+        "prompt": "Discuss the major goals of Artificial Intelligence and analyse how each goal contributes to the development of intelligent systems.",
+        "source": {
+          "sha256": "8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559",
+          "filename": "CSC 309 - Mid Semester Test.pdf",
+          "page": 1
+        },
+        "marks": 5,
+        "solution": {
+          "text": "3.  Discuss the major goals of Artificial Intelligence and analyse how each goal contributes to the\n      development of intelligent systems.\n     a.  Identify major goals (any five) – 2.5 marks\n      Award 0.5 mark per correctly stated goal:\n                 i.   Knowledge Representation\n                ii.   Reasoning & Problem-Solving\n               iii.   Learning\n            iv.   Perception\n            v.    Natural Language Understanding\n            vi.   Robotics / Motion & Manipulation\n            vii.   Planning\n           viii.    Creativity in AI\n           ix.   General Intelligence\n     b.  Explanation of how each goal contributes to intelligent system development – 2.5 marks\n      Award 0.5 mark per correct explanation, aligned with the stated goals.\nExamples of expected explanation:\n     a.  Learning → improves accuracy and adaptability\n     b.  Reasoning → enables decision-making\n     c.  Perception → supports environmental understanding\n     d.  Planning → allows future-oriented action sequencing\nNote:\nStudents must provide bothgoal identification and contribution analysis for full marks.",
+          "provenance": "official",
+          "source": {
+            "sha256": "834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d",
+            "filename": "CSC 309 - Mid Semester Test - Marking Guide.pdf",
+            "page": 1
+          }
+        },
+        "rubric": "Use the source-provided guide for self-assessment."
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-309-sample",
+    "courseCode": "CSC 309",
+    "courseLabel": "CSC 309",
+    "kind": "practice",
+    "title": "CSC 309 — Sample questions",
+    "year": "",
+    "source": "CSC 309 - Sample Questions.pdf",
+    "sourceReference": "CSC 309 - Sample Questions.pdf, page/slide 1 [SHA-256 7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Define Artificial Intelligence (AI).",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain the following concepts: perception, reasoning, learning and action as they relate to AI.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Differentiate between Narrow AI, General AI, and Super AI.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain three advantages and two disadvantages of AI.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe five goals of Artificial Intelligence.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain any four major AI techniques.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "List any five application areas of AI and give one example for each.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Discuss the role of AI in spam email detection.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe the three components of a semantic network.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Define an intelligent agent.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe any three (3) faculties of an intelligent agent.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe the components of an agent using suitable real-world examples.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe any two types of environments in which agents operate.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe any three types of agent architectures with two examples.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What does it mean for an agent to be rational and list three things expected of a rational agent.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain what a performance measure is in intelligent agents.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe any three (3) key attribute of agent performance.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain the concept of Knowledge Representation (KR). (3 marks)",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Using the semantic network model, construct a semantic network with at least five nodes and three ISA relationships.",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Translate the following English statements into predicate logic. i. Every bird can fly ii. Tweety is a bird. iii. Penguins are birds that cannot fly",
+        "source": {
+          "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+          "filename": "CSC 309 - Sample Questions.pdf",
+          "page": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-308-assignment",
+    "courseCode": "CSC 308",
+    "courseLabel": "CSC 308",
+    "kind": "practice",
+    "title": "CSC 308 — Operating systems assignment (source: COS308)",
+    "year": "",
+    "source": "ASSIGNMENT OS.pdf",
+    "sourceReference": "ASSIGNMENT OS.pdf, page/slide 1 [SHA-256 ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "What is Process Scheduling and PCB?",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain Batch Operating systems and Time-Sharing Operating Systems",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Define memory management.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "List the three factors affected by memory management in an operating system.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is batch processing?",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "State the four conditions required for a deadlock to occur.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is a scheduler in an operating system?",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "List and explain the three types of schedulers.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Mention four ways to prevent deadlock.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain what deadlock means.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "List three advantages of using deadlock handling methods.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Differentiate between a thread and a process.",
+        "source": {
+          "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+          "filename": "ASSIGNMENT OS.pdf",
+          "page": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-301-tutorial",
+    "courseCode": "CSC 301",
+    "courseLabel": "CSC 301",
+    "kind": "practice",
+    "title": "CSC 301 — Data structures tutorial",
+    "year": "",
+    "source": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+    "sourceReference": "Data Struture Tutorial Questions and Model Anwsers-1.pdf, page/slide 1 [SHA-256 66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "What is the primary purpose of a data structure in computer science?",
+        "options": [
+          "To format data for printing",
+          "To create visually appealing user interfaces",
+          "To store and organize data for efficient access and manipulation",
+          "To design algorithms for solving complex mathematical problems"
+        ],
+        "correct": null,
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What are Data Structures?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Why Create Data Structures?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What are some applications of Data structures?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Explain the process behind storing a variable in memory.",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 1
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Can you explain the difference between file structure and storage structure?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 2
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Describe the types of Data Structures?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 2
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is a stack data structure? What are the applications of stack?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 2
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What are different operations available in stack data structure?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 4
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is a queue data structure? What are the applications of queue?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 4
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What are different operations available in queue data structure?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 5
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Differentiate between stack and queue data structure.",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 5
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "How to implement a queue using stack?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 5
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "How do you implement stack using queues?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 6
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is array data structure? What are the applications of arrays?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 7
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Elaborate on different types of array data structure",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 7
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is a linked list data structure? What are the applications for the Linked list?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 8
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Elaborate on different types of Linked List data structures?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 8
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Difference between Array and Linked List.",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 10
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is binary tree data structure? What are the applications for binary trees?",
+        "source": {
+          "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+          "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+          "page": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-automata-exercises",
+    "courseCode": "AUE-CSC 301",
+    "courseLabel": "AUE-CSC 301",
+    "kind": "practice",
+    "title": "AUE-CSC 301 — Automata design exercises",
+    "year": "",
+    "source": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+    "sourceReference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 1 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Design a finite automaton accepting strings that end in 00 over the alphabet {0,1}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 13
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Draw a transition diagram accepting strings in which the number of 0s is a multiple of three, over {0,1}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 13
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a finite-state machine accepting strings containing four b symbols over {a,b}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 13
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a finite automaton for L = {(01)^i 1^(2j) | i >= 1, j >= 1}. Show the dead states fully.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 16
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a DFA for L = {w in {a,b}* | n_b(w) mod 3 > 1}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 16
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a finite automaton over {0,1} accepting strings that either start with 01 or end with 01.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 16
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a DFA over {0,1} in which the number of 0s is divisible by five and the number of 1s is divisible by three.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 16
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Using the extended transition function, check whether 10011101 is accepted by a DFA whose number of 0s is divisible by five and number of 1s is divisible by three.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 18
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a DFA and an NFA for L = (ab union aba)*. Either ab, aba, or any combination of ab and aba should be accepted, including the empty string.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 20
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Draw an NFA accepting L = (ab)*(ba)* union aa*.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 20
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Convert the following NFA to a DFA. Alphabet: {a,b}; initial state: q0; final state: q2. Transitions: q0 on a -> {q0,q1}, q0 on b -> {q2}; q1 on a -> {q0}, q1 on b -> {q1}; q2 on a -> empty set, q2 on b -> {q0,q1}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 22
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a regular expression for strings with equal numbers of 0s and 1s such that, in every prefix, their counts differ by at most one.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a regular expression over {a,b} for an even number of a symbols followed by an odd number of b symbols: L = {a^(2n) b^(2m+1) | n >= 0, m >= 0}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a regular expression for L = {a^n b^m | n + m is even}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a regular expression for L = {ab^n w | n >= 3, w in {a,b}+}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a regular expression for L = {w in {a,b}* | n_a(w) mod 3 = 0}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct an epsilon-NFA for (0 + 1)* 1 (0 + 1), where + denotes union.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 27
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct an epsilon-NFA for p(r + p + q)* q(p + r)r, where + denotes union.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 27
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Write a CFG for L = {x 0^n y 1^n z | n >= 0} and give a parse tree for x00y11z.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 42
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given S -> bB | aA; A -> b | bS | aAA; B -> a | aS | bBB, construct a parse tree for bbaababa.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 42
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Consider E -> I | E + E | E * E | (E); I -> a | b | Ia | Ib | I0 | I1. Using the sentential form E + E * E, prove that the CFG is ambiguous.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 43
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Show that this grammar is ambiguous: S -> aB | ab; A -> aAB | a; B -> ABb | b.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 43
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Show that this grammar is ambiguous: S -> a | abSb | aAb; A -> bS | aAAb.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 43
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For S -> S + S | S * S | a | b, show the derivations and draw a derivation tree for a * b + a * b.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 43
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Convert this grammar to Chomsky normal form: S -> abSb | a | aAb; A -> bS | aAAb.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 45
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Convert this grammar to Chomsky normal form: S -> bA | aB; A -> bAA | aS | a; B -> aBB | bS | b.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 45
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a context-free grammar for L = {a^(4n) | n >= 1} and convert it to Chomsky normal form.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 45
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a pushdown automaton accepting L = {ww^R | w in {a,b}*}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 49
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a pushdown automaton accepting L = {a^n b^n | n > 0}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 49
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a pushdown automaton for L = {a^n b^(2n) | n > 0}.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 49
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a pushdown automaton for the regular expression 0*1+.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 49
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a Turing machine accepting all strings containing aba as a substring.",
+        "source": {
+          "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+          "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+          "page": 55
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-automata-supplementary-exercises",
+    "courseCode": "AUE-CSC 301",
+    "courseLabel": "AUE-CSC 301",
+    "kind": "practice",
+    "title": "AUE-CSC 301 — Supplementary automata exercises",
+    "year": "",
+    "source": "Automata note. .pdf",
+    "sourceReference": "Automata note. .pdf, page/slide 1 [SHA-256 a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Let A be a set with n distinct elements. How many different binary relations on A are there?",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 6
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For alphabet Sigma = {a,b,c}, find Sigma^1, Sigma^2 and Sigma^3.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 6
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For alphabet {0,1}, describe: (a) the language of strings of length zero; (b) strings with equal numbers of 0s and 1s; (c) {0^n 1^n | n >= 1}; (d) {0^i 0^j | 0 <= i <= j}; (e) strings with an odd number of 0s and an even number of 1s.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 6
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Define Kleene closure and powers of an alphabet.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 6
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Give a DFA for strings over {0,1} ending with 11.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 20
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Give a DFA for strings over {a,b} that do not end with ab.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 20
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Give a DFA for strings over {a,b} containing aba as a substring.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 20
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Give an NFA for strings over {a,b} containing abb as a substring.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Give an NFA accepting binary strings with at least one pair of 00 or one pair of 11.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 26
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00101. (The B productions continue on source page 36.)",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 35
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00011. (The B productions continue on source page 36.)",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 35
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given E -> E OP E | (E) | id and OP -> + | - | * | / | ^, construct a parse tree for id + id * id.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 36
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given E -> E OP E | (E) | id and OP -> + | - | * | / | ^, construct a parse tree for (id + id) * (id + id).",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 36
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Construct a PDA accepting L = {a^n b^n | n >= 1}. Provide transition rules and explain the stack operations.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 40
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Design a PDA for L = {a^n b^m c^m d^n | n,m >= 1}. Describe how the stack matches a symbols with d symbols and b symbols with c symbols.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 40
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given these transitions, determine whether aabbcc is accepted and show the stack at each step: delta(q0,a,Z)=(q0,aZ); delta(q0,a,a)=(q0,aa); delta(q0,b,a)=(q1,epsilon); delta(q1,b,a)=(q1,epsilon); delta(q1,c,Z)=(q2,Z).",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 40
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Prove that L = {ww^R | w in {a,b}*} is not regular but is context-free. Construct a PDA accepting it and explain its operation.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 40
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Analyse a PDA accepting palindromes over {a,b}. Describe how it distinguishes even and odd lengths and uses its stack to verify symmetry.",
+        "source": {
+          "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+          "filename": "Automata note. .pdf",
+          "page": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "computing-20261130-csc-322-test",
+    "courseCode": "CSC 322",
+    "courseLabel": "CSC 322",
+    "kind": "past",
+    "title": "CSC 322 — Test questions recovered from supplied solutions (year unspecified)",
+    "year": "",
+    "source": "Solution to the Test CSC 322.pdf",
+    "sourceReference": "Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]",
+    "answerKeyAvailable": true,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "fill_in_gap",
+        "prompt": "Vision, mission, and goals guide an entrepreneurial outfit in achieving long-term ________ and market growth.",
+        "acceptedAnswers": [
+          "Objectives"
+        ],
+        "verified": true,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Objectives",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "fill_in_gap",
+        "prompt": "Ethical technical presentations require accurate data representation and avoidance of ________.",
+        "acceptedAnswers": [
+          "Plagiarism"
+        ],
+        "verified": true,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Plagiarism",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "fill_in_gap",
+        "prompt": "Legal feasibility ensures compliance with registration requirements, licensing, tax obligations, industry regulations, and __________ considerations.",
+        "acceptedAnswers": [
+          "ethical"
+        ],
+        "verified": true,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "ethical",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "fill_in_gap",
+        "prompt": "Determining whether a business idea is practical and viable is called __________.",
+        "acceptedAnswers": [
+          "feasibility study"
+        ],
+        "verified": true,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "feasibility study",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "fill_in_gap",
+        "prompt": "Product innovation involves developing new products with superior characteristics or improving the _______ of existing products.",
+        "acceptedAnswers": [
+          "Quality"
+        ],
+        "verified": true,
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Quality",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Role innovation play in entrepreneurship and business development?",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Innovation plays a central role in entrepreneurship and business development as it allows individuals and organizations to create value by introducing new ideas, methods, products, or services. Entrepreneurs identify opportunities, develop business ideas, and apply innovation to meet market needs effectively. For instance, using mobile banking apps instead of visiting physical banks is a technological innovation that solves a real-world problem and creates new business opportunities.",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Analyse the role of business ethics and legal compliance in supporting innovation, product development, and digital marketing strategies.",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "In innovation and product development, business ethics and legal compliance guide the creation of products that are safe, high-quality, and compliant with regulations. For example, software development must respect intellectual property rights and data privacy standards. Leaders play a key role in promoting ethical culture, guiding teams to make responsible decisions, and maintaining a focus on customer welfare. In digital marketing, business ethics and legal compliance ensure truthful advertising, protection of consumer data, and responsible use of online channels. Businesses that prioritize ethical practices and legal compliance build trust, enhance brand reputation, and attract loyal customers and investors. Therefore, integrating ethics and compliance into innovation, leadership, and digital strategies is crucial for long-term business success.",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Ways through which interrelationship between innovation, business leadership, product development, and digital marketing contribute to creating successful and sustainable enterprises",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 1
+        },
+        "solution": {
+          "text": "Effective business leadership ensures that teams are motivated, resources are efficiently managed, and strategic decisions guide the innovation and product development processes. Leaders foster creativity, facilitate collaboration across departments, and maintain focus on long- term objectives. Digital marketing bridges the gap between products and customers by promoting offerings, building brand awareness, engaging audiences, and gathering feedback for continuous improvement. Strategies like social media campaigns, content marketing, SEO, and email marketing maximise visibility and influence customer behaviour. By integrating innovation, leadership, product development, and digital marketing, businesses can deliver high-quality, market-relevant solutions, maintain customer satisfaction, achieve growth, and sustain profitability over time. This holistic approach ensures that enterprises remain adaptable, competitive, and socially responsible in a dynamic business environment",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 1
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Steps involved in product development",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "• Idea • Plan • Build • Test • Make • Sell",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "How do entrepreneurial leadership and digital marketing strategies contribute to successful business outcomes?",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "Entrepreneurial leadership contributes to successful product development by setting clear goals, motivating teams, managing resources, and fostering a collaborative environment. Effective leaders ensure that teams stay focused on innovation and customer-centric solutions. Digital marketing plays an essential role in supporting product development by promoting the product to potential customers, creating awareness, and gathering feedback for further improvements. Strategies like social media marketing, SEO, and email campaigns help businesses reach a wider audience efficiently. Together, product development, strong leadership, and digital marketing ensure that innovations are not only viable but also commercially successful, leading to sustainable growth and competitiveness.",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "What is the process of new venture creation?",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 2
+        },
+        "solution": {
+          "text": "New venture creation is the systematic process through which an entrepreneur transforms a business idea into a viable and sustainable enterprise. It begins with opportunity identification, where entrepreneurs recognise unmet needs or problems in the market that can be solved profitably. This is followed by idea generation and screening to select practical business ideas, feasibility analysis to assess market, technical, financial, and legal viability, business plan development, resource mobilisation, legal registration, venture launch, and finally, growth and expansion.",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 2
+          }
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Importance of conducting feasibility planning and marketing research in ensuring the sustainability and profitability of a new venture.",
+        "source": {
+          "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+          "filename": "Solution to the Test CSC 322.pdf",
+          "page": 3
+        },
+        "solution": {
+          "text": "Feasibility planning plays a critical role in this process by evaluating whether the proposed venture is practical, viable, and capable of succeeding before major resources are committed. It helps entrepreneurs identify potential risks, estimate startup costs, assess profitability, and make informed decisions, thereby reducing uncertainty. Marketing research further strengthens venture creation by providing insights into target markets, customer needs, pricing strategies, distribution channels, product development, and competitors’ strengths and weaknesses. This ensures that the business aligns its offerings with market demand.",
+          "provenance": "official",
+          "source": {
+            "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+            "filename": "Solution to the Test CSC 322.pdf",
+            "page": 3
+          }
+        }
+      }
+    ]
   }
 ]

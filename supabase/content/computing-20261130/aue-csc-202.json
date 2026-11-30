@@ -1,0 +1,195 @@
+{
+  "course_code": "AUE-CSC 202",
+  "materials": [
+    {
+      "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+      "object_key": "course-materials/d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605.pptx",
+      "filename": "Object-Oriented System Analysis.pptx",
+      "bytes": 895145
+    },
+    {
+      "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+      "object_key": "course-materials/e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884.pptx",
+      "filename": "Process Description Tools.pptx",
+      "bytes": 1098083
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-aue-csc-202-1",
+      "source_sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+      "title": "Objects, classes and relationships",
+      "objective": "Distinguish the class definition from the state of one instance.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Objects, classes and relationships"
+        },
+        {
+          "type": "paragraph",
+          "text": "Object-oriented analysis models relevant entities as objects with state and behaviour. A class describes common attributes and operations, while an object is a particular instance. A model should capture the problem domain rather than merely list programming-language keywords. Relationships explain how the entities interact."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A Book class defines title and loan status. One library copy is an object with its own values; borrowing it changes that object rather than every book."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Distinguish the class definition from the state of one instance."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What is an object in relation to a class?",
+          "options": [
+            "A synonym for every class in a system",
+            "Only an inheritance arrow",
+            "Always a database table",
+            "An instance of the class"
+          ],
+          "correct_index": 3,
+          "explanation": "Distinguish the class definition from the state of one instance."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Object-Oriented System Analysis.pptx, page/slide 2 [SHA-256 d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Object-Oriented System Analysis.pptx, page/slide 2 [SHA-256 d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605]"
+    },
+    {
+      "logical_key": "computing-20261130-aue-csc-202-2",
+      "source_sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+      "title": "Decision tables and process descriptions",
+      "objective": "Use tables for condition combinations and diagrams for the relevant flow.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Decision tables and process descriptions"
+        },
+        {
+          "type": "paragraph",
+          "text": "A decision table expresses combinations of conditions and the actions that follow. It helps analysts check that rules cover relevant cases without conflicts. A flowchart focuses on sequence and branching; a data-flow diagram focuses on data movement. Choose the representation that matches the question being analysed."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "For a discount rule, use conditions member and order above threshold. Four truth combinations expose whether each combination has a defined discount action."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use tables for condition combinations and diagrams for the relevant flow."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which tool is especially useful for checking combinations of business conditions?",
+          "options": [
+            "A CPU register dump",
+            "A random list of class names",
+            "A decision table",
+            "An unlabelled photograph"
+          ],
+          "correct_index": 2,
+          "explanation": "Use tables for condition combinations and diagrams for the relevant flow."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Process Description Tools.pptx, page/slide 2 [SHA-256 e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Process Description Tools.pptx, page/slide 2 [SHA-256 e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "AUE-CSC 202",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-aue-csc-202-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What is an object in relation to a class?",
+      "explanation": "Distinguish the class definition from the state of one instance. A Book class defines title and loan status. One library copy is an object with its own values; borrowing it changes that object rather than every book.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "A synonym for every class in a system"
+        },
+        {
+          "label": "B",
+          "body": "Only an inheritance arrow"
+        },
+        {
+          "label": "C",
+          "body": "Always a database table"
+        },
+        {
+          "label": "D",
+          "body": "An instance of the class"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "Object-Oriented System Analysis.pptx, page/slide 2 [SHA-256 d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605]"
+    },
+    {
+      "course_code": "AUE-CSC 202",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-aue-csc-202-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which tool is especially useful for checking combinations of business conditions?",
+      "explanation": "Use tables for condition combinations and diagrams for the relevant flow. For a discount rule, use conditions member and order above threshold. Four truth combinations expose whether each combination has a defined discount action.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "A CPU register dump"
+        },
+        {
+          "label": "B",
+          "body": "A random list of class names"
+        },
+        {
+          "label": "C",
+          "body": "A decision table"
+        },
+        {
+          "label": "D",
+          "body": "An unlabelled photograph"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "Process Description Tools.pptx, page/slide 2 [SHA-256 e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884]"
+    }
+  ]
+}

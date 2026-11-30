@@ -1,0 +1,359 @@
+{
+  "attachment_count": 40,
+  "materials": [
+    {
+      "sha256": "ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc",
+      "filename": "ASSIGNMENT OS.pdf",
+      "aliases": [
+        "ASSIGNMENT OS.pdf"
+      ],
+      "courses": [
+        "CSC 308"
+      ],
+      "bytes": 163208,
+      "original": "originals/ec36fc354182ea2e9562b49619adc7312f3adb36f0984e7ed3f75cbc02c299dc.pdf",
+      "pages": 1,
+      "text_characters": 692
+    },
+    {
+      "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+      "aliases": [
+        "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA(1).pdf",
+        "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf"
+      ],
+      "courses": [
+        "AUE-CSC 301"
+      ],
+      "bytes": 1468537,
+      "original": "originals/84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6.pdf",
+      "pages": 55,
+      "text_characters": 101395
+    },
+    {
+      "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+      "filename": "Automata note. .pdf",
+      "aliases": [
+        "Automata note. (1).pdf",
+        "Automata note. (2).pdf",
+        "Automata note. .pdf"
+      ],
+      "courses": [
+        "AUE-CSC 301"
+      ],
+      "bytes": 1714990,
+      "original": "originals/a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412.pdf",
+      "pages": 42,
+      "text_characters": 58891
+    },
+    {
+      "sha256": "834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d",
+      "filename": "CSC 309 - Mid Semester Test - Marking Guide.pdf",
+      "aliases": [
+        "CSC 309 - Mid Semester Test - Marking Guide(1).pdf",
+        "CSC 309 - Mid Semester Test - Marking Guide.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 122332,
+      "original": "originals/834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d.pdf",
+      "pages": 2,
+      "text_characters": 3190
+    },
+    {
+      "sha256": "8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559",
+      "filename": "CSC 309 - Mid Semester Test.pdf",
+      "aliases": [
+        "CSC 309 - Mid Semester Test(1).pdf",
+        "CSC 309 - Mid Semester Test.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 79152,
+      "original": "originals/8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559.pdf",
+      "pages": 1,
+      "text_characters": 3123
+    },
+    {
+      "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+      "filename": "CSC 309 - Sample Questions.pdf",
+      "aliases": [
+        "CSC 309 - Sample Questions(1).pdf",
+        "CSC 309 - Sample Questions(2).pdf",
+        "CSC 309 - Sample Questions.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 91418,
+      "original": "originals/7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca.pdf",
+      "pages": 1,
+      "text_characters": 1522
+    },
+    {
+      "sha256": "21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf",
+      "aliases": [
+        "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 294169,
+      "original": "originals/21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8.pdf",
+      "pages": 17,
+      "text_characters": 13124
+    },
+    {
+      "sha256": "35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf",
+      "aliases": [
+        "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 554347,
+      "original": "originals/35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9.pdf",
+      "pages": 25,
+      "text_characters": 14792
+    },
+    {
+      "sha256": "52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf",
+      "aliases": [
+        "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf"
+      ],
+      "courses": [
+        "CSC 309"
+      ],
+      "bytes": 460629,
+      "original": "originals/52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9.pdf",
+      "pages": 23,
+      "text_characters": 8786
+    },
+    {
+      "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+      "aliases": [
+        "DATA STRUCTURE AU LECTURE NOTE(1).pdf",
+        "DATA STRUCTURE AU LECTURE NOTE(2).pdf",
+        "DATA STRUCTURE AU LECTURE NOTE.pdf"
+      ],
+      "courses": [
+        "CSC 301"
+      ],
+      "bytes": 1025966,
+      "original": "originals/546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e.pdf",
+      "pages": 32,
+      "text_characters": 43441
+    },
+    {
+      "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+      "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+      "aliases": [
+        "Data Struture Tutorial Questions and Model Anwsers-1(1).pdf",
+        "Data Struture Tutorial Questions and Model Anwsers-1.pdf"
+      ],
+      "courses": [
+        "CSC 301"
+      ],
+      "bytes": 6150395,
+      "original": "originals/66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29.pdf",
+      "pages": 11,
+      "text_characters": 17754
+    },
+    {
+      "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+      "filename": "dbms class one.pptx",
+      "aliases": [
+        "dbms class one.pptx"
+      ],
+      "courses": [
+        "DTS 304"
+      ],
+      "bytes": 439484,
+      "original": "originals/abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7.pptx",
+      "pages": 21,
+      "text_characters": 14981
+    },
+    {
+      "sha256": "05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36",
+      "filename": "Digital Investigations and Forensic Analysis Slide.pdf",
+      "aliases": [
+        "Digital Investigations and Forensic Analysis Slide(1).pdf",
+        "Digital Investigations and Forensic Analysis Slide.pdf"
+      ],
+      "courses": [
+        "CYB 305"
+      ],
+      "bytes": 17970071,
+      "original": "originals/05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36.pdf",
+      "pages": 58,
+      "text_characters": 36083
+    },
+    {
+      "sha256": "ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2",
+      "filename": "Digital_Evidence_and_Challenges.pdf",
+      "aliases": [
+        "Digital_Evidence_and_Challenges.pdf"
+      ],
+      "courses": [
+        "CYB 305"
+      ],
+      "bytes": 208601,
+      "original": "originals/ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2.pdf",
+      "pages": 14,
+      "text_characters": 4837
+    },
+    {
+      "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+      "filename": "E-COMMERCE CLASS ONE.pdf",
+      "aliases": [
+        "E-COMMERCE CLASS ONE(1).pdf",
+        "E-COMMERCE CLASS ONE.pdf"
+      ],
+      "courses": [
+        "AUE-CSC 303"
+      ],
+      "bytes": 1880734,
+      "original": "originals/e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04.pdf",
+      "pages": 53,
+      "text_characters": 47009
+    },
+    {
+      "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+      "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+      "aliases": [
+        "ICT 305 MATERIAL-1-Converted.pdf"
+      ],
+      "courses": [
+        "ICT 305"
+      ],
+      "bytes": 344964,
+      "original": "originals/ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1.pdf",
+      "pages": 14,
+      "text_characters": 17175
+    },
+    {
+      "sha256": "d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927",
+      "filename": "ICT 305 MATERIAL-3.pdf",
+      "aliases": [
+        "ICT 305 MATERIAL-3.pdf"
+      ],
+      "courses": [
+        "ICT 305"
+      ],
+      "bytes": 1086471,
+      "original": "originals/d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927.pdf",
+      "pages": 23,
+      "text_characters": 32043
+    },
+    {
+      "sha256": "c200b3c531546fcc17e5976fb62414e43d9fcc0439a5f193be4761bec03ad83f",
+      "filename": "Notes on Digital Forensics.pdf",
+      "aliases": [
+        "Notes on Digital Forensics(1).pdf",
+        "Notes on Digital Forensics.pdf"
+      ],
+      "courses": [
+        "CYB 305"
+      ],
+      "bytes": 2441965,
+      "original": "originals/c200b3c531546fcc17e5976fb62414e43d9fcc0439a5f193be4761bec03ad83f.pdf",
+      "pages": 136,
+      "text_characters": 330984
+    },
+    {
+      "sha256": "d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605",
+      "filename": "Object-Oriented System Analysis.pptx",
+      "aliases": [
+        "Object-Oriented System Analysis.pptx"
+      ],
+      "courses": [
+        "AUE-CSC 202",
+        "INS 204"
+      ],
+      "bytes": 895145,
+      "original": "originals/d2ff665afd3f9ebda3650ab51c8f9aca61a1c8296e4d3572ea15659f43590605.pptx",
+      "pages": 36,
+      "text_characters": 9635
+    },
+    {
+      "sha256": "13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20",
+      "filename": "OPERATING SYSTEMMM.pptx",
+      "aliases": [
+        "OPERATING SYSTEMMM.pptx"
+      ],
+      "courses": [
+        "CSC 308"
+      ],
+      "bytes": 524224,
+      "original": "originals/13186e67255aff69f7d4a2913828aa54aae50c358ef47d8786e176c0456b9b20.pptx",
+      "pages": 22,
+      "text_characters": 13127
+    },
+    {
+      "sha256": "e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884",
+      "filename": "Process Description Tools.pptx",
+      "aliases": [
+        "Process Description Tools.pptx"
+      ],
+      "courses": [
+        "AUE-CSC 202",
+        "INS 204"
+      ],
+      "bytes": 1098083,
+      "original": "originals/e7aa53af72ab92475be57bf000ae03190dff1f485071b4fa1866064dd3a3f884.pptx",
+      "pages": 38,
+      "text_characters": 13750
+    },
+    {
+      "sha256": "48363be2a2b0a884787bc4ac982fa2c8065af5da14faebab6358446f27f762b9",
+      "filename": "SLR of Digital Forensics and Investigative Methods.pdf",
+      "aliases": [
+        "SLR of Digital Forensics and Investigative Methods(1).pdf",
+        "SLR of Digital Forensics and Investigative Methods.pdf"
+      ],
+      "courses": [
+        "CYB 305"
+      ],
+      "bytes": 1080400,
+      "original": "originals/48363be2a2b0a884787bc4ac982fa2c8065af5da14faebab6358446f27f762b9.pdf",
+      "pages": 21,
+      "text_characters": 88630
+    },
+    {
+      "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+      "filename": "Solution to the Test CSC 322.pdf",
+      "aliases": [
+        "Solution to the Test CSC 322(1).pdf",
+        "Solution to the Test CSC 322.pdf"
+      ],
+      "courses": [
+        "CSC 322"
+      ],
+      "bytes": 75456,
+      "original": "originals/a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5.pdf",
+      "pages": 3,
+      "text_characters": 6092
+    },
+    {
+      "sha256": "95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c",
+      "filename": "Week1 Introduction to Digital Forensics.pdf",
+      "aliases": [
+        "Week1 Introduction to Digital Forensics(1).pdf",
+        "Week1 Introduction to Digital Forensics.pdf"
+      ],
+      "courses": [
+        "CYB 305"
+      ],
+      "bytes": 140918,
+      "original": "originals/95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c.pdf",
+      "pages": 12,
+      "text_characters": 3636
+    }
+  ]
+}

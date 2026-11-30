@@ -1,0 +1,369 @@
+{
+  "course_code": "AUE-CSC 301",
+  "materials": [
+    {
+      "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "object_key": "course-materials/84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6.pdf",
+      "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+      "bytes": 1468537
+    },
+    {
+      "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+      "object_key": "course-materials/a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412.pdf",
+      "filename": "Automata note. .pdf",
+      "bytes": 1714990
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-aue-csc-301-1",
+      "source_sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "title": "Alphabets, strings and languages",
+      "objective": "Distinguish a symbol, a string and a set of strings.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Alphabets, strings and languages"
+        },
+        {
+          "type": "paragraph",
+          "text": "An alphabet is a finite set of symbols. A string is a finite sequence of symbols from that alphabet, and a language is a set of strings. The empty string has length zero. The Kleene star includes every finite concatenation, including the empty string. A rule defining a language describes which strings belong, rather than a single example."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "For alphabet {0,1}, 010 is a string of length 3. The language of strings ending in 1 contains 1 and 001, but not 010."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Distinguish a symbol, a string and a set of strings."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What is a formal language?",
+          "options": [
+            "One mandatory infinite string",
+            "A single state of every automaton",
+            "A synonym for a transition arrow",
+            "A set of strings over an alphabet"
+          ],
+          "correct_index": 3,
+          "explanation": "Distinguish a symbol, a string and a set of strings."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "logical_key": "computing-20261130-aue-csc-301-2",
+      "source_sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "title": "Deterministic finite automata",
+      "objective": "Trace the complete input and inspect the final state.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Deterministic finite automata"
+        },
+        {
+          "type": "paragraph",
+          "text": "A deterministic finite automaton has states, an input alphabet, a transition function, one start state and a set of accepting states. For every state and input symbol, the transition function determines exactly one next state. A string is accepted only when processing the entire input ends in an accepting state."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Track the parity of the number of 1s using even and odd states. Input 1 switches states; input 0 leaves parity unchanged. Starting and accepting in even recognises an even number of 1s."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trace the complete input and inspect the final state."
+        },
+        {
+          "type": "checkpoint",
+          "question": "How many next states does a DFA specify for a state and one input symbol?",
+          "options": [
+            "Any number including none",
+            "One accepting state regardless of input",
+            "Exactly one",
+            "Exactly two"
+          ],
+          "correct_index": 2,
+          "explanation": "Trace the complete input and inspect the final state."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 12 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 12 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "logical_key": "computing-20261130-aue-csc-301-3",
+      "source_sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "title": "Nondeterminism and equivalent languages",
+      "objective": "NFA acceptance is existential over complete paths.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Nondeterminism and equivalent languages"
+        },
+        {
+          "type": "paragraph",
+          "text": "A nondeterministic finite automaton can have several possible moves for a state and symbol. Acceptance requires at least one valid path that consumes the input and reaches an accepting state. Nondeterminism can simplify a design, but it does not enlarge the class of languages recognised by finite automata: each NFA has an equivalent DFA."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "When an NFA branches into two paths, one rejecting path does not force rejection if another complete path accepts. A DFA simulation tracks the set of possible NFA states."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "NFA acceptance is existential over complete paths."
+        },
+        {
+          "type": "checkpoint",
+          "question": "An NFA accepts a string when which condition holds?",
+          "options": [
+            "No accepting state is reachable",
+            "At least one complete path accepts",
+            "Every possible path must accept",
+            "A path accepts before all input is consumed"
+          ],
+          "correct_index": 1,
+          "explanation": "NFA acceptance is existential over complete paths."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 18 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 18 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "logical_key": "computing-20261130-aue-csc-301-4",
+      "source_sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+      "title": "Pushdown automata and Turing machines",
+      "objective": "Compare models by their memory and permitted operations.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Pushdown automata and Turing machines"
+        },
+        {
+          "type": "paragraph",
+          "text": "A pushdown automaton extends finite control with a stack, allowing it to track nested or matched structure beyond finite-state memory. A Turing machine uses a read/write tape and a moving head. These are distinct computational models; adding memory changes what can be represented, rather than simply adding more finite states."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "For strings a^n b^n, push one marker for each a and pop one for each b. Accept only when the phases and counts match. A tape machine can revisit and rewrite marked positions."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare models by their memory and permitted operations."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What extra memory distinguishes a pushdown automaton from a finite automaton?",
+          "options": [
+            "A stack",
+            "Only one extra accepting state",
+            "A fixed input alphabet with no storage",
+            "A compulsory database"
+          ],
+          "correct_index": 0,
+          "explanation": "Compare models by their memory and permitted operations."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "AUE-CSC 301",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-aue-csc-301-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What is a formal language?",
+      "explanation": "Distinguish a symbol, a string and a set of strings. For alphabet {0,1}, 010 is a string of length 3. The language of strings ending in 1 contains 1 and 001, but not 010.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "One mandatory infinite string"
+        },
+        {
+          "label": "B",
+          "body": "A single state of every automaton"
+        },
+        {
+          "label": "C",
+          "body": "A synonym for a transition arrow"
+        },
+        {
+          "label": "D",
+          "body": "A set of strings over an alphabet"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "course_code": "AUE-CSC 301",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-aue-csc-301-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "How many next states does a DFA specify for a state and one input symbol?",
+      "explanation": "Trace the complete input and inspect the final state. Track the parity of the number of 1s using even and odd states. Input 1 switches states; input 0 leaves parity unchanged. Starting and accepting in even recognises an even number of 1s.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Any number including none"
+        },
+        {
+          "label": "B",
+          "body": "One accepting state regardless of input"
+        },
+        {
+          "label": "C",
+          "body": "Exactly one"
+        },
+        {
+          "label": "D",
+          "body": "Exactly two"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 12 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "course_code": "AUE-CSC 301",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-aue-csc-301-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "An NFA accepts a string when which condition holds?",
+      "explanation": "NFA acceptance is existential over complete paths. When an NFA branches into two paths, one rejecting path does not force rejection if another complete path accepts. A DFA simulation tracks the set of possible NFA states.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "No accepting state is reachable"
+        },
+        {
+          "label": "B",
+          "body": "At least one complete path accepts"
+        },
+        {
+          "label": "C",
+          "body": "Every possible path must accept"
+        },
+        {
+          "label": "D",
+          "body": "A path accepts before all input is consumed"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 18 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    },
+    {
+      "course_code": "AUE-CSC 301",
+      "topic": 4,
+      "logical_question_key": "computing-20261130-aue-csc-301-4",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What extra memory distinguishes a pushdown automaton from a finite automaton?",
+      "explanation": "Compare models by their memory and permitted operations. For strings a^n b^n, push one marker for each a and pop one for each b. Accept only when the phases and counts match. A tape machine can revisit and rewrite marked positions.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "A stack"
+        },
+        {
+          "label": "B",
+          "body": "Only one extra accepting state"
+        },
+        {
+          "label": "C",
+          "body": "A fixed input alphabet with no storage"
+        },
+        {
+          "label": "D",
+          "body": "A compulsory database"
+        }
+      ],
+      "correct_option": "A",
+      "source_reference": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf, page/slide 2 [SHA-256 84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6]"
+    }
+  ]
+}

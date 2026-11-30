@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "course": "CSC 301",
+      "file": "csc-301.json",
+      "sha256": "df4486109c57487f91620a9b5908fb3a5f867231f6bce1c236d381fe4ab72604"
+    },
+    {
+      "course": "AUE-CSC 301",
+      "file": "aue-csc-301.json",
+      "sha256": "bd172b2c190bbada7b71f0582ca42b3a5c54005e581341ec7ee230cbac3cde4d"
+    },
+    {
+      "course": "CSC 309",
+      "file": "csc-309.json",
+      "sha256": "dfe387b58a125b463db6de86269a94bcbb3fe6c242006e9a38ce88ce7942cd9f"
+    },
+    {
+      "course": "CYB 305",
+      "file": "cyb-305.json",
+      "sha256": "038d3616d92c7e108337ee571d27a7961395b0c0ba9269e7d0883a0f1e0d95dc"
+    },
+    {
+      "course": "AUE-CSC 303",
+      "file": "aue-csc-303.json",
+      "sha256": "93f2bf2f2a77531a6fbfdf097ea9d81f5ca81dc764daf3d69fa83e3d3ef5cc6e"
+    },
+    {
+      "course": "ICT 305",
+      "file": "ict-305.json",
+      "sha256": "2db89c67221f339c862eb9e1794d006c8b57de64bd2de25d43fdd1c9ea5d2389"
+    },
+    {
+      "course": "DTS 304",
+      "file": "dts-304.json",
+      "sha256": "d48a6244763180a4d854b70ba38f446e2a1d3bf8b09e7cf61a86af0e590a79e6"
+    },
+    {
+      "course": "CSC 308",
+      "file": "csc-308.json",
+      "sha256": "2b9bcb3b6bfe28fdddf88dffc7ecc5fb008536d77acc5fa865995467649de868"
+    },
+    {
+      "course": "AUE-CSC 202",
+      "file": "aue-csc-202.json",
+      "sha256": "79089e19c91b877c94056b3a45c22752f20225d94b9adb2e22a00d6269ddd775"
+    },
+    {
+      "course": "CSC 322",
+      "file": "csc-322.json",
+      "sha256": "c0faa125fe4489d11d360b71205d5046fedcab11ab058275a8c491c5edc2ed40"
+    },
+    {
+      "course": "INS 204",
+      "file": "ins-204.json",
+      "sha256": "75bfef37a4a9e1e9a48e9e0b508480077d85b42b43369b9e35eaebbb1f1d400b"
+    }
+  ]
+}

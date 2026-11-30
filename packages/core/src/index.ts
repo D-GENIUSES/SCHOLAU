@@ -1,4 +1,5 @@
 export * from "./domain";
+export * from "./past-papers";
 export * from "./xp";
 export * from "./play";
 export * from "./errors";

@@ -1,0 +1,306 @@
+{
+  "course_code": "CSC 309",
+  "materials": [
+    {
+      "sha256": "834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d",
+      "object_key": "course-materials/834905243813ddc3fe9a4f8348d3f74c4c8ecc34fdc8fe98725d36de7c81382d.pdf",
+      "filename": "CSC 309 - Mid Semester Test - Marking Guide.pdf",
+      "bytes": 122332
+    },
+    {
+      "sha256": "8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559",
+      "object_key": "course-materials/8c1c97ed59fe36c7d39a13bb0e7a591c523ab3e6e8f309f83e672c0fe2a52559.pdf",
+      "filename": "CSC 309 - Mid Semester Test.pdf",
+      "bytes": 79152
+    },
+    {
+      "sha256": "7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca",
+      "object_key": "course-materials/7e7830b6d9f630c84aa6b22a08ff54e11f598c9e50f0fdb794b7b7f6d5e451ca.pdf",
+      "filename": "CSC 309 - Sample Questions.pdf",
+      "bytes": 91418
+    },
+    {
+      "sha256": "21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8",
+      "object_key": "course-materials/21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8.pdf",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf",
+      "bytes": 294169
+    },
+    {
+      "sha256": "35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9",
+      "object_key": "course-materials/35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9.pdf",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf",
+      "bytes": 554347
+    },
+    {
+      "sha256": "52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9",
+      "object_key": "course-materials/52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9.pdf",
+      "filename": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf",
+      "bytes": 460629
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-csc-309-1",
+      "source_sha256": "21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8",
+      "title": "Perception, reasoning, learning and action",
+      "objective": "Explain what each component does and connect it to an observable example.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Perception, reasoning, learning and action"
+        },
+        {
+          "type": "paragraph",
+          "text": "Artificial intelligence studies systems that perform tasks associated with intelligence. Perception obtains information about an environment, reasoning uses that information to draw conclusions, learning improves behaviour using experience, and action changes the environment or produces an output. These functions interact; collecting data alone does not guarantee intelligent behaviour."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A spam filter reads message features, estimates whether a message is unwanted, updates its model from feedback, and moves a detected spam message to a separate folder."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain what each component does and connect it to an observable example."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which component improves performance using experience?",
+          "options": [
+            "Actuation alone",
+            "Storing an unchanged file",
+            "Displaying a fixed heading",
+            "Learning"
+          ],
+          "correct_index": 3,
+          "explanation": "Explain what each component does and connect it to an observable example."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf, page/slide 4 [SHA-256 21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf, page/slide 4 [SHA-256 21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-309-2",
+      "source_sha256": "35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9",
+      "title": "Intelligent agents and environments",
+      "objective": "Identify sensors, actuators, environment and performance measure separately.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Intelligent agents and environments"
+        },
+        {
+          "type": "paragraph",
+          "text": "An agent perceives its environment through sensors and acts through actuators. Rational behaviour chooses actions expected to achieve the performance measure given the available percepts and knowledge. Rationality is evaluated against information available at the time; it does not imply perfect knowledge or guaranteed success."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A cleaning robot senses obstacles and dirt, then moves or vacuums. A performance measure might reward cleaned area while penalising energy use and collisions."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Identify sensors, actuators, environment and performance measure separately."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What defines the success criteria used to evaluate an agent?",
+          "options": [
+            "Only its number of sensors",
+            "The name of its programmer",
+            "Its performance measure",
+            "Its colour"
+          ],
+          "correct_index": 2,
+          "explanation": "Identify sensors, actuators, environment and performance measure separately."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf, page/slide 2 [SHA-256 35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf, page/slide 2 [SHA-256 35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-309-3",
+      "source_sha256": "52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9",
+      "title": "Knowledge representation and semantic networks",
+      "objective": "Use labelled relationships and distinguish instances from classes.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Knowledge representation and semantic networks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Knowledge representation makes facts and relationships available for reasoning. A semantic network represents concepts or entities as nodes and relationships as labelled links. An ISA relationship expresses class membership or a subclass relationship. The meaning of a link must be explicit; every connection is not an ISA relationship."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Tweety ISA Bird and Bird ISA Animal form a classification chain. A separate has-part link from Bird to Wing expresses a different relationship."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use labelled relationships and distinguish instances from classes."
+        },
+        {
+          "type": "checkpoint",
+          "question": "In a semantic network, what does an ISA link commonly express?",
+          "options": [
+            "A prohibition on inheritance",
+            "A classification relationship",
+            "The duration of an exam",
+            "An arbitrary memory address"
+          ],
+          "correct_index": 1,
+          "explanation": "Use labelled relationships and distinguish instances from classes."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf, page/slide 3 [SHA-256 52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf, page/slide 3 [SHA-256 52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "CSC 309",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-csc-309-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which component improves performance using experience?",
+      "explanation": "Explain what each component does and connect it to an observable example. A spam filter reads message features, estimates whether a message is unwanted, updates its model from feedback, and moves a detected spam message to a separate folder.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Actuation alone"
+        },
+        {
+          "label": "B",
+          "body": "Storing an unchanged file"
+        },
+        {
+          "label": "C",
+          "body": "Displaying a fixed heading"
+        },
+        {
+          "label": "D",
+          "body": "Learning"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 1.pdf, page/slide 4 [SHA-256 21304a81eda8416c9bb24e870b2d32e8cd8982991d8610767920d5ce67ebfcd8]"
+    },
+    {
+      "course_code": "CSC 309",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-csc-309-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What defines the success criteria used to evaluate an agent?",
+      "explanation": "Identify sensors, actuators, environment and performance measure separately. A cleaning robot senses obstacles and dirt, then moves or vacuums. A performance measure might reward cleaned area while penalising energy use and collisions.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Only its number of sensors"
+        },
+        {
+          "label": "B",
+          "body": "The name of its programmer"
+        },
+        {
+          "label": "C",
+          "body": "Its performance measure"
+        },
+        {
+          "label": "D",
+          "body": "Its colour"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 2.pdf, page/slide 2 [SHA-256 35ac77e362a8d6ac59defd1e67eb22b14418a4c8307d09e1e9724685dc1a4be9]"
+    },
+    {
+      "course_code": "CSC 309",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-csc-309-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "In a semantic network, what does an ISA link commonly express?",
+      "explanation": "Use labelled relationships and distinguish instances from classes. Tweety ISA Bird and Bird ISA Animal form a classification chain. A separate has-part link from Bird to Wing expresses a different relationship.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "A prohibition on inheritance"
+        },
+        {
+          "label": "B",
+          "body": "A classification relationship"
+        },
+        {
+          "label": "C",
+          "body": "The duration of an exam"
+        },
+        {
+          "label": "D",
+          "body": "An arbitrary memory address"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "CSC 309 – ARTIFICIAL INTELLIGENCE - LECTURE 3.pdf, page/slide 3 [SHA-256 52ae9a072560455c0c102c528e35340170cea9af8e69573e8f52ccb121af5ec9]"
+    }
+  ]
+}

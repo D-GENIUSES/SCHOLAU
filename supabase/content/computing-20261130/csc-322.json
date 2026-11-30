@@ -1,0 +1,189 @@
+{
+  "course_code": "CSC 322",
+  "materials": [
+    {
+      "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+      "object_key": "course-materials/a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5.pdf",
+      "filename": "Solution to the Test CSC 322.pdf",
+      "bytes": 75456
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-csc-322-1",
+      "source_sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+      "title": "Innovation and product development",
+      "objective": "Connect the idea, customer need, prototype and evidence from testing.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Innovation and product development"
+        },
+        {
+          "type": "paragraph",
+          "text": "Innovation creates value through new or improved products, services or processes. Product development turns an idea into an offering through planning, building, testing and delivery. Market feedback helps determine whether an improvement solves a real problem. Novelty by itself does not establish business viability."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A team prototypes a campus payment tool, tests it with students and revises its workflow before launch. Testing checks whether the proposed improvement actually helps users."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Connect the idea, customer need, prototype and evidence from testing."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What best supports a product-development decision?",
+          "options": [
+            "Assuming every new idea must succeed",
+            "Avoiding all user feedback",
+            "Launching without identifying a problem",
+            "Testing the idea against customer needs"
+          ],
+          "correct_index": 3,
+          "explanation": "Connect the idea, customer need, prototype and evidence from testing."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-322-2",
+      "source_sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+      "title": "Feasibility, ethics and new ventures",
+      "objective": "Use feasibility evidence to revise a proposal before committing major resources.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Feasibility, ethics and new ventures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Feasibility analysis examines whether a venture is practical before major resources are committed. Market, technical, financial and legal considerations affect viability. Ethical leadership and truthful marketing support trust, while compliance addresses applicable obligations. These checks inform decisions; they do not guarantee profitability."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Before launching an online service, estimate costs, investigate demand, check technical capability and identify registration or data-handling obligations. Change the proposal if the evidence shows an unmet constraint."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use feasibility evidence to revise a proposal before committing major resources."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What is the purpose of a feasibility study?",
+          "options": [
+            "Replace all market research with a logo",
+            "Avoid considering costs",
+            "Assess whether a proposed venture is practical and viable",
+            "Guarantee profit under every condition"
+          ],
+          "correct_index": 2,
+          "explanation": "Use feasibility evidence to revise a proposal before committing major resources."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "CSC 322",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-csc-322-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What best supports a product-development decision?",
+      "explanation": "Connect the idea, customer need, prototype and evidence from testing. A team prototypes a campus payment tool, tests it with students and revises its workflow before launch. Testing checks whether the proposed improvement actually helps users.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Assuming every new idea must succeed"
+        },
+        {
+          "label": "B",
+          "body": "Avoiding all user feedback"
+        },
+        {
+          "label": "C",
+          "body": "Launching without identifying a problem"
+        },
+        {
+          "label": "D",
+          "body": "Testing the idea against customer needs"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]"
+    },
+    {
+      "course_code": "CSC 322",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-csc-322-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What is the purpose of a feasibility study?",
+      "explanation": "Use feasibility evidence to revise a proposal before committing major resources. Before launching an online service, estimate costs, investigate demand, check technical capability and identify registration or data-handling obligations. Change the proposal if the evidence shows an unmet constraint.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Replace all market research with a logo"
+        },
+        {
+          "label": "B",
+          "body": "Avoid considering costs"
+        },
+        {
+          "label": "C",
+          "body": "Assess whether a proposed venture is practical and viable"
+        },
+        {
+          "label": "D",
+          "body": "Guarantee profit under every condition"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "Solution to the Test CSC 322.pdf, page/slide 1 [SHA-256 a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5]"
+    }
+  ]
+}

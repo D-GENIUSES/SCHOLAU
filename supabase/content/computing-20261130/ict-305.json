@@ -1,0 +1,282 @@
+{
+  "course_code": "ICT 305",
+  "materials": [
+    {
+      "sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+      "object_key": "course-materials/ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1.pdf",
+      "filename": "ICT 305 MATERIAL-1-Converted.pdf",
+      "bytes": 344964
+    },
+    {
+      "sha256": "d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927",
+      "object_key": "course-materials/d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927.pdf",
+      "filename": "ICT 305 MATERIAL-3.pdf",
+      "bytes": 1086471
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-ict-305-1",
+      "source_sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+      "title": "Simplex, half-duplex and full-duplex",
+      "objective": "Ask whether communication is one-way, alternating or simultaneous.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Simplex, half-duplex and full-duplex"
+        },
+        {
+          "type": "paragraph",
+          "text": "Transmission direction describes how devices exchange data. Simplex is one-way communication. Half-duplex permits both directions but not simultaneously. Full-duplex permits simultaneous communication in both directions. Direction is a separate property from transmission speed and from whether bits travel serially or in parallel."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A walkie-talkie conversation alternates between speakers and illustrates half-duplex. A telephone conversation can support both speakers at the same time."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask whether communication is one-way, alternating or simultaneous."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which mode allows both directions, but only one at a time?",
+          "options": [
+            "Simplex",
+            "Full-duplex",
+            "A mode with no transmission",
+            "Half-duplex"
+          ],
+          "correct_index": 3,
+          "explanation": "Ask whether communication is one-way, alternating or simultaneous."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]"
+    },
+    {
+      "logical_key": "computing-20261130-ict-305-2",
+      "source_sha256": "ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1",
+      "title": "Serial transmission and synchronisation",
+      "objective": "Separate payload bits from framing overhead.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Serial transmission and synchronisation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Serial transmission sends bits sequentially on a channel. Sender and receiver must agree on how bit and character boundaries are recognised. Asynchronous transmission commonly frames individual characters with start and stop information, while synchronous approaches coordinate a stream or block. Framing overhead affects useful data efficiency."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "If eight data bits are sent with one start bit and one stop bit, ten transmitted bits carry eight data bits. Useful-data efficiency is 8/10, or 80 percent, before any additional overhead."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate payload bits from framing overhead."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Eight data bits plus one start and one stop bit give what payload efficiency?",
+          "options": [
+            "20 percent",
+            "10 percent",
+            "80 percent",
+            "100 percent"
+          ],
+          "correct_index": 2,
+          "explanation": "Separate payload bits from framing overhead."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]"
+    },
+    {
+      "logical_key": "computing-20261130-ict-305-3",
+      "source_sha256": "d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927",
+      "title": "Layered networks and error detection",
+      "objective": "A failed check detects a problem; a passed check does not prove that every possible error is absent.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Layered networks and error detection"
+        },
+        {
+          "type": "paragraph",
+          "text": "A protocol defines rules for communication. Layered architectures divide responsibilities so that one layer can provide services to another. Error detection identifies evidence of corruption; it is not the same as correcting errors. Parity and cyclic redundancy checks add redundant information that a receiver can examine."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "With even parity, 101 has two one-bits, so its parity bit is 0. If a single bit changes, the parity check fails. An even number of changes can escape simple parity."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "A failed check detects a problem; a passed check does not prove that every possible error is absent."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What is the primary purpose of an error-detection code?",
+          "options": [
+            "Replace every network protocol",
+            "Detect likely data corruption",
+            "Guarantee secrecy of all traffic",
+            "Allocate IP addresses"
+          ],
+          "correct_index": 1,
+          "explanation": "A failed check detects a problem; a passed check does not prove that every possible error is absent."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on ICT 305 MATERIAL-3.pdf, page/slide 1 [SHA-256 d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "ICT 305 MATERIAL-3.pdf, page/slide 1 [SHA-256 d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "ICT 305",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-ict-305-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which mode allows both directions, but only one at a time?",
+      "explanation": "Ask whether communication is one-way, alternating or simultaneous. A walkie-talkie conversation alternates between speakers and illustrates half-duplex. A telephone conversation can support both speakers at the same time.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Simplex"
+        },
+        {
+          "label": "B",
+          "body": "Full-duplex"
+        },
+        {
+          "label": "C",
+          "body": "A mode with no transmission"
+        },
+        {
+          "label": "D",
+          "body": "Half-duplex"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]"
+    },
+    {
+      "course_code": "ICT 305",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-ict-305-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Eight data bits plus one start and one stop bit give what payload efficiency?",
+      "explanation": "Separate payload bits from framing overhead. If eight data bits are sent with one start bit and one stop bit, ten transmitted bits carry eight data bits. Useful-data efficiency is 8/10, or 80 percent, before any additional overhead.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "20 percent"
+        },
+        {
+          "label": "B",
+          "body": "10 percent"
+        },
+        {
+          "label": "C",
+          "body": "80 percent"
+        },
+        {
+          "label": "D",
+          "body": "100 percent"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "ICT 305 MATERIAL-1-Converted.pdf, page/slide 1 [SHA-256 ffc5742105bd0adb59318d6454d49408dd76623a64cd7bec32170c6a58bdcdd1]"
+    },
+    {
+      "course_code": "ICT 305",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-ict-305-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What is the primary purpose of an error-detection code?",
+      "explanation": "A failed check detects a problem; a passed check does not prove that every possible error is absent. With even parity, 101 has two one-bits, so its parity bit is 0. If a single bit changes, the parity check fails. An even number of changes can escape simple parity.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Replace every network protocol"
+        },
+        {
+          "label": "B",
+          "body": "Detect likely data corruption"
+        },
+        {
+          "label": "C",
+          "body": "Guarantee secrecy of all traffic"
+        },
+        {
+          "label": "D",
+          "body": "Allocate IP addresses"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "ICT 305 MATERIAL-3.pdf, page/slide 1 [SHA-256 d33529cd076f2d63e293974d8943245264dcd51200a70c91ba9b10fc3e401927]"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "course_code": "CSC 301",
+  "materials": [
+    {
+      "sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "object_key": "course-materials/546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e.pdf",
+      "filename": "DATA STRUCTURE AU LECTURE NOTE.pdf",
+      "bytes": 1025966
+    },
+    {
+      "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+      "object_key": "course-materials/66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29.pdf",
+      "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+      "bytes": 6150395
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-csc-301-1",
+      "source_sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "title": "Arrays and indexed access",
+      "objective": "Separate direct indexed access from searching and insertion.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Arrays and indexed access"
+        },
+        {
+          "type": "paragraph",
+          "text": "An array stores elements in indexed positions. In a conventional contiguous array, an index identifies an offset from the first element. Reading an element by index differs from searching for a value: indexing goes directly to a position, while a search may inspect several elements. Inserting into the middle may require shifting later elements."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "For [10, 20, 30], zero-based index 1 contains 20. Inserting 15 at index 1 shifts 20 and 30 one place to the right."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate direct indexed access from searching and insertion."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which operation can directly access a conventional array element without searching?",
+          "options": [
+            "Find an unknown value",
+            "Insert at the front without moving elements",
+            "Sort the entire array",
+            "Read by a known index"
+          ],
+          "correct_index": 3,
+          "explanation": "Separate direct indexed access from searching and insertion."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 4 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 4 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-301-2",
+      "source_sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "title": "Linked lists and references",
+      "objective": "Preserve the next link before changing the chain.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Linked lists and references"
+        },
+        {
+          "type": "paragraph",
+          "text": "A linked list stores elements in nodes connected by references. A singly linked node contains data and a link to the next node. Nodes need not occupy adjacent memory locations. Reaching a position generally requires following links from the head. Inserting after a known node changes links, but first locating that node may require traversal."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "To insert B between A and C, set B.next to C before setting A.next to B. Reversing the order carelessly can lose the reference to C."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Preserve the next link before changing the chain."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What connects successive nodes in a singly linked list?",
+          "options": [
+            "An automatic sorted order",
+            "A requirement that all nodes share one address",
+            "A next-node reference",
+            "Contiguous array indices only"
+          ],
+          "correct_index": 2,
+          "explanation": "Preserve the next link before changing the chain."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 10 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 10 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-301-3",
+      "source_sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "title": "Stacks, queues and removal order",
+      "objective": "Choose LIFO for reversing recent actions and FIFO for arrival order.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Stacks, queues and removal order"
+        },
+        {
+          "type": "paragraph",
+          "text": "A stack removes the most recently added item first: last in, first out. A queue removes the earliest waiting item first: first in, first out. Push and pop operate on a stack top; enqueue adds at a queue rear and dequeue removes from its front. Attempting removal from an empty structure is underflow."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Add A, then B, then C. A stack removes C first; a queue removes A first. Undo history therefore naturally follows stack order."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose LIFO for reversing recent actions and FIFO for arrival order."
+        },
+        {
+          "type": "checkpoint",
+          "question": "A queue receives A, B and C in that order. Which leaves first?",
+          "options": [
+            "All three must leave together",
+            "A",
+            "B",
+            "C"
+          ],
+          "correct_index": 1,
+          "explanation": "Choose LIFO for reversing recent actions and FIFO for arrival order."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 3 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 3 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "logical_key": "computing-20261130-csc-301-4",
+      "source_sha256": "546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e",
+      "title": "Binary search and hashing",
+      "objective": "Binary search needs order; hashing needs collision handling.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Binary search and hashing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Binary search repeatedly halves the search interval in a sorted collection. It compares the target with the middle value, then retains only the relevant half. A hash table instead computes a location from a key using a hash function. Different keys can produce the same location, so collisions require an explicit resolution method."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "In [2, 4, 6, 8, 10], searching for 10 first compares with 6 and then keeps the upper half. With h(k)=k mod 5, keys 7 and 12 collide at location 2."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Binary search needs order; hashing needs collision handling."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which condition is needed for ordinary binary search?",
+          "options": [
+            "The elements are sorted",
+            "Every element has the same value",
+            "The collection is a stack",
+            "There are no numeric keys"
+          ],
+          "correct_index": 0,
+          "explanation": "Binary search needs order; hashing needs collision handling."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 26 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 26 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "CSC 301",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-csc-301-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which operation can directly access a conventional array element without searching?",
+      "explanation": "Separate direct indexed access from searching and insertion. For [10, 20, 30], zero-based index 1 contains 20. Inserting 15 at index 1 shifts 20 and 30 one place to the right.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Find an unknown value"
+        },
+        {
+          "label": "B",
+          "body": "Insert at the front without moving elements"
+        },
+        {
+          "label": "C",
+          "body": "Sort the entire array"
+        },
+        {
+          "label": "D",
+          "body": "Read by a known index"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 4 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "course_code": "CSC 301",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-csc-301-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What connects successive nodes in a singly linked list?",
+      "explanation": "Preserve the next link before changing the chain. To insert B between A and C, set B.next to C before setting A.next to B. Reversing the order carelessly can lose the reference to C.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "An automatic sorted order"
+        },
+        {
+          "label": "B",
+          "body": "A requirement that all nodes share one address"
+        },
+        {
+          "label": "C",
+          "body": "A next-node reference"
+        },
+        {
+          "label": "D",
+          "body": "Contiguous array indices only"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 10 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "course_code": "CSC 301",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-csc-301-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "A queue receives A, B and C in that order. Which leaves first?",
+      "explanation": "Choose LIFO for reversing recent actions and FIFO for arrival order. Add A, then B, then C. A stack removes C first; a queue removes A first. Undo history therefore naturally follows stack order.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "All three must leave together"
+        },
+        {
+          "label": "B",
+          "body": "A"
+        },
+        {
+          "label": "C",
+          "body": "B"
+        },
+        {
+          "label": "D",
+          "body": "C"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 3 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    },
+    {
+      "course_code": "CSC 301",
+      "topic": 4,
+      "logical_question_key": "computing-20261130-csc-301-4",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which condition is needed for ordinary binary search?",
+      "explanation": "Binary search needs order; hashing needs collision handling. In [2, 4, 6, 8, 10], searching for 10 first compares with 6 and then keeps the upper half. With h(k)=k mod 5, keys 7 and 12 collide at location 2.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "The elements are sorted"
+        },
+        {
+          "label": "B",
+          "body": "Every element has the same value"
+        },
+        {
+          "label": "C",
+          "body": "The collection is a stack"
+        },
+        {
+          "label": "D",
+          "body": "There are no numeric keys"
+        }
+      ],
+      "correct_option": "A",
+      "source_reference": "DATA STRUCTURE AU LECTURE NOTE.pdf, page/slide 26 [SHA-256 546f13f364276327f34790afc1d4fcf1292d8226f1f4a1680058eefae718425e]"
+    }
+  ]
+}

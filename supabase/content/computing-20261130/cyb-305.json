@@ -1,0 +1,300 @@
+{
+  "course_code": "CYB 305",
+  "materials": [
+    {
+      "sha256": "05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36",
+      "object_key": "course-materials/05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36.pdf",
+      "filename": "Digital Investigations and Forensic Analysis Slide.pdf",
+      "bytes": 17970071
+    },
+    {
+      "sha256": "ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2",
+      "object_key": "course-materials/ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2.pdf",
+      "filename": "Digital_Evidence_and_Challenges.pdf",
+      "bytes": 208601
+    },
+    {
+      "sha256": "c200b3c531546fcc17e5976fb62414e43d9fcc0439a5f193be4761bec03ad83f",
+      "object_key": "course-materials/c200b3c531546fcc17e5976fb62414e43d9fcc0439a5f193be4761bec03ad83f.pdf",
+      "filename": "Notes on Digital Forensics.pdf",
+      "bytes": 2441965
+    },
+    {
+      "sha256": "48363be2a2b0a884787bc4ac982fa2c8065af5da14faebab6358446f27f762b9",
+      "object_key": "course-materials/48363be2a2b0a884787bc4ac982fa2c8065af5da14faebab6358446f27f762b9.pdf",
+      "filename": "SLR of Digital Forensics and Investigative Methods.pdf",
+      "bytes": 1080400
+    },
+    {
+      "sha256": "95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c",
+      "object_key": "course-materials/95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c.pdf",
+      "filename": "Week1 Introduction to Digital Forensics.pdf",
+      "bytes": 140918
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-cyb-305-1",
+      "source_sha256": "95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c",
+      "title": "Identifying and preserving digital evidence",
+      "objective": "Preserve first, document handling and make the analysis reproducible.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Identifying and preserving digital evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Digital forensics identifies, preserves, analyses and presents information from digital devices. Preservation aims to protect the integrity of potential evidence before analysis changes its state. Record what was collected, when, by whom and how it was handled. A forensic copy supports analysis while protecting the original where the circumstances permit."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "In a suspected financial fraud, document the workstation, secure the device, create an appropriate forensic copy and record the collection process before investigating the copy."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Preserve first, document handling and make the analysis reproducible."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which action best supports evidence integrity before analysis?",
+          "options": [
+            "Edit the original files to make them clearer",
+            "Delete logs that appear irrelevant",
+            "Skip collection records",
+            "Preserve and document the evidence"
+          ],
+          "correct_index": 3,
+          "explanation": "Preserve first, document handling and make the analysis reproducible."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Week1 Introduction to Digital Forensics.pdf, page/slide 3 [SHA-256 95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Week1 Introduction to Digital Forensics.pdf, page/slide 3 [SHA-256 95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c]"
+    },
+    {
+      "logical_key": "computing-20261130-cyb-305-2",
+      "source_sha256": "ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2",
+      "title": "Digital evidence and its challenges",
+      "objective": "Match collection priorities to volatility and document limitations.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Digital evidence and its challenges"
+        },
+        {
+          "type": "paragraph",
+          "text": "Digital evidence may come from computers, mobile devices, networks and cloud services. It can be altered, deleted, encrypted or spread across multiple systems. Volatile information may disappear when power or a process is lost. Investigators must document collection choices and limitations rather than assuming every source can be recovered completely."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "RAM contents and active network connections can disappear after shutdown. A collection plan considers their volatility alongside the need to preserve other evidence."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Match collection priorities to volatility and document limitations."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which source is particularly volatile?",
+          "options": [
+            "A sealed paper envelope",
+            "An unchanged photograph on paper",
+            "The contents of working RAM",
+            "A printed report already archived"
+          ],
+          "correct_index": 2,
+          "explanation": "Match collection priorities to volatility and document limitations."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Digital_Evidence_and_Challenges.pdf, page/slide 7 [SHA-256 ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Digital_Evidence_and_Challenges.pdf, page/slide 7 [SHA-256 ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2]"
+    },
+    {
+      "logical_key": "computing-20261130-cyb-305-3",
+      "source_sha256": "05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36",
+      "title": "Forensic investigation and reporting",
+      "objective": "Separate what an artefact shows from what an investigator infers.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Forensic investigation and reporting"
+        },
+        {
+          "type": "paragraph",
+          "text": "A forensic investigation combines technical examination with a documented explanation of findings. Analysis should connect artefacts to the investigative question while distinguishing observation from interpretation. A report must explain methods, relevant results and limitations so that another reader can assess how the conclusion follows from the evidence."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A login timestamp is an observed artefact. Concluding which person used the account requires supporting evidence and consideration of shared credentials or clock differences."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate what an artefact shows from what an investigator infers."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which reporting practice is strongest?",
+          "options": [
+            "Replace evidence with speculation",
+            "Explain findings, methods and limitations",
+            "Present an inference as a directly observed fact",
+            "Omit contradictory artefacts"
+          ],
+          "correct_index": 1,
+          "explanation": "Separate what an artefact shows from what an investigator infers."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on Digital Investigations and Forensic Analysis Slide.pdf, page/slide 1 [SHA-256 05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "Digital Investigations and Forensic Analysis Slide.pdf, page/slide 1 [SHA-256 05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "CYB 305",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-cyb-305-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which action best supports evidence integrity before analysis?",
+      "explanation": "Preserve first, document handling and make the analysis reproducible. In a suspected financial fraud, document the workstation, secure the device, create an appropriate forensic copy and record the collection process before investigating the copy.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Edit the original files to make them clearer"
+        },
+        {
+          "label": "B",
+          "body": "Delete logs that appear irrelevant"
+        },
+        {
+          "label": "C",
+          "body": "Skip collection records"
+        },
+        {
+          "label": "D",
+          "body": "Preserve and document the evidence"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "Week1 Introduction to Digital Forensics.pdf, page/slide 3 [SHA-256 95795ca0a4be3a130f6cccde8d697b02820e492a3d0cec24236a882e95b62c1c]"
+    },
+    {
+      "course_code": "CYB 305",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-cyb-305-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which source is particularly volatile?",
+      "explanation": "Match collection priorities to volatility and document limitations. RAM contents and active network connections can disappear after shutdown. A collection plan considers their volatility alongside the need to preserve other evidence.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "A sealed paper envelope"
+        },
+        {
+          "label": "B",
+          "body": "An unchanged photograph on paper"
+        },
+        {
+          "label": "C",
+          "body": "The contents of working RAM"
+        },
+        {
+          "label": "D",
+          "body": "A printed report already archived"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "Digital_Evidence_and_Challenges.pdf, page/slide 7 [SHA-256 ce95350a5d371ec931ffebf25d2cd43b623ea867c82b5a7c870c6e2104514ae2]"
+    },
+    {
+      "course_code": "CYB 305",
+      "topic": 3,
+      "logical_question_key": "computing-20261130-cyb-305-3",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which reporting practice is strongest?",
+      "explanation": "Separate what an artefact shows from what an investigator infers. A login timestamp is an observed artefact. Concluding which person used the account requires supporting evidence and consideration of shared credentials or clock differences.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Replace evidence with speculation"
+        },
+        {
+          "label": "B",
+          "body": "Explain findings, methods and limitations"
+        },
+        {
+          "label": "C",
+          "body": "Present an inference as a directly observed fact"
+        },
+        {
+          "label": "D",
+          "body": "Omit contradictory artefacts"
+        }
+      ],
+      "correct_option": "B",
+      "source_reference": "Digital Investigations and Forensic Analysis Slide.pdf, page/slide 1 [SHA-256 05530c3fb3cc4afcf6807be36e4114e9f27eda2406df7dad64cff0d3ad899d36]"
+    }
+  ]
+}

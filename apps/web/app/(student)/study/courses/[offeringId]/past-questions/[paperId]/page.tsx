@@ -6,10 +6,13 @@ import { ArrowLeft, Check, Circle, CircleCheck, Flag, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { KeyboardEvent, MouseEvent } from "react";
 import { useCourseOverview } from "@scholau/api/react";
-import papers from "@/data/past-papers.json";
+import paperData from "@/data/past-papers.json";
+import { isPaperAnswerPresent, isPaperQuestionScorable, isPaperAnswerCorrect, type PastPaper, type PaperAnswer } from "@scholau/core";
 import styles from "./exam.module.css";
 
-type Paper = (typeof papers)[number];
+const papers = paperData as PastPaper[];
+
+type Paper = PastPaper;
 
 export default function PastPaperExamPage() {
   const { offeringId, paperId } = useParams<{ offeringId: string; paperId: string }>();
@@ -29,7 +32,7 @@ export default function PastPaperExamPage() {
 }
 
 function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [answers, setAnswers] = useState<Record<number, PaperAnswer>>({});
   const [index, setIndex] = useState(0);
   const [ended, setEnded] = useState(false);
   const [confirmEnd, setConfirmEnd] = useState(false);
@@ -44,11 +47,11 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
   }, [ended, startedAt]);
 
   const question = paper.questions[index];
-  const answered = Object.keys(answers).length;
-  const scoredQuestions = paper.questions.filter(item => item.correct != null).length;
+  const answered = Object.values(answers).filter(isPaperAnswerPresent).length;
+  const scoredQuestions = paper.questions.filter(isPaperQuestionScorable).length;
   const remaining = paper.durationMinutes ? Math.max(0, paper.durationMinutes * 60 - elapsed) : null;
   const timeExpired = remaining === 0;
-  const score = paper.questions.reduce((total, item, questionIndex) => total + (item.correct != null && answers[questionIndex] === item.correct ? 1 : 0), 0);
+  const score = paper.questions.reduce((total, item, questionIndex) => total + (isPaperAnswerCorrect(item, answers[questionIndex]) ? 1 : 0), 0);
   const select = (questionIndex: number) => setIndex(Math.max(0, Math.min(paper.questions.length - 1, questionIndex)));
   const keyNav = (event: KeyboardEvent<HTMLButtonElement>, questionIndex: number) => {
     if (event.key === "ArrowRight") { event.preventDefault(); select(questionIndex + 1); }
@@ -59,10 +62,10 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
     <span className={styles.resultIcon}><Check size={25} /></span>
     <h2>Exam ended</h2>
     <p>{answered} of {paper.questions.length} answered · {formatTime(elapsed)}</p>
-    {scoredQuestions ? <><strong className={styles.score}>{score} / {scoredQuestions}</strong>{scoredQuestions < paper.questions.length ? <p>Only questions with a verified answer are included in the score.</p> : null}</> : <p>The source does not include a verified answer key, so this attempt was not graded.</p>}
+    {scoredQuestions ? <><strong className={styles.score}>{score} / {scoredQuestions}</strong>{scoredQuestions < paper.questions.length ? <p>Only objective questions with verified answers are included in the score. Written answers require self-assessment.</p> : null}</> : <p>This attempt has no automatically graded questions. Review the available solutions to assess your written answers.</p>}
     <div className={styles.resultActions}><button type="button" onClick={() => { setEnded(false); setShowResult(true); select(0); }}>Review answers</button><Link href={`/study/courses/${offeringId}/past-questions`}>Back to papers</Link></div>
   </section>;
-  if (!question) return <div className={styles.state}>This paper has no readable multiple-choice questions.</div>;
+  if (!question) return <div className={styles.state}>This paper has no readable questions.</div>;
   return <>
     <div className={styles.examBar}>
       <span className={styles.time}><Circle size={13} /> {remaining == null ? `Practice · ${formatTime(elapsed)}` : `Time left · ${formatTime(remaining)}`}</span>
@@ -73,17 +76,30 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
     <section className={styles.questionCard} aria-labelledby="question-prompt">
       <p className={styles.questionNumber}>QUESTION {String(index + 1).padStart(2, "0")}</p>
       <h2 id="question-prompt">{question.prompt}</h2>
-      <div className={styles.options} role="group" aria-label="Answer options">
+      {question.marks ? <p>{question.marks} marks · {question.type === "written" ? "Self-assessment" : ""}</p> : null}
+      {question.source ? <p className={styles.sourceNotice}>Source: {question.source.filename}, page/slide {question.source.page}</p> : null}
+      {question.type === "written" || question.type === "fill_in_gap" ? <div className={styles.writtenAnswer}>
+        <label htmlFor="paper-response">{question.type === "written" ? "Your answer" : "Complete the blank"}</label>
+        {question.type === "written" ? <textarea id="paper-response" rows={7} maxLength={20000} value={typeof answers[index] === "string" ? answers[index] : ""} disabled={timeExpired || showResult} onChange={event => setAnswers(previous => ({ ...previous, [index]: event.target.value }))} />
+          : <input id="paper-response" autoComplete="off" maxLength={1000} value={typeof answers[index] === "string" ? answers[index] : ""} disabled={timeExpired || showResult} onChange={event => setAnswers(previous => ({ ...previous, [index]: event.target.value }))} />}
+        {showResult && question.type === "fill_in_gap" && isPaperQuestionScorable(question) ? <p>{isPaperAnswerCorrect(question, answers[index]) ? "Correct" : "Incorrect"} · Accepted answer: {question.acceptedAnswers?.join(" / ")}</p> : null}
+      </div> : <div className={styles.options} role="group" aria-label="Answer options">
         {question.options.map((option, optionIndex) => {
           const selected = answers[index] === optionIndex;
-          const correct = showResult && paper.answerKeyAvailable && question.correct === optionIndex;
+          const correct = showResult && question.correct === optionIndex;
           const wrong = showResult && selected && question.correct != null && !correct;
           return <button key={`${index}-${optionIndex}`} type="button" className={styles.option} data-selected={selected || undefined} data-correct={correct || undefined} data-wrong={wrong || undefined} aria-pressed={selected} disabled={timeExpired || showResult} onClick={() => setAnswers(previous => ({ ...previous, [index]: optionIndex }))}>
             <span className={styles.optionLetter}>{String.fromCharCode(65 + optionIndex)}</span><span>{option}</span>{selected ? <CircleCheck className={styles.optionCheck} size={17} /> : null}
           </button>;
         })}
-      </div>
-      {showResult && question.correct != null ? <p className={styles.answerNotice}><Check size={16} /> Correct answer: {String.fromCharCode(65 + question.correct)}</p> : null}
+      </div>}
+      {showResult && question.type !== "written" && question.type !== "fill_in_gap" && question.correct != null ? <p className={styles.answerNotice}><Check size={16} /> Correct answer: {String.fromCharCode(65 + question.correct)}</p> : null}
+      {showResult && (question.solution || (question.type === "written" && question.rubric)) ? <div className={styles.solution}>
+        <h3>{question.solution?.provenance === "official" ? "Source-provided solution / marking guide" : "Study explanation (authored)"}</h3>
+        <p>{question.solution?.text}</p>
+        {question.type === "written" ? <><p>{question.rubric}</p><p>Compare your response with this guide. Written answers are not automatically graded.</p></> : null}
+        {question.solution?.source ? <small>{question.solution.source.filename}, page/slide {question.solution.source.page}</small> : null}
+      </div> : showResult && question.type === "written" ? <p>No verified solution is available. This written answer is not automatically graded.</p> : null}
       <nav className={styles.nextRow} aria-label="Question navigation">
         <button type="button" className={styles.previous} disabled={index === 0} onClick={() => select(index - 1)}>Previous</button>
         <button type="button" className={styles.next} onClick={() => select(index + 1)} disabled={index === paper.questions.length - 1}>Next <span aria-hidden>→</span></button>
@@ -91,9 +107,9 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
     </section>
     <section className={styles.questionMap} aria-label="All questions">
       <h2>Questions <span>{answered}/{paper.questions.length}</span></h2>
-      <ol>{paper.questions.map((_, questionIndex) => <li key={questionIndex}><button type="button" onClick={() => select(questionIndex)} onKeyDown={event => keyNav(event, questionIndex)} aria-label={`Question ${questionIndex + 1}${answers[questionIndex] != null ? ", answered" : ", unanswered"}`} aria-current={index === questionIndex ? "step" : undefined} data-answered={answers[questionIndex] != null || undefined}>{answers[questionIndex] != null ? <Check size={12} /> : questionIndex + 1}</button></li>)}</ol>
+      <ol>{paper.questions.map((_, questionIndex) => <li key={questionIndex}><button type="button" onClick={() => select(questionIndex)} onKeyDown={event => keyNav(event, questionIndex)} aria-label={`Question ${questionIndex + 1}${isPaperAnswerPresent(answers[questionIndex]) ? ", answered" : ", unanswered"}`} aria-current={index === questionIndex ? "step" : undefined} data-answered={isPaperAnswerPresent(answers[questionIndex]) || undefined}>{isPaperAnswerPresent(answers[questionIndex]) ? <Check size={12} /> : questionIndex + 1}</button></li>)}</ol>
     </section>
-    {confirmEnd ? <div className={styles.scrim} role="presentation" onMouseDown={(event: MouseEvent<HTMLDivElement>) => { if (event.target === event.currentTarget) setConfirmEnd(false); }}><section className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="end-title"><button className={styles.closeDialog} type="button" aria-label="Close" onClick={() => setConfirmEnd(false)}><X size={18} /></button><Flag size={20} /><h2 id="end-title">End this exam?</h2><p>{paper.answerKeyAvailable ? `${answered} of ${paper.questions.length} questions answered. You can review your answers before leaving.` : "This practice run is not graded because no answer key is provided."}</p><div><button type="button" className={styles.cancel} onClick={() => setConfirmEnd(false)}>Keep going</button><button type="button" className={styles.finish} onClick={end}>End exam</button></div></section></div> : null}
+    {confirmEnd ? <div className={styles.scrim} role="presentation" onMouseDown={(event: MouseEvent<HTMLDivElement>) => { if (event.target === event.currentTarget) setConfirmEnd(false); }}><section className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="end-title"><button className={styles.closeDialog} type="button" aria-label="Close" onClick={() => setConfirmEnd(false)}><X size={18} /></button><Flag size={20} /><h2 id="end-title">End this exam?</h2><p>{paper.answerKeyAvailable ? `${answered} of ${paper.questions.length} questions answered. You can review your answers before leaving.` : "Written answers require self-assessment. Only objective questions with verified answers receive an automatic score."}</p><div><button type="button" className={styles.cancel} onClick={() => setConfirmEnd(false)}>Keep going</button><button type="button" className={styles.finish} onClick={end}>End exam</button></div></section></div> : null}
   </>;
 }
 

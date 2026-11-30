@@ -1,0 +1,189 @@
+{
+  "course_code": "AUE-CSC 303",
+  "materials": [
+    {
+      "sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+      "object_key": "course-materials/e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04.pdf",
+      "filename": "E-COMMERCE CLASS ONE.pdf",
+      "bytes": 1880734
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-aue-csc-303-1",
+      "source_sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+      "title": "E-commerce participants and transactions",
+      "objective": "Classify the participants rather than the appearance of the storefront.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "E-commerce participants and transactions"
+        },
+        {
+          "type": "paragraph",
+          "text": "E-commerce supports buying, selling and exchanging business information electronically. Classifying a transaction by its participants distinguishes business-to-business from business-to-consumer activity. A website alone does not describe the complete process: ordering, payment, fulfilment and customer support also matter."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A wholesaler selling stock to a retailer is B2B. That retailer selling one item online to an individual customer is B2C."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Classify the participants rather than the appearance of the storefront."
+        },
+        {
+          "type": "checkpoint",
+          "question": "A manufacturer sells inventory online to a retailer. What model is this?",
+          "options": [
+            "B2C",
+            "C2C",
+            "A transaction with no business participant",
+            "B2B"
+          ],
+          "correct_index": 3,
+          "explanation": "Classify the participants rather than the appearance of the storefront."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on E-COMMERCE CLASS ONE.pdf, page/slide 4 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "E-COMMERCE CLASS ONE.pdf, page/slide 4 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]"
+    },
+    {
+      "logical_key": "computing-20261130-aue-csc-303-2",
+      "source_sha256": "e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04",
+      "title": "Electronic payments and trust",
+      "objective": "Track payment, order and delivery as related but distinct stages.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Electronic payments and trust"
+        },
+        {
+          "type": "paragraph",
+          "text": "Electronic payment enables value transfer in an online transaction, but a successful shop also needs reliable order records, fulfilment and customer communication. Security and trust affect adoption: protect transaction information, state charges clearly and confirm what the customer is purchasing. A payment confirmation and a delivery confirmation represent different events."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "A customer pays for a book online. The system records payment, creates the order and later updates dispatch status; payment alone is not proof of delivery."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Track payment, order and delivery as related but distinct stages."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which statement is correct after an online payment succeeds?",
+          "options": [
+            "Customer support is no longer needed",
+            "No transaction record is useful",
+            "The order still needs fulfilment",
+            "Delivery has necessarily occurred"
+          ],
+          "correct_index": 2,
+          "explanation": "Track payment, order and delivery as related but distinct stages."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on E-COMMERCE CLASS ONE.pdf, page/slide 5 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "E-COMMERCE CLASS ONE.pdf, page/slide 5 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "AUE-CSC 303",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-aue-csc-303-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "A manufacturer sells inventory online to a retailer. What model is this?",
+      "explanation": "Classify the participants rather than the appearance of the storefront. A wholesaler selling stock to a retailer is B2B. That retailer selling one item online to an individual customer is B2C.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "B2C"
+        },
+        {
+          "label": "B",
+          "body": "C2C"
+        },
+        {
+          "label": "C",
+          "body": "A transaction with no business participant"
+        },
+        {
+          "label": "D",
+          "body": "B2B"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "E-COMMERCE CLASS ONE.pdf, page/slide 4 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]"
+    },
+    {
+      "course_code": "AUE-CSC 303",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-aue-csc-303-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which statement is correct after an online payment succeeds?",
+      "explanation": "Track payment, order and delivery as related but distinct stages. A customer pays for a book online. The system records payment, creates the order and later updates dispatch status; payment alone is not proof of delivery.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Customer support is no longer needed"
+        },
+        {
+          "label": "B",
+          "body": "No transaction record is useful"
+        },
+        {
+          "label": "C",
+          "body": "The order still needs fulfilment"
+        },
+        {
+          "label": "D",
+          "body": "Delivery has necessarily occurred"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "E-COMMERCE CLASS ONE.pdf, page/slide 5 [SHA-256 e1337bbabf7d609e7809fed53368bad729ebe877f6a2cb1b41fe860309a03c04]"
+    }
+  ]
+}

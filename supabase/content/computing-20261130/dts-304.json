@@ -1,0 +1,189 @@
+{
+  "course_code": "DTS 304",
+  "materials": [
+    {
+      "sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+      "object_key": "course-materials/abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7.pptx",
+      "filename": "dbms class one.pptx",
+      "bytes": 439484
+    }
+  ],
+  "lessons": [
+    {
+      "logical_key": "computing-20261130-dts-304-1",
+      "source_sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+      "title": "Data, information and databases",
+      "objective": "Identify the facts and the decision the processed result supports.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Data, information and databases"
+        },
+        {
+          "type": "paragraph",
+          "text": "Data are recorded facts or representations. Information is data organised or processed to be meaningful for a decision. A database management system helps define, store, retrieve and manage related data. The distinction between raw data and useful information depends on context and processing, rather than the file extension."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "Individual sales amounts are data. A monthly sales total grouped by product provides information that a manager can use when planning stock."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Identify the facts and the decision the processed result supports."
+        },
+        {
+          "type": "checkpoint",
+          "question": "What best describes information?",
+          "options": [
+            "Any number without context",
+            "Only a printed document",
+            "An operating-system process",
+            "Data organised into a meaningful result"
+          ],
+          "correct_index": 3,
+          "explanation": "Identify the facts and the decision the processed result supports."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on dbms class one.pptx, page/slide 2 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "dbms class one.pptx, page/slide 2 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]"
+    },
+    {
+      "logical_key": "computing-20261130-dts-304-2",
+      "source_sha256": "abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7",
+      "title": "File systems and database management",
+      "objective": "Reduce uncontrolled duplication and enforce consistent updates.",
+      "estimated_minutes": 5,
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "File systems and database management"
+        },
+        {
+          "type": "paragraph",
+          "text": "Separate application files can duplicate the same facts and make updates inconsistent. A DBMS provides coordinated management of shared data and can enforce access and integrity rules. Central management does not eliminate all design problems: the data model and constraints still need to match the organisation."
+        },
+        {
+          "type": "callout",
+          "tone": "example",
+          "title": "Worked example",
+          "text": "If a student address is copied into three unrelated files, changing only one creates disagreement. A shared student record gives applications one managed source for that fact."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What to remember"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reduce uncontrolled duplication and enforce consistent updates."
+        },
+        {
+          "type": "checkpoint",
+          "question": "Which problem can uncontrolled duplicate records create?",
+          "options": [
+            "Automatic data encryption",
+            "A requirement that no data can be shared",
+            "Inconsistent values after updates",
+            "Guaranteed elimination of all errors"
+          ],
+          "correct_index": 2,
+          "explanation": "Reduce uncontrolled duplication and enforce consistent updates."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Source and adaptation",
+          "text": "Authored study explanation based on dbms class one.pptx, page/slide 3 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]. This is practice, not an examination paper."
+        }
+      ],
+      "source_reference": "dbms class one.pptx, page/slide 3 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]"
+    }
+  ],
+  "questions": [
+    {
+      "course_code": "DTS 304",
+      "topic": 1,
+      "logical_question_key": "computing-20261130-dts-304-1",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "What best describes information?",
+      "explanation": "Identify the facts and the decision the processed result supports. Individual sales amounts are data. A monthly sales total grouped by product provides information that a manager can use when planning stock.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Any number without context"
+        },
+        {
+          "label": "B",
+          "body": "Only a printed document"
+        },
+        {
+          "label": "C",
+          "body": "An operating-system process"
+        },
+        {
+          "label": "D",
+          "body": "Data organised into a meaningful result"
+        }
+      ],
+      "correct_option": "D",
+      "source_reference": "dbms class one.pptx, page/slide 2 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]"
+    },
+    {
+      "course_code": "DTS 304",
+      "topic": 2,
+      "logical_question_key": "computing-20261130-dts-304-2",
+      "pool": "learning",
+      "usage": [
+        "review",
+        "practice",
+        "mock"
+      ],
+      "difficulty": "beginner",
+      "prompt": "Which problem can uncontrolled duplicate records create?",
+      "explanation": "Reduce uncontrolled duplication and enforce consistent updates. If a student address is copied into three unrelated files, changing only one creates disagreement. A shared student record gives applications one managed source for that fact.",
+      "answer_format": "standard",
+      "options": [
+        {
+          "label": "A",
+          "body": "Automatic data encryption"
+        },
+        {
+          "label": "B",
+          "body": "A requirement that no data can be shared"
+        },
+        {
+          "label": "C",
+          "body": "Inconsistent values after updates"
+        },
+        {
+          "label": "D",
+          "body": "Guaranteed elimination of all errors"
+        }
+      ],
+      "correct_option": "C",
+      "source_reference": "dbms class one.pptx, page/slide 3 [SHA-256 abb75911aa71e53a278c4816540cacdc8369a485b32fe53520484934523ff6f7]"
+    }
+  ]
+}

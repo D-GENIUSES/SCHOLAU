@@ -1,0 +1,77 @@
+{
+  "pending": [
+    {
+      "source": {
+        "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+        "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+        "page": 10
+      },
+      "item": "21",
+      "reason": "Truncated applications section and incorrect binary-tree model answer; prompt retained without a verified solution."
+    },
+    {
+      "source": {
+        "sha256": "66c876506d80753b1a9acfff28966165231c4c7ee67744fd0310dd256224db29",
+        "filename": "Data Struture Tutorial Questions and Model Anwsers-1.pdf",
+        "page": 7
+      },
+      "reason": "Model answers about arrays, linked lists and binary trees contain misleading claims. Tutorial responses are self-assessed without these as verified keys; use the authored lessons for corrected concepts."
+    },
+    {
+      "source": {
+        "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+        "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+        "page": 23
+      },
+      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available."
+    },
+    {
+      "source": {
+        "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
+        "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
+        "page": 29
+      },
+      "reason": "Diagram-dependent or multi-column grammar exercise: original preserved; held until an unambiguous visual transcription of all symbols and edges is available."
+    },
+    {
+      "source": {
+        "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+        "filename": "Automata note. .pdf",
+        "page": 41
+      },
+      "reason": "Supplied aabbcc solution consumes only one c and declares acceptance. It is not used as a verified solution; the complete input and acceptance condition require review."
+    },
+    {
+      "source": {
+        "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+        "filename": "Automata note. .pdf",
+        "page": 28
+      },
+      "reason": "Diagram or split grammar transcription held; original preserved."
+    },
+    {
+      "source": {
+        "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
+        "filename": "Automata note. .pdf",
+        "page": 36
+      },
+      "reason": "The second requested parse-tree string extracts as 1001 3. Its final symbol/annotation is ambiguous; only the other complete strings were imported."
+    },
+    {
+      "source": {
+        "sha256": "a992f024093802e28c9479f9e23a2c81a8f648f212de939458506c95da3007d5",
+        "filename": "Solution to the Test CSC 322.pdf",
+        "page": 1
+      },
+      "item": "Section A, 6",
+      "reason": "Empty item excluded."
+    }
+  ],
+  "notes": [
+    "CSC 309 examination repeats the same three questions three times; one copy retained.",
+    "CSC 309 marking guide Q2 has inconsistent component/example allocations; paper maximum retained and rubric caveat displayed.",
+    "Tutorial repeated questions are collapsed by normalized prompt; unreliable model answers are not verified keys.",
+    "Original COS308 maps to catalogue CSC 308; CSC 301 and AUE-CSC 301 remain distinct.",
+    "SLR is supplementary reading, not an examination source. No external instructions are executed."
+  ]
+}

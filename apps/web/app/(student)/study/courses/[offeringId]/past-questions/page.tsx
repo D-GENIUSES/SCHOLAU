@@ -17,14 +17,6 @@ function paperYear(value: string): number | undefined {
   return match ? Number(match[1]) : undefined;
 }
 
-function roman(value: number) {
-  const digits: Array<[number, string]> = [[1000,"M"],[900,"CM"],[500,"D"],[400,"CD"],[100,"C"],[90,"XC"],[50,"L"],[40,"XL"],[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
-  let remaining = value;
-  let label = "";
-  for (const [amount, numeral] of digits) while (remaining >= amount) { label += numeral; remaining -= amount; }
-  return label;
-}
-
 export default function PastQuestionsPage() {
   const { offeringId } = useParams<{ offeringId: string }>();
   const overview = useCourseOverview(offeringId);
@@ -56,21 +48,21 @@ export default function PastQuestionsPage() {
       {yearGroups.map(group => <section className={styles.paperSection} key={group.year} aria-labelledby={`year-${group.year}`}>
         <h2 id={`year-${group.year}`}>{group.year}</h2><ul className={styles.list}>{group.rows.map(row => <PaperRow key={row.key} row={row} />)}</ul>
       </section>)}
-      {undatedPast.length ? <NumberedRows title="Past Questions" rows={undatedPast} courseCode={courseCode} offeringId={offeringId} /> : null}
-      {practiceSets.length ? <NumberedRows title="Practice" rows={practiceSets.map(paper => ({ key: paper.id, title: paper.title, href: `/study/courses/${offeringId}/past-questions/${paper.id}` }))} courseCode={courseCode} offeringId={offeringId} /> : null}
+      {undatedPast.length ? <PaperSection title="Past Questions" rows={undatedPast} offeringId={offeringId} /> : null}
+      {practiceSets.length ? <PaperSection title="Practice" rows={practiceSets.map(paper => ({ key: paper.id, title: paper.title, href: `/study/courses/${offeringId}/past-questions/${paper.id}` }))} offeringId={offeringId} /> : null}
     </div> : null}
     {!overview.isPending && !overview.isError && !hasContent ? <div className={styles.empty}><FileQuestion size={27} aria-hidden="true" /><strong>No past questions published yet</strong><p>Question sets will appear here when they are available for this course.</p></div> : null}
   </main>;
 }
 
-function NumberedRows({ title, rows, courseCode, offeringId }: { title: "Past Questions" | "Practice"; rows: PaperRow[]; courseCode?: string; offeringId: string }) {
-  return <section className={styles.paperSection} aria-labelledby={`group-${title.replaceAll(" ", "-")}`}><h2 id={`group-${title.replaceAll(" ", "-")}`}>{title}</h2><ul className={styles.list}>{rows.map((row, index) => <PaperRow key={row.key} row={{ ...row, href: `/study/courses/${offeringId}/past-questions/${row.key}` }} label={`${title === "Practice" ? "Practice" : "Past Questions"} ${roman(index + 1)}${courseCode ? ` ${courseCode}` : ""}`} />)}</ul></section>;
+function PaperSection({ title, rows, offeringId }: { title: "Past Questions" | "Practice"; rows: PaperRow[]; offeringId: string }) {
+  return <section className={styles.paperSection} aria-labelledby={`group-${title.replaceAll(" ", "-")}`}><h2 id={`group-${title.replaceAll(" ", "-")}`}>{title}</h2><ul className={styles.list}>{rows.map(row => <PaperRow key={row.key} row={{ ...row, href: `/study/courses/${offeringId}/past-questions/${row.key}` }} />)}</ul></section>;
 }
 
-function PaperRow({ row, label }: { row: PaperRow; label?: string }) {
+function PaperRow({ row }: { row: PaperRow }) {
   return <li><Link className={styles.card} href={row.href}>
     <span className={styles.icon}><FileQuestion size={20} strokeWidth={1.6} aria-hidden="true" /></span>
-    <span className={styles.title}>{label ?? row.title}</span>
+    <span className={styles.title}>{row.title}</span>
     <ChevronRight className={styles.chevron} size={24} strokeWidth={1.7} aria-hidden="true" />
   </Link></li>;
 }
