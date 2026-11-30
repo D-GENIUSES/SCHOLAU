@@ -4,6 +4,7 @@ import test from "node:test";
 import ts from "typescript";
 import sharp from "sharp";
 import React from "react";
+import * as icons from "lucide-react";
 import * as jsx from "react/jsx-runtime";
 import { renderToStaticMarkup } from "react-dom/server";
 import { NextRequest, NextResponse } from "next/server.js";
@@ -83,11 +84,19 @@ const { Avatar } = load("../components/ui/avatar.tsx", {
 const { OnlineAvatar } = load("../components/ui/online-avatar.tsx", { "react/jsx-runtime": jsx, "@/components/ui/avatar": { Avatar } });
 const medal = load("../components/leaderboard/podium-medal.tsx", { react: React, "react/jsx-runtime": jsx });
 const { LeaderboardList } = load("../components/leaderboard/leaderboard-list.tsx", {
+  "lucide-react": icons,
   "react/jsx-runtime": jsx,
   "next/link": { __esModule: true, default: ({children,...props}) => React.createElement("a",props,children) },
   "@scholau/core": { formatNumber: String, formatXp: n => `${n} XP` },
   "@/components/ui/online-avatar": { OnlineAvatar }, "@/lib/utils": { cn: (...names) => names.filter(Boolean).join(" ") },
   "./podium-medal": medal,
+});
+test("the 88px profile portrait requests the supported 192px photo rendition", () => {
+  const html = renderToStaticMarkup(React.createElement(Avatar, { name: "Profile owner", path, size: 88, eager: true }));
+  assert.match(html, /size=192/);
+  assert.doesNotMatch(html, /size=176/);
+  assert.match(html, /width="88"/);
+  assert.match(html, /loading="eager"/);
 });
 test("ranking starts ten avatars immediately, prioritizes only the podium and numbers the medals", () => {
   const rows = Array.from({length:20},(_,i)=>({user_id:String(i),rank:i+1,display_name:`Student ${i+1}`,avatar_path:path,xp_total:100-i,is_me:false}));
