@@ -11,7 +11,7 @@ export function ArrowPathBoard({ level, state, move }: { level: PuzzleLevel; sta
   return <div className="arrow-path-game">
     <div className="arrow-path-viewport" role="group" aria-label="Arrow paths board" style={{width:`min(100%, ${360*(level.width+.7)/(height+.7)+20}px)`}}>
       <svg className="arrow-path-art" viewBox={`-0.35 -0.35 ${level.width+0.7} ${height+0.7}`} style={{width:`${zoom*100}%`,maxWidth:"none"}} aria-label="Tap a whole arrow path to slide it out">
-        <defs><marker id={marker} viewBox="0 0 6 6" refX="4.7" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="context-stroke" /></marker></defs>
+        <defs><marker id={marker} viewBox="0 0 6 6" refX="4.7" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#30291e" /></marker></defs>
         {level.paths!.map((points,index)=>{
           if(removed.has(index))return null;
           const coordinates=points.map((point): [number, number]=>[point%level.width+.5,Math.floor(point/level.width)+.5]);

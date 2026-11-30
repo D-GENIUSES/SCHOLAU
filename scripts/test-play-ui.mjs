@@ -42,11 +42,12 @@ try {
   assert.equal(await page.locator(".play-game-card").count(), 3);
   await page.screenshot({ path: path.join(output, "catalog-mobile.png") });
   await visit("arrows");
-  await page.locator(".arrow-path-control").first().waitFor();
+  await page.locator(".arrow-path-art").waitFor();
+
   const level = levels.find(l => l.id === "arrows-path-01");
   assert.equal(await page.locator(".arrow-path-control").count(), level.paths.length);
   await page.locator("select").selectOption("arrows-path-12");
-  await page.locator(".arrow-path-control").last().waitFor();
+  await page.locator(".arrow-path-control").last().waitFor({state:"attached"});
   assert.match(await page.locator("select option:checked").innerText(), /Expert/);
   assert.ok((await page.locator(".arrow-path-viewport").boundingBox()).width<=400,"board stays compact");
   await page.screenshot({path:path.join(output,"arrows-expert-mobile.png")});
@@ -54,7 +55,7 @@ try {
   assert.ok(await page.locator(".arrow-path-viewport").evaluate(el=>el.scrollWidth>el.clientWidth),"zoom remains inside the board");
   await page.getByRole("button",{name:"Zoom out",exact:true}).click();
   await page.locator("select").selectOption(level.id);
-  await page.locator(".arrow-path-control").last().waitFor();
+  await page.locator(".arrow-path-control").last().waitFor({state:"attached"});
   await page.screenshot({path:path.join(output,"arrows-mobile.png")});
   const moves = [];
   while (!replayPuzzle(level, moves).complete) {

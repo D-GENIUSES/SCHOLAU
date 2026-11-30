@@ -63,3 +63,20 @@ anonymous RPC execution denied and direct authenticated table writes denied.
 Other pending quiz/league migrations were excluded. Future deployments of older
 pending migrations must review the CLI migration plan and any `--include-all`
 requirement; they were not silently applied as part of Play.
+
+## Winding arrow paths
+
+The reference-matching update uses individual continuous arrow paths, not maze
+walls or square arrow tiles. Every tap removes one entire path when the ray
+ahead of its tip is clear. TypeScript and PostgreSQL check the same occupied
+cells. Published v1/v2 levels and runs remain archived; v3 levels use new IDs,
+`height` and `paths` data. The 12 new levels progress from 8 arrows / 9 bends /
+dependency depth 2 to 29 arrows / 83 bends / depth 5. Generation and tests assert
+increasing arrow counts, nondecreasing bends and nondecreasing dependency depth.
+
+The interface uses a plain cream SVG board with thin dark strokes, a 400 px
+column and a board viewport capped at 380 px high. Dense boards have optional
+zoom contained inside the viewport. Each path supports mouse, touch and keyboard.
+The server derives completion by replaying full-path removals; previous safety,
+ownership, retry and XP boundaries are preserved. Migration versions 00201 and
+00300 are unique alongside the existing 00200 league migration.

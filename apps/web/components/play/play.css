@@ -190,7 +190,7 @@
 .arrow-path-viewport{margin-inline:auto;width:100%;max-height:380px;overflow:auto;background:#f4ecd9;border-radius:14px;padding:10px;scrollbar-width:thin}
 .arrow-path-art{display:block;max-height:none;aspect-ratio:auto}
 .arrow-path-control{cursor:pointer;outline:none;color:#30291e}
-.arrow-path-line{fill:none;stroke:currentColor;stroke-width:.085;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.arrow-path-line{fill:none;stroke:currentColor;stroke-width:.055;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 .arrow-path-hit{fill:none;stroke:transparent;stroke-width:.65;stroke-linecap:round;stroke-linejoin:round;pointer-events:stroke}
 .arrow-path-control:hover,.arrow-path-control:focus-visible{color:#cf941c}
 .arrow-path-control:focus-visible .arrow-path-line{stroke-width:.14}
