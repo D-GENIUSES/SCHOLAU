@@ -46,15 +46,15 @@ try {
 
   const level = levels.find(l => l.id === "arrows-path-01");
   assert.equal(await page.locator(".arrow-path-control").count(), level.paths.length);
-  await page.locator("select").selectOption("arrows-path-12");
+  await page.goto(`${origin}/design-preview/play?game=arrows&level=arrows-path-12`, {waitUntil:"networkidle"});
   await page.locator(".arrow-path-control").last().waitFor({state:"attached"});
-  assert.match(await page.locator("select option:checked").innerText(), /Expert/);
+  assert.match(await page.locator(".arrow-topbar h1").innerText(), /Level 12/);
   assert.ok((await page.locator(".arrow-path-viewport").boundingBox()).width<=400,"board stays compact");
   await page.screenshot({path:path.join(output,"arrows-expert-mobile.png")});
   await page.getByRole("button",{name:"Zoom in",exact:true}).click();
   assert.ok(await page.locator(".arrow-path-viewport").evaluate(el=>el.scrollWidth>el.clientWidth),"zoom remains inside the board");
   await page.getByRole("button",{name:"Zoom out",exact:true}).click();
-  await page.locator("select").selectOption(level.id);
+  await visit("arrows");
   await page.locator(".arrow-path-control").last().waitFor({state:"attached"});
   await page.screenshot({path:path.join(output,"arrows-mobile.png")});
   const moves = [];
@@ -81,7 +81,10 @@ try {
       await page.waitForFunction(count=>document.querySelectorAll(".arrow-path-control").length===count,level.paths.length-1);
     }
   }
-  await page.getByText("Result verified and saved", { exact: true }).waitFor();
+  await page.getByRole("heading", { name: "Fantastic!" }).waitFor();
+  await page.screenshot({path:path.join(output,"arrows-win-mobile.png")});
+  await page.getByRole("button", { name: "Next level", exact:true }).click();
+  await page.getByRole("heading", {name:"Level 2",exact:true}).waitFor();
   await visit("pairs");
   await page.locator(".puzzle-cell").first().waitFor();
   await page.screenshot({ path: path.join(output, "pairs-mobile.png") });

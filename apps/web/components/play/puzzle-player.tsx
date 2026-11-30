@@ -8,12 +8,13 @@ import { replayPuzzle, type PuzzleGame, type PuzzleLevel, type PuzzleRun } from 
 import { Button } from "@/components/ui/button";
 import "./play.css";
 import { ArrowPathBoard } from "./arrow-path-board";
+import { ArrowGameChrome, useArrowSound } from "./arrow-game-chrome";
 
 const symbols = ["●", "▲", "◆", "★", "☀", "♥"];
 const directions = ["↑", "→", "↓", "←"];
 const names = ["up", "right", "down", "left"];
 const storageKey = (user: string, level: string) => `scholau:puzzle:v1:${user}:${level}`;
-type LocalRun = PuzzleRun & { replaces_id?: string };
+type LocalRun = PuzzleRun & { replaces_id?: string; mistakes?: number };
 const mazeDirections = [
   { dx: 0, dy: -1, opposite: 2 },
   { dx: 1, dy: 0, opposite: 3 },
@@ -95,10 +96,12 @@ export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame;
   if (!level) return <div className="puzzle-shell"><Link href="/battles">← Play</Link><p>This game is not available yet.</p></div>;
   const nextLevel = levels[levels.indexOf(level) + 1];
   return <div className={`puzzle-shell${game === "arrows" ? " puzzle-shell--arrows" : ""}`}>
+    {game !== "arrows" && <>
     <div className="puzzle-toolbar"><Link href="/battles" className="text-sm text-brand-primary">← Play</Link><span className="text-xs text-ink-muted">Solo · No XP</span></div>
     <header><h1 className="text-xl font-semibold">{game === "arrows" ? "Arrows" : "Pairs"}</h1><p className="text-xs text-ink-muted">{game === "arrows" ? "Tap an arrow with a clear path ahead." : "Turn over two cards. Find all six matching pairs."}</p></header>
     <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{game === "arrows" ? ` · ${arrowDifficulty(l.ordinal)}` : ""}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
     {game !== "arrows" && library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
+    </>}
     <Game key={level.id} level={level} userId={userId} cloud={library.data.runs.find(r => r.level_id === level.id)} hasNext={Boolean(nextLevel)} next={() => { if (nextLevel) setSelected(nextLevel.id); }} />
   </div>;
 }
@@ -144,6 +147,8 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
   const [notice, setNotice] = useState("");
   const [paused, setPaused] = useState(false);
   const [revealed, setRevealed] = useState<number[]>([]);
+  const [hint, setHint] = useState<number>();
+  const sound = useArrowSound();
   const latest = useRef<LocalRun | null>(null);
   const queue = useRef<Promise<void>>(Promise.resolve());
   const stopped = useRef(false);
@@ -221,14 +226,14 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
     if (run && !run.completed && run.moves.length && !window.confirm("Restart this level? Your current board will be replaced.")) return;
     void sync();
     stopped.current = false;
-    setPaused(false); setNotice(""); setRevealed([]);
+    setPaused(false); setNotice(""); setRevealed([]); setHint(undefined);
     if (revealTimer.current) clearTimeout(revealTimer.current);
     persist({ id: newRequestKey(), level_id: level.id, moves: [], completed: false, replaces_id: run?.id });
   }
   if (!run) return <p className="puzzle-status">{status}</p>;
   const state = replayPuzzle(level, run.moves);
   function move(index: number) {
-    if (!run || paused || stopped.current || revealed.length || state.complete) return;
+    if (!run || paused || stopped.current || revealed.length || state.complete || (level.game === "arrows" && (run.mistakes ?? 0) >= 3)) return false;
     try {
       const moves = [...run.moves, index];
       const result = replayPuzzle(level, moves);
@@ -236,13 +241,29 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
         setRevealed([state.open, index]);
         revealTimer.current = setTimeout(() => setRevealed([]), 750);
       }
-      setNotice("");
+      setNotice(""); setHint(undefined);
+      if (level.game === "arrows") sound.play(result.complete ? "clear" : "tap");
       persist({ ...run, moves, completed: result.complete });
-    } catch (error) { setNotice(error instanceof Error ? error.message : "Try another cell."); }
+      return true;
+    } catch (error) {
+      if (level.game === "arrows") {
+        persist({ ...run, mistakes: Math.min(3, (run.mistakes ?? 0) + 1) });
+        setNotice("That path is blocked. Try an outward-facing arrow.");
+      } else setNotice(error instanceof Error ? error.message : "Try another cell.");
+      return false;
+    }
   }
+  if (level.game === "arrows") return <ArrowGameChrome level={level} remaining={level.cells.length - state.removed.length} lives={Math.max(0, 3 - (run.mistakes ?? 0))} complete={state.complete} paused={paused} status={notice || (/pending|unavailable|conflict/i.test(status) ? status : "")} hasNext={hasNext} next={next} restart={restart} pause={() => { setPaused(!paused); void sync(); }} muted={sound.muted} toggleSound={sound.toggle} hint={() => {
+    for (let index = 0; index < level.cells.length; index++) {
+      if (state.removed.includes(index)) continue;
+      try { replayPuzzle(level, [...run.moves, index]); setHint(index); setNotice("Try the highlighted arrow."); break; } catch { /* Keep looking for a clear exit. */ }
+    }
+  }}>
+    {level.version >= 3 ? <ArrowPathBoard level={level} state={state} move={move} hint={hint} disabled={paused || /conflict/i.test(status) || state.complete || (run.mistakes ?? 0) >= 3} /> : <ArrowMazeBoard level={level} state={state} move={move} />}
+  </ArrowGameChrome>;
   return <>
-    <div className="puzzle-toolbar">{level.game !== "arrows" && <span className="text-xs text-ink-muted">Level {level.ordinal}</span>}<span className="text-xs text-ink-muted">{level.game === "pairs" ? `${Math.floor(run.moves.length / 2)} moves` : `${level.cells.length - state.removed.length} arrows left`}</span><Button size="sm" variant="ghost" onClick={() => { setPaused(!paused); void sync(); }} disabled={state.complete}>{paused ? "Continue" : "Pause"}</Button></div>
-    {paused ? <div className="puzzle-result"><p className="text-sm">Take your time. Your game is saved.</p><Button onClick={() => setPaused(false)}>Continue</Button></div> : level.game === "arrows" && level.version >= 3 ? <ArrowPathBoard level={level} state={state} move={move} /> : level.game === "arrows" ? <ArrowMazeBoard level={level} state={state} move={move} /> : <div className="puzzle-board" style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
+    <div className="puzzle-toolbar"><span className="text-xs text-ink-muted">Level {level.ordinal}</span><span className="text-xs text-ink-muted">{level.game === "pairs" ? `${Math.floor(run.moves.length / 2)} moves` : `${level.cells.length - state.removed.length} arrows left`}</span><Button size="sm" variant="ghost" onClick={() => { setPaused(!paused); void sync(); }} disabled={state.complete}>{paused ? "Continue" : "Pause"}</Button></div>
+    {paused ? <div className="puzzle-result"><p className="text-sm">Take your time. Your game is saved.</p><Button onClick={() => setPaused(false)}>Continue</Button></div> : <div className="puzzle-board" style={{ gridTemplateColumns: `repeat(${level.width}, minmax(0, 1fr))` }} aria-label="Pairs board">
       {level.cells.map((cell, i) => {
         const matched = state.matched.includes(i);
         const faceUp = matched || state.open === i || revealed.includes(i);
