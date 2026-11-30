@@ -14,6 +14,6 @@ export const studentNav = [
 
 export function isActive(pathname: string, href: string) {
   if (href === "/study" && /^\/(classrooms|courses|course-quizzes)(\/|$)/.test(pathname)) return true;
-  if (href === "/battles" && (pathname.startsWith("/play/") || ["/leaderboard", "/social"].includes(pathname))) return true;
+  if (href === "/battles" && (pathname.startsWith("/play/") || pathname === "/social")) return true;
   return pathname === href || pathname.startsWith(`${href}/`);
 }

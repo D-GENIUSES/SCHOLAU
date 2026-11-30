@@ -29,7 +29,6 @@ function PlayCatalogContent({ userId }: { userId: string }) {
       return <Link key={run.id} href={`/play/${level.game}?level=${level.id}`} prefetch={false} className="play-quiet-link">Continue {level.game === "arrows" ? "Arrows" : "Pairs"} · Level {level.ordinal}<ChevronRight size={16} /></Link>;
     })}
     {library.isError && <p className="text-xs text-ink-muted">Puzzles are temporarily unavailable. Battles are still available. <button className="underline" onClick={() => void library.refetch()}>Retry</button></p>}
-    <Link href="/leaderboard" className="play-quiet-link">Leaderboard <ChevronRight size={16} /></Link>
     <Link href="/social" className="play-quiet-link">Friends <ChevronRight size={16} /></Link>
   </div>;
 }
