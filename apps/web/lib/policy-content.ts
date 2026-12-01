@@ -46,39 +46,136 @@ export const privacySections: PolicySection[] = [
   ] }
 ];
 
+export const termsIntro = "Welcome to ScholAU. These Terms of Use explain how you may use our website, learning accounts and related services, and how we handle information connected with your use. “ScholAU”, “we”, “us” and “our” refer to the ScholAU service, and “you” refers to its users.";
+export const termsEffectiveDate = "30 November 2026";
+export const termsContact = "info@scholau.com";
+
 export const termsSections: PolicySection[] = [
-  { id: "agreement", title: "1. Using SCHOLAU", paragraphs: [
-    "These terms explain the rules for using SCHOLAU. Registration requires you to accept the displayed version. Our Privacy Policy explains how we handle your information. For help, email johnnwaokolo01@gmail.com."
-  ] },
-  { id: "eligibility", title: "2. Accounts and eligibility", paragraphs: [
-    "Give accurate account and academic details, use an email you control and keep your password safe. Do not share accounts, impersonate someone else or access another person’s records. Tell support if you suspect misuse.",
-    "Registration for students under 18 is currently closed. When available, it will require verified parent or guardian consent and an age-appropriate review before account creation. A pending request or a student’s declaration is not guardian approval.",
-    "Some features require email verification, matching enrollment or an approved role. Lecturer access requires a separate review; confirming an email does not grant teaching privileges."
-  ] },
-  { id: "conduct", title: "3. Keep it fair and respectful", paragraphs: [
-    "Use SCHOLAU lawfully and respect other users. Do not harass others, share their private information, upload harmful software or interfere with the service.",
-    "Do not cheat, automate answers, manipulate XP or rankings, exploit security weaknesses or bypass access restrictions. Follow your institution’s academic-integrity rules, including restrictions during exams. Report errors and abuse through the available controls."
-  ] },
-  { id: "education", title: "4. Learning and rewards", paragraphs: [
-    "SCHOLAU provides study materials, practice, feedback and competitions. Content may contain mistakes or differ from your curriculum, so check important information against official course materials. We do not guarantee grades, admission or examination success. University names do not imply endorsement.",
-    "XP, streaks, badges and rankings are learning indicators. They have no stated cash value and are not official academic awards. Do not sell or trade accounts or rewards. Connection problems and incomplete battles can affect results. We may investigate cheating and correct unfair or mistaken results."
-  ] },
-  { id: "content", title: "5. Content and ownership", paragraphs: [
-    "Respect the rights of SCHOLAU and other content owners. Use materials for personal learning or authorized teaching. Do not redistribute restricted content or claim someone else’s work as your own. Rights and exceptions provided by law still apply.",
-    "You keep your rights in content you submit. You give SCHOLAU permission to host, display and process it as needed to provide, review and secure the service. Only submit material you have permission to share. Shared teaching content may remain after account deletion with your personal attribution removed, subject to applicable rights and removal requests.",
-    "To report copyright concerns, email johnnwaokolo01@gmail.com with the content location, your rights and contact details."
-  ] },
-  { id: "moderation", title: "6. Restrictions and account deletion", paragraphs: [
-    "We may restrict or close accounts to address rule violations, security issues or legal requirements. Where appropriate, we will explain why and let you ask support to review the decision. Urgent situations may require immediate action.",
-    "You can stop using SCHOLAU at any time. Request account deletion through Profile → Settings → Security or email support. Support processes the request after verification. Our Privacy Policy explains what is deleted and what may need to be kept."
-  ] },
-  { id: "availability", title: "7. Availability and responsibility", paragraphs: [
-    "Features and content may change or be unavailable because of maintenance, connectivity or other operational needs. We do not promise uninterrupted access or materials for every course. We will give reasonable notice of major changes where possible. Other services have their own terms and privacy policies.",
-    "We will take the care required by law. Where the law allows, we are not responsible for losses we could not reasonably foresee or for events for which we are not legally responsible. Nothing in these terms removes rights or liability that cannot legally be excluded, including consumer and data-protection rights.",
-    "These terms do not create payment or subscription obligations. Any future paid offer will explain its price and conditions before purchase."
-  ] },
-  { id: "law", title: "8. Questions and changes", paragraphs: [
-    "Nigerian law applies, along with any mandatory protections available to you. Contact johnnwaokolo01@gmail.com about questions or disputes. You can still contact a regulator or use the courts and other lawful remedies.",
-    "We will identify updates, give appropriate notice of important changes and ask for fresh acceptance where required. These terms remain a draft under review and have no effective date."
-  ] }
+  {
+    "id": "acceptance-of-these-terms",
+    "title": "1. Acceptance of these terms",
+    "paragraphs": [
+      "By creating an account or using ScholAU, you agree to these terms. If you do not agree, please stop using the service. Our Privacy Policy provides further information about personal data and your choices. Accepting these terms does not give consent for unrelated uses of your information."
+    ]
+  },
+  {
+    "id": "your-account",
+    "title": "2. Your account",
+    "paragraphs": [
+      "Provide accurate account and academic details, use an email address you control and keep your sign-in details secure. Do not share or sell your account, impersonate another person or access information you are not authorised to view. Contact info@scholau.com if you suspect unauthorised access.",
+      "Some features require email verification, a matching academic profile or an approved role. Lecturer access is subject to review. You must have the authority and any permission required to use the service and submit information or materials."
+    ]
+  },
+  {
+    "id": "learning-on-scholau",
+    "title": "3. Learning on ScholAU",
+    "paragraphs": [
+      "ScholAU provides curriculum-based resources, lessons, practice questions, assessments, progress tracking and competitive learning activities. Available content depends on your academic profile, access permissions and published course material.",
+      "ScholAU supports independent study. It does not replace official teaching, examinations or institutional advice. Materials may contain errors or differ from your current curriculum. Check important information against official course materials. We do not guarantee grades, admission or examination success. University names and course titles do not imply affiliation or endorsement."
+    ]
+  },
+  {
+    "id": "information-we-collect",
+    "title": "4. Information we collect",
+    "paragraphs": [
+      "Account and profile information. Your email address, username, display name, optional profile photo, account preferences and records of acceptance of our terms. Our authentication provider manages sign-in credentials.",
+      "Academic information. Your selected university, programme, level, semester and courses, so that the platform can organise relevant learning content.",
+      "Learning and competition activity. Lesson progress, quiz answers, attempts, scores, XP, streaks, rewards, battle invitations and results, and friend connections used by social features.",
+      "Information you submit. Lecturer applications, teaching materials, support messages, feedback and reports, together with information needed to review or respond to them.",
+      "Technical and preference information. Notification settings, push subscriptions when enabled, browser and device details, IP addresses and operational or security logs processed by our service providers. Cookies and browser storage support sign-in, preferences and caching.",
+      "Google sign-in information. If you choose Google sign-in, we receive your account identifier, email address, name and profile picture through our authentication provider. We do not receive your Google password or request access to Gmail, Drive, calendars or contacts."
+    ]
+  },
+  {
+    "id": "why-we-collect-and-use-information",
+    "title": "5. Why we collect and use information",
+    "paragraphs": [
+      "We use information to create and secure accounts, match learning resources to academic profiles, save progress, deliver assessments and feedback, run battles and rankings, and support social features.",
+      "We also use it to review lecturer applications and submitted content, respond to support requests, deliver service notices and enabled notifications, investigate abuse, correct errors and meet applicable obligations.",
+      "We use the appropriate basis for each activity, including providing the service, protecting its security, meeting obligations or obtaining consent where needed. Optional notifications require your permission. We do not sell personal information. We do not use Google account information for advertising or AI model training."
+    ]
+  },
+  {
+    "id": "information-visibility-and-service-providers",
+    "title": "6. Information visibility and service providers",
+    "paragraphs": [
+      "Your username, display name, profile picture, XP and relevant competition results may be visible to other users through profiles, friendships, battles and rankings. Available leaderboard settings let you adjust leaderboard visibility, but do not remove your identity from friendships or battle history. Your email address is not a public leaderboard field.",
+      "Approved lecturers and authorised administrators may access information needed for their assigned roles, course activities, support and account management.",
+      "We use service providers to operate accounts, databases, hosting, storage, email and notifications. These include Supabase, Vercel and Cloudflare R2. Information may be processed outside your country. We may disclose information where required to meet obligations, address abuse or protect users and the service. Contact us for more information about data handling and safeguards."
+    ]
+  },
+  {
+    "id": "your-choices-security-and-account-deletion",
+    "title": "7. Your choices, security and account deletion",
+    "paragraphs": [
+      "You can update available profile settings and manage notification and leaderboard preferences. You can also request access to, correction of, a copy of or deletion of your information, or raise concerns about its use, by emailing info@scholau.com. We may verify your identity before acting on a request.",
+      "To request account deletion, use Profile > Settings > Security > Request account deletion, or email us. Deletion is support-assisted and is not immediate. We remove personal account and activity records and handle associated stored files. Shared teaching content and other users' records may remain without your personal attribution, subject to applicable rights and removal requests.",
+      "We keep information for as long as needed to provide the service and handle security, disputes or other applicable obligations. Backup copies may remain temporarily until the provider's backup cycle expires. We use access controls and restricted administrative access, but no online service can guarantee complete security.",
+      "You can manage cookies and site storage in your browser. Blocking essential storage may prevent features from working. Disconnecting Google sign-in stops future authorisation but does not delete your ScholAU account. Sign out when using shared devices."
+    ]
+  },
+  {
+    "id": "acceptable-use-and-fair-competition",
+    "title": "8. Acceptable use and fair competition",
+    "paragraphs": [
+      "Use ScholAU lawfully and respectfully. Do not harass others, share private information without permission, upload malicious software, distribute unlawful content or disrupt the platform.",
+      "Do not cheat, automate answers, manipulate XP or rankings, exploit vulnerabilities or bypass access controls. Follow your institution's academic-integrity rules, including restrictions during examinations. Report suspected errors, security issues and abuse to info@scholau.com.",
+      "XP, streaks, badges and rankings are learning indicators, not official academic qualifications or cash rewards. Do not sell or trade accounts or rewards. We may investigate suspicious activity and correct mistaken or unfair results. Connectivity problems and incomplete battles can affect outcomes."
+    ]
+  },
+  {
+    "id": "content-and-intellectual-property",
+    "title": "9. Content and intellectual property",
+    "paragraphs": [
+      "ScholAU and its content providers retain their rights in the platform, branding and learning materials. You may use content for personal study or authorised teaching. Do not redistribute restricted materials, sell access or claim another person's work as your own. Applicable rights and permitted uses remain available.",
+      "You retain your rights in content you submit. You permit ScholAU to host, store, display and process that content as needed to provide, review and secure the service. Submit only material you have permission to share. This permission does not transfer ownership of your work to ScholAU.",
+      "To report a copyright concern, email info@scholau.com with the content location, a description of your rights and your contact details."
+    ]
+  },
+  {
+    "id": "restrictions-and-account-closure",
+    "title": "10. Restrictions and account closure",
+    "paragraphs": [
+      "We may remove content or restrict, suspend or close accounts to address violations of these terms, security threats or applicable obligations. Where appropriate, we will explain the reason and allow you to request a review through info@scholau.com. Urgent situations may require immediate action.",
+      "You may stop using ScholAU at any time. Closing or deleting an account does not remove obligations or rights that arose before closure."
+    ]
+  },
+  {
+    "id": "availability-and-changes-to-the-service",
+    "title": "11. Availability and changes to the service",
+    "paragraphs": [
+      "Features and content may change or become unavailable due to maintenance, connectivity or other operational needs. We do not guarantee uninterrupted access, compatibility with every device or content for every course. We will provide reasonable notice of significant changes where possible.",
+      "Third-party websites and services have their own terms and privacy practices. Review those terms when using their services."
+    ]
+  },
+  {
+    "id": "paid-features",
+    "title": "12. Paid features",
+    "paragraphs": [
+      "These terms do not create a payment or subscription obligation. If we offer paid features, the price, included benefits, billing arrangements, cancellation process and applicable refund conditions will be presented before purchase. A purchase requires your separate agreement to the displayed offer. Your mandatory consumer rights remain unaffected."
+    ]
+  },
+  {
+    "id": "responsibility",
+    "title": "13. Responsibility",
+    "paragraphs": [
+      "We will take the care required of us in providing the service. To the extent permitted, we are not responsible for losses we could not reasonably foresee or events for which we are not legally responsible.",
+      "Nothing in these terms excludes responsibility that cannot be excluded or limits rights and remedies that must remain available to you. You remain responsible for your conduct, the materials you submit and compliance with your institution's study and examination rules."
+    ]
+  },
+  {
+    "id": "updates-to-these-terms",
+    "title": "14. Updates to these terms",
+    "paragraphs": [
+      "We may update these terms as the service develops. We will publish the revised terms with an updated effective date and give appropriate notice of material changes. Where renewed acceptance or consent is required, we will ask for it before applying the relevant change. You may stop using the service if you do not agree to revised terms."
+    ]
+  },
+  {
+    "id": "contact-and-concerns",
+    "title": "15. Contact and concerns",
+    "paragraphs": [
+      "For account support, privacy requests, content concerns, complaints or questions about these terms, contact info@scholau.com. Please include enough detail for us to understand and investigate your request, and do not send passwords or unnecessary sensitive information.",
+      "We will review concerns and work with you to resolve them. Contacting us does not prevent you from pursuing other remedies available to you."
+    ]
+  }
 ];
