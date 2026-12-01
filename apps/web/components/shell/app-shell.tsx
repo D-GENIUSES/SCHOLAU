@@ -31,7 +31,7 @@ export function AppShell({
         avatarPath={profile.data?.avatar_path}
         pathname={pathname}
         isAdmin={isAdmin}
-        displayName={data?.display_name}
+        displayName={profile.data?.display_name ?? data?.display_name}
         unread={data?.unread_notifications}
         streak={data?.streak}
       >
