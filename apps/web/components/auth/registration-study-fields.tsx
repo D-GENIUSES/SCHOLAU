@@ -2,7 +2,7 @@
 
 import { useQuery } from "@tanstack/react-query";
 import { Controller, useWatch, type UseFormReturn } from "react-hook-form";
-import { SEMESTER_LABELS, type SignUpInput } from "@scholau/core";
+import { SEMESTER_LABELS, type SignUpInput, type RegistrationAcademicInput } from "@scholau/core";
 import { z } from "zod";
 import { Field } from "@/components/ui/field";
 import { Input, NativeSelect } from "@/components/ui/input";
@@ -22,7 +22,9 @@ const catalogueSchema = z.object({
 const namedOptions = (items: { id: string; name: string }[]): AcademicOption[] =>
   items.map((item) => ({ value: item.name, label: item.name }));
 
-export function RegistrationStudyFields({ form }: { form: UseFormReturn<SignUpInput> }) {
+export function RegistrationStudyFields({ form: suppliedForm }: { form: UseFormReturn<SignUpInput> | UseFormReturn<RegistrationAcademicInput> }) {
+  // Both forms expose these identical academic fields; account fields are never accessed here.
+  const form = suppliedForm as UseFormReturn<RegistrationAcademicInput>;
   const [universitySlug, facultyName, selected] = useWatch({ control: form.control, name: ["universitySlug", "faculty", "catalogProfile"] });
   const options = useQuery({
     queryKey: ["registration-catalogue", universitySlug], enabled: Boolean(universitySlug), staleTime: 300_000,
@@ -40,7 +42,7 @@ export function RegistrationStudyFields({ form }: { form: UseFormReturn<SignUpIn
   const clearDepartment = () => {
     form.setValue("department", "");
     form.setValue("catalogProfile", undefined);
-    form.setValue("currentSemester", "" as SignUpInput["currentSemester"]);
+    form.setValue("currentSemester", "" as RegistrationAcademicInput["currentSemester"]);
   };
 
   if (options.isError) return <Alert tone="error" role="alert">Your study options could not be loaded. <Button type="button" variant="link" onClick={() => void options.refetch()}>Try again</Button></Alert>;
@@ -85,7 +87,7 @@ export function RegistrationStudyFields({ form }: { form: UseFormReturn<SignUpIn
               universityId: data.university_id, facultyId, departmentId: department.id,
               levelId: "", academicPeriodId: data.academic_periods.length === 1 ? data.academic_periods[0]?.id ?? "" : "", semesterId: "",
             } : undefined);
-            form.setValue("currentSemester", "" as SignUpInput["currentSemester"]);
+            form.setValue("currentSemester", "" as RegistrationAcademicInput["currentSemester"]);
           }}
         />
       )} />}
@@ -102,7 +104,7 @@ export function RegistrationStudyFields({ form }: { form: UseFormReturn<SignUpIn
         <NativeSelect {...form.register("catalogProfile.levelId")}><option value="">Select your level</option>{data.levels.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}</NativeSelect>
       </Field>
       <Field id="sign-up-period" label="Academic period" error={errors.catalogProfile?.academicPeriodId?.message}>
-        <NativeSelect {...form.register("catalogProfile.academicPeriodId", { onChange: () => { form.setValue("catalogProfile.semesterId", ""); form.setValue("currentSemester", "" as SignUpInput["currentSemester"]); } })}>
+        <NativeSelect {...form.register("catalogProfile.academicPeriodId", { onChange: () => { form.setValue("catalogProfile.semesterId", ""); form.setValue("currentSemester", "" as RegistrationAcademicInput["currentSemester"]); } })}>
           <option value="">Select your academic period</option>{data.academic_periods.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
         </NativeSelect>
       </Field>
@@ -111,7 +113,7 @@ export function RegistrationStudyFields({ form }: { form: UseFormReturn<SignUpIn
           field.onChange(event);
           const semester = semesters.find(item => item.id === event.target.value);
           const value = Object.entries(SEMESTER_LABELS).find(([, label]) => label.toLowerCase() === semester?.label.toLowerCase())?.[0];
-          form.setValue("currentSemester", (value ?? "") as SignUpInput["currentSemester"]);
+          form.setValue("currentSemester", (value ?? "") as RegistrationAcademicInput["currentSemester"]);
         }}><option value="">Select your semester</option>{semesters.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}</NativeSelect>} />
       </Field>
       <p className="text-xs text-ink-muted">These details will be saved to your profile. You won’t need to enter them again.</p>

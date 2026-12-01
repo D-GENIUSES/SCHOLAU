@@ -32,7 +32,7 @@ export function AcademicProfileStep({ changeRequested }: { changeRequested: bool
     <PageHeader
       eyebrow={<span>Academic profile</span>}
       title="Complete your study profile"
-      description="Your registration details are already saved. Add only the missing details to find your courses."
+      description="Choose your university and study details to find relevant courses."
     />
   );
 
@@ -58,9 +58,9 @@ export function AcademicProfileStep({ changeRequested }: { changeRequested: bool
           setCompleted(true);
           router.push(changeMode ? "/profile" : "/onboarding/courses");
         }}
-      /> : <RegistrationAcademicForm profile={profile.data} onCompleted={() => {
+      /> : <RegistrationAcademicForm profile={profile.data} onCompleted={(hasCatalogueProfile = true) => {
         setCompleted(true);
-        router.push("/onboarding/courses");
+        router.push(hasCatalogueProfile ? "/onboarding/courses" : "/home");
       }} />}
     </>
   );
