@@ -73,6 +73,10 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       } else setError(authErrorMessage(authError));
       return;
     }
+    if (!data.session && data.user?.identities?.length === 0) {
+      window.location.assign("/sign-in?method=email&next=" + encodeURIComponent(safeNext(next, "/auth/continue")));
+      return;
+    }
     analytics.track({ name: "signup_completed" });
     setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? destination : `/verify?${new URLSearchParams({ email: values.email, next: destination })}` });
     } catch {
