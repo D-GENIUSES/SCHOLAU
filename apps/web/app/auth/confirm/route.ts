@@ -37,6 +37,10 @@ function redirect(request: NextRequest, path: string) {
   return NextResponse.redirect(new URL(path, request.url), { status: 303, headers });
 }
 
+export function HEAD() {
+  return new NextResponse(null, { status: 204, headers });
+}
+
 /** Email links establish the session directly, including on another device. */
 export async function GET(request: NextRequest) {
   const params = request.nextUrl.searchParams;
@@ -48,7 +52,12 @@ export async function GET(request: NextRequest) {
   const token = params.get("token_hash");
   const type = params.get("type");
   if (!token || token.length > 2048 || !isOtpType(type)) return redirect(request, "/verify?error=link");
-  return verifyConfirmation(request, token, type, safeNext(params.get("next"), "/auth/continue"));
+  const next = safeNext(params.get("next"), "/auth/continue");
+  const nonce = crypto.randomUUID();
+  // Mail previews can fetch this page without spending the one-use token.
+  return new NextResponse(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signing in · ScholAu</title><form method="post" action="/auth/confirm"><input type="hidden" name="token_hash" value="${escape(token)}"><input type="hidden" name="type" value="${escape(type)}"><input type="hidden" name="next" value="${escape(next)}"><noscript><button>Continue to ScholAu</button></noscript></form><script nonce="${nonce}">function enter(){if(document.visibilityState==="visible"){document.removeEventListener("visibilitychange",enter);document.forms[0].submit()}}document.addEventListener("visibilitychange",enter);enter()</script></html>`, {
+    headers: { ...headers, "Content-Type": "text/html; charset=utf-8", "Referrer-Policy": "origin", "Content-Security-Policy": `default-src 'none'; script-src 'nonce-${nonce}'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'` },
+  });
 }
 
 export async function POST(request: NextRequest) {

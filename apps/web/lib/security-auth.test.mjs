@@ -18,6 +18,10 @@ function load(file, mocks) {
   return exports;
 }
 
+function submitLink(POST, request) {
+  return POST(new NextRequest(request.url, { method: "POST", headers: { origin: request.nextUrl.origin }, body: request.nextUrl.searchParams }));
+}
+
 test("email links bypass the no-referrer form origin failure and persist login cookies", async () => {
   let calls = 0;
   let failure = null;
@@ -41,14 +45,18 @@ test("email links bypass the no-referrer form origin failure and persist login c
   const blocked = await POST(new NextRequest(url, { method: "POST", headers: { origin: "null" } }));
   assert.equal(blocked.status, 403);
   assert.equal(calls, 0);
-  const signedIn = await GET(new NextRequest(url));
+  const preview = await GET(new NextRequest(url));
+  assert.equal(calls, 0);
+  assert.equal(preview.headers.get("referrer-policy"), "origin");
+  assert.match(await preview.text(), /document.forms\[0\].submit/);
+  const signedIn = await submitLink(POST, new NextRequest(url));
   assert.equal(signedIn.status, 303);
   assert.equal(signedIn.headers.get("location"), "https://scholau.com/home");
   assert.equal(signedIn.cookies.get("sb-project-auth-token").value, "session");
   assert.equal(signedIn.cookies.get("sb-project-auth-token").secure, true);
   assert.equal(calls, 1);
   failure = { code: "otp_expired", status: 403 };
-  const expired = await GET(new NextRequest(url));
+  const expired = await submitLink(POST, new NextRequest(url));
   assert.equal(expired.headers.get("location"), "https://scholau.com/verify?error=link");
   assert.equal(expired.headers.get("set-cookie"), null);
 });
@@ -57,7 +65,7 @@ test("confirmation works without a PKCE cookie and goes directly to the account"
   let received;
   let session = { access_token: "test-access-token" };
   const client = { auth: { verifyOtp: async (value) => { received = value; return { data: { session }, error: null }; } } };
-  const { GET } = load("../app/auth/confirm/route.ts", {
+  const { POST } = load("../app/auth/confirm/route.ts", {
     "next/server": { NextResponse },
     "@/lib/utils": { safeNext },
     "@/lib/auth-destination": { accountDestination: async (_next, authenticatedClient) => {
@@ -68,7 +76,7 @@ test("confirmation works without a PKCE cookie and goes directly to the account"
     "@/lib/supabase/request-auth": { isSameOriginRequest: () => true },
     "@supabase/ssr": { createServerClient: (_url, _key, options) => { options.cookies.setAll([{ name: "session", value: "signed-in", options: { path: "/", httpOnly: true } }]); return client; } },
   });
-  const result = await GET(new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=one-use-token"));
+  const result = await submitLink(POST, new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=one-use-token"));
   assert.deepEqual(received, { type: "email", token_hash: "one-use-token" });
   assert.equal(result.headers.get("location"), "https://scholau.vercel.app/lecturer/application");
   assert.equal(result.headers.get("cache-control"), "private, no-store");
@@ -76,21 +84,21 @@ test("confirmation works without a PKCE cookie and goes directly to the account"
   assert.equal(result.cookies.get("session").value, "signed-in");
   assert.equal(result.status, 303);
   session = null;
-  const unsigned = await GET(new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=no-session"));
+  const unsigned = await submitLink(POST, new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=no-session"));
   assert.equal(unsigned.headers.get("location"), "https://scholau.vercel.app/verify?error=confirmation-session");
 });
 
 test("recovery always reaches the password form; invalid and expired links fail safely", async () => {
   let fail = false;
   let calls = 0;
-  const { GET } = load("../app/auth/confirm/route.ts", {
+  const { POST } = load("../app/auth/confirm/route.ts", {
     "next/server": { NextResponse }, "@/lib/utils": { safeNext },
     "@/lib/auth-destination": { accountDestination: () => assert.fail("recovery must not resolve an account destination") },
     "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
     "@/lib/supabase/request-auth": { isSameOriginRequest: () => true },
     "@supabase/ssr": { createServerClient: () => ({ auth: { verifyOtp: async () => { calls++; if (fail) throw Error("private detail"); return { data: { session: { access_token: "test-access-token" } }, error: null }; } } }) },
   });
-  const get = (query) => GET(new NextRequest(`https://scholau.vercel.app/auth/confirm?${query}`));
+  const get = (query) => submitLink(POST, new NextRequest(`https://scholau.vercel.app/auth/confirm?${query}`));
   assert.equal((await get("type=recovery&token_hash=token&next=/admin")).headers.get("location"), "https://scholau.vercel.app/reset-password");
   assert.equal((await get("type=invalid&token_hash=token")).headers.get("location"), "https://scholau.vercel.app/verify?error=link");
   assert.equal(calls, 1);
