@@ -77,9 +77,10 @@ enable_confirmations = true
 secure_password_change = true
 max_frequency = "1m0s"
 otp_expiry = 600
+otp_length = 6
 
 [auth.email.template.confirmation]
-subject = "Confirm your ScholAu email"
+subject = "Your ScholAu verification code"
 content_path = "./supabase/templates/confirmation.html"
 
 [auth.email.template.recovery]

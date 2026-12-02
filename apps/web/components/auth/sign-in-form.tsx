@@ -51,9 +51,9 @@ export function SignInForm({ next, context }: { next?: string; context?: AuthCon
       <div className="flex flex-col gap-4">
         {error?.kind === "unconfirmed" ? (
           <Alert tone="warning" role="alert" title="Confirm your email first">
-            We sent a confirmation link when you signed up.{" "}
+            Verify your email to finish signing up.{" "}
             <Link href={`/verify?email=${encodeURIComponent(error.email)}`} className="font-semibold text-brand-primary underline">
-              Resend the confirmation email
+              Enter or request a verification code
             </Link>
           </Alert>
         ) : null}
