@@ -10,11 +10,11 @@ import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { authErrorMessage } from "./auth-errors";
 import { AuthHeading } from "./auth-heading";
 import { safeNext } from "@/lib/utils";
-import { Alert } from "@/components/ui/alert";
 
 const COOLDOWN_SECONDS = 60;
 
-export function VerifyPanel({ email: initialEmail, lecturer = false, next, error }: { email?: string; lecturer?: boolean; next?: string; error?: string }) {
+export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { email?: string; lecturer?: boolean; next?: string }) {
+  const [recipient, setRecipient] = useState(initialEmail);
   const [email, setEmail] = useState(initialEmail ?? "");
   const [code, setCode] = useState("");
   const busy = useRef(false);
@@ -84,6 +84,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next, error
         return;
       }
       setCode("");
+      setRecipient(parsed.data);
       setCooldown(COOLDOWN_SECONDS);
       setStatus({ tone: "ok", text: "We sent a new code. Check your inbox and use the latest code." });
     } catch {
@@ -94,32 +95,29 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next, error
     }
   };
 
+  if (!recipient) return <>
+    <AuthHeading title="Get a verification code" description="Enter the email you used to sign up." />
+    <form className="grid gap-3" onSubmit={event => { event.preventDefault(); void resend(); }}>
+      <Field id="verify-email" label="Email">
+        <Input type="email" autoComplete="email" required disabled={sending} value={email} onChange={event => setEmail(event.target.value)} />
+      </Field>
+      <Button type="submit" block loading={sending}>Send code</Button>
+      <p role="status" className="text-sm text-danger">{status?.text}</p>
+      <Link href="/sign-in?method=email" className="text-center text-sm font-semibold text-brand-primary">Sign in instead</Link>
+    </form>
+  </>;
+
   return (
     <>
       <AuthHeading
         title="Check your email"
-        description={
-          initialEmail ? (
-            <>
-              Enter the code we sent to <strong className="break-all text-ink">{initialEmail}</strong>.
-            </>
-          ) : (
-            "Enter the code we sent to the email address you signed up with."
-          )
-        }
+        description={<>Enter the code sent to <strong className="break-all text-ink">{recipient}</strong>.</>}
       />
       <div className="flex flex-col gap-4">
-        {error === "link" && !status ? <Alert tone="warning">This confirmation link is invalid, expired or has already been used. Request a new email below, or sign in if you already confirmed your account.</Alert> : null}
-        {error === "confirmation-session" && !status ? <Alert tone="warning">Verification did not create a session. Request a new confirmation email below.</Alert> : null}
         <p className="text-ink-muted">
           Your code expires in 10 minutes.
           {lecturer ? " Your lecturer application still requires administrator approval." : null}
         </p>
-        {initialEmail ? null : (
-          <Field id="verify-email" label="Email">
-            <Input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
-          </Field>
-        )}
         <form className="grid gap-4" onSubmit={event => { event.preventDefault(); void verify(code); }}>
           <div>
             <label htmlFor="signup-code" className="mb-1.5 block text-xs font-semibold text-ink">Verification code</label>
