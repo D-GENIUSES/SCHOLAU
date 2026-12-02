@@ -46,7 +46,7 @@ export function RegistrationStudyFields({ form: suppliedForm }: { form: UseFormR
   };
 
   if (options.isError) return <Alert tone="error" role="alert">Your study options could not be loaded. <Button type="button" variant="link" onClick={() => void options.refetch()}>Try again</Button></Alert>;
-  return <>
+  return <div className="@container"><div className="grid grid-cols-1 items-start gap-x-4 gap-y-4 @min-[24rem]:grid-cols-2 [&>*]:min-w-0">
     {data ? <>
       <Controller control={form.control} name="faculty" render={({ field }) => (
         <AcademicSelect
@@ -116,9 +116,9 @@ export function RegistrationStudyFields({ form: suppliedForm }: { form: UseFormR
           form.setValue("currentSemester", (value ?? "") as RegistrationAcademicInput["currentSemester"]);
         }}><option value="">Select your semester</option>{semesters.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}</NativeSelect>} />
       </Field>
-      <p className="text-xs text-ink-muted">These details will be saved to your profile. You won’t need to enter them again.</p>
+      <p className="col-span-full text-xs text-ink-muted">These details will be saved to your profile. You won’t need to enter them again.</p>
     </> : <Field id="sign-up-semester" label="Current semester" error={errors.currentSemester?.message}>
       <NativeSelect defaultValue="" {...form.register("currentSemester")}><option value="" disabled>Select your semester</option>{Object.entries(SEMESTER_LABELS).map(([value,label]) => <option key={value} value={value}>{label}</option>)}</NativeSelect>
     </Field>}
-  </>;
+  </div></div>;
 }
