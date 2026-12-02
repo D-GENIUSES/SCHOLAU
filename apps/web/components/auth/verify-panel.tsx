@@ -73,7 +73,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next, error
         {error === "link" && !status ? <Alert tone="warning">This confirmation link is invalid, expired or has already been used. Request a new email below, or sign in if you already confirmed your account.</Alert> : null}
         {error === "confirmation-session" && !status ? <Alert tone="warning">Verification did not create a session. Request a new confirmation email below.</Alert> : null}
         <p className="text-ink-muted">
-          Open the newest confirmation email, then select “Confirm and enter” to sign in to ScholAu.
+          Open the link in your newest confirmation email to sign in to ScholAu automatically.
           {lecturer ? " Your lecturer application still requires administrator approval." : null}
         </p>
         {initialEmail ? null : (

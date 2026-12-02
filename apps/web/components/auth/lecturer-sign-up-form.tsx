@@ -34,7 +34,7 @@ export function LecturerSignUpForm() {
       const ready = await lecturerApi(client).capabilities();
       if (!ready.lecturer_applications) throw Error("not-ready");
       const { email, password, ...application } = values;
-      const { data, error: authError } = await client.auth.signUp({ email, password, options: { data: { display_name: values.full_name.slice(0, 60), signup_kind: "lecturer", lecturer_application: application, ...legal.metadata() }, emailRedirectTo: `${window.location.origin}/auth/callback?next=/auth/continue` } });
+      const { data, error: authError } = await client.auth.signUp({ email, password, options: { data: { display_name: values.full_name.slice(0, 60), signup_kind: "lecturer", lecturer_application: application, ...legal.metadata() }, emailRedirectTo: `${window.location.origin}/auth/confirm?next=/auth/continue` } });
       if (authError) { setError(authErrorMessage(authError)); return; }
       setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? "/lecturer/application" : `/verify?kind=lecturer&email=${encodeURIComponent(email)}` });
     } catch { setError("Lecturer applications are temporarily unavailable. Please try again later. You have not been registered as a student."); }

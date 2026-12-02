@@ -4,7 +4,7 @@ import test from "node:test";
 import ts from "typescript";
 import { NextRequest, NextResponse } from "next/server.js";
 import { safeNext } from "./utils.ts";
-import { createRequestAuthenticator } from "./supabase/request-auth.ts";
+import { createRequestAuthenticator, isSameOriginRequest } from "./supabase/request-auth.ts";
 import { chosenElectives, electiveGroups } from "./course-electives.ts";
 
 function load(file, mocks) {
@@ -18,6 +18,41 @@ function load(file, mocks) {
   return exports;
 }
 
+test("email links bypass the no-referrer form origin failure and persist login cookies", async () => {
+  let calls = 0;
+  let failure = null;
+  const { GET, POST } = load("../app/auth/confirm/route.ts", {
+    "next/server": { NextResponse },
+    "@/lib/utils": { safeNext },
+    "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
+    "@/lib/supabase/request-auth": { isSameOriginRequest },
+    "@/lib/auth-destination": { accountDestination: async () => "/home" },
+    "@supabase/ssr": { createServerClient: (_url, _key, options) => ({ auth: {
+      verifyOtp: async () => {
+        calls++;
+        if (failure) return { data: {}, error: failure };
+        options.cookies.setAll([{ name: "sb-project-auth-token", value: "session", options: { path: "/", secure: true, sameSite: "lax" } }]);
+        return { data: { session: { access_token: "test-token" } }, error: null };
+      },
+    } }) },
+  });
+  const url = "https://scholau.com/auth/confirm?type=email&token_hash=test-token";
+  // Chromium sends Origin: null on a no-referrer HTML form submission.
+  const blocked = await POST(new NextRequest(url, { method: "POST", headers: { origin: "null" } }));
+  assert.equal(blocked.status, 403);
+  assert.equal(calls, 0);
+  const signedIn = await GET(new NextRequest(url));
+  assert.equal(signedIn.status, 303);
+  assert.equal(signedIn.headers.get("location"), "https://scholau.com/home");
+  assert.equal(signedIn.cookies.get("sb-project-auth-token").value, "session");
+  assert.equal(signedIn.cookies.get("sb-project-auth-token").secure, true);
+  assert.equal(calls, 1);
+  failure = { code: "otp_expired", status: 403 };
+  const expired = await GET(new NextRequest(url));
+  assert.equal(expired.headers.get("location"), "https://scholau.com/verify?error=link");
+  assert.equal(expired.headers.get("set-cookie"), null);
+});
+
 test("confirmation works without a PKCE cookie and goes directly to the account", async () => {
   let received;
   let session = { access_token: "test-access-token" };
@@ -29,16 +64,20 @@ test("confirmation works without a PKCE cookie and goes directly to the account"
       assert.equal(authenticatedClient, client);
       return "/lecturer/application";
     } },
-    "@/lib/supabase/server": { getServerSupabase: async () => client },
+    "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
+    "@/lib/supabase/request-auth": { isSameOriginRequest: () => true },
+    "@supabase/ssr": { createServerClient: (_url, _key, options) => { options.cookies.setAll([{ name: "session", value: "signed-in", options: { path: "/", httpOnly: true } }]); return client; } },
   });
   const result = await GET(new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=one-use-token"));
   assert.deepEqual(received, { type: "email", token_hash: "one-use-token" });
   assert.equal(result.headers.get("location"), "https://scholau.vercel.app/lecturer/application");
   assert.equal(result.headers.get("cache-control"), "private, no-store");
   assert.equal(result.headers.get("referrer-policy"), "no-referrer");
+  assert.equal(result.cookies.get("session").value, "signed-in");
+  assert.equal(result.status, 303);
   session = null;
   const unsigned = await GET(new NextRequest("https://scholau.vercel.app/auth/confirm?type=email&token_hash=no-session"));
-  assert.equal(unsigned.headers.get("location"), "https://scholau.vercel.app/sign-in?error=link");
+  assert.equal(unsigned.headers.get("location"), "https://scholau.vercel.app/verify?error=confirmation-session");
 });
 
 test("recovery always reaches the password form; invalid and expired links fail safely", async () => {
@@ -47,15 +86,19 @@ test("recovery always reaches the password form; invalid and expired links fail 
   const { GET } = load("../app/auth/confirm/route.ts", {
     "next/server": { NextResponse }, "@/lib/utils": { safeNext },
     "@/lib/auth-destination": { accountDestination: () => assert.fail("recovery must not resolve an account destination") },
-    "@/lib/supabase/server": { getServerSupabase: async () => ({ auth: { verifyOtp: async () => { calls++; if (fail) throw Error("private detail"); return { data: { session: { access_token: "test-access-token" } }, error: null }; } } }) },
+    "@/lib/env": { SUPABASE_URL: "https://backend.example", SUPABASE_ANON_KEY: "public-key" },
+    "@/lib/supabase/request-auth": { isSameOriginRequest: () => true },
+    "@supabase/ssr": { createServerClient: () => ({ auth: { verifyOtp: async () => { calls++; if (fail) throw Error("private detail"); return { data: { session: { access_token: "test-access-token" } }, error: null }; } } }) },
   });
   const get = (query) => GET(new NextRequest(`https://scholau.vercel.app/auth/confirm?${query}`));
   assert.equal((await get("type=recovery&token_hash=token&next=/admin")).headers.get("location"), "https://scholau.vercel.app/reset-password");
-  assert.equal((await get("type=invalid&token_hash=token")).headers.get("location"), "https://scholau.vercel.app/sign-in?error=link");
+  assert.equal((await get("type=invalid&token_hash=token")).headers.get("location"), "https://scholau.vercel.app/verify?error=link");
   assert.equal(calls, 1);
   fail = true;
   const expired = await get("type=email&token_hash=token");
-  assert.equal(expired.headers.get("location"), "https://scholau.vercel.app/sign-in?error=link");
+  assert.equal(expired.status, 503);
+  assert.equal(expired.headers.get("location"), null);
+  assert.match(await expired.text(), /Try again/);
   assert.equal(expired.headers.get("cache-control"), "private, no-store");
 });
 
