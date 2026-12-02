@@ -11,7 +11,6 @@ import { Input, PasswordInput } from "@/components/ui/input";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { lecturerApi } from "@/lib/lecturer-api";
 import { AuthSteps } from "./auth-steps";
-import { SignupNotifications } from "@/components/notifications/signup-notifications";
 import { GoogleSignIn } from "./google-sign-in";
 import { AuthHeading } from "./auth-heading";
 import { authErrorMessage } from "./auth-errors";
@@ -22,7 +21,6 @@ export function LecturerSignUpForm() {
   const legal = useRegistrationLegal();
   const [step, setStep] = useState<0 | 1>(0);
   const [error, setError] = useState<string | null>(null);
-  const [completion, setCompletion] = useState<{ owner: string | null; destination: string; hasSession: boolean } | null>(null);
   const form = useForm<LecturerSignUpInput>({ resolver: zodResolver(lecturerSignUpSchema), defaultValues: { full_name: "", email: "", password: "", university: "", faculty: "", department: "", position: "", requested_courses: "", institutional_profile_url: "", verification_note: "" } });
   const submit = form.handleSubmit(async values => {
     setError(null);
@@ -40,10 +38,9 @@ export function LecturerSignUpForm() {
         window.location.assign("/sign-in?method=email&next=" + encodeURIComponent("/auth/continue"));
         return;
       }
-      setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? "/lecturer/application" : `/verify?kind=lecturer&email=${encodeURIComponent(email)}` });
+      window.location.replace(data.session ? "/lecturer/application" : `/verify?kind=lecturer&email=${encodeURIComponent(email)}`);
     } catch { setError("Lecturer applications are temporarily unavailable. Please try again later. You have not been registered as a student."); }
   });
-  if (completion) return <SignupNotifications {...completion} />;
 
   return <>
     <Link href="/sign-up" className="auth-options-back">← Account options</Link>

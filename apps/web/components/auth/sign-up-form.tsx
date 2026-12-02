@@ -14,7 +14,6 @@ import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { authErrorMessage } from "./auth-errors";
 import { AuthHeading } from "./auth-heading";
 import { AuthSteps } from "./auth-steps";
-import { SignupNotifications } from "@/components/notifications/signup-notifications";
 import { UniversitySelect } from "./university-select";
 import { RegistrationStudyFields } from "./registration-study-fields";
 import { suggestUsernames, UsernameSuggestions } from "./username-suggestions";
@@ -28,7 +27,6 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
   const [step, setStep] = useState<"account" | "studies">("account");
   const [error, setError] = useState<string | null>(null);
   const [suggestions, setSuggestions] = useState<string[]>([]);
-  const [completion, setCompletion] = useState<{ owner: string | null; destination: string; hasSession: boolean } | null>(null);
   const form = useForm<SignUpInput>({
     resolver: zodResolver(signUpSchema),
     defaultValues: { username: "", email: "", password: "", universitySlug: "", faculty: "", department: "" },
@@ -78,13 +76,12 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       return;
     }
     analytics.track({ name: "signup_completed" });
-    setCompletion({ owner: data.user?.id ?? null, hasSession: Boolean(data.session), destination: data.session ? destination : `/verify?${new URLSearchParams({ email: values.email, next: destination })}` });
+    window.location.replace(data.session ? destination : `/verify?${new URLSearchParams({ email: values.email, next: destination })}`);
     } catch {
       setError("Registration could not be confirmed. Check your email or try signing in before retrying.");
     }
   });
 
-  if (completion) return <SignupNotifications {...completion} />;
 
   return <>
     <AuthSteps current={step === "account" ? 0 : 1} labels={["Account", "Study details"]} />
@@ -114,12 +111,14 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
         <RegistrationLegal legal={legal} />
         <Button type="submit" block disabled={legal.loading}>Continue</Button>
       </> : <>
+        <div className="grid gap-3 [&_input]:min-h-9 [&_select]:min-h-9 [&_input]:text-sm [&_select]:text-sm [&_input]:placeholder:text-xs [&_label]:text-xs">
         <Controller control={form.control} name="universitySlug" render={({ field }) =>
           <UniversitySelect value={field.value} onChange={value => {
             field.onChange(value); form.setValue("faculty", ""); form.setValue("department", ""); form.setValue("catalogProfile", undefined);
           }} onBlur={field.onBlur} inputRef={field.ref} error={errors.universitySlug?.message} />
         } />
         <RegistrationStudyFields form={form} />
+        </div>
         <p className="text-xs leading-relaxed text-ink-muted">Your acceptance of the <Link href="/terms" className="underline">Terms of Use</Link> applies to this registration. <Link href="/privacy" className="underline">Privacy Policy</Link>.</p>
         <Button type="submit" block loading={isSubmitting}>Create account</Button>
         <Button type="button" variant="ghost" disabled={isSubmitting} onClick={() => { setError(null); setStep("account"); }}>Back</Button>
