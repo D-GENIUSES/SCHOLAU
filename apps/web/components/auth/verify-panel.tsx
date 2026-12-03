@@ -172,7 +172,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
           <div>
             <label htmlFor="signup-code" className="mb-1.5 block text-xs font-semibold text-ink">Verification code</label>
             <div className="relative w-fit max-w-full">
-              <div aria-hidden="true" className="pointer-events-none flex gap-1.5">
+              <div aria-hidden="true" className="pointer-events-none flex gap-2.5">
                 {Array.from({ length: 6 }, (_, index) => <span key={index} className={`grid h-10 w-8 place-items-center rounded-control border bg-surface-card text-base font-semibold tabular-nums ${index === code.length ? "border-brand-primary" : "border-line"}`}>{code[index]}</span>)}
               </div>
             <input id="signup-code" className="absolute inset-0 h-full w-full cursor-text appearance-none rounded-control bg-transparent text-transparent caret-transparent focus-visible:outline-2 focus-visible:outline-brand-primary" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6}" required
