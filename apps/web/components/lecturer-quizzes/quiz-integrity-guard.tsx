@@ -81,7 +81,7 @@ export function QuizIntegrityGuard({
       if (shortcut) flag(shortcut);
     }
 
-    const stopObserving = observeAssessmentWindow(flag, () => void flush());
+    const stopObserving = observeAssessmentWindow(flag, () => void flush(), { reportOnReturn: true });
     window.addEventListener("keydown", onKey, true);
     window.addEventListener("keyup", onKey, true);
     window.addEventListener("online", flush);

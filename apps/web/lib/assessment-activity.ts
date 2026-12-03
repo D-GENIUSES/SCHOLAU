@@ -14,18 +14,33 @@ export function captureShortcut(event: Pick<KeyboardEvent, "key" | "code" | "met
   return null;
 }
 
-export function observeAssessmentWindow(flag: (kind: WindowActivity) => void, onReturn: () => void) {
+export function observeAssessmentWindow(flag: (kind: WindowActivity) => void, onReturn: () => void, options: { reportOnReturn?: boolean } = {}) {
   let away = false;
+  const pending = new Set<WindowActivity>();
+  let leaving = false;
+  const report = (kind: WindowActivity) => {
+    if (leaving) return;
+    if (options.reportOnReturn) pending.add(kind);
+    else flag(kind);
+  };
   let smallWindow = false;
   let resizeTimer: ReturnType<typeof setTimeout>;
-  const departure = (kind: WindowActivity) => { if (!away) { away = true; flag(kind); } };
+  const departure = (kind: WindowActivity) => { if (!away) { away = true; report(kind); } };
   const focus = () => {
-    if (!document.hidden && document.hasFocus()) away = false;
+    if (!document.hidden && document.hasFocus()) {
+      away = false;
+      for (const kind of pending) flag(kind);
+      pending.clear();
+    }
     onReturn();
   };
   const visibility = () => { if (document.hidden) departure("app_hidden"); else focus(); };
   const blur = () => departure("focus_lost");
-  const fullscreen = () => { if (!document.fullscreenElement) flag("fullscreen_exit"); };
+  const fullscreen = () => { if (!document.fullscreenElement) report("fullscreen_exit"); };
+  // Reloading destroys this observer. Discard unload events instead of treating
+  // them as a student leaving and returning to an active assessment.
+  const pagehide = () => { leaving = true; pending.clear(); };
+  const pageshow = () => { leaving = false; away = false; };
   const checkWindow = () => {
     // Window dimensions avoid treating zoom and the on-screen keyboard as split screen.
     const { availWidth, availHeight } = window.screen;
@@ -41,6 +56,10 @@ export function observeAssessmentWindow(flag: (kind: WindowActivity) => void, on
   window.addEventListener("focus", focus);
   document.addEventListener("fullscreenchange", fullscreen);
   window.addEventListener("resize", resize);
+  if (options.reportOnReturn) {
+    window.addEventListener("pagehide", pagehide);
+    window.addEventListener("pageshow", pageshow);
+  }
   checkWindow();
   visibility();
 
@@ -51,5 +70,7 @@ export function observeAssessmentWindow(flag: (kind: WindowActivity) => void, on
     window.removeEventListener("focus", focus);
     document.removeEventListener("fullscreenchange", fullscreen);
     window.removeEventListener("resize", resize);
+    window.removeEventListener("pagehide", pagehide);
+    window.removeEventListener("pageshow", pageshow);
   };
 }
