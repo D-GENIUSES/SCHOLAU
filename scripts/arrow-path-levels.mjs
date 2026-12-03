@@ -42,12 +42,14 @@ export function arrowPathDifficulty(level) {
   }
   return {arrows:level.paths.length,bends,depth:Math.max(...depth)};
 }
-export function createArrowPathLevels(){
+export function createArrowPathLevels(harder = false){
   let previous={arrows:1,bends:0,depth:1};
-  return sizes.map(([width,height],i)=>{
+  return sizes.map(([baseWidth,baseHeight],i)=>{
+    const width = harder ? Math.min(14, baseWidth + 2) : baseWidth;
+    const height = harder ? baseHeight + 2 : baseHeight;
     let selected; let selectedScore;
     for(let attempt=0;attempt<100;attempt++){
-      const level={id:`arrows-path-${String(i+1).padStart(2,"0")}`,game:"arrows",ordinal:i+1,version:3,width,height,...generate(width,height,1709*(i+1)+attempt*31,i+1)};
+      const level={id:`${harder ? "arrows-dense" : "arrows-path"}-${String(i+1).padStart(2,"0")}`,game:"arrows",ordinal:i+1,version:3,width,height,...generate(width,height,1709*(i+1)+attempt*31,i+1)};
       const score=arrowPathDifficulty(level);
       if(score.arrows>=previous.arrows+1&&score.bends>=previous.bends&&score.depth>=previous.depth&&score.depth<=2+Math.floor(i/3)&&(!selectedScore||score.arrows<selectedScore.arrows||(score.arrows===selectedScore.arrows&&score.bends<selectedScore.bends))){selected=level;selectedScore=score;}
     }

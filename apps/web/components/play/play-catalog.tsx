@@ -17,11 +17,11 @@ function PlayCatalogContent({ userId }: { userId: string }) {
     <header><h1>Play</h1><p className="text-sm text-ink-muted">A little challenge. A fresh mind.</p></header>
     {live.data && <LiveResumeCard live={live.data} />}
     <div className="play-catalog">
-      {([{ game: "arrows", name: "Arrows", copy: "Clear the way, one arrow at a time." }, { game: "pairs", name: "Pairs", copy: "Six pairs. How many can you remember?" }] as const).map(({ game, name, copy }) => {
+      {([{ game: "arrows", name: "Arrows", copy: "Clear the way, one arrow at a time." }, { game: "pairs", name: "Pairs", copy: "More cards as you climb. How many can you remember?" }] as const).map(({ game, name, copy }) => {
         const levels = library.data?.levels.filter(l => l.game === game) ?? [];
         if (library.isSuccess && !levels.length) return null;
         const completed = levels.filter(l => library.data?.progress.some(r => r.level_id === l.id)).length;
-        return <Link key={game} href={`/play/${game}`} prefetch={false} className="play-game-card"><GameIcon game={game} /><strong>{name}</strong><span>{copy}</span><small>{levels.length ? `${completed}/${levels.length} levels · Solo` : "Quick puzzle · Solo"}</small></Link>;
+        return <Link key={game} href={`/play/${game}`} prefetch={false} className="play-game-card"><GameIcon game={game} /><strong>{name}</strong><span>{copy}</span><small>{levels.length ? `${completed}/${levels.length} levels · Solo · Earn XP` : "Quick puzzle · Solo"}</small></Link>;
       })}
       <Link href="/battles/lobby" prefetch={false} className="play-game-card play-battle-card"><GameIcon game="battles" /><strong>Battles</strong><span>Challenge a classmate. Put your knowledge to work.</span><small>Course quizzes · 1v1</small></Link>
     </div>

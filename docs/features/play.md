@@ -7,14 +7,14 @@ and `/play/pairs`, optionally accepting `?level=<published-level-id>`.
 
 The first release includes 12 curated Arrows levels (4×4, then 5×5), 12 Pairs
 levels (six pairs in a 4×3 grid), personal bests and resumable games. Sudoku,
-Lights Out, daily challenges and puzzle XP are deferred. Puzzles never write
-to academic attempts, battle tables, the XP ledger or global rankings.
+Lights Out and daily challenges are deferred. Puzzles never write to academic
+attempts or battle tables. Verified first clears now award XP.
 
 ## Persistence and validation
 
 `get_puzzle_library_v1()` returns enabled immutable levels, the latest run per
 level and best completed move counts. `save_puzzle_run_v1(id, level_id, moves)`
-replays up to 256 moves and derives completion in PostgreSQL. UUID run IDs make
+replays up to 4096 moves and derives completion in PostgreSQL. UUID run IDs make
 identical saves idempotent; accepted move logs can only be extended. Stale or
 divergent updates fail instead of replacing another tab's state. All writes
 are authenticated security-definer RPCs with an empty search path. Private
@@ -27,7 +27,7 @@ Pending saves remain on-device; network retries are bounded by checkpoints.
 Do not promise delivery during browser shutdown. Cloud conflicts require reload;
 local storage failure is displayed. A loaded game can continue offline; first
 loading a level still requires the backend. Pairs cards are client-visible, so
-records are personal and carry no competitive rewards.
+records are personal; modest first-clear XP is awarded after verification.
 
 Published level IDs, rules versions and cell data must never be edited in place.
 Publish a new ID for changed content. `enabled=false` removes a level; disabling
@@ -80,3 +80,32 @@ zoom contained inside the viewport. Each path supports mouse, touch and keyboard
 The server derives completion by replaying full-path removals; previous safety,
 ownership, retry and XP boundaries are preserved. Migration versions 00201 and
 00300 are unique alongside the existing 00200 league migration.
+
+## 3 December 2026: rewards and progression
+
+Migration `20261203000200_puzzle_rewards_and_progression.sql` publishes new
+immutable Arrow boards (19–35 arrows) and extends Pairs to 100 levels. Existing
+Pair levels 1–9 retain 12 cards; level 10 has 22, level 30 has 32, level 50 has
+42, and every subsequent 20 levels adds 10 cards. New symbols use numbered cards.
+Old boards and records remain archived. Larger boards allow up to 4096 moves.
+
+Both games award 5 XP plus 5 per full 10 arrows or matching pairs, once per
+game and level ordinal. The completion trigger runs after server replay and uses
+the existing transactional XP ledger and totals. Retries, restarts and future
+board replacements cannot earn the same ordinal reward again. Offline wins earn
+XP only after successful sync. No retroactive awards are made for old wins.
+Pair faces are client-visible, so these modest rewards measure completion, not
+competitive skill. Apply the migration before releasing the updated player.
+
+Release validation: production webpack build, web TypeScript, changed-screen
+ESLint, splash guard and 2,697 legacy puzzle checks passed. Complete-schema
+game tests solved all 112 boards and verified long Pair runs and one-time
+ledger awards. Focused Pair browser checks passed at 320/390/768 px, including
+numbered faces and milestone sizes. The broader XP suite stops at the existing
+legacy leaderboard permission test; the full browser suite timed out at its
+Arrow reload assertion. Neither suite is reported as fully passing.
+
+Applied only the game migration to the linked production project on 3 December
+2026 after reviewing an isolated dry-run plan. Verified live board counts,
+Pair milestones and the completion trigger. The unrelated pending standalone
+question wording migration was excluded.

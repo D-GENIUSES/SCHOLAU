@@ -6,7 +6,7 @@ export interface PuzzleState { removed: number[]; matched: number[]; open: numbe
 
 /** Replay is the source of truth, including when restoring untrusted local storage. */
 export function replayPuzzle(level: PuzzleLevel, moves: number[]): PuzzleState {
-  if (moves.length > 256) throw new Error("Move limit reached. Start again.");
+  if (moves.length > 4096) throw new Error("Move limit reached. Start again.");
   const removed = new Set<number>();
   const matched = new Set<number>();
   let open: number | null = null;
@@ -65,4 +65,10 @@ export function replayPuzzle(level: PuzzleLevel, moves: number[]): PuzzleState {
     }
   }
   return { removed: [...removed], matched: [...matched], open, complete: (level.game === "arrows" ? removed.size : matched.size) === level.cells.length };
+}
+
+/** Matches the server award; paid once per game and level ordinal. */
+export function puzzleReward(level: PuzzleLevel): number {
+  const units = level.game === "pairs" ? level.cells.length / 2 : level.cells.length;
+  return 5 + Math.floor(units / 10) * 5;
 }

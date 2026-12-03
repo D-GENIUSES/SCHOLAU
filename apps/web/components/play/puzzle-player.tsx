@@ -4,13 +4,14 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { newRequestKey, qk, ScholauApiError } from "@scholau/api";
 import { useScholauApi, usePuzzleLibrary } from "@scholau/api/react";
-import { replayPuzzle, type PuzzleGame, type PuzzleLevel, type PuzzleRun } from "@scholau/core";
+import { puzzleReward, replayPuzzle, type PuzzleGame, type PuzzleLevel, type PuzzleRun } from "@scholau/core";
 import { Button } from "@/components/ui/button";
 import "./play.css";
 import { ArrowPathBoard } from "./arrow-path-board";
 import { ArrowGameChrome, useArrowSound } from "./arrow-game-chrome";
 
 const symbols = ["●", "▲", "◆", "★", "☀", "♥"];
+const cardFace = (value: number) => symbols[value] ?? String(value + 1);
 const directions = ["↑", "→", "↓", "←"];
 const names = ["up", "right", "down", "left"];
 const storageKey = (user: string, level: string) => `scholau:puzzle:v1:${user}:${level}`;
@@ -104,8 +105,8 @@ export function PuzzlePlayer({ game, userId, initialLevel }: { game: PuzzleGame;
   const nextLevel = levels[levels.indexOf(level) + 1];
   return <div className={`puzzle-shell${game === "arrows" ? " puzzle-shell--arrows" : ""}`}>
     {game !== "arrows" && <>
-    <div className="puzzle-toolbar"><Link href="/battles" className="text-sm text-brand-primary">← Play</Link><span className="text-xs text-ink-muted">Solo · No XP</span></div>
-    <header><h1 className="text-xl font-semibold">Pairs</h1><p className="text-xs text-ink-muted">Turn over two cards. Find all six matching pairs.</p></header>
+    <div className="puzzle-toolbar"><Link href="/battles" className="text-sm text-brand-primary">← Play</Link><span className="text-xs text-ink-muted">Solo · {puzzleReward(level)} XP on first clear</span></div>
+    <header><h1 className="text-xl font-semibold">Pairs</h1><p className="text-xs text-ink-muted">Turn over two cards. Find all {level.cells.length / 2} matching pairs.</p></header>
     <label className="puzzle-toolbar text-sm">Level<select className="min-h-11 rounded-xl border border-line bg-surface-card px-3 text-sm" value={level.id} onChange={event => setSelected(event.target.value)}>{levels.map(l => <option key={l.id} value={l.id}>Level {l.ordinal}{library.data.progress.some(r => r.level_id === l.id) ? " ✓" : ""}</option>)}</select></label>
     {library.data.progress.find(p => p.level_id === level.id) && <p className="text-xs text-ink-muted">Personal best: {library.data.progress.find(p => p.level_id === level.id)!.best_moves / (game === "pairs" ? 2 : 1)} moves</p>}
     </>}
@@ -174,6 +175,7 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
         acknowledged.current = signature;
         if (alive.current && latest.current?.id === saved.id && latest.current.moves.length === saved.moves.length) setStatus(saved.completed ? "Result verified and saved" : "Saved");
         void qc.invalidateQueries({ queryKey: qk.puzzles(userId) });
+        if (saved.completed) void qc.invalidateQueries({ queryKey: ["scholau"] });
       } catch (error) {
         if (error instanceof ScholauApiError && ["STALE_REVISION", "FORBIDDEN", "VALIDATION_FAILED", "UNAUTHENTICATED"].includes(error.code)) {
           stopped.current = true;
@@ -274,11 +276,11 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
       {level.cells.map((cell, i) => {
         const matched = state.matched.includes(i);
         const faceUp = matched || state.open === i || revealed.includes(i);
-        return <button key={i} className="puzzle-cell" data-matched={matched} disabled={matched || state.open === i || state.complete || revealed.length > 0} aria-label={`Card ${i + 1}${faceUp ? `, ${symbols[cell]}${matched ? ", matched" : ""}` : ", face down"}`} onClick={() => move(i)}>{faceUp ? symbols[cell] : "?"}</button>;
+        return <button key={i} className="puzzle-cell" data-matched={matched} disabled={matched || state.open === i || state.complete || revealed.length > 0} aria-label={`Card ${i + 1}${faceUp ? `, ${cardFace(cell)}${matched ? ", matched" : ""}` : ", face down"}`} onClick={() => move(i)}>{faceUp ? cardFace(cell) : "?"}</button>;
       })}
     </div>}
     <p className="puzzle-status" role="status">{notice || status}</p>
-    {state.complete && <div className="puzzle-result"><strong>Nicely done!</strong><p className="text-xs text-ink-muted">Level cleared. {status.includes("verified") ? "Your result is verified." : "Your result will be verified when synced."}</p><Button onClick={next} disabled={!hasNext}>{hasNext ? "Next level" : "All levels complete"}</Button></div>}
+    {state.complete && <div className="puzzle-result"><strong>Nicely done!</strong><p className="text-xs text-ink-muted">Level cleared. {puzzleReward(level)} XP on your first verified clear. {status.includes("verified") ? "Your result is verified." : "Your result will be verified when synced."}</p><Button onClick={next} disabled={!hasNext}>{hasNext ? "Next level" : "All levels complete"}</Button></div>}
     <div className="puzzle-toolbar"><Button size="sm" variant="outline" onClick={restart}>Restart</Button><Button size="sm" variant="ghost" onClick={() => void sync()}>Sync</Button></div>
   </>;
 }

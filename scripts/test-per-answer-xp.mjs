@@ -34,6 +34,42 @@ console.log('Fixtures seeded.');
 await db.exec(`insert into auth.users(id,email,email_confirmed_at,raw_user_meta_data) values
 ('90000000-0000-4000-8000-000000000047','legacy-xp@test.local',now(),'{"display_name":"Legacy XP","terms_accepted":true,"terms_version":"2026-10-19-draft-1","privacy_version":"2026-10-19-draft-1","age_declaration":"adult"}');
 select private.award_points('90000000-0000-4000-8000-000000000047','practice_first','practice','90000000-0000-4000-8000-000000000048','legacy:practice',50);`);
+// Game progression uses real ledger writes and the complete migrated schema.
+{
+ const assert = (await import('node:assert/strict')).default;
+ const uid='90000000-0000-4000-8000-000000000047';
+ await db.exec(`set request.jwt.claim.sub='${uid}'`);
+ const levels=(await db.query('select public.get_puzzle_library_v1() as data')).rows[0].data.levels;
+ for(const [ordinal,count] of [[9,12],[10,22],[29,22],[30,32],[49,32],[50,42],[70,52],[90,62]]) {
+   const level=levels.find(l=>l.game==='pairs'&&l.ordinal===ordinal);
+   assert.equal(level.cells.length,count);
+   assert.equal(new Set(level.cells).size,count/2);
+ }
+ assert.equal(levels.filter(l=>l.game==='pairs').length,100);
+ assert.ok(levels.find(l=>l.game==='arrows'&&l.ordinal===1).cells.length>=16);
+ const save=async(id,level,moves)=>(await db.query('select public.save_puzzle_run_v1($1,$2,$3::jsonb) as data',[id,level.id,JSON.stringify(moves)])).rows[0].data;
+ let sequence=100;
+ for(const level of levels) {
+   const moves=level.game==='pairs'
+    ? [...new Set(level.cells)].flatMap(symbol=>level.cells.flatMap((v,i)=>v===symbol?[i]:[]))
+    : level.cells.map((_,i)=>level.cells.length-1-i);
+   const id=`91000000-0000-4000-8000-${String(sequence++).padStart(12,'0')}`;
+   // More than 256 moves must remain playable on large memory boards.
+   if(level.game==='pairs'&&level.ordinal===50){
+    const a=0,b=level.cells.findIndex(v=>v!==level.cells[a]);
+    moves.unshift(...Array.from({length:150},()=>[a,b]).flat());
+   }
+   assert.equal((await save(id,level,moves.slice(0,1))).completed,false);
+   const before=Number((await db.query("select coalesce(sum(amount),0) as total from public.points_ledger where user_id=$1 and source_type='puzzle'",[uid])).rows[0].total);
+   assert.equal((await save(id,level,moves)).completed,true);
+   await save(id,level,moves);
+   await save(`92000000-0000-4000-8000-${String(sequence).padStart(12,'0')}`,level,moves);
+   const after=Number((await db.query("select coalesce(sum(amount),0) as total from public.points_ledger where user_id=$1 and source_type='puzzle'",[uid])).rows[0].total);
+   assert.equal(after-before,5+Math.floor((level.game==='pairs'?level.cells.length/2:level.cells.length)/10)*5);
+   await db.exec("update private.puzzle_runs set updated_at=now()-interval '2 minutes'");
+ }
+ console.log('PASS: all game levels solve, Pair milestones and long runs work, XP pays once across retries and replays.');
+}
 const legacySnapshot = async () => (await db.query(`select
   (select jsonb_agg(to_jsonb(l) order by l.id) from public.points_ledger l) ledger,
   (select jsonb_agg(to_jsonb(p) order by p.user_id) from public.user_points p) balances`)).rows[0];

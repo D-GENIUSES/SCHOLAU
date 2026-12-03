@@ -11,7 +11,8 @@ const ts = local("typescript");
 const compiled = ts.transpileModule(readFileSync("packages/core/src/play.ts", "utf8"), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext } }).outputText;
 const { replayPuzzle } = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString("base64")}`);
 const legacyLevels = [...readFileSync("supabase/migrations/20261130000100_play_puzzles.sql", "utf8").matchAll(/\('([^']+)','(arrows|pairs)',(\d+),1,(\d+),'(\[[^']+\])'::jsonb\)/g)].map(m => ({ id: m[1], game: m[2], ordinal: +m[3], version: 1, width: +m[4], cells: JSON.parse(m[5]) }));
-const levels = [...createArrowPathLevels(), ...legacyLevels.filter(level => level.game === "pairs")];
+const growingPairs = [...readFileSync("supabase/migrations/20261203000200_puzzle_rewards_and_progression.sql", "utf8").matchAll(/values\('([^']+)','pairs',(\d+),2,4,null,'(\[[^']+\])'::jsonb,null\)/g)].map(m => ({ id: m[1], game: "pairs", ordinal: +m[2], version: 2, width: 4, cells: JSON.parse(m[3]) }));
+const levels = [...createArrowPathLevels(), ...legacyLevels.filter(level => level.game === "pairs" && level.ordinal < 10), ...growingPairs];
 const runs = new Map();
 const progress = new Map();
 let offline = false, saves = 0;
@@ -152,6 +153,17 @@ try {
   await page.locator(".puzzle-cell").first().waitFor();
   assert.equal(await page.locator('.puzzle-cell[data-matched="true"]').count(), 0);
   await page.getByText("Personal best: 6 moves").waitFor();
+  for (const [ordinal, count] of [[10,22],[30,32],[50,42],[90,62]]) {
+    await page.getByRole("combobox").selectOption(`pairs-growing-${ordinal}`);
+    await page.waitForFunction(count => document.querySelectorAll(".puzzle-cell").length === count, count);
+    await page.getByText(`Turn over two cards. Find all ${count / 2} matching pairs.`, { exact: true }).waitFor();
+    const level = growingPairs.find(l => l.ordinal === ordinal);
+    const numbered = level.cells.findIndex(value => value >= 6);
+    await page.locator(".puzzle-cell").nth(numbered).click();
+    assert.equal(await page.locator(".puzzle-cell").nth(numbered).innerText(), String(level.cells[numbered] + 1));
+    await page.setViewportSize({ width: 320, height: 900 });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "growing Pair boards fit mobile");
+  }
   assert.deepEqual(errors, []);
   console.log("Play UI passed: compact catalog, both games, arrow lives/retry/hints, mute persistence, audio delivery, automatic next level, level resume, pause, reload, offline recovery, verification, records, restart, 320/390/768px layouts.");
 } finally { await browser.close(); }
