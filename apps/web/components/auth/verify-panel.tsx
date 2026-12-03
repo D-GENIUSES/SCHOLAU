@@ -110,7 +110,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
     setStatus(null);
     try {
       const response = await fetch("/api/auth/signup/email", {
-        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: parsed.data }),
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: parsed.data, currentEmail: email }),
       });
       const result = await response.json();
       if (result.email) {

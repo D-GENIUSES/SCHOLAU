@@ -13,6 +13,7 @@ export async function POST(request: NextRequest) {
   try {
     const input = JSON.parse((await readPhotoBody(request, 2048)).toString());
     const email = emailSchema.parse(input.email);
+    if (typeof input.currentEmail !== "string" || input.currentEmail.toLowerCase() !== pending.email.toLowerCase()) return reply("Please return to signup to correct your email.", 409);
     const admin = getPhotoWriter();
     if (!admin) return reply("Please try again shortly.", 503);
     const { data, error } = await admin.auth.admin.getUserById(pending.id);
