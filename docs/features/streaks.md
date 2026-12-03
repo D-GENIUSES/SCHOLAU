@@ -37,6 +37,7 @@ activity browser checks passed. The class-quiz file retains its pre-existing
 `setResponseDraft` effect lint error. Next.js also reported an existing dependency
 security advisory; the build completed after its one-time reminder.
 
-Release is prepared but not applied: the reviewed isolated migration plan
-contains only `20261203000300_all_activity_streaks.sql`. Automatic approval review
-requires fresh permission for this production migration and frontend deployment.
+After explicit deployment approval on 3 December 2026, applied only
+`20261203000300_all_activity_streaks.sql` using the reviewed isolated migration
+plan. Verified both live completion triggers, all 38 allowed papers, authenticated
+RPC access and anonymous execution denial. The frontend release follows main.
