@@ -23,6 +23,9 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState<{ tone: "ok" | "error"; text: string } | null>(null);
 
+  const [changingEmail, setChangingEmail] = useState(false);
+  const [newEmail, setNewEmail] = useState("");
+
   useEffect(() => {
     if (cooldown <= 0) return;
     const id = window.setTimeout(() => setCooldown((s) => s - 1), 1000);
@@ -95,6 +98,44 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
     }
   };
 
+  const changeEmail = async () => {
+    if (busy.current) return;
+    const parsed = emailSchema.safeParse(newEmail);
+    if (!parsed.success) {
+      setStatus({ tone: "error", text: "Enter a valid email address." });
+      return;
+    }
+    busy.current = true;
+    setSending(true);
+    setStatus(null);
+    try {
+      const response = await fetch("/api/auth/signup/email", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: parsed.data }),
+      });
+      const result = await response.json();
+      if (result.email) {
+        setEmail(result.email);
+        setRecipient(result.email);
+        setCode("");
+        setChangingEmail(false);
+        const url = new URL(window.location.href);
+        url.searchParams.set("email", result.email);
+        window.history.replaceState(null, "", url);
+      }
+      if (result.error || !response.ok) {
+        setStatus({ tone: "error", text: result.error || "Please try again." });
+        return;
+      }
+      setCooldown(COOLDOWN_SECONDS);
+      setStatus({ tone: "ok", text: "We sent a code to your updated email." });
+    } catch {
+      setStatus({ tone: "error", text: "Check your connection and try again." });
+    } finally {
+      busy.current = false;
+      setSending(false);
+    }
+  };
+
   if (!recipient) return <>
     <AuthHeading title="Get a verification code" description="Enter the email you used to sign up." />
     <form className="grid gap-3" onSubmit={event => { event.preventDefault(); void resend(); }}>
@@ -114,6 +155,15 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
         description={<>Enter the code sent to <strong className="break-all text-ink">{recipient}</strong>.</>}
       />
       <div className="flex flex-col gap-4">
+        {changingEmail ? <form className="grid gap-3" onSubmit={event => { event.preventDefault(); void changeEmail(); }}>
+          <Field id="corrected-email" label="Email">
+            <Input type="email" autoComplete="email" required value={newEmail} disabled={sending} onChange={event => setNewEmail(event.target.value)} />
+          </Field>
+          <Button type="submit" block loading={sending}>Save email and send code</Button>
+          <Button type="button" variant="ghost" disabled={sending} onClick={() => { setChangingEmail(false); setStatus(null); }}>Cancel</Button>
+        </form> : <button type="button" className="self-start text-xs font-semibold text-brand-primary" disabled={sending || verifying} onClick={() => { setNewEmail(email); setChangingEmail(true); setCode(""); setStatus(null); }}>Change email</button>}
+        {!changingEmail && <>
+
         <p className="text-ink-muted">
           Your code expires in 10 minutes.
           {lecturer ? " Your lecturer application still requires administrator approval." : null}
@@ -139,6 +189,7 @@ export function VerifyPanel({ email: initialEmail, lecturer = false, next }: { e
         <Button variant="outline" block loading={sending} disabled={verifying || cooldown > 0} onClick={() => void resend()}>
           {cooldown > 0 ? `Resend code in ${cooldown}s` : "Resend code"}
         </Button>
+        </>}
         <p role="status" aria-live="polite" className={status?.tone === "error" ? "text-sm font-medium text-danger" : "text-sm text-ink-muted"}>
           {status?.text}
         </p>

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { signupRequest } from "@/lib/signup-request";
 import { Fragment, useState } from "react";
 import { FormProvider, useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -32,7 +33,7 @@ export function LecturerSignUpForm() {
       const ready = await lecturerApi(client).capabilities();
       if (!ready.lecturer_applications) throw Error("not-ready");
       const { email, password, ...application } = values;
-      const { data, error: authError } = await client.auth.signUp({ email, password, options: { data: { display_name: values.full_name.slice(0, 60), signup_kind: "lecturer", lecturer_application: application, ...legal.metadata() }, emailRedirectTo: `${window.location.origin}/auth/confirm?next=/auth/continue` } });
+      const { data, error: authError } = await signupRequest({ email, password, options: { data: { display_name: values.full_name.slice(0, 60), signup_kind: "lecturer", lecturer_application: application, ...legal.metadata() }, emailRedirectTo: `${window.location.origin}/auth/confirm?next=/auth/continue` } });
       if (authError) { setError(authErrorMessage(authError)); return; }
       if (!data.session && data.user?.identities?.length === 0) {
         window.location.assign("/sign-in?method=email&next=" + encodeURIComponent("/auth/continue"));

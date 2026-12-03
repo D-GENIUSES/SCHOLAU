@@ -9,7 +9,9 @@ const AUTH_PAGES = ["/sign-in", "/sign-up"];
 
 function isPublic(pathname: string) {
   const publicCourse = pathname === "/courses" || (pathname.startsWith("/courses/") && !pathname.includes("/challenges"));
-  return pathname === "/api/auth/google-signup-attempt"
+  return pathname === "/api/auth/signup"
+    || pathname === "/api/auth/signup/email"
+    || pathname === "/api/auth/google-signup-attempt"
     || pathname === "/api/shared-questions"
     || /^\/q\/[^/]+(?:\/answer)?$/.test(pathname)
     || publicCourse

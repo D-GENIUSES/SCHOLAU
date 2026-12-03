@@ -2,6 +2,7 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import Link from "next/link";
+import { signupRequest } from "@/lib/signup-request";
 import { useState } from "react";
 import { Controller, useForm } from "react-hook-form";
 import { type SignUpInput, signUpSchema, registrationAcademicMetadata } from "@scholau/core";
@@ -53,7 +54,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       return;
     }
     const destination = values.department.trim().toLowerCase() === "law" ? "/onboarding/courses" : safeNext(next, "/home");
-    const { data, error: authError } = await getBrowserSupabase().auth.signUp({
+    const { data, error: authError } = await signupRequest({
       email: values.email,
       password: values.password,
       options: {
