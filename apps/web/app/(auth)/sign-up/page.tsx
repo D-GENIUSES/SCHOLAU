@@ -22,7 +22,7 @@ export default async function SignUpPage({ searchParams }: { searchParams: Searc
   const context = authContext(sp);
   const email = param(sp.method) === "email";
   if (role === "student") return <div className="auth-method-page">
-    <Link href={authHref("/sign-up", context, email ? { role: "student" } : {})} className="auth-method-back">← {email ? "Sign-up options" : "Account options"}</Link>
+    {!email && <Link href={authHref("/sign-up", context, email ? { role: "student" } : {})} className="auth-method-back">← {email ? "Sign-up options" : "Account options"}</Link>}
     <AuthNotices {...context} />
     {email ? <SignUpForm next={context.next} context={context} /> : <AuthMethodOptions mode="sign-up" context={context} />}
   </div>;

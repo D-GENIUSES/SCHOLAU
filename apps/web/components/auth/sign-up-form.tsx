@@ -12,11 +12,10 @@ import { Input, PasswordInput } from "@/components/ui/input";
 import { useAnalytics } from "@/lib/analytics";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { authErrorMessage } from "./auth-errors";
-import { AuthHeading } from "./auth-heading";
-import { AuthSteps } from "./auth-steps";
 import { UniversitySelect } from "./university-select";
 import { RegistrationStudyFields } from "./registration-study-fields";
-import { suggestUsernames, UsernameSuggestions } from "./username-suggestions";
+import { Headphones, ChevronLeft } from "lucide-react";
+import { GoogleSignIn } from "./google-sign-in";
 import { RegistrationLegal, useRegistrationLegal } from "./registration-legal";
 import { authHref, type AuthContext } from "./auth-navigation";
 import { safeNext } from "@/lib/utils";
@@ -26,10 +25,10 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
   const analytics = useAnalytics();
   const [step, setStep] = useState<"account" | "studies">("account");
   const [error, setError] = useState<string | null>(null);
-  const [suggestions, setSuggestions] = useState<string[]>([]);
+
   const form = useForm<SignUpInput>({
     resolver: zodResolver(signUpSchema),
-    defaultValues: { username: "", email: "", password: "", universitySlug: "", faculty: "", department: "" },
+    defaultValues: { username: "student_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16), email: "", password: "", universitySlug: "", faculty: "", department: "" },
   });
   const { errors, isSubmitting } = form.formState;
 
@@ -49,7 +48,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
     if (availabilityError) { setError("Could not check your username. Please try again."); return; }
     if (!available) {
       form.setError("username", { message: "That username already exists. Choose another." });
-      setSuggestions(await suggestUsernames(values.username));
+      form.setValue("username", "student_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16));
       setStep("account");
       return;
     }
@@ -66,7 +65,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       const check = await getBrowserSupabase().rpc("is_username_available_v1", { p_username: values.username });
       if (check.data === false) {
         form.setError("username", { message: "That username already exists. Choose another." });
-        setSuggestions(await suggestUsernames(values.username));
+        form.setValue("username", "student_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16));
         setStep("account");
       } else setError(authErrorMessage(authError));
       return;
@@ -84,31 +83,28 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
 
 
   return <>
-    <AuthSteps current={step === "account" ? 0 : 1} labels={["Account", "Study details"]} />
-    <AuthHeading title={step === "account" ? "Create your account" : "Your study details"}
-      description={step === "account" ? "Choose a username, then enter your email and a password." : "We use these details to find your course assignments."} />
-    <form noValidate className="auth-form" onSubmit={(event) => {
+    <div className="mb-5 flex items-center justify-between gap-3">
+      <Link href={authHref("/sign-up", context)} aria-label="Back to account options" className="grid h-9 w-9 place-items-center rounded-full bg-surface-page"><ChevronLeft size={18} /></Link>
+      <h1 className="text-sm font-semibold">{step === "account" ? "Create Account" : "Study details"}</h1>
+      <Link href="/privacy#contact" className="flex h-9 items-center gap-1.5 rounded-control border border-line px-2.5 text-xs"><Headphones size={16} />Support</Link>
+    </div>
+    <div className="mb-6 h-1 overflow-hidden rounded-full bg-line" role="progressbar" aria-label="Registration progress" aria-valuemin={0} aria-valuemax={2} aria-valuenow={step === "account" ? 1 : 2}><div className={step === "account" ? "h-full w-1/2 bg-brand-primary" : "h-full w-full bg-brand-primary"} /></div>
+    <form noValidate className="auth-form !flex !flex-col min-h-[60svh] [&_input]:min-h-11 [&_label]:text-xs" onSubmit={(event) => {
       if (step === "account") { event.preventDefault(); void nextStep(); }
       else void createAccount(event);
     }}>
       {error ? <Alert tone="error" role="alert">{error}</Alert> : null}
       {step === "account" ? <>
-        <Field id="sign-up-name" label="Username" hint="Your unique name for battles, rankings and friends. Use 3–24 letters, numbers or underscores." error={errors.username?.message}>
-          <Input autoComplete="username" autoCapitalize="none" spellCheck={false} maxLength={24} {...form.register("username")} />
-        </Field>
-        <UsernameSuggestions names={suggestions} onChoose={(name) => {
-          form.setValue("username", name, { shouldDirty: true, shouldValidate: true });
-          form.clearErrors("username");
-          setSuggestions([]);
-        }} />
+        <GoogleSignIn mode="sign-up" next={next} label="Sign up with Google" />
+        <div className="flex items-center gap-3 py-2 text-xs text-ink-muted"><span className="h-px flex-1 bg-line" />Or<span className="h-px flex-1 bg-line" /></div>
         <Field id="sign-up-email" label="Email" error={errors.email?.message}>
-          <Input type="email" autoComplete="email" inputMode="email" {...form.register("email")} />
+          <Input type="email" autoComplete="email" inputMode="email" placeholder="Enter email address" {...form.register("email")} />
         </Field>
         <Field id="sign-up-password" label="Password" hint="At least 8 characters." error={errors.password?.message}>
-          <PasswordInput autoComplete="new-password" {...form.register("password")} />
+          <PasswordInput placeholder="Enter a password" autoComplete="new-password" {...form.register("password")} />
         </Field>
         
-        <RegistrationLegal legal={legal} />
+        <div className="mt-auto pt-5"><RegistrationLegal legal={legal} /></div>
         <Button type="submit" block disabled={legal.loading}>Continue</Button>
       </> : <>
         <div className="grid gap-3 [&_input]:min-h-9 [&_select]:min-h-9 [&_input]:text-sm [&_select]:text-sm [&_input]:placeholder:text-xs [&_label]:text-xs">
