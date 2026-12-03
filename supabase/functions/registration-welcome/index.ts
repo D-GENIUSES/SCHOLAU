@@ -8,7 +8,7 @@ const messages = {
     subject: "Welcome to ScholAu",
     title: "We’re glad you’re here",
     body: (name: string) =>
-      `Hi ${name},\n\nWelcome to ScholAu! Your account is ready. Find your courses, try a lesson or challenge a friend to a battle. Take a look around whenever you’re ready.`,
+      `${greeting(name)}\n\nWelcome to ScholAu. We’re happy you’re here. Your courses, practice questions and study community are ready for you. Start with a lesson, build your confidence and make progress at your own pace.\n\nWe’re here to support you along the way.`,
     path: "/home",
     button: "Open ScholAu",
   },
@@ -16,7 +16,7 @@ const messages = {
     subject: "Welcome to ScholAu",
     title: "We’re glad you’re here",
     body: (name: string) =>
-      `Hi ${name},\n\nWelcome to ScholAu! Open your lecturer dashboard to manage your courses, share materials and see how your students are doing. We’re glad to have you here.`,
+      `${greeting(name)}\n\nWelcome to ScholAu. We’re glad to have you with us. Your lecturer dashboard brings your courses, teaching materials and student progress together in one place.\n\nWe look forward to supporting you and your students.`,
     path: "/lecturer",
     button: "Go to your courses",
   },
@@ -38,6 +38,18 @@ function escapeHtml(value: string) {
 
 const changePassword = "You can change your password at any time in Account settings after signing in.";
 
+function greeting(name: string) {
+  return !name || name === "there" || /^student_[a-f0-9]+$/i.test(name) ? "Hi there," : `Hi ${name},`;
+}
+
+const socials = [
+  { name: "WhatsApp", icon: "whatsapp", url: "https://whatsapp.com/channel/0029VbEB5EcEgGfMmwZ8QR3B" },
+  { name: "Instagram", icon: "instagram", url: "https://www.instagram.com/_scholau?cplk=MWNleGcyZ3E4cTBwYQ==" },
+  { name: "TikTok", icon: "tiktok", url: "https://www.tiktok.com/@_scholau" },
+  { name: "X", icon: "x", url: "https://x.com/_scholau" },
+];
+const socialFooter = `<table role="presentation" cellspacing="0" cellpadding="0" style="margin:24px auto 0"><tr>${socials.map(social => `<td style="padding:0 10px"><a href="${escapeHtml(social.url)}"><img src="${app}/email/${social.icon}.png" alt="${social.name}" width="20" height="20" style="display:block;border:0"></a></td>`).join("")}</tr></table>`;
+
 function emailHtml(title: string, body: string, destination: string, button: string, credentials?: { email: string; password: string }) {
   const paragraphs = body.split("\n\n").map(paragraph => `<p style="font-size:16px;line-height:1.6">${escapeHtml(paragraph)}</p>`).join("");
   const credentialsBlock = credentials
@@ -49,7 +61,7 @@ function emailHtml(title: string, body: string, destination: string, button: str
     </div>`
     : "";
   const signoff = credentials ? '<p style="font-size:15px;line-height:1.5">See you in ScholAu,<br>The ScholAu team</p>' : "";
-  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><body style="margin:0;background:#f3f7fc;color:#172b49;font-family:Arial,sans-serif"><main style="max-width:480px;margin:32px auto;padding:28px;background:#fff;border-radius:16px"><p style="color:#0866e8;font-size:16px;font-weight:700">ScholAu</p><h1 style="font-size:24px;line-height:1.2">${escapeHtml(title)}</h1>${paragraphs}${credentialsBlock}<p style="margin:24px 0"><a href="${destination}" style="display:inline-block;background:#0866e8;color:#fff;border-radius:8px;padding:12px 18px;text-decoration:none;font-weight:700">${escapeHtml(button)}</a></p>${signoff}</main></body></html>`;
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><body style="margin:0;background:#f3f7fc;color:#172b49;font-family:Arial,sans-serif"><main style="max-width:480px;margin:32px auto;padding:28px;background:#fff;border-radius:16px"><a href="https://scholau.com"><img src="https://scholau.com/email/scholau-logo.png" alt="ScholAu" width="150" style="display:block;width:150px;max-width:100%;height:auto;border:0;margin:0 0 24px"></a><h1 style="font-size:24px;line-height:1.2">${escapeHtml(title)}</h1>${paragraphs}${credentialsBlock}<p style="margin:24px 0"><a href="${destination}" style="display:inline-block;background:#0866e8;color:#fff;border-radius:8px;padding:12px 18px;text-decoration:none;font-weight:700">${escapeHtml(button)}</a></p>${signoff}${socialFooter}</main></body></html>`;
 }
 
 function provisionCopy(name: string, email: string, password: string) {
