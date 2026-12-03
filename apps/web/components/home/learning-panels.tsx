@@ -115,6 +115,9 @@ const ACTIVITY_LABELS: Record<ActivityKind, string> = {
   lesson_completed: "Lesson completed",
   assessment_completed: "Assessment completed",
   battle_completed: "Battle completed",
+  puzzle_completed: "Game completed",
+  past_paper_completed: "Past paper completed",
+  quiz_completed: "Quiz completed",
 };
 
 export function RecentActivity({ items }: { items: HomeSummary["recent_activity"] }) {
@@ -122,7 +125,7 @@ export function RecentActivity({ items }: { items: HomeSummary["recent_activity"
     <section aria-labelledby="activity-title">
       <h2 id="activity-title" className="section-title">Recent activity</h2>
       {items.length === 0 ? (
-        <EmptyState title="No activity yet" description="Completed lessons, tests, and battles will appear here." />
+        <EmptyState title="No activity yet" description="Completed lessons, quizzes, exams, games, and battles will appear here." />
       ) : (
         <ul className="activity-list">
           {items.map((activity) => (

@@ -30,6 +30,10 @@ for (const name of fs.readdirSync(path.join(root,'supabase/migrations')).sort())
 stage='seed';
 await db.exec(fs.readFileSync(path.join(root,'supabase/seed.sql'),'utf8'));
 console.log('Fixtures seeded.');
+if (process.argv.includes('--activity-streaks-only')) {
+  stage='activity streak regression tests';
+  await (await import('./lib/test-activity-streaks.mjs')).testActivityStreaks(db);
+} else {
 // Existing awards survive rollout byte-for-byte, and totals are not recalculated.
 await db.exec(`insert into auth.users(id,email,email_confirmed_at,raw_user_meta_data) values
 ('90000000-0000-4000-8000-000000000047','legacy-xp@test.local',now(),'{"display_name":"Legacy XP","terms_accepted":true,"terms_version":"2026-10-19-draft-1","privacy_version":"2026-10-19-draft-1","age_declaration":"adult"}');
@@ -116,6 +120,7 @@ for(const name of fs.readdirSync(path.join(root,'supabase/tests/database')).sort
 }
 console.log(JSON.stringify({passed,failed}));
 if(failed) process.exitCode=1;
+}
 } catch(e) {
 console.error('Failed during',stage,':', e.message, e.detail??'', e.where??'');
 if(e.position && e.query) console.error('At SQL:',e.query.slice(Math.max(0,Number(e.position)-160),Number(e.position)+160));

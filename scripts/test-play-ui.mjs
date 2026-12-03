@@ -28,6 +28,7 @@ try {
   await page.route("**/__play-fixture/*", async route => {
     const action = route.request().url().split("/").at(-1);
     if (action === "library") return route.fulfill({ json: { levels, runs: [...runs.values()], progress: [...progress.values()] } });
+    if (action === "home") return route.fulfill({ json: { streak: { current: 1, longest: 1, active_today: true, local_date: "2026-12-03" } } });
     if (offline) return route.abort("failed");
     const a = route.request().postDataJSON();
     const level = levels.find(l => l.id === a.levelId);

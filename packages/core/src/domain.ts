@@ -32,7 +32,7 @@ export type ReportTargetType = "lesson" | "question" | "battle" | "technical";
 export type ReportCategory = "incorrect" | "unclear" | "typo" | "offensive" | "broken" | "other";
 export type ReportState = "open" | "triaged" | "resolved" | "dismissed";
 
-export type ActivityKind = "lesson_completed" | "assessment_completed" | "battle_completed";
+export type ActivityKind = "lesson_completed" | "assessment_completed" | "battle_completed" | "puzzle_completed" | "past_paper_completed" | "quiz_completed";
 
 export type BattleAnswerFormat = "standard" | "worked_solution" | "fill_in_gap";
 

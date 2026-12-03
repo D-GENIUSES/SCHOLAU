@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Attempt, Streak } from "@scholau/api";
 import { useHomeSummary, useProfile, useSubmitAttempt } from "@scholau/api/react";
 import { useAnalytics } from "@/lib/analytics";
-import { emitStreakCelebrationIfAdvanced } from "@/lib/emit-streak-celebration";
+import { emitStreakCelebrationForActivity } from "@/lib/emit-streak-celebration";
 import { useServerCountdown } from "@/lib/hooks";
 
 export type RefetchAttempt = () => Promise<{ data: Attempt | undefined }>;
@@ -33,15 +33,15 @@ export function useAttemptLifecycle(attempt: Attempt, onRefetch: RefetchAttempt)
     const owner = profile.data?.id;
     void home.refetch().then((result) => {
       const next = result.data?.streak;
-      emitStreakCelebrationIfAdvanced(owner, previous, next);
+      emitStreakCelebrationForActivity(owner, previous, next, `attempt:${attempt.attempt_id}`);
       if (next) streakBefore.current = next;
     });
-  }, [home, profile.data?.id]);
+  }, [home, profile.data?.id, attempt.attempt_id]);
 
   const onFinalized = useCallback(
     (a: Attempt) => {
       analytics.track({ name: "attempt_completed", assessment_kind: a.kind, attempt_id: a.attempt_id, status: a.status });
-      if (a.status !== "active") refreshStreakCelebration();
+      if (a.status !== "active" && (a.result?.answered_count ?? 0) > 0) refreshStreakCelebration();
     },
     [analytics, refreshStreakCelebration],
   );

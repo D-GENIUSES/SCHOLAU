@@ -16,7 +16,7 @@ export function PlayPreview({ game, initialLevel }: { game?: PuzzleGame; initial
       if (!response.ok) throw new Error("Run through the Play browser test.");
       return response.json();
     }
-    return { getPuzzleLibrary: () => request("library"), savePuzzleRun: (args: unknown) => request("save", args), getMyProfile: async () => ({ id: "play-preview" }), getMyLiveBattle: async () => null } as unknown as ScholauApi;
+    return { getHomeSummary: () => request("home"), getPuzzleLibrary: () => request("library"), savePuzzleRun: (args: unknown) => request("save", args), getMyProfile: async () => ({ id: "play-preview" }), getMyLiveBattle: async () => null } as unknown as ScholauApi;
   });
   return <QueryClientProvider client={client}><ScholauApiProvider api={api}><main className="mx-auto max-w-3xl p-4">{game ? <PuzzlePlayer game={game} userId="play-preview" initialLevel={initialLevel} /> : <PlayCatalog />}</main></ScholauApiProvider></QueryClientProvider>;
 }

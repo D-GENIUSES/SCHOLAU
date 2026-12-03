@@ -2,6 +2,7 @@ import type { Streak } from "@scholau/api";
 import { markStreakCelebrationShown, streakCelebrationAlreadyShown } from "./streak-celebration";
 
 export type StreakCelebrationPayload = {
+  activityKey?: string;
   days: number;
   localDate: string;
   previousDays: number;
@@ -15,10 +16,10 @@ export function subscribeStreakCelebration(listener: Listener): () => void {
   return () => listeners.delete(listener);
 }
 
-export function emitStreakCelebration(owner: string, payload: StreakCelebrationPayload): void {
-  if (streakCelebrationAlreadyShown(owner, payload.localDate)) return;
-  markStreakCelebrationShown(owner, payload.localDate);
-  listeners.forEach((listener) => listener(payload));
+export function emitStreakCelebration(owner: string, payload: StreakCelebrationPayload, activityKey = "daily"): void {
+  if (streakCelebrationAlreadyShown(owner, payload.localDate, activityKey)) return;
+  markStreakCelebrationShown(owner, payload.localDate, activityKey);
+  listeners.forEach((listener) => listener({ ...payload, activityKey }));
 }
 
 export function streakAdvanced(previous: Streak | undefined, next: Streak): boolean {

@@ -66,6 +66,8 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
   return {
     supabase,
     clock,
+    recordPastPaperActivity: (a: { completionId: string; offeringId: string; paperId: string; answered: number }) =>
+      rpc<{ streak: T.Streak }>("record_past_paper_activity_v1", { p_completion_id: a.completionId, p_offering_id: a.offeringId, p_paper_id: a.paperId, p_answered: a.answered }),
     getPuzzleLibrary: () => rpc<import("@scholau/core").PuzzleLibrary>("get_puzzle_library_v1"),
     savePuzzleRun: (a: { id: string; levelId: string; moves: number[] }) =>
       rpc<import("@scholau/core").PuzzleRun>("save_puzzle_run_v1", { p_id: a.id, p_level_id: a.levelId, p_moves: a.moves }),

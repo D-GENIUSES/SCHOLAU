@@ -38,12 +38,12 @@ export function streakActiveDateSet(streak: StreakSnapshot): Set<string> {
 
 export function streakStatusMessage(streak: StreakSnapshot): string {
   if (streak.current <= 0) {
-    return "Complete a lesson today to start your streak.";
+    return "Complete an activity today to start your streak.";
   }
   if (streak.active_today) {
     return streak.current === 1
       ? "Your streak started today. Come back tomorrow to keep it going."
       : "You studied today. Come back tomorrow to continue your streak.";
   }
-  return `Complete a lesson today to keep your ${streak.current}-day streak.`;
+  return `Complete an activity today to keep your ${streak.current}-day streak.`;
 }

@@ -20,7 +20,7 @@ import { WaitingPanel } from "@/components/battle/waiting-panel";
 import { Button } from "@/components/ui/button";
 import { ErrorState, LoadingState } from "@/components/ui/states";
 import { useAnalytics } from "@/lib/analytics";
-import { emitStreakCelebrationIfAdvanced } from "@/lib/emit-streak-celebration";
+import { emitStreakCelebrationForActivity } from "@/lib/emit-streak-celebration";
 import { useOnline } from "@/lib/hooks";
 
 export default function BattlePage() {
@@ -84,14 +84,14 @@ export default function BattlePage() {
 
   useEffect(() => {
     if (state !== "finished" || !seen.current.live || streakCelebrated.current) return;
-    streakCelebrated.current = true;
     const previous = streakBeforeBattle.current ?? home.data?.streak;
     const owner = profile.data?.id;
     if (!owner) return;
+    streakCelebrated.current = true;
     void home.refetch().then((r) => {
-      emitStreakCelebrationIfAdvanced(owner, previous, r.data?.streak);
+      emitStreakCelebrationForActivity(owner, previous, r.data?.streak, `battle:${id}`);
     });
-  }, [state, home, profile.data?.id]);
+  }, [state, home, profile.data?.id, id]);
 
   useEffect(() => {
     if (state !== "finished" || !seen.current.live) return;

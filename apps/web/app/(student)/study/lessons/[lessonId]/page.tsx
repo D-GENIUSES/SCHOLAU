@@ -102,7 +102,7 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
       retry && complete.variables ? complete.variables : { lessonVersionId: lesson.lesson_version_id },
     ).then((r) => {
       if (shouldCelebrateStreak(r) && profile.data?.id) {
-        emitStreakCelebration(profile.data.id, celebrationPayload(previousStreak, r.streak));
+        emitStreakCelebration(profile.data.id, celebrationPayload(previousStreak, r.streak), `lesson:${r.lesson_id}`);
       }
       if (!r.already_completed) {
         analytics.track({ name: "lesson_completed", lesson_id: r.lesson_id, xp_awarded: r.xp_awarded });

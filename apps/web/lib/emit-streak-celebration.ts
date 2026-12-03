@@ -1,13 +1,13 @@
 import type { Streak } from "@scholau/api";
-import { celebrationPayload, emitStreakCelebration, streakAdvanced } from "@/lib/streak-celebration-bus";
+import { celebrationPayload, emitStreakCelebration } from "@/lib/streak-celebration-bus";
 
-/** Server-confirmed streak change after quiz, battle, or other learning activity. */
-export function emitStreakCelebrationIfAdvanced(
+/** Celebrate each completed activity using the confirmed streak. */
+export function emitStreakCelebrationForActivity(
   owner: string | undefined,
   previous: Streak | undefined,
   next: Streak | undefined,
+  activityKey: string,
 ): void {
   if (!owner || !next || !next.active_today || next.current < 1) return;
-  if (!streakAdvanced(previous, next)) return;
-  emitStreakCelebration(owner, celebrationPayload(previous, next));
+  emitStreakCelebration(owner, celebrationPayload(previous, next), activityKey);
 }

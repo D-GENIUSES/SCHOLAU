@@ -7,6 +7,7 @@ import { useScholauApi, usePuzzleLibrary } from "@scholau/api/react";
 import { puzzleReward, replayPuzzle, type PuzzleGame, type PuzzleLevel, type PuzzleRun } from "@scholau/core";
 import { Button } from "@/components/ui/button";
 import "./play.css";
+import { celebrateActivity } from "@/lib/celebrate-activity";
 import { ArrowPathBoard } from "./arrow-path-board";
 import { ArrowGameChrome, useArrowSound } from "./arrow-game-chrome";
 
@@ -175,7 +176,10 @@ function Game({ level, userId, cloud, hasNext, next }: { level: PuzzleLevel; use
         acknowledged.current = signature;
         if (alive.current && latest.current?.id === saved.id && latest.current.moves.length === saved.moves.length) setStatus(saved.completed ? "Result verified and saved" : "Saved");
         void qc.invalidateQueries({ queryKey: qk.puzzles(userId) });
-        if (saved.completed) void qc.invalidateQueries({ queryKey: ["scholau"] });
+        if (saved.completed) {
+          void qc.invalidateQueries({ queryKey: ["scholau"] });
+          void celebrateActivity(api, qc, `puzzle:${saved.id}`, userId).catch(() => {});
+        }
       } catch (error) {
         if (error instanceof ScholauApiError && ["STALE_REVISION", "FORBIDDEN", "VALIDATION_FAILED", "UNAUTHENTICATED"].includes(error.code)) {
           stopped.current = true;

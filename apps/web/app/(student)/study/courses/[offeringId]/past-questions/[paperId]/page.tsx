@@ -3,9 +3,12 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { ArrowLeft, Check, Circle, CircleCheck, Flag, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { KeyboardEvent, MouseEvent } from "react";
-import { useCourseOverview } from "@scholau/api/react";
+import { useQueryClient } from "@tanstack/react-query";
+import { newRequestKey } from "@scholau/api";
+import { celebrateActivity } from "@/lib/celebrate-activity";
+import { useCourseOverview, useScholauApi, useProfile } from "@scholau/api/react";
 import paperData from "@/data/past-papers.json";
 import { isPaperAnswerPresent, isPaperQuestionScorable, isPaperAnswerCorrect, type PastPaper, type PaperAnswer } from "@scholau/core";
 import styles from "./exam.module.css";
@@ -32,6 +35,13 @@ export default function PastPaperExamPage() {
 }
 
 function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
+  const api = useScholauApi();
+  const qc = useQueryClient();
+  const profile = useProfile();
+  const owner = profile.data?.id;
+  const [completionId] = useState(newRequestKey);
+  const [streakSync, setStreakSync] = useState<"pending" | "saved" | "failed">("pending");
+  const savingActivity = useRef(false);
   const [answers, setAnswers] = useState<Record<number, PaperAnswer>>({});
   const [index, setIndex] = useState(0);
   const [ended, setEnded] = useState(false);
@@ -48,6 +58,27 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
 
   const question = paper.questions[index];
   const answered = Object.values(answers).filter(isPaperAnswerPresent).length;
+  const syncActivity = useCallback(async () => {
+    if (!answered || savingActivity.current || streakSync === "saved") return;
+    savingActivity.current = true;
+    try {
+      await api.recordPastPaperActivity({ completionId, offeringId, paperId: paper.id, answered });
+      await celebrateActivity(api, qc, `past-paper:${completionId}`, owner);
+      setStreakSync("saved");
+    } catch { setStreakSync("failed"); }
+    finally { savingActivity.current = false; }
+  }, [answered, api, completionId, offeringId, paper.id, owner, qc, streakSync]);
+  useEffect(() => {
+    if (!ended || !answered || streakSync !== "pending") return;
+    const timer = setTimeout(() => void syncActivity(), 0);
+    return () => clearTimeout(timer);
+  }, [ended, answered, streakSync, syncActivity]);
+  useEffect(() => {
+    if (!ended || streakSync === "saved") return;
+    const retry = () => void syncActivity();
+    window.addEventListener("online", retry);
+    return () => window.removeEventListener("online", retry);
+  }, [ended, streakSync, syncActivity]);
   const scoredQuestions = paper.questions.filter(isPaperQuestionScorable).length;
   const remaining = paper.durationMinutes ? Math.max(0, paper.durationMinutes * 60 - elapsed) : null;
   const timeExpired = remaining === 0;
@@ -61,6 +92,7 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
   if (ended) return <section className={styles.result} aria-live="polite">
     <span className={styles.resultIcon}><Check size={25} /></span>
     <h2>Exam ended</h2>
+    {streakSync === "failed" ? <p role="status">Reconnect to update your streak. <button type="button" onClick={() => void syncActivity()}>Retry</button></p> : null}
     <p>{answered} of {paper.questions.length} answered · {formatTime(elapsed)}</p>
     {scoredQuestions ? <><strong className={styles.score}>{score} / {scoredQuestions}</strong>{scoredQuestions < paper.questions.length ? <p>Only objective questions with verified answers are included in the score. Written answers require self-assessment.</p> : null}</> : <p>This attempt has no automatically graded questions. Review the available solutions to assess your written answers.</p>}
     <div className={styles.resultActions}><button type="button" onClick={() => { setEnded(false); setShowResult(true); select(0); }}>Review answers</button><Link href={`/study/courses/${offeringId}/past-questions`}>Back to papers</Link></div>

@@ -6,7 +6,9 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { isApiError } from "@scholau/api";
 import type { LecturerQuizDetail } from "@scholau/api";
-import { useCourseQuiz } from "@scholau/api/react";
+import { useQueryClient } from "@tanstack/react-query";
+import { celebrateActivity } from "@/lib/celebrate-activity";
+import { useCourseQuiz, useScholauApi } from "@scholau/api/react";
 import type { LecturerQuizAttempt } from "@scholau/core";
 import { canonicalAnswerToDisplayIndex, isNestedOptionOrdersForQuestions } from "@scholau/core";
 import { MathText } from "@/components/math/math-text";
@@ -76,6 +78,17 @@ export function QuizRoom({ id, initialDetail }: { id: string; initialDetail?: Le
   const [actionError, setActionError] = useState<unknown>(null);
   const [busy, setBusy] = useState(false);
   const query = useCourseQuiz(id, initialDetail);
+  const api = useScholauApi();
+  const qc = useQueryClient();
+  const activeAttempt = useRef<string | null>(null);
+  useEffect(() => {
+    const attempt = query.data?.attempt;
+    if (query.data?.teacher || preview || !attempt) return;
+    if (!attempt.submitted_at) { activeAttempt.current = attempt.id; return; }
+    if (activeAttempt.current !== attempt.id || !Object.keys(attempt.answers).length) return;
+    activeAttempt.current = null;
+    void celebrateActivity(api, qc, `quiz:${attempt.id}`).catch(() => {});
+  }, [query.data, preview, api, qc]);
   async function act(action: () => Promise<unknown>) {
     if (busy) return;
     setBusy(true); setActionError(null);
