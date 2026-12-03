@@ -51,7 +51,7 @@ export function SignInForm({ next, context }: { next?: string; context?: AuthCon
       <div className="mb-6 flex items-center justify-between gap-3">
         <Link href="/home" aria-label="Back to ScholAu" className="grid h-9 w-9 place-items-center rounded-full bg-surface-page"><ChevronLeft size={18} /></Link>
         <h1 className="text-sm font-semibold">Login</h1>
-        <Link href="/privacy#contact" className="flex h-9 items-center gap-1.5 rounded-control border border-line px-2.5 text-xs"><Headphones size={16} />Support</Link>
+        <Link href="/privacy#contact" className="fixed right-5 top-5 z-30 flex h-9 items-center gap-1.5 rounded-control border border-line bg-white px-2.5 text-xs sm:right-6 sm:top-6"><Headphones size={16} />Support</Link>
       </div>
       <div className="flex flex-col gap-4">
         {error?.kind === "unconfirmed" ? (

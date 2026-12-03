@@ -86,7 +86,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
     <div className="mb-5 flex items-center justify-between gap-3">
       <Link href={authHref("/sign-up", context)} aria-label="Back to account options" className="grid h-9 w-9 place-items-center rounded-full bg-surface-page"><ChevronLeft size={18} /></Link>
       <h1 className="text-sm font-semibold">{step === "account" ? "Create Account" : "Study details"}</h1>
-      <Link href="/privacy#contact" className="flex h-9 items-center gap-1.5 rounded-control border border-line px-2.5 text-xs"><Headphones size={16} />Support</Link>
+      <Link href="/privacy#contact" className="fixed right-5 top-5 z-30 flex h-9 items-center gap-1.5 rounded-control border border-line bg-white px-2.5 text-xs sm:right-6 sm:top-6"><Headphones size={16} />Support</Link>
     </div>
     <div className="mb-6 h-1 overflow-hidden rounded-full bg-line" role="progressbar" aria-label="Registration progress" aria-valuemin={0} aria-valuemax={2} aria-valuenow={step === "account" ? 1 : 2}><div className={step === "account" ? "h-full w-1/2 bg-brand-primary" : "h-full w-full bg-brand-primary"} /></div>
     <form noValidate className="auth-form !flex !flex-col min-h-[60svh] [&_input]:min-h-11 [&_label]:text-xs" onSubmit={(event) => {
