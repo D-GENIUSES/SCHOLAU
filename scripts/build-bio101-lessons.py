@@ -335,7 +335,7 @@ lessons = [
                 "Trypanosoma causes sleeping sickness.",
             ),
             checkpoint(
-                "Which organism is a parasitic protist named in this chapter?",
+                "Which organism is a parasitic protist?",
                 ["Nostoc", "Trypanosoma", "Yeast", "Spirulina"],
                 1,
                 "Trypanosoma is a protozoan that can cause sleeping sickness. Nostoc and Spirulina are cyanobacteria; yeast is a fungus.",
@@ -364,7 +364,7 @@ lessons = [
             para("Kingdom Plantae holds the plants: eukaryotic, multicellular autotrophs. Chlorophyll in plastids captures light. Cells have a wall and a large central vacuole. Plants do not walk. They reproduce sexually or by vegetative propagation. Roots, stems, and leaves divide jobs such as anchorage, support, and photosynthesis."),
             para("Kingdom Animalia is the largest of the five. Animals are multicellular eukaryotes without chlorophyll or a cell wall, so they must eat. Body plan splits them into phyla such as Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata, and Chordata."),
             callout("example", "Mushroom on dead wood = fungus (absorbs food). Maize in a field = plant (makes food). Goat = animal (eats plants).", "Three kingdoms on a farm"),
-            callout("warning", "A green colour does not make an organism a plant. Cyanobacteria are green and prokaryotic. Fungi are never photosynthetic in this chapter.", "Colour is not the kingdom"),
+            callout("warning", "A green colour does not make an organism a plant. Cyanobacteria are green and prokaryotic. Fungi are never photosynthetic.", "Colour is not the kingdom"),
             heading("What to remember"),
             bullets(
                 "Fungi: heterotrophs, spores, chitin, no chlorophyll.",
@@ -452,7 +452,7 @@ lessons = [
                 "Organ = two or more tissues; system = organs with one function.",
             ),
             checkpoint(
-                "What is an organ in this chapter?",
+                "What is an organ?",
                 [
                     "A single cell type",
                     "Two or more tissues with a particular function",
@@ -688,7 +688,7 @@ lessons = [
             para("Meiosis is eukaryotic cell division that makes haploid gametes. A diploid human cell has 46 chromosomes (23 pairs). After meiosis, egg or sperm has 23. Fertilisation returns the number to 46. Meiosis is two divisions after one DNA copy: meiosis I then meiosis II."),
             para("Meiosis I separates homologous pairs. In prophase I, homologues pair, form tetrads, and may swap DNA at chiasmata (crossing over). Metaphase I lines bivalents; anaphase I sends homologues to opposite poles. The two cells are already haploid for chromosome pairs, though each chromosome still has two chromatids."),
             para("Meiosis II is like a mitosis of those haploid cells: sister chromatids separate. Variety comes from crossing over in meiosis I and from random lining-up of maternal and paternal chromosomes. Humans have 23 pairs, so independent assortment alone allows over 8 million combinations."),
-            callout("example", "Sperm cell precursor diagrams in the notes show pairing and crossing over in meiosis I, then a second split. Female meiosis II also forms polar bodies beside the egg.", "Follow the diagrams"),
+            callout("example", "Sperm cell precursor diagrams show pairing and crossing over in meiosis I, then a second split. Female meiosis II also forms polar bodies beside the egg.", "Follow the diagrams"),
             callout("warning", "Do not say meiosis II halves 46 to 23. The drop from diploid to haploid is meiosis I. Meiosis II splits chromatids.", "Which division halves pairs"),
             heading("What to remember"),
             bullets(
@@ -861,7 +861,7 @@ lessons = [
                 "Transcription then translation turn a gene into protein.",
             ),
             checkpoint(
-                "What is a codon in this chapter?",
+                "What is a codon?",
                 [
                     "A whole chromosome",
                     "Three DNA bases that specify an amino acid",
@@ -894,7 +894,7 @@ lessons = [
             heading("Understand the idea"),
             para("A chromosome is a microscopic thread of DNA plus packaging proteins. It carries many genes. In eukaryotes DNA wraps on histone proteins so a huge length can fit in the nucleus. Chromosomes become easy to see when a cell divides. Each daughter cell should receive a complete set."),
             para("A gene is a short coded stretch and is not visible under an ordinary microscope. A chromosome is a pack of many genes, visible when condensed, and large changes (duplication, deletion, inversion, rearrangement) affect many genes at once. Equal splitting of chromosomes keeps DNA balanced; unequal splitting can cause disorders."),
-            para("Genes and chromosomes together transmit instructions through mitosis and meiosis, regulate when proteins are made, and sit in linked groups. Errors can cause conditions named in the notes such as Down syndrome, Turner syndrome, and some leukaemias. Understanding this map also supports gene editing, personalised medicine, and conservation."),
+            para("Genes and chromosomes together transmit instructions through mitosis and meiosis, regulate when proteins are made, and sit in linked groups. Errors can cause conditions such as Down syndrome, Turner syndrome, and some leukaemias. Understanding this map also supports gene editing, personalised medicine, and conservation."),
             callout("example", "Think of a chromosome as a necklace and genes as the beads. Moving the whole necklace is a chromosomal change; swapping one bead is a gene mutation.", "Necklace model"),
             callout("warning", "Do not treat gene and chromosome as synonyms. Exams ask for definition, location, visibility, and size of change.", "Use the comparison table"),
             heading("What to remember"),

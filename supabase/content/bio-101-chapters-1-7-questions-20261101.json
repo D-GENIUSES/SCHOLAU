@@ -279,7 +279,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Darwin’s main contribution named in the notes is:",
+    "prompt": "Darwin’s main contribution is:",
     "options": [
       {
         "label": "A",
@@ -311,7 +311,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Darwin’s main contribution named in the notes is:",
+    "prompt": "Darwin’s main contribution is:",
     "options": [
       {
         "label": "A",
@@ -367,7 +367,7 @@
       }
     ],
     "correct_option": "B",
-    "explanation": "They described the structure of DNA, a 20th-century landmark in the notes.",
+    "explanation": "They described the structure of DNA, a 20th-century landmark.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 1",
@@ -399,7 +399,7 @@
       }
     ],
     "correct_option": "B",
-    "explanation": "They described the structure of DNA, a 20th-century landmark in the notes.",
+    "explanation": "They described the structure of DNA, a 20th-century landmark.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 1",
@@ -707,7 +707,7 @@
       }
     ],
     "correct_option": "C",
-    "explanation": "Microbiology is the world of microorganisms listed in the notes.",
+    "explanation": "Microbiology is the world of microorganisms.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 3",
@@ -739,7 +739,7 @@
       }
     ],
     "correct_option": "A",
-    "explanation": "Microbiology is the world of microorganisms listed in the notes.",
+    "explanation": "Microbiology is the world of microorganisms.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 3",
@@ -1231,7 +1231,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "In the photosynthesis equation in the notes, the sugar produced is:",
+    "prompt": "In the photosynthesis equation, the sugar produced is:",
     "options": [
       {
         "label": "A",
@@ -1263,7 +1263,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "In the photosynthesis equation in the notes, the sugar produced is:",
+    "prompt": "In the photosynthesis equation, the sugar produced is:",
     "options": [
       {
         "label": "A",
@@ -1523,7 +1523,7 @@
       }
     ],
     "correct_option": "A",
-    "explanation": "Heterotrophs must obtain energy by eating; the three consumer types are named in the notes.",
+    "explanation": "Heterotrophs must obtain energy by eating; the three consumer types are.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 10",
@@ -1555,7 +1555,7 @@
       }
     ],
     "correct_option": "B",
-    "explanation": "Heterotrophs must obtain energy by eating; the three consumer types are named in the notes.",
+    "explanation": "Heterotrophs must obtain energy by eating; the three consumer types are.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 10",
@@ -1639,7 +1639,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Anaerobic respiration in the notes yields:",
+    "prompt": "Anaerobic respiration yields:",
     "options": [
       {
         "label": "A",
@@ -1671,7 +1671,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Anaerobic respiration in the notes yields:",
+    "prompt": "Anaerobic respiration yields:",
     "options": [
       {
         "label": "A",
@@ -1911,7 +1911,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Asexual reproduction examples in the notes include:",
+    "prompt": "Asexual reproduction examples include:",
     "options": [
       {
         "label": "A",
@@ -1943,7 +1943,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Asexual reproduction examples in the notes include:",
+    "prompt": "Asexual reproduction examples include:",
     "options": [
       {
         "label": "A",
@@ -1979,7 +1979,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Senescence in this chapter means:",
+    "prompt": "Senescence means:",
     "options": [
       {
         "label": "A",
@@ -2011,7 +2011,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Senescence in this chapter means:",
+    "prompt": "Senescence means:",
     "options": [
       {
         "label": "A",
@@ -2747,7 +2747,7 @@
       }
     ],
     "correct_option": "B",
-    "explanation": "The notes say a few bacteria such as Mycoplasma do not have a cell wall.",
+    "explanation": "a few bacteria such as Mycoplasma do not have a cell wall.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 16",
@@ -2779,7 +2779,7 @@
       }
     ],
     "correct_option": "C",
-    "explanation": "The notes say a few bacteria such as Mycoplasma do not have a cell wall.",
+    "explanation": "a few bacteria such as Mycoplasma do not have a cell wall.",
     "course_code": "BIO 101",
     "difficulty": "beginner",
     "source_reference": "BIO CH.1-7.pdf, book pp. 16",
@@ -3339,7 +3339,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Animals differ from plants in this chapter because they:",
+    "prompt": "Animals differ from plants because they:",
     "options": [
       {
         "label": "A",
@@ -3371,7 +3371,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Animals differ from plants in this chapter because they:",
+    "prompt": "Animals differ from plants because they:",
     "options": [
       {
         "label": "A",
@@ -3815,7 +3815,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "A unicellular example in the notes is:",
+    "prompt": "A unicellular example is:",
     "options": [
       {
         "label": "A",
@@ -3847,7 +3847,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "A unicellular example in the notes is:",
+    "prompt": "A unicellular example is:",
     "options": [
       {
         "label": "A",
@@ -4971,7 +4971,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "A factor that speeds diffusion in the notes is:",
+    "prompt": "A factor that speeds diffusion is:",
     "options": [
       {
         "label": "A",
@@ -5003,7 +5003,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "A factor that speeds diffusion in the notes is:",
+    "prompt": "A factor that speeds diffusion is:",
     "options": [
       {
         "label": "A",
@@ -5719,7 +5719,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "Uncontrolled cell division is linked in the notes to:",
+    "prompt": "Uncontrolled cell division is linked to:",
     "options": [
       {
         "label": "A",
@@ -5751,7 +5751,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "Uncontrolled cell division is linked in the notes to:",
+    "prompt": "Uncontrolled cell division is linked to:",
     "options": [
       {
         "label": "A",
@@ -6875,7 +6875,7 @@
       "practice",
       "mock"
     ],
-    "prompt": "About how many DNA bases are in a human, according to the notes?",
+    "prompt": "About how many DNA bases are in a human?",
     "options": [
       {
         "label": "A",
@@ -6907,7 +6907,7 @@
     "usage": [
       "battle"
     ],
-    "prompt": "About how many DNA bases are in a human, according to the notes?",
+    "prompt": "About how many DNA bases are in a human?",
     "options": [
       {
         "label": "A",

@@ -88,7 +88,7 @@
     "module_title": "Data, information, and functions",
     "lesson_position": 1,
     "title": "From data to output",
-    "objective": "Distinguish data from information and list the four computer functions in the notes.",
+    "objective": "Distinguish data from information and list the four computer functions.",
     "estimated_minutes": 10,
     "blocks": [
       {
@@ -223,7 +223,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Operating-system functions in the notes are booting, a command-line or graphical user interface, hardware management, file-system management, and program support such as saving files and allocating memory."
+        "text": "Operating-system functions are booting, a command-line or graphical user interface, hardware management, file-system management, and program support such as saving files and allocating memory."
       },
       {
         "type": "paragraph",
@@ -427,7 +427,7 @@
     "module_title": "Object-oriented programming",
     "lesson_position": 1,
     "title": "Objects, classes, and the seven ideas",
-    "objective": "Contrast procedure-oriented programming with OOP and name the seven ideas in the notes.",
+    "objective": "Contrast procedure-oriented programming with OOP and name the seven ideas.",
     "estimated_minutes": 12,
     "blocks": [
       {
@@ -483,7 +483,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The notes say C++ was developed by Bjarne Stroustrup at Bell Labs in the early 1980s and was originally called C with Classes."
+        "text": "C++ was developed by Bjarne Stroustrup at Bell Labs in the early 1980s and was originally called C with Classes."
       },
       {
         "type": "paragraph",
@@ -623,7 +623,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Core memory used magnetic cores to store binary data. The notes say it was common in early computers, was non-volatile, and was bulky and expensive."
+        "text": "Core memory used magnetic cores to store binary data. it was common in early computers, was non-volatile, and was bulky and expensive."
       },
       {
         "type": "list",
@@ -735,7 +735,7 @@
     "module_title": "Religious dialogue",
     "lesson_position": 1,
     "title": "What dialogue is for",
-    "objective": "Explain religious dialogue and the four types named in the notes.",
+    "objective": "Explain religious dialogue and the four types.",
     "estimated_minutes": 12,
     "blocks": [
       {
@@ -749,7 +749,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The notes say dialogue is a continuous journey. It is not aimed at converting the other person. It is for mutual understanding and tolerance."
+        "text": "dialogue is a continuous journey. It is not aimed at converting the other person. It is for mutual understanding and tolerance."
       },
       {
         "type": "paragraph",
@@ -767,7 +767,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "The notes say interfaith and interreligious are often used interchangeably, with interreligious dialogue more focused on specific religious traditions."
+        "text": "interfaith and interreligious are often used interchangeably, with interreligious dialogue more focused on specific religious traditions."
       }
     ],
     "source_reference": "AUGST supplementary notes, AU-GST 102"
@@ -788,7 +788,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Challenges named in the notes include misunderstanding and stereotypes, dogmatism, cultural and linguistic barriers, fear of proselytism, political interference, historical conflicts, lack of education, gender and power dynamics, radicalization, and the secular-religious divide."
+        "text": "Challenges include misunderstanding and stereotypes, dogmatism, cultural and linguistic barriers, fear of proselytism, political interference, historical conflicts, lack of education, gender and power dynamics, radicalization, and the secular-religious divide."
       },
       {
         "type": "paragraph",
@@ -836,7 +836,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Values are fundamental beliefs about what is good or desirable. Examples in the notes include honesty, respect, hard work, and hospitality. Nigeria is said to have over 250 ethnic groups, with Hausa-Fulani, Yoruba, and Igbo treated as the three major ones."
+        "text": "Values are fundamental beliefs about what is good or desirable. Examples include honesty, respect, hard work, and hospitality. Nigeria is said to have over 250 ethnic groups, with Hausa-Fulani, Yoruba, and Igbo treated as the three major ones."
       },
       {
         "type": "paragraph",
@@ -977,7 +977,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1013,7 +1013,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1049,7 +1049,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1083,7 +1083,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1118,7 +1118,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1152,7 +1152,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1186,7 +1186,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1221,7 +1221,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Questions in this chapter use only the outline headings, not formulas the outline does not state."
+        "text": "Questions use only the outline headings, not formulas the outline does not state."
       }
     ],
     "source_reference": "PHY_102_Course_Outline.pdf"
@@ -1307,7 +1307,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "The notes say entrepreneurship can be nurtured through education, mentorship, and experience."
+        "text": "entrepreneurship can be nurtured through education, mentorship, and experience."
       }
     ],
     "source_reference": "ENT 211 UPDATED NOTE.docx, Unit 2"
@@ -1318,7 +1318,7 @@
     "module_title": "Entrepreneurial thinking",
     "lesson_position": 1,
     "title": "Critical, reflective, and creative thinking",
-    "objective": "Define the three thinking modes and how the notes say they are cultivated.",
+    "objective": "Define the three thinking modes and how they are cultivated.",
     "estimated_minutes": 10,
     "blocks": [
       {
@@ -1336,7 +1336,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The notes say this thinking is cultivated through education, mentorship, small experiments, feedback, and reading."
+        "text": "this thinking is cultivated through education, mentorship, small experiments, feedback, and reading."
       },
       {
         "type": "list",
@@ -1679,7 +1679,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Unauthorised access is entering a system, account, or network without lawful permission. The example is using another student's portal password. The notes say it may still be unlawful even if nothing is stolen."
+        "text": "Unauthorised access is entering a system, account, or network without lawful permission. The example is using another student's portal password. it may still be unlawful even if nothing is stolen."
       },
       {
         "type": "paragraph",
@@ -1767,7 +1767,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Perpetrators can include individuals, organised criminal groups, disgruntled insiders, fraud networks, ideologically motivated groups, state-associated actors, and opportunistic criminals. The notes say they do not all share one motivation."
+        "text": "Perpetrators can include individuals, organised criminal groups, disgruntled insiders, fraud networks, ideologically motivated groups, state-associated actors, and opportunistic criminals. they do not all share one motivation."
       },
       {
         "type": "paragraph",
@@ -2201,7 +2201,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A model is a simplified view used to understand a system and communicate design before implementation. UML is the industry-standard notation named in the notes."
+        "text": "A model is a simplified view used to understand a system and communicate design before implementation. UML is the industry-standard notation."
       },
       {
         "type": "paragraph",

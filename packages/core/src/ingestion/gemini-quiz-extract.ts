@@ -1,11 +1,12 @@
+import { standaloneQuestionText, STANDALONE_QUESTION_RULE } from "./standalone-questions";
 import { z } from "zod";
 import { generateGeminiJson } from "./gemini-client";
 
 export const extractedQuizQuestionSchema = z.object({
-  prompt: z.string().min(1).max(2000),
-  options: z.array(z.string().min(1).max(1000)).min(2).max(6),
+  prompt: standaloneQuestionText.min(1).max(2000),
+  options: z.array(standaloneQuestionText.min(1).max(1000)).min(2).max(6),
   correct: z.number().int().min(0),
-  explanation: z.string().max(4000).optional(),
+  explanation: standaloneQuestionText.max(4000).optional(),
 });
 
 export const extractedQuizSchema = z.object({
@@ -36,6 +37,7 @@ export function buildQuizExtractPrompt(): string {
     "Return JSON only: { \"questions\": [{ \"prompt\", \"options\" (2-6 strings), \"correct\" (0-based index), \"explanation\" (optional) }] }.",
     "Preserve question order. If an answer key exists, set correct indices. If the key is missing, set correct to 0 and keep explanation empty.",
     "Do not invent course content beyond the source.",
+    STANDALONE_QUESTION_RULE,
   ].join(" ");
 }
 

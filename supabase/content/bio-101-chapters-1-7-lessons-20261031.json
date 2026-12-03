@@ -721,7 +721,7 @@
       },
       {
         "type": "checkpoint",
-        "question": "Which organism is a parasitic protist named in this chapter?",
+        "question": "Which organism is a parasitic protist?",
         "options": [
           "Nostoc",
           "Trypanosoma",
@@ -811,7 +811,7 @@
       {
         "type": "callout",
         "tone": "warning",
-        "text": "A green colour does not make an organism a plant. Cyanobacteria are green and prokaryotic. Fungi are never photosynthetic in this chapter.",
+        "text": "A green colour does not make an organism a plant. Cyanobacteria are green and prokaryotic. Fungi are never photosynthetic.",
         "title": "Colour is not the kingdom"
       },
       {
@@ -1050,7 +1050,7 @@
       },
       {
         "type": "checkpoint",
-        "question": "What is an organ in this chapter?",
+        "question": "What is an organ?",
         "options": [
           "A single cell type",
           "Two or more tissues with a particular function",
@@ -1689,7 +1689,7 @@
       {
         "type": "callout",
         "tone": "example",
-        "text": "Sperm cell precursor diagrams in the notes show pairing and crossing over in meiosis I, then a second split. Female meiosis II also forms polar bodies beside the egg.",
+        "text": "Sperm cell precursor diagrams show pairing and crossing over in meiosis I, then a second split. Female meiosis II also forms polar bodies beside the egg.",
         "title": "Follow the diagrams"
       },
       {
@@ -2150,7 +2150,7 @@
       },
       {
         "type": "checkpoint",
-        "question": "What is a codon in this chapter?",
+        "question": "What is a codon?",
         "options": [
           "A whole chromosome",
           "Three DNA bases that specify an amino acid",
@@ -2234,7 +2234,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Genes and chromosomes together transmit instructions through mitosis and meiosis, regulate when proteins are made, and sit in linked groups. Errors can cause conditions named in the notes such as Down syndrome, Turner syndrome, and some leukaemias. Understanding this map also supports gene editing, personalised medicine, and conservation."
+        "text": "Genes and chromosomes together transmit instructions through mitosis and meiosis, regulate when proteins are made, and sit in linked groups. Errors can cause conditions such as Down syndrome, Turner syndrome, and some leukaemias. Understanding this map also supports gene editing, personalised medicine, and conservation."
       },
       {
         "type": "callout",

@@ -569,7 +569,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "Which source example is associated with Nigerian financial statistics?",
+    "prompt": "Which institution publishes Nigerian financial statistics?",
     "options": [
       {
         "label": "A",
@@ -674,7 +674,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "Who can use official statistics according to the source?",
+    "prompt": "Who can use official statistics?",
     "options": [
       {
         "label": "A",
@@ -733,7 +733,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "The source names the Central Bank of Nigeria by the abbreviation _____.",
+    "prompt": "The Central Bank of Nigeria is abbreviated as _____.",
     "explanation": "This follows the definition or rule developed in this topic; equivalent correctly stated terminology is accepted.",
     "course_code": "STA 111",
     "difficulty": "beginner",
@@ -2456,7 +2456,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "Q1=1.055 and Q3=1.230 on the source numerical scale. Find the IQR. Give the value to 4 decimal places.",
+    "prompt": "Q1=1.055 and Q3=1.230. Find the IQR. Give the value to 4 decimal places.",
     "options": [
       {
         "label": "A",
@@ -6101,7 +6101,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "For X~Bin(14,0.2), find P(X≤2), correcting the source arithmetic. Give the value to 4 decimal places.",
+    "prompt": "For X~Bin(14,0.2), find P(X≤2). Give the value to 4 decimal places.",
     "options": [
       {
         "label": "A",
@@ -6523,7 +6523,7 @@
     "usage": [
       "practice"
     ],
-    "prompt": "X~Poisson(7.5). Find P(X≤8), using the at-most wording in the source question. Give the value to 4 decimal places.",
+    "prompt": "X~Poisson(7.5). Find P(X≤8). Give the value to 4 decimal places.",
     "options": [
       {
         "label": "A",

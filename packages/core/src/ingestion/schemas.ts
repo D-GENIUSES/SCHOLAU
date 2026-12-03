@@ -1,3 +1,4 @@
+import { standaloneQuestionText } from "./standalone-questions";
 import { z } from "zod";
 import { normalizeGeminiConceptRaw } from "./normalize-concept";
 
@@ -19,10 +20,10 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
   }),
   z.object({
     type: z.literal("checkpoint"),
-    question: z.string().min(1),
-    options: z.array(z.string().min(1)).min(2).max(6),
+    question: standaloneQuestionText.min(1),
+    options: z.array(standaloneQuestionText.min(1)).min(2).max(6),
     correct_index: z.number().int().min(0).max(5),
-    explanation: z.string().min(1),
+    explanation: standaloneQuestionText.min(1),
   }),
   z.object({ type: z.literal("list"), items: z.array(z.string().min(1)).min(1) }),
   z.object({ type: z.literal("code"), code: z.string().min(1), language: z.string().optional() }),
@@ -35,7 +36,7 @@ export const ingestionFlashcardSchema = z.object({
   tag: z.enum(["focus", "section", "tip", "checkpoint", "diagram", "recap"]).optional(),
 });
 
-const mcqOptionsSchema = z.array(z.object({ label: z.string(), body: z.string().min(1), steps: z.array(z.string()).optional() })).min(2).max(6);
+const mcqOptionsSchema = z.array(z.object({ label: z.string(), body: standaloneQuestionText.min(1), steps: z.array(z.string()).optional() })).min(2).max(6);
 
 const standardBattleSchema = z.object({
   course_code: z.string().optional(),
@@ -43,8 +44,8 @@ const standardBattleSchema = z.object({
   pool: z.literal("battle").optional(),
   usage: z.array(z.string()).optional(),
   difficulty: z.enum(["beginner", "intermediate", "advanced"]).optional(),
-  prompt: z.string().min(1),
-  explanation: z.string().min(1),
+  prompt: standaloneQuestionText.min(1),
+  explanation: standaloneQuestionText.min(1),
   source_reference: z.string().optional(),
   answer_format: z.literal("standard"),
   options: mcqOptionsSchema.length(4),
@@ -64,8 +65,8 @@ const fillGapBattleSchema = z.object({
   pool: z.literal("battle").optional(),
   usage: z.array(z.string()).optional(),
   difficulty: z.enum(["beginner", "intermediate", "advanced"]).optional(),
-  prompt: z.string().min(1),
-  explanation: z.string().min(1),
+  prompt: standaloneQuestionText.min(1),
+  explanation: standaloneQuestionText.min(1),
   source_reference: z.string().optional(),
   answer_format: z.literal("fill_in_gap"),
   gaps: z
@@ -81,8 +82,8 @@ const learningQuestionSchema = z.object({
   pool: z.literal("learning").optional(),
   usage: z.array(z.string()).optional(),
   difficulty: z.enum(["beginner", "intermediate", "advanced"]).optional(),
-  prompt: z.string().min(1),
-  explanation: z.string().min(1),
+  prompt: standaloneQuestionText.min(1),
+  explanation: standaloneQuestionText.min(1),
   source_reference: z.string().optional(),
   answer_format: z.literal("standard").optional(),
   options: mcqOptionsSchema.length(4),

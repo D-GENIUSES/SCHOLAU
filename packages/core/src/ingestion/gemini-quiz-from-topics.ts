@@ -1,3 +1,4 @@
+import { standaloneQuestionText, STANDALONE_QUESTION_RULE } from "./standalone-questions";
 import { z } from "zod";
 import { generateGeminiJson } from "./gemini-client";
 import {
@@ -54,9 +55,9 @@ const generatedQuizSchema = z.object({
     return value;
   }, z.discriminatedUnion("type", [
     extractedQuizQuestionSchema.extend({ type: z.literal("mcq") }),
-    z.object({ type: z.literal("written"), prompt: z.string().min(1).max(2000), expected_answer: z.string().min(1).max(4000), explanation: z.string().max(4000).optional() }),
-    z.object({ type: z.literal("fill_blank"), prompt: z.string().min(1).max(2000), expected_answer: z.string().min(1).max(1000), explanation: z.string().max(4000).optional() }),
-    z.object({ type: z.literal("oral"), prompt: z.string().min(1).max(2000), expected_answer: z.string().min(1).max(4000), explanation: z.string().max(4000).optional() }),
+    z.object({ type: z.literal("written"), prompt: standaloneQuestionText.min(1).max(2000), expected_answer: standaloneQuestionText.min(1).max(4000), explanation: standaloneQuestionText.max(4000).optional() }),
+    z.object({ type: z.literal("fill_blank"), prompt: standaloneQuestionText.min(1).max(2000), expected_answer: standaloneQuestionText.min(1).max(1000), explanation: standaloneQuestionText.max(4000).optional() }),
+    z.object({ type: z.literal("oral"), prompt: standaloneQuestionText.min(1).max(2000), expected_answer: standaloneQuestionText.min(1).max(4000), explanation: standaloneQuestionText.max(4000).optional() }),
   ]))).min(1).max(200),
 });
 
@@ -94,6 +95,7 @@ export function buildQuizFromTopicsPrompt(input: QuizGenerateFromTopicsInput): s
     `Create exactly ${input.questionCount} questions.`,
     "Ground every question only in the supplied source text. Do not invent syllabus topics that are absent.",
     coverageLine,
+    STANDALONE_QUESTION_RULE,
     ...(questionTypes.includes("mcq") ? ["Prefer four options for MCQs. Exactly one option must be correct."] : []),
     "Give concise model answers for non-MCQ questions, grounded in the source text. Written theory prompts require a complete written response.",
     "Explanations must be short and teaching-focused.",

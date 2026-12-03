@@ -2113,7 +2113,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "The supplied SDA chapter describes education as ____-centred.",
+    "prompt": "Seventh-day Adventist education is ____-centred.",
     "explanation": "The chapter places Christ at the centre of Adventist education.",
     "source_reference": "philosophy 6-10.pdf, chapter 6 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "fill_in_gap",
@@ -2189,7 +2189,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "The SDA partnership in the chapter includes parents, pastors and ____.",
+    "prompt": "The Seventh-day Adventist educational partnership includes parents, pastors and ____.",
     "explanation": "The chapter describes these three groups as educational partners.",
     "source_reference": "philosophy 6-10.pdf, chapter 6 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "fill_in_gap",
@@ -2213,7 +2213,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "A teacher expects pupils to repeat opinions without reasons. Which response better matches the SDA chapter?",
+    "prompt": "A teacher expects pupils to repeat opinions without reasons. Which response better matches Seventh-day Adventist educational principles?",
     "explanation": "The chapter values thinkers rather than mere reflectors. Comparing reasons and explaining judgments puts that aim into practice.",
     "source_reference": "philosophy 6-10.pdf, chapter 6 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "standard",
@@ -3157,7 +3157,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "In the chapter’s Eden illustration, nature is the lesson ____.",
+    "prompt": "In the Eden model of education, nature serves as a ____.",
     "explanation": "The handout depicts God as teacher and nature as the lesson book.",
     "source_reference": "philosophy 6-10.pdf, chapter 8 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "fill_in_gap",
@@ -3230,7 +3230,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "In the handout’s FIRE acronym, F stands for ____.",
+    "prompt": "In the FIRE framework for reflection and exchange, F stands for ____.",
     "explanation": "The acronym is Focus, Identify, Reframe, Exchange.",
     "source_reference": "philosophy 6-10.pdf, chapter 8 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "fill_in_gap",
@@ -4330,7 +4330,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "Which correction should be made when revising the handout’s Kant comparison?",
+    "prompt": "Which correction makes the description of Kant’s distinction between appearances and things in themselves accurate?",
     "explanation": "The relevant introductory distinction uses phenomena and noumena. Nominal is a different word and is a terminology error here.",
     "source_reference": "philosophy 6-10.pdf, chapter 10 [SHA-256 05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4]",
     "answer_format": "standard",

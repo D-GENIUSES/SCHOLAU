@@ -857,7 +857,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "Which list names the four hardware categories in the notes?",
+    "prompt": "Which list names the four hardware categories?",
     "options": [
       {
         "label": "A",
@@ -1811,7 +1811,7 @@
       "mock"
     ],
     "difficulty": "beginner",
-    "prompt": "Which topic is explicitly addressed alongside religion in these supplementary notes?",
+    "prompt": "Which aspect of wellbeing can be affected by religious beliefs and practices?",
     "options": [
       {
         "label": "A",
@@ -6059,7 +6059,7 @@
       "battle"
     ],
     "difficulty": "beginner",
-    "prompt": "How does the source describe the history of philosophy?",
+    "prompt": "Which statement accurately describes the history of philosophy?",
     "options": [
       {
         "label": "A",

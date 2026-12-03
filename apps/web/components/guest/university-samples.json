@@ -228,7 +228,7 @@
     "courseCode": "BIO 101",
     "courseTitle": "General Biology I",
     "level": 100,
-    "prompt": "Darwin’s main contribution named in the notes is:",
+    "prompt": "Darwin’s main contribution is:",
     "options": [
       "The microscope",
       "Evolution by natural selection",
@@ -252,7 +252,7 @@
       "Kingdom Fungi"
     ],
     "correct": 1,
-    "explanation": "They described the structure of DNA, a 20th-century landmark in the notes.",
+    "explanation": "They described the structure of DNA, a 20th-century landmark.",
     "sourceReference": "BIO CH.1-7.pdf, book pp. 1"
   },
   {

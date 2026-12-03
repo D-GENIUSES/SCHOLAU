@@ -2033,7 +2033,7 @@
       },
       {
         "type": "written",
-        "prompt": "Construct a regular expression for diagram 2(b). The source labels two different nodes q3; use positional aliases A (upper left, start), B (upper right), C (lower right), D (lower left, sole accepting state). Transitions: A: 0 -> A, 1 -> B; B: 0 -> C, 1 -> B; C: 0 -> A, 1 -> D; D: 0 -> A, 1 -> B.",
+        "prompt": "Construct a regular expression for the following finite automaton. Use state names A (upper left, start), B (upper right), C (lower right), D (lower left, sole accepting state). Transitions: A: 0 -> A, 1 -> B; B: 0 -> C, 1 -> B; C: 0 -> A, 1 -> D; D: 0 -> A, 1 -> B.",
         "source": {
           "sha256": "84b63832c1be03c77c6ef190338d4d1dceab80481ad9ff34be73eadb0aec96c6",
           "filename": "AUE-CSC 301 - FORMAL THEORY OF COMPUTATION AND AUTOMATA.pdf",
@@ -2147,7 +2147,7 @@
       },
       {
         "type": "written",
-        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00101. (The B productions continue on source page 36.)",
+        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00101.",
         "source": {
           "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
           "filename": "Automata note. .pdf",
@@ -2156,7 +2156,7 @@
       },
       {
         "type": "written",
-        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00011. (The B productions continue on source page 36.)",
+        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, construct a parse tree for 00011.",
         "source": {
           "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
           "filename": "Automata note. .pdf",
@@ -2238,7 +2238,7 @@
       },
       {
         "type": "written",
-        "prompt": "Convert NFA exercise 1 to a DFA. The question begins on page 28 and its diagram continues on page 29. Start p, sole accepting state s; alphabet {a,b}. Transitions: p on a -> {q,r}, p on b -> {s}; q on b -> {s}; r on a -> {r}; s on a -> {r}. All unlisted transitions are empty.",
+        "prompt": "Convert the following NFA to a DFA. Start p, sole accepting state s; alphabet {a,b}. Transitions: p on a -> {q,r}, p on b -> {s}; q on b -> {s}; r on a -> {r}; s on a -> {r}. All unlisted transitions are empty.",
         "source": {
           "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
           "filename": "Automata note. .pdf",
@@ -2276,7 +2276,7 @@
       },
       {
         "type": "written",
-        "prompt": "The source prints: \"Construct the parse tree for 1001 3\". Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, determine whether the literal printed target 1001 3 has a parse tree.",
+        "prompt": "Given S -> A1B; A -> 0A | epsilon; B -> 0B | 1B | epsilon, determine whether the target string 1001 3 has a parse tree.",
         "source": {
           "sha256": "a131527fc9bc1033254b1e8dbcbcb48332e9d45eb6ecbed0bca562094b534412",
           "filename": "Automata note. .pdf",
