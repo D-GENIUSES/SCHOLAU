@@ -6,6 +6,7 @@ import { useNotificationSettings } from "@scholau/api/react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { AvatarWelcome } from "@/components/profile/avatar-welcome";
+import { ProductTour } from "@/components/onboarding/product-tour";
 import { useInstallPrompt } from "@/components/shell/install-prompt-provider";
 import { enableBrowserPush, readPushDevice } from "@/lib/push-browser";
 
@@ -67,6 +68,7 @@ export function HomePrompts({ owner }: { owner: string }) {
   const showInstall = device.ready && !device.installed && !installDismissed && (device.ios || device.available);
   return <>
     <AvatarWelcome owner={owner} ready={notificationsResolved && !notificationsOpen && !instructionsOpen && !busy} />
+    <ProductTour owner={owner} ready={notificationsResolved && !notificationsOpen && !instructionsOpen && !busy} />
     {showInstall ? <aside aria-label="Install ScholAu" className="mb-5 grid grid-cols-[minmax(0,1fr)_32px] items-center gap-3 rounded-2xl border border-blue-200 bg-blue-50 p-4">
       <div className="min-w-0 flex-1"><h2 className="text-sm font-bold">Install ScholAu</h2><p className="mt-1 text-xs leading-relaxed text-ink-muted">Add ScholAu to your Home Screen.</p></div>
       <Button size="sm" className="col-start-1 row-start-2 justify-self-start" onClick={() => void install()}>{needsIosInstall ? "Add to Home Screen" : "Install"}</Button>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useMutation, useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useProfile, useUpdateProfile } from "@scholau/api/react";
 import { getBrowserSupabase } from "@/lib/supabase/browser";
 import { usernameSchema } from "@scholau/core";
@@ -13,6 +13,7 @@ import { ProfilePhotoEditor } from "./profile-photo-editor";
 
 /** Offered once per account, after the notification prompt has finished. */
 export function AvatarWelcome({ owner, ready }: { owner: string; ready: boolean }) {
+  const queryClient = useQueryClient();
   const profile = useProfile();
   const update = useUpdateProfile();
   const [username, setUsername] = useState("");
@@ -54,7 +55,7 @@ export function AvatarWelcome({ owner, ready }: { owner: string; ready: boolean 
       const result = await getBrowserSupabase().rpc("complete_avatar_setup_v1");
       if (result.error) throw result.error;
     },
-    onSuccess: () => { status.refetch(); },
+    onSuccess: () => { status.refetch(); void queryClient.invalidateQueries({ queryKey: ["scholau", "product-tour", owner] }); },
   });
   const open = ready && profile.data?.id === owner && status.data?.completed === false && !complete.isSuccess;
   function finish() { if (!editing && !complete.isPending) complete.mutate(); }

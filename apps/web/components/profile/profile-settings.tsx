@@ -24,7 +24,7 @@ export function ProfileSettings({ section, profile: p, registration, email, onCl
       {section === "courses" ? <CourseRequests /> : null}
       {section === "notifications" ? <NotificationSettings owner={p.id} /> : null}
       {section === "security" ? <div className="space-y-5"><Link href="/change-password" className="ps-settings-row">Change password <ChevronRight aria-hidden /></Link><div><h2>Leaderboard visibility</h2><p className="ps-muted">{p.leaderboard_visible ? "Your profile appears on leaderboards." : "Your profile is hidden from leaderboards."}</p><Button variant="link" onClick={onEdit}>Manage visibility</Button></div><div className="border-t border-line pt-4"><AccountDeletionDialog /></div></div> : null}
-      {section === "support" ? <div className="space-y-4"><ReportDialog targetType="technical" triggerLabel="Contact support" title="Contact support" />{p.roles.includes("admin") ? <Button asChild variant="outline"><Link href="/admin">Admin</Link></Button> : null}</div> : null}
+      {section === "support" ? <div className="space-y-4"><Button asChild variant="outline" size="sm"><Link href="/home?tour=1">Show me around</Link></Button><ReportDialog targetType="technical" triggerLabel="Contact support" title="Contact support" />{p.roles.includes("admin") ? <Button asChild variant="outline"><Link href="/admin">Admin</Link></Button> : null}</div> : null}
       {section === "legal" ? <LegalLinks /> : null}
     </section>
   </>;

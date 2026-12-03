@@ -62,21 +62,21 @@ export function StudentFeed({ summary, owner }: { summary?: HomeSummary; owner?:
       setLoadedKey(key);
     }
   }} className="student-feed grid gap-4">
-    <header className="flex items-center justify-between">
+    <header data-tour="home" className="flex items-center justify-between">
       <Link className="flex items-center gap-2 font-semibold" href={summary ? "/profile" : "/home?view=profile"}><span aria-hidden="true" className="grid size-12 place-items-center rounded-full bg-brand-primary text-lg font-semibold text-white">{name.slice(0, 1).toUpperCase()}</span>Hey, {name}</Link>
     </header>
     <section className="student-continue grid min-w-0 gap-3">
       <div className="flex items-center justify-between"><h1 className="font-semibold">{summary ? "Continue studying" : "Explore ScholAu"}</h1><Link className="inline-flex items-center gap-1 text-sm font-semibold text-brand-primary" href={summary ? "/study" : "/courses"}>See all <ChevronRight size={16}/></Link></div>
       {courses.length > 0 && <div className="student-course-picker flex gap-2 overflow-x-auto pb-1">{courses.map(c => <button type="button" key={c.offering_id} aria-pressed={course?.offering_id === c.offering_id} onClick={() => select(c.offering_id)} className="student-course-chip shrink-0 rounded-full border border-line bg-white px-4 text-xs font-medium aria-pressed:border-brand-primary aria-pressed:text-brand-primary">{c.code}</button>)}</div>}
-      <div className="student-course-card grid gap-4 rounded-card border border-line bg-surface-tint p-4">
-        <div className="flex min-w-0 items-center gap-3">
+      <div data-tour={course ? "has-course" : undefined} className="student-course-card grid gap-4 rounded-card border border-line bg-surface-tint p-4">
+        <div data-tour="course" className="flex min-w-0 items-center gap-3">
           <span className="student-course-icon grid shrink-0 place-items-center rounded-control border border-line bg-white text-brand-primary"><FileText size={24}/></span>
           <div className="min-w-0 flex-1">
             <strong className="block truncate">{course?.title || (summary ? "Choose your courses" : "Explore course samples")}</strong>
             {course && <><p className="mt-1 text-xs text-ink-muted">{course.lessons_completed} of {course.lessons_total} lessons completed</p><progress aria-label="Course progress" className="student-course-progress mt-2 w-full accent-brand-primary" value={course.lessons_completed} max={course.lessons_total || 1}/></>}
           </div>
         </div>
-        <nav className="student-course-actions flex gap-2 overflow-x-auto" aria-label="Course shortcuts">
+        <nav data-tour="practice" className="student-course-actions flex gap-2 overflow-x-auto" aria-label="Course shortcuts">
           <Link className="student-course-action student-course-action-primary" href={href}><Play size={15} fill="currentColor"/>{lesson ? "Continue" : course ? "Open course" : "Browse courses"}</Link>
           {course && <>
             <Link className="student-course-action" href={`/study/courses/${course.offering_id}/flashcards`}><Layers size={16}/><span>Flashcards</span></Link>
