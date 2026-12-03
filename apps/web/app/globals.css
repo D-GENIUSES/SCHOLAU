@@ -1992,3 +1992,11 @@ button.inbox-row.is-unread:hover { background: #eaf2fc; }
 .leaderboard-panel-league .leaderboard-xp { display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; color:#303a42; max-width:none; }
 .leaderboard-score-star { width:15px; height:15px; fill:#f6c94e; stroke:#f6c94e; flex-shrink:0; }
 .leaderboard-panel-league .leaderboard-entry-me { background:#f5f9fd; box-shadow:none; }
+
+/* Compact account method selection. */
+.auth-method-options .auth-method-buttons { gap: 10px; }
+.auth-method-options .auth-method-buttons .ui-button { min-height: 42px; font-size: 13px; }
+.auth-method-options .auth-method-buttons svg { width: 17px; height: 17px; }
+.auth-method-options .auth-method-switch { margin-top: 20px; font-size: 12px; }
+.auth-layout:has(.auth-method-options) .auth-card { max-width: 360px; }
+.auth-layout:has(.auth-method-options) .auth-content-logo { margin-bottom: 20px; }

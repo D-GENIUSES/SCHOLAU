@@ -1,7 +1,6 @@
 import Link from "next/link";
-import { Mail } from "lucide-react";
+import { Mail, Headphones, ChevronLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { AuthHeading } from "./auth-heading";
 import { authHref, type AuthContext } from "./auth-navigation";
 import { GoogleSignIn } from "./google-sign-in";
 
@@ -9,9 +8,13 @@ export function AuthMethodOptions({ mode, context }: { mode: "sign-in" | "sign-u
   const signup = mode === "sign-up";
   const action = signup ? "Sign up" : "Sign in";
   return <div className="auth-method-options">
-    <AuthHeading title={signup ? "Create your account" : "Welcome back"} description={signup ? "Choose how you'd like to join ScholAu." : "Sign in to your ScholAu account."} />
+    <div className="mb-6 flex items-center justify-between gap-3">
+      <Link href={signup ? "/sign-up" : "/home"} aria-label="Back" className="grid h-9 w-9 place-items-center rounded-full bg-surface-page"><ChevronLeft size={18} /></Link>
+      <h1 className="text-sm font-semibold">{signup ? "Create Account" : "Login"}</h1>
+      <Link href="/privacy#contact" className="flex h-9 items-center gap-1.5 rounded-control border border-line px-2.5 text-xs"><Headphones size={16} />Support</Link>
+    </div>
     <div className="auth-method-buttons">
-      <Button asChild block size="lg"><Link href={authHref(signup ? "/sign-up" : "/sign-in", context, { role: signup ? "student" : undefined, method: "email" })}><Mail aria-hidden="true" />{action} with email</Link></Button>
+      <Button asChild block size="sm"><Link href={authHref(signup ? "/sign-up" : "/sign-in", context, { role: signup ? "student" : undefined, method: "email" })}><Mail aria-hidden="true" />{action} with email</Link></Button>
       <GoogleSignIn next={context.next} mode={mode} label={`${action} with Google`} />
     </div>
     <p className="auth-method-switch">{signup ? "Already have an account?" : "New to ScholAu?"} <Link href={authHref(signup ? "/sign-in" : "/sign-up", context)}>{signup ? "Sign in" : "Create account"}</Link></p>
