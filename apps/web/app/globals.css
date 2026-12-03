@@ -2000,3 +2000,12 @@ button.inbox-row.is-unread:hover { background: #eaf2fc; }
 .auth-method-options .auth-method-switch { margin-top: 20px; font-size: 12px; }
 .auth-layout:has(.auth-method-options) .auth-card { max-width: 360px; }
 .auth-layout:has(.auth-method-options) .auth-content-logo { margin-bottom: 20px; }
+
+.avatar-welcome-dialog { width: min(340px, calc(100vw - 28px)); padding: 16px; gap: 12px; border-radius: 16px; }
+.avatar-welcome-heading h2 { font-size: 18px; }
+.avatar-welcome-heading p { font-size: 12px; }
+.avatar-welcome-dialog input { min-height: 38px; font-size: 14px; }
+.avatar-welcome-dialog label { font-size: 12px; }
+.avatar-welcome-dialog .avatar-picker-current { display: none; }
+.avatar-welcome-dialog .avatar-picker-option { padding: 6px 3px; gap: 4px; font-size: 10px; }
+.avatar-welcome-dialog .avatar-picker-option img { max-width: 42px; max-height: 42px; }
