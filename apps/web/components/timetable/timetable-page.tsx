@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CalendarCog, Check, ChevronLeft } from "lucide-react";
-import { useHomeSummary, useProfile } from "@scholau/api/react";
+import { useHomeSummary, useProfile, useScholauApi } from "@scholau/api/react";
 import styles from "./timetable.module.css";
 import { ClockTimePicker } from "./clock-time-picker";
 
@@ -47,6 +47,7 @@ function hourLabel(hour: number) {
 
 export function TimetablePage() {
   const router = useRouter();
+  const api = useScholauApi();
   const summary = useHomeSummary();
   const profile = useProfile();
   const courses = summary.data?.enrolled_courses ?? [];
@@ -58,24 +59,39 @@ export function TimetablePage() {
   const [courseId, setCourseId] = useState("");
   const [loadedKey, setLoadedKey] = useState("");
   const [saveError, setSaveError] = useState("");
+  const [loadError, setLoadError] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [timezone, setTimezone] = useState("Africa/Lagos");
 
   useEffect(() => {
-    if (!storageKey || loadedKey === storageKey) return;
+    if (!storageKey || !summary.data || loadedKey === storageKey) return;
     let cancelled = false;
     // Storage is scoped to the signed-in account; discard a pending load on account changes.
-    queueMicrotask(() => {
-      if (cancelled) return;
+    void (async () => {
+      let saved: Slot[];
       try {
-        const saved = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
-        const valid = Array.isArray(saved) ? saved.filter((slot): slot is Slot => slot && typeof slot.id === "string" && typeof slot.courseId === "string" && typeof slot.day === "number" && slot.day >= 0 && slot.day <= 6 && typeof slot.start === "string" && typeof slot.end === "string" && typeof slot.notes === "string" && isValidSlot(slot as Slot)) : [];
-        setSlots(valid);
+        const result = await api.getTimetable();
+        saved = result.slots ?? [];
+        if (result.slots === null) {
+          let legacy: Slot[] = [];
+          try { legacy = JSON.parse(localStorage.getItem(storageKey) ?? "[]"); } catch { /* No usable legacy timetable. */ }
+          if (Array.isArray(legacy) && legacy.length) {
+            const valid = legacy.filter(slot => isValidSlot(slot) && summary.data.enrolled_courses.some(course => course.offering_id === slot.courseId));
+            saved = (await api.saveTimetable(valid, result.timezone)).slots ?? [];
+          }
+        }
+        if (cancelled) return;
+        setTimezone(result.timezone);
       } catch {
-        setSlots([]);
+        if (!cancelled) setLoadError(true);
+        return;
       }
+      if (cancelled) return;
+      setSlots(saved);
       setLoadedKey(storageKey);
-    });
+    })();
     return () => { cancelled = true; };
-  }, [loadedKey, storageKey]);
+  }, [api, loadedKey, storageKey, summary.data]);
 
   const activeCourse = courses.find(course => course.offering_id === courseId) ?? courses[0];
   const selectedDays = useMemo(() => new Map(draft.filter(slot => slot.courseId === activeCourse?.offering_id).map(slot => [slot.day, slot])), [draft, activeCourse?.offering_id]);
@@ -103,8 +119,8 @@ export function TimetablePage() {
     setDraft(current => current.map(slot => slot.id === id ? { ...slot, ...patch } : slot));
   }
 
-  function save() {
-    if (!storageKey) return;
+  async function save() {
+    if (!storageKey || saving) return;
     const invalid = draft.find(slot => !isValidSlot(slot) || slot.start < "08:00" || slot.end > "17:00");
     if (invalid) {
       const code = courses.find(course => course.offering_id === invalid.courseId)?.code ?? "Course";
@@ -115,13 +131,17 @@ export function TimetablePage() {
       return;
     }
     const valid = draft;
+    setSaving(true);
     try {
-      localStorage.setItem(storageKey, JSON.stringify(valid));
+      await api.saveTimetable(valid, timezone);
+      try { localStorage.removeItem(storageKey); } catch { /* Server has saved the timetable. */ }
       setSlots(valid);
       setSaveError("");
       setEditing(false);
     } catch {
-      setSaveError("Your timetable could not be saved on this device. Please try again.");
+      setSaveError("Your timetable and reminders could not be saved. Please try again.");
+    } finally {
+      setSaving(false);
     }
   }
 
@@ -155,16 +175,19 @@ export function TimetablePage() {
 
   if (summary.isPending || profile.isPending) return <main className={styles.page}><p className={styles.loading}>Loading timetable…</p></main>;
   if (summary.isError || profile.isError) return <main className={styles.page}><div className={styles.empty}><p>Could not load your courses and timetable.</p><button className={styles.retry} type="button" onClick={() => void Promise.all([summary.refetch(), profile.refetch()])}>Try again</button></div></main>;
+  if (loadError) return <main className={styles.page}><p role="alert">Could not load your timetable.</p><button type="button" onClick={() => window.location.reload()}>Try again</button></main>;
+  if (loadedKey !== storageKey) return <main className={styles.page}><p className={styles.loading}>Loading timetable…</p></main>;
 
   if (editing) return <main className={styles.page}>
     <header className={styles.header}>
       <button className={styles.back} type="button" onClick={() => setEditing(false)} aria-label="Back to timetable"><ChevronLeft size={23} /></button>
       <h1>Set Timetable</h1>
-      <button className={styles.done} type="button" onClick={save}><Check size={16} /> Done</button>
+      <button className={styles.done} type="button" onClick={() => void save()} disabled={saving}><Check size={16} /> {saving ? "Saving…" : "Done"}</button>
     </header>
     {courses.length ? <>
       <div className={styles.courseTabs} role="tablist" aria-label="Choose course">{courses.map(course => <button key={course.offering_id} type="button" role="tab" aria-selected={activeCourse?.offering_id === course.offering_id} className={styles.courseTab} onClick={() => setCourseId(course.offering_id)}>{course.code}</button>)}</div>
       <h2 className={styles.instruction}>Set the schedule for {activeCourse?.code}</h2>
+      <p className={styles.caption}>Reminders arrive 1 hour before each lecture ({timezone}). <Link href="/notification-settings">Enable reminder notifications</Link>.</p>
       {saveError && <p className={styles.saveError} role="alert">{saveError}</p>}
       <div className={styles.dayList}>{days.map(day => {
         const slot = selectedDays.get(day.key);
@@ -197,7 +220,7 @@ export function TimetablePage() {
       <h1>Timetable</h1>
       <button className={styles.edit} type="button" onClick={startEditing} aria-label="Edit timetable"><CalendarCog size={23} strokeWidth={1.8} /></button>
     </header>
-    {slots.length ? <p className={styles.caption}>Your weekly classes</p> : null}
+    {slots.length ? <p className={styles.caption}>Your weekly classes · Reminders 1 hour before each lecture</p> : null}
     {scheduleGrid}
   </main>;
 }

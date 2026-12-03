@@ -14,6 +14,7 @@ await mkdir(dir, { recursive: true });
 const profile = {id:"86000000-0000-4000-8000-000000000001"};
 const data = {
   get_my_profile_v1: profile,
+  get_my_timetable_v1: {slots:[],timezone:"Africa/Lagos"},
   get_home_summary_v1: {enrolled_courses:[{offering_id:"course-1",code:"CSC 101",title:"Computing"}]},
 };
 await writeFile(resolve(dir, "loader.cjs"), `const ts=require(${JSON.stringify(web.resolve("typescript"))});module.exports=source=>ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2022}}).outputText;`);
@@ -30,8 +31,11 @@ const server = http.createServer(async (req, res) => {
   try {
     if (req.url === "/rpc") {
       let body = ""; for await (const chunk of req) body += chunk;
-      const { name } = JSON.parse(body); calls.push(name);
-      let result = structuredClone(data[name]);
+      const { name, args } = JSON.parse(body); calls.push(name);
+      if (name === "save_my_timetable_v1") {
+        data.get_my_timetable_v1 = {slots:args.p_slots,timezone:args.p_timezone};
+      }
+      let result = structuredClone(name === "save_my_timetable_v1" ? data.get_my_timetable_v1 : data[name]);
       if (!result) throw Error(`Unexpected RPC: ${name}`);
       res.setHeader("Content-Type", "application/json"); res.end(JSON.stringify({ data: result, error: null, status: 200 })); return;
     }
@@ -73,6 +77,8 @@ try {
   await page.getByRole("button",{name:"Done",exact:true}).click();
   await page.getByRole("heading",{name:"Timetable",exact:true}).waitFor();
   eq(await page.locator("article").count(),1);
+  eq(calls.includes("save_my_timetable_v1"),true);
+  eq(await page.getByText(/Reminders 1 hour before each lecture/).count(),1);
   await page.reload();
   await page.locator("article").waitFor();
   eq(await page.locator("article").getAttribute("title"),"CSC 101 \u00b7 8:30 AM\u20135:00 PM");

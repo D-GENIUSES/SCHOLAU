@@ -258,6 +258,9 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
         p_all: a.all ?? false,
       }),
     clearNotifications: () => rpc<T.NotificationClearResult>("clear_my_notifications_v1"),
+    getTimetable: () => rpc<T.TimetableResult>("get_my_timetable_v1"),
+    saveTimetable: (slots: T.TimetableSlot[], timezone: string) =>
+      rpc<T.TimetableResult>("save_my_timetable_v1", { p_slots: slots, p_timezone: timezone }),
     getNotificationSettings: () => rpc<T.NotificationSettingsResult>("get_notification_preferences_v1"),
     updateNotificationPreferences: (preferences: T.NotificationPreferences) =>
       rpc<T.NotificationSettingsResult>("update_notification_preferences_v1", { p_preferences: preferences }),

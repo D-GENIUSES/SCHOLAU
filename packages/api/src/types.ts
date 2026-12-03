@@ -1657,3 +1657,5 @@ export interface ClassroomMembers extends Envelope {
   items: Array<{ user_id: Uuid; name: string; department: string; joined_at: IsoDateTime }>;
   total: number;
 }
+export type TimetableSlot = { id: string; courseId: string; day: 0 | 1 | 2 | 3 | 4 | 5 | 6; start: string; end: string; notes: string };
+export type TimetableResult = { slots: TimetableSlot[] | null; timezone: string };
