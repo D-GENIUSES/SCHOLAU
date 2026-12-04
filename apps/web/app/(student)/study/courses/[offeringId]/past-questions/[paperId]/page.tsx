@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useParams } from "next/navigation";
 import { ArrowLeft, Check, Circle, CircleCheck, Flag, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -57,6 +58,8 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
   }, [ended, startedAt]);
 
   const question = paper.questions[index];
+  const unit = paper.responseUnit === "part" ? "Part" : "Question";
+  const units = paper.responseUnit === "part" ? "Parts" : "Questions";
   const answered = Object.values(answers).filter(isPaperAnswerPresent).length;
   const syncActivity = useCallback(async () => {
     if (!answered || savingActivity.current || streakSync === "saved") return;
@@ -104,14 +107,21 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
       <button type="button" className={styles.endButton} onClick={() => setConfirmEnd(true)}>End Exam</button>
     </div>
     {timeExpired ? <p className={styles.timeUp} role="status">Time is up. End the exam to review your answers.</p> : null}
-    <p className={styles.progress}>Question {index + 1} of {paper.questions.length}<span>{answered} answered</span></p>
+    {paper.notes ? <p className={styles.sourceNotice}>{paper.notes}</p> : null}
+    <p className={styles.progress}>{unit} {index + 1} of {paper.questions.length}<span>{answered} answered</span></p>
     <section className={styles.questionCard} aria-labelledby="question-prompt">
-      <p className={styles.questionNumber}>QUESTION {String(index + 1).padStart(2, "0")}</p>
+      <p className={styles.questionNumber}>{unit.toUpperCase()} {String(index + 1).padStart(2, "0")}</p>
       <h2 id="question-prompt">{question.prompt}</h2>
+      {question.sourceImage ? paper.responseUnit === "part" ? <figure className={styles.sourceFigure}>
+        <a href={question.sourceImage.src} target="_blank" rel="noopener noreferrer" aria-label="Open original question page at full size">
+          <Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} />
+        </a><figcaption>Original questions · Select the page to zoom. Number your answers as printed.</figcaption>
+      </figure> : <details className={styles.originalPage}><summary>View original question page</summary><a href={question.sourceImage.src} target="_blank" rel="noopener noreferrer"><Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} /></a></details> : null}
+      {question.alsoAppearsIn?.length ? <p className={styles.sourceNotice}>Also appears in: {[...new Set(question.alsoAppearsIn.map(item => item.year || "Undated paper"))].join(", ")}. Shown once.</p> : null}
       {question.marks ? <p>{question.marks} marks · {question.type === "written" ? "Self-assessment" : ""}</p> : null}
       {question.source ? <p className={styles.sourceNotice}>Source: {question.source.filename}, page/slide {question.source.page}</p> : null}
       {question.type === "written" || question.type === "fill_in_gap" ? <div className={styles.writtenAnswer}>
-        <label htmlFor="paper-response">{question.type === "written" ? "Your answer" : "Complete the blank"}</label>
+        <label htmlFor="paper-response">{question.type === "written" ? (paper.responseUnit === "part" ? "Your answers for this part" : "Your answer") : "Complete the blank"}</label>
         {question.type === "written" ? <textarea id="paper-response" rows={7} maxLength={20000} value={typeof answers[index] === "string" ? answers[index] : ""} disabled={timeExpired || showResult} onChange={event => setAnswers(previous => ({ ...previous, [index]: event.target.value }))} />
           : <input id="paper-response" autoComplete="off" maxLength={1000} value={typeof answers[index] === "string" ? answers[index] : ""} disabled={timeExpired || showResult} onChange={event => setAnswers(previous => ({ ...previous, [index]: event.target.value }))} />}
         {showResult && question.type === "fill_in_gap" && isPaperQuestionScorable(question) ? <p>{isPaperAnswerCorrect(question, answers[index]) ? "Correct" : "Incorrect"} · Accepted answer: {question.acceptedAnswers?.join(" / ")}</p> : null}
@@ -137,11 +147,11 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
         <button type="button" className={styles.next} onClick={() => select(index + 1)} disabled={index === paper.questions.length - 1}>Next <span aria-hidden>→</span></button>
       </nav>
     </section>
-    <section className={styles.questionMap} aria-label="All questions">
-      <h2>Questions <span>{answered}/{paper.questions.length}</span></h2>
-      <ol>{paper.questions.map((_, questionIndex) => <li key={questionIndex}><button type="button" onClick={() => select(questionIndex)} onKeyDown={event => keyNav(event, questionIndex)} aria-label={`Question ${questionIndex + 1}${isPaperAnswerPresent(answers[questionIndex]) ? ", answered" : ", unanswered"}`} aria-current={index === questionIndex ? "step" : undefined} data-answered={isPaperAnswerPresent(answers[questionIndex]) || undefined}>{isPaperAnswerPresent(answers[questionIndex]) ? <Check size={12} /> : questionIndex + 1}</button></li>)}</ol>
+    <section className={styles.questionMap} aria-label={`All ${units.toLowerCase()}`}>
+      <h2>{units} <span>{answered}/{paper.questions.length}</span></h2>
+      <ol>{paper.questions.map((_, questionIndex) => <li key={questionIndex}><button type="button" onClick={() => select(questionIndex)} onKeyDown={event => keyNav(event, questionIndex)} aria-label={`${unit} ${questionIndex + 1}${isPaperAnswerPresent(answers[questionIndex]) ? ", answered" : ", unanswered"}`} aria-current={index === questionIndex ? "step" : undefined} data-answered={isPaperAnswerPresent(answers[questionIndex]) || undefined}>{isPaperAnswerPresent(answers[questionIndex]) ? <Check size={12} /> : questionIndex + 1}</button></li>)}</ol>
     </section>
-    {confirmEnd ? <div className={styles.scrim} role="presentation" onMouseDown={(event: MouseEvent<HTMLDivElement>) => { if (event.target === event.currentTarget) setConfirmEnd(false); }}><section className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="end-title"><button className={styles.closeDialog} type="button" aria-label="Close" onClick={() => setConfirmEnd(false)}><X size={18} /></button><Flag size={20} /><h2 id="end-title">End this exam?</h2><p>{paper.answerKeyAvailable ? `${answered} of ${paper.questions.length} questions answered. You can review your answers before leaving.` : "Written answers require self-assessment. Only objective questions with verified answers receive an automatic score."}</p><div><button type="button" className={styles.cancel} onClick={() => setConfirmEnd(false)}>Keep going</button><button type="button" className={styles.finish} onClick={end}>End exam</button></div></section></div> : null}
+    {confirmEnd ? <div className={styles.scrim} role="presentation" onMouseDown={(event: MouseEvent<HTMLDivElement>) => { if (event.target === event.currentTarget) setConfirmEnd(false); }}><section className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby="end-title"><button className={styles.closeDialog} type="button" aria-label="Close" onClick={() => setConfirmEnd(false)}><X size={18} /></button><Flag size={20} /><h2 id="end-title">End this exam?</h2><p>{paper.answerKeyAvailable ? `${answered} of ${paper.questions.length} ${units.toLowerCase()} answered. You can review your answers before leaving.` : "Written answers require self-assessment. Only objective questions with verified answers receive an automatic score."}</p><div><button type="button" className={styles.cancel} onClick={() => setConfirmEnd(false)}>Keep going</button><button type="button" className={styles.finish} onClick={end}>End exam</button></div></section></div> : null}
   </>;
 }
 

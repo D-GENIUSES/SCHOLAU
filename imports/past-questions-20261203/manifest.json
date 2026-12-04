@@ -1,0 +1,401 @@
+{
+  "sources": [
+    {
+      "filename": "Chemistry_Past_Questions.pdf",
+      "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+      "pages": 3
+    },
+    {
+      "filename": "Physics_Past_Questions.pdf",
+      "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+      "pages": 2
+    },
+    {
+      "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+      "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+      "pages": 4
+    },
+    {
+      "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+      "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+      "pages": 5
+    },
+    {
+      "filename": "100level past questions_240115_232811.pdf",
+      "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+      "pages": 30
+    },
+    {
+      "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+      "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+      "pages": 35
+    }
+  ],
+  "omitted": [
+    {
+      "filename": "100level past questions_240115_232811.pdf",
+      "pages": [
+        1,
+        4,
+        10,
+        11,
+        13,
+        16,
+        17,
+        20,
+        23
+      ],
+      "reason": "Duplicate chemistry summary, English/library pages, or physics content retained in a canonical source."
+    },
+    {
+      "filename": "100level past questions_240115_232811.pdf",
+      "pages": [
+        9
+      ],
+      "reason": "Theory extract is retained from Physics_Past_Questions.pdf."
+    },
+    {
+      "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+      "pages": [
+        1,
+        8,
+        9,
+        10,
+        11,
+        15,
+        29,
+        30
+      ],
+      "reason": "Cover, repeated PHY 101 examination, duplicate Biology page, or annotated copies of Experimental Physics II."
+    }
+  ],
+  "courseAliases": {
+    "CHM 111": "CHM 107",
+    "BIO 111": "BIO 107",
+    "PHY 111 (Experimental Physics I)": "PHY 107",
+    "PHY 111 (Experimental Physics II)": "PHY 108",
+    "GES 101 / GES 102 (Use of English)": "GST 111",
+    "GES 111 (Use of Library)": "AUE-GST 101",
+    "Computer in Modern Society": "COS 101"
+  },
+  "duplicateTypedQuestions": [
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "The quation of a body rectilinear motion is𝑥= 3𝑡−7𝑡2 + 𝑡3where x isin metres t is in seconds. What is the displacement of the body between t = 0s and t = 4s; what is the average velocity for the time interval t = 2s to t = 4s?",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 2
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "Find the magnitude of the sum of the following displacement vectors: 𝑋⃗= (7.0𝑚)𝑖̂ + (6.0𝑚)𝑗̂ 𝑎𝑛𝑑 𝑌⃗⃗= (−5.0𝑚)𝑗̂",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "The velocity of sound through any medium depends on its densidy(𝜌) and modulus of elasticity (E), given by the equation 𝑣= 𝐾𝜌𝑥𝐸𝑦, whereK is a dimensionless constant, the respective values of x and y is?",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "A pirate ship is located 560m from a fort dending the harbor entrance of an island fires shells at initial speed of 82ms-1. At what possible angle from the horizontal must shell be fired to hit the ship?",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 2
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "A jumper leaves the ground at an angle of 200 above the horizontal and at a speed of 11m/s. how far does he travel in horizontal direction? Take g=9.8m/s2",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "A stone was thrown from the top of a building with initial velocity of 20m/s straight upward. The tame taken to reach the maximum height and maximum height reahed are",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "Tendency of liquid to rise or fall in a narrow tube is refered to as",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "A body of mass m falls through a liquid. If F is the viscous fource and U is the upthrust, then at terminal velocity",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "The resultant of rotational effect of an object about an axis is called",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 2
+      }
+    },
+    {
+      "paperId": "intake-20261203-phy101-2016-2017",
+      "prompt": "The temperature of a body is 1040F on the Fahrenheit scale. The equivalent temperature value on the Kelvin scale is",
+      "keptIn": {
+        "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+        "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+        "page": 1
+      }
+    },
+    {
+      "paperId": "intake-20261203-mth101-2016-2017-group-c",
+      "prompt": "Let A = {1,2,3,4,5} and C = {2,4,6,9}. Find (A ⊕ C)/A.",
+      "keptIn": {
+        "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+        "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+        "page": 5
+      }
+    }
+  ],
+  "papers": [
+    {
+      "id": "intake-20261203-chm101-2018-2019",
+      "course": "CHM 101",
+      "year": "2018/2019",
+      "responseParts": 17,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-phy101-2020-2021",
+      "course": "PHY 101",
+      "year": "2020/2021",
+      "responseParts": 5,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-chm107-2018-2019",
+      "course": "CHM 107",
+      "year": "2018/2019",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-chm107-2019-2020",
+      "course": "CHM 107",
+      "year": "2019/2020",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-phy101-2017-2018",
+      "course": "PHY 101",
+      "year": "2017/2018",
+      "responseParts": 31,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-phy101-2016-2017",
+      "course": "PHY 101",
+      "year": "2016/2017",
+      "responseParts": 15,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-gst111-2016-2017",
+      "course": "GST 111",
+      "year": "2016/2017",
+      "responseParts": 2,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-gst111-2017-2018-test",
+      "course": "GST 111",
+      "year": "2017/2018",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-gst111-2017-2018-exam",
+      "course": "GST 111",
+      "year": "2017/2018",
+      "responseParts": 2,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-gst111-2013-2014",
+      "course": "GST 111",
+      "year": "2013/2014",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-gst111-2014-2015",
+      "course": "GST 111",
+      "year": "2014/2015",
+      "responseParts": 5,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-library-2017-2018-test",
+      "course": "AUE-GST 101",
+      "year": "2017/2018",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-library-2018-2019",
+      "course": "AUE-GST 101",
+      "year": "2018/2019",
+      "responseParts": 3,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-library-undated",
+      "course": "AUE-GST 101",
+      "year": "",
+      "responseParts": 4,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-cos101-2017-2018",
+      "course": "COS 101",
+      "year": "2017/2018",
+      "responseParts": 3,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-mth101-2016-2017-group-a",
+      "course": "MTH 101",
+      "year": "2016/2017",
+      "responseParts": 44,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-mth101-2016-2017-group-c",
+      "course": "MTH 101",
+      "year": "2016/2017",
+      "responseParts": 23,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-chm101-2016-2017",
+      "course": "CHM 101",
+      "year": "2016/2017",
+      "responseParts": 3,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-bio101-2016-2017",
+      "course": "BIO 101",
+      "year": "2016/2017",
+      "responseParts": 3,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-bio107-2016-2017",
+      "course": "BIO 107",
+      "year": "2016/2017",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-phy107-2016-2017",
+      "course": "PHY 107",
+      "year": "2016/2017",
+      "responseParts": 2,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-phy107-2016-2017-alternate",
+      "course": "PHY 107",
+      "year": "2016/2017",
+      "responseParts": 2,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-phy108-undated",
+      "course": "PHY 108",
+      "year": "",
+      "responseParts": 2,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-bio107-undated-continuation",
+      "course": "BIO 107",
+      "year": "",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-mth101-practice-33",
+      "course": "MTH 101",
+      "year": "",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-mth101-practice-34",
+      "course": "MTH 101",
+      "year": "",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-mth101-practice-35",
+      "course": "MTH 101",
+      "year": "",
+      "responseParts": 1,
+      "scanned": true
+    },
+    {
+      "id": "intake-20261203-physics-theory-1",
+      "course": "PHY 101",
+      "year": "",
+      "responseParts": 1,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-physics-theory-2",
+      "course": "PHY 102",
+      "year": "",
+      "responseParts": 1,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-physics-theory-3",
+      "course": "PHY 102",
+      "year": "",
+      "responseParts": 1,
+      "scanned": false
+    },
+    {
+      "id": "intake-20261203-physics-theory-4",
+      "course": "PHY 102",
+      "year": "",
+      "responseParts": 1,
+      "scanned": false
+    }
+  ]
+}

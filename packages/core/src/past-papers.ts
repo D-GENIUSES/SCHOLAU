@@ -1,8 +1,10 @@
 export type PaperSource = { sha256: string; filename: string; page: number };
 type QuestionBase = {
   prompt: string;
+  sourceImage?: { src: string; alt: string; width: number; height: number };
   marks?: number;
   source?: PaperSource;
+  alsoAppearsIn?: { paperId: string; year: string; source: PaperSource }[];
   solution?: { text: string; provenance: "official" | "authored"; source?: PaperSource };
 };
 export type PaperQuestion = QuestionBase & (
@@ -14,8 +16,18 @@ export type PastPaper = {
   id: string; courseCode: string; courseLabel: string; kind: "past" | "practice";
   title: string; year: string; source: string; sourceReference: string;
   answerKeyAvailable: boolean; durationMinutes: number | null; questions: PaperQuestion[];
+  responseUnit?: "part";
+  notes?: string;
 };
 export type PaperAnswer = string | number;
+export function pastPaperSession(value: string): { label: string; start: number } | undefined {
+  const match = value.match(/\b((?:19|20)\d{2})(?:\s*[/–-]\s*((?:(?:19|20))?\d{2}))?\b/);
+  if (!match) return undefined;
+  const start = Number(match[1]);
+  const shortEnd = match[2]?.length === 2 ? Math.floor(start / 100) * 100 + Number(match[2]) : undefined;
+  const end = shortEnd === undefined ? match[2] : shortEnd < start ? shortEnd + 100 : shortEnd;
+  return { label: end ? `${start}/${end}` : String(start), start };
+}
 export function isPaperAnswerPresent(answer: PaperAnswer | undefined): boolean {
   return typeof answer === "number" || (typeof answer === "string" && answer.trim().length > 0);
 }

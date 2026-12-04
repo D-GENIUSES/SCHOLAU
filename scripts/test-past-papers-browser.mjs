@@ -14,6 +14,8 @@ await mkdir(dir, { recursive: true });
 const profile = {id:"86000000-0000-4000-8000-000000000001"};
 const data = {
   get_my_profile_v1: profile,
+  record_past_paper_activity_v1: { streak: { current: 1, longest: 1 } },
+  get_home_summary_v1: { streak: { current: 1, longest: 1 } },
   get_course_overview_v1: {offering_id:"course-1",course:{code:"CSC 309"}},
 };
 await writeFile(resolve(dir, "loader.cjs"), `const ts=require(${JSON.stringify(web.resolve("typescript"))});module.exports=source=>ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2022}}).outputText;`);
@@ -38,6 +40,7 @@ const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, "http://localhost");
     if (url.pathname.endsWith(".js")) { const file = resolve(dir, "." + url.pathname); assert.ok(file.startsWith(dir + "/") || file.startsWith(dir + "\\")); res.setHeader("Content-Type", "text/javascript"); res.end(await readFile(file)); return; }
     if (url.pathname === "/style.css") { res.setHeader("Content-Type", "text/css"); res.end(css); return; }
+    if (/^\/past-papers\/intake-20261203\/[\w-]+\.webp$/.test(url.pathname)) { res.setHeader("Content-Type", "image/webp"); res.end(await readFile(resolve("apps/web/public", "." + url.pathname))); return; }
     if (url.pathname.startsWith("/avatars/")) { res.setHeader("Content-Type", "image/svg+xml"); res.end(await readFile(resolve("apps/web/public", "." + url.pathname))); return; }
     res.setHeader("Content-Type", "text/html; charset=utf-8"); res.end(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><body class="bg-surface-page text-ink"><main style="max-width:900px;margin:auto;padding:16px"><div id="root"></div></main><script src="/bundle.js"></script></body></html>`);
   } catch (error) { errors.push(error.message); res.statusCode = 500; res.end(error.message); }
@@ -49,7 +52,7 @@ let checks = 0; const eq = (a, b) => { assert.deepEqual(a, b); checks++; };
 const url = `http://127.0.0.1:${server.address().port}`;
 try {
   await page.goto(url+'/papers');
-  await page.getByRole('heading',{name:'2025',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'2025/2026',exact:true}).waitFor();
   await page.getByRole('link',{name:/Mid-semester/}).waitFor();
   await page.getByRole('link',{name:/Sample questions/}).waitFor(); checks++;
   await page.goto(url);
@@ -100,6 +103,26 @@ try {
   const old=JSON.parse(readFileSync('apps/web/data/past-papers.json','utf8'))[0];
   await page.goto(url+'/?paperId='+old.id+'&course='+encodeURIComponent(old.courseCode));
   await page.getByRole('group',{name:'Answer options'}).waitFor();checks++;
+  // Intake: full sessions, course mapping, native MCQs and source-image response parts.
+  await page.goto(url+'/papers?course=CHM%20107');
+  await page.getByRole('heading',{name:'2019/2020',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'2018/2019',exact:true}).waitFor(); checks++;
+  await page.goto(url+'/?paperId=intake-20261203-chm107-2018-2019&course=CHM%20107');
+  await page.getByLabel('Your answers for this part',{exact:true}).fill('1(a) Rough titre: 22.10 cm³.');
+  await page.getByText('Part 1 of 1',{exact:false}).waitFor();
+  assert.equal(await page.locator('figure img').evaluate(img=>img.complete && img.naturalWidth>0),true);
+  assert.equal(await page.getByRole('group',{name:'Answer options'}).count(),0); checks++;
+  await page.setViewportSize({width:390,height:844});
+  await page.screenshot({path:resolve(dir,'intake-scan-mobile.png'),fullPage:true});
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  await page.goto(url+'/?paperId=intake-20261203-mth101-2016-2017-group-a&course=MTH%20101');
+  await page.getByRole('group',{name:'Answer options'}).waitFor();
+  await page.getByText('View original question page',{exact:true}).click();
+  assert.equal(await page.locator('details img').evaluate(img=>img.complete && img.naturalWidth>0),true);
+  await page.screenshot({path:resolve(dir,'intake-math-mobile.png'),fullPage:true}); checks++;
+  await page.goto(url+'/?paperId=intake-20261203-phy101-2017-2018&course=PHY%20101');
+  await page.getByRole('button',{name:'Question 31, unanswered',exact:true}).click();
+  await page.getByRole('group',{name:'Answer options'}).waitFor(); checks++;
   await page.clock.install();
   await page.goto(url);
   await page.getByLabel('Your answer',{exact:true}).waitFor();

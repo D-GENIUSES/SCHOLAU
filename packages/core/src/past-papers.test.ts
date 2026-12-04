@@ -1,7 +1,53 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { isPaperAnswerCorrect, isPaperAnswerPresent, isPaperQuestionScorable, type PastPaper } from "./past-papers";
+import { isPaperAnswerCorrect, isPaperAnswerPresent, isPaperQuestionScorable, pastPaperSession, type PastPaper } from "./past-papers";
+
+test("academic sessions keep both years and undated papers stay undated", () => {
+  assert.deepEqual(pastPaperSession("2017/2018"), { label: "2017/2018", start: 2017 });
+  assert.deepEqual(pastPaperSession("2016–17"), { label: "2016/2017", start: 2016 });
+  assert.deepEqual(pastPaperSession("1999/00"), { label: "1999/2000", start: 1999 });
+  assert.deepEqual(pastPaperSession("Final examination · 2019"), { label: "2019", start: 2019 });
+  assert.equal(pastPaperSession("Undated examination"), undefined);
+});
+
+test("December PDF intake preserves original scans, course mapping and unverified keys", () => {
+  const papers: PastPaper[] = JSON.parse(readFileSync(new URL("../../../apps/web/data/past-papers.json", import.meta.url), "utf8"));
+  const imported = papers.filter(p => p.id.startsWith("intake-20261203-"));
+  assert.equal(imported.length, 31);
+  assert.equal(new Set(imported.map(p => p.courseCode)).size, 12);
+  const stems = new Set<string>();
+  const images = new Set<string>();
+  const sources = new Set<string>();
+  for (const paper of imported) {
+    assert.equal(paper.answerKeyAvailable, false);
+    if (paper.year) assert.match(paper.year, /^20\d{2}\/20\d{2}$/);
+    for (const question of paper.questions) {
+      assert.equal(isPaperQuestionScorable(question), false);
+      assert.match(question.source!.sha256, /^[a-f0-9]{64}$/);
+      assert.ok(question.source!.page > 0);
+      sources.add(question.source!.filename);
+      const image = question.sourceImage!;
+      assert.ok(image.width > 0 && image.height > 0 && image.alt.trim());
+      assert.match(image.src, /^\/past-papers\/intake-20261203\/[\w-]+\.webp$/);
+      assert.ok(readFileSync(new URL(`../../../apps/web/public${image.src}`, import.meta.url)).length > 100);
+      if (paper.responseUnit === "part") {
+        assert.equal(question.type, "written");
+        assert.equal(images.has(image.src), false, `Repeated scan: ${image.src}`);
+        images.add(image.src);
+      } else {
+        const stem = `${paper.courseCode}:${question.prompt.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")}`;
+        assert.equal(stems.has(stem), false, `Repeated question: ${question.prompt}`);
+        stems.add(stem);
+      }
+    }
+  }
+  assert.equal(sources.size, 6);
+  assert.equal(imported.find(p => p.id.endsWith("chm107-2018-2019"))!.courseCode, "CHM 107");
+  assert.equal(imported.find(p => p.id.endsWith("cos101-2017-2018"))!.year, "2017/2018");
+  assert.equal(imported.find(p => p.id.endsWith("phy101-2016-2017"))!.questions.filter(q => q.type === "written").length, 5);
+  assert.equal(imported.find(p => p.id.endsWith("phy101-2017-2018"))!.questions.length, 31);
+});
 
 test("written responses never receive automatic marks; blank strings are unanswered", () => {
   assert.equal(isPaperQuestionScorable({ type: "written", prompt: "Explain", marks: 6 }), false);

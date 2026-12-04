@@ -1,0 +1,3944 @@
+[
+  {
+    "id": "intake-20261203-chm101-2018-2019",
+    "courseCode": "CHM 101",
+    "courseLabel": "General Chemistry I",
+    "kind": "past",
+    "title": "CHM 101 · Semester examination · Section A · 2018/2019",
+    "year": "2018/2019",
+    "source": "Chemistry_Past_Questions.pdf",
+    "sourceReference": "Chemistry_Past_Questions.pdf [SHA-256 60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 120,
+    "questions": [
+      {
+        "prompt": "The process of electron loss is being referred to as ________",
+        "options": [
+          "Reduction",
+          "Osmosis",
+          "Oxidation",
+          "Addition"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The scientist that discovered the existence of a negatively charged particle in an atom is ________",
+        "options": [
+          "Aston",
+          "James Chadmeck",
+          "Rutherford",
+          "J.J. Thompson"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The degree of acidity or alkalinity of a solution is being referred to as ________",
+        "options": [
+          "pH",
+          "Salinity",
+          "Volumetric",
+          "Turbidity"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The oxidation no found in the underlined atom MnO4 − is ________ (underlined atom unclear in scan)",
+        "options": [
+          "+3",
+          "+6",
+          "+2",
+          "+7"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The electronic configuration 1s22s22p63s23p64s23d1 represent that of ________",
+        "options": [
+          "Scandium",
+          "Potassium",
+          "Titanium",
+          "Copper"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The following factors affect the equilibrium position except ________ (question number obscured in scan)",
+        "options": [
+          "Temperature",
+          "Velocity",
+          "Pressure",
+          "Concentration"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "H3PO4 is a typical example of ________",
+        "options": [
+          "Monoprotic acid",
+          "Triprotic acid",
+          "Dipritic acid",
+          "Tetraprotic acid"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A reaction that involves the transfer of electron from one specie to another specie is called ________",
+        "options": [
+          "Evaluation",
+          "Substitution",
+          "Redox",
+          "Displacement"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "No two electron in an atom can have the same value for all the quantum number. This statement is created to ________",
+        "options": [
+          "Pauli’s",
+          "Rutherford",
+          "Hund’s",
+          "Aston"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The quantum number that best describe the shape of an orbital is known as ________",
+        "options": [
+          "principal",
+          "Azimuthal",
+          "Spin",
+          "Magnetic"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Calculate the pH of 0.1M HCl solution",
+        "options": [
+          "13.0",
+          "2.4",
+          "5.0",
+          "1.0"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A gas that obeys completely all the assumptions of kinetic theory of gases at all conditions of temperature and pressure is being referred to as ________",
+        "options": [
+          "ideal gas",
+          "real gas",
+          "water gas",
+          "coal gas"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "How many degenerate orbitals do we have in d-orbital?",
+        "options": [
+          "5",
+          "3",
+          "10",
+          "2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A gas sample B has a volume of 364 ml at a temperature of 25°C. What will be the volume if the temperature is changed to 100°C, while the rest remain constant.",
+        "options": [
+          "456 ml",
+          "284 ml",
+          "108 ml",
+          "326 ml"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "How many litres of Hydrogen chloride gas can be produced from 25 litre of Hydrogen gas and 25 litre of fluorine gas (as written in the paper)",
+        "options": [
+          "50 litres",
+          "28.5 litres",
+          "100 litres",
+          "12.5 litres"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A concentrated acid is the one that ________",
+        "options": [
+          "dissolve in organic solvent",
+          "is soluble in itself",
+          "contains little or no amount of water",
+          "has abundant water in it"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Which of the following set of quantum numbers is unacceptable?",
+        "options": [
+          "(2,1,−1,+1/2)",
+          "(4,3,−2,+1/2)",
+          "(3,2,1,−1/2)",
+          "(3,3,0,+1/2)"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Chemistry_Past_Questions.pdf",
+          "sha256": "60059ced8e8a539ddc2d55c7da764f42bfb0ed13e2928d394d63dbd35ebc5992",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/60059ced8e8a-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "Only Section A is available. No verified answer key was supplied; unclear source wording is preserved."
+  },
+  {
+    "id": "intake-20261203-phy101-2020-2021",
+    "courseCode": "PHY 101",
+    "courseLabel": "General Physics I",
+    "kind": "past",
+    "title": "PHY 101 · First semester test · Questions 26–30 · 2020/2021",
+    "year": "2020/2021",
+    "source": "Physics_Past_Questions.pdf",
+    "sourceReference": "Physics_Past_Questions.pdf [SHA-256 ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 20,
+    "questions": [
+      {
+        "prompt": "The heat from the sun reaches the earth by the process of ________",
+        "options": [
+          "insulation",
+          "conduction",
+          "radiation",
+          "convection"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Calculate the quantity of heat required to melt 4 kg of ice and to raise the temperature of the water formed to 50°C. (s.l.h of ice = 3.4 × 105 J/kg, s.h.c of water = 4200 J/kg)",
+        "options": [
+          "4.2 × 10? J (unclear)",
+          "1.60 × 106 J",
+          "2.2 × 106 J",
+          "3.0 × 10? J (unclear)"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A spring of length 25 cm is extended to 30 cm by a load of 150 N attached to one of its ends. What is the stored energy in the string?",
+        "options": [
+          "3750 J",
+          "2500 J",
+          "3.75 J",
+          "2.50 J"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "In an experiment to determine Young’s modulus for a wire, several loads are attached to the wire and the corresponding extensions measured. The tensile stress in each case depends on",
+        "options": [
+          "load and the extension",
+          "load and the radius of the wire",
+          "radius of the wire and the extension",
+          "extension and the original length of the wire"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A string of length 4 m is extended by 0.02 m when a load of 0.4 kg is suspended at its end. What will be the length of the string when the applied force is 15 N? (g = 10 m s−2)",
+        "options": [
+          "5.05 m",
+          "6.08 m",
+          "4.05 m",
+          "4.08 m"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "Only questions 26–30 are supplied. Some answer-option exponents are unclear in the source; this paper is ungraded."
+  },
+  {
+    "id": "intake-20261203-chm107-2018-2019",
+    "courseCode": "CHM 107",
+    "courseLabel": "General Practical Chemistry I",
+    "kind": "past",
+    "title": "CHM 107 · CHM 111 experimental chemistry examination · 2018/2019",
+    "year": "2018/2019",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 105,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Answer the experimental chemistry questions shown. Number each answer as in the original paper.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-5-90-full.webp",
+          "alt": "Answer the experimental chemistry questions shown. Number each answer as in the original paper. Original question page, including printed notation and diagrams.",
+          "width": 1076,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Legacy CHM 111 paper. Some readings or the reverse page are unavailable; do not infer missing values. Handwritten workings are not a verified marking key."
+  },
+  {
+    "id": "intake-20261203-chm107-2019-2020",
+    "courseCode": "CHM 107",
+    "courseLabel": "General Practical Chemistry I",
+    "kind": "past",
+    "title": "CHM 107 · CHM 111 experimental chemistry examination · 2019/2020",
+    "year": "2019/2020",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 105,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Answer the experimental chemistry questions shown. Number each answer as in the original paper.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-3-90-full.webp",
+          "alt": "Answer the experimental chemistry questions shown. Number each answer as in the original paper. Original question page, including printed notation and diagrams.",
+          "width": 1076,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Legacy CHM 111 paper. Some readings or the reverse page are unavailable; do not infer missing values. Handwritten workings are not a verified marking key."
+  },
+  {
+    "id": "intake-20261203-phy101-2017-2018",
+    "courseCode": "PHY 101",
+    "courseLabel": "General Physics I",
+    "kind": "past",
+    "title": "PHY 101 · Mid semester test · 2017/2018",
+    "year": "2017/2018",
+    "source": "PHY 101 1718 TEST_240115_224444.pdf",
+    "sourceReference": "PHY 101 1718 TEST_240115_224444.pdf [SHA-256 7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 60,
+    "questions": [
+      {
+        "prompt": "A body of mass m falls through a liquid. If F is the viscous force and U is the upthrust, then at terminal velocity",
+        "options": [
+          "𝐹= 𝑚𝑔/𝑈",
+          "𝐹−𝑈= 𝑚𝑔",
+          "𝐹+ 𝑈= 𝑚𝑔",
+          "𝐹−𝑚𝑔= 0"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 2
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A spring has a spring constant of 65N/m and is extended elastically by 1.2cm. Calculate the strain energy stored in the spring.",
+        "options": [
+          "4.7 × 103",
+          "4.7 × 103",
+          "4.7 × 103",
+          "4.7 × 103"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Find the magnitude of the sum of the following displacement vectors: 𝑋⃗= (7.0𝑚)𝑖̂ + (6.0𝑚)𝑗̂ 𝑎𝑛𝑑 𝑌⃗⃗= (−5.0𝑚)𝑗̂",
+        "options": [
+          "6.2m",
+          "13.4m",
+          "7.1𝑚",
+          "13.0m"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "The velocity of sound through any medium depends on its density(𝜌) and modulus of elasticity (E), as given by the equation 𝑣= 𝐾𝜌𝑥𝐸𝑦, whereK is a dimensionless constant, the respective values of x and y are?",
+        "options": [
+          "− 1 2 & 1 2",
+          "1 2 & − 1 2",
+          "1 2 & 1 2",
+          "− 1 2 & − 1 2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A glass tube of 0.5mm is dipped in glycerin whose surface tension is 0.632N/m. Calculate the contact angle if the glycerin rises to a height of 14cm. the density of glycerin is 1250g/m3, g = 9.8m/s2",
+        "options": [
+          "87.80",
+          "70.170",
+          "89.90",
+          "820"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A car travelling at 25m/s. At this speed it is capable of accelerating at 1.8m/s2. How long would it take to accelerate from 25m/s to the speed limit of 31m/s?",
+        "options": [
+          "90m",
+          "92m",
+          "93m",
+          "95m"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Viscous force of a liquid depends on the following factors except",
+        "options": [
+          "Temperature of the liquid",
+          "velocity",
+          "Coefficient of viscosity",
+          "Radius of solid object"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A jumper leaves the ground at an angle of 200 above the horizontal and at a speed of 11m/s. How far does he travel in horizontal direction? Take g=9.8m/s2",
+        "options": [
+          "0.38m",
+          "3.97m",
+          "0.73m",
+          "7.93m"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A stone was thrown from the top of a building with initial velocity of 20m/s straight upward. The tame taken to reach the maximum height and maximum height reahed are …",
+        "options": [
+          "2.04s & 18m",
+          "2.04s & 20.41m",
+          "2.04s & 20.04m",
+          "2.41s & 21.04m"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "Tendency of liquid to rise or falls in a narrow tube is refered to as ………..",
+        "options": [
+          "Surface Tension",
+          "Capillarity",
+          "Viscosity",
+          "Fluids"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A The temperature of a body is 1040F on the Fahrenheit scale. The equivalent temperature value on the Kelvin scale is",
+        "options": [
+          "40.0K",
+          "187.2K",
+          "219.2K",
+          "313.2K"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 2
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A constant force (𝐹⃗= 3𝑖̂ + 3𝑗̂ −2𝑘̂) moves a particle from position (𝑟1⃗⃗⃗⃗= 2𝑖̂ −𝑗̂ + 4𝑘̂) to a position (𝑟2⃗⃗⃗⃗= 3𝑖̂ + 5𝑗̂ + 𝑘̂) . Calculate the work done by the force.",
+        "options": [
+          "27J",
+          "39J",
+          "29J",
+          "38J"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The dimension of power is .......",
+        "options": [
+          "ML-2T2",
+          "ML2T-2",
+          "MLT-2",
+          "ML2T-3"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A body moves with velocity 𝑉⃗⃗= 5𝑖̂ + 2𝑗̂ −3𝑘̂ under the influence of a constant force 𝐹⃗= 4𝑖̂ + 3𝑗̂ −2𝑘̂. Determine the instantaneous power.",
+        "options": [
+          "38W",
+          "32W",
+          "35W",
+          "30W"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A tennis ball is thrown vertically upward with initial velocity of 5m/s. The maximum height reach and time taken to reach the height are _____m & _____s respectively when g = 10m/s2",
+        "options": [
+          "0.5 & 1.25",
+          "1.25 & 0.5",
+          "2 & 1.4",
+          "0.15 & 1.15"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Determine the force of gravitation between the earth m = 5.98 X 1024kg and 70 kg Physics Student. If the student is standing at sea level a distance of 6.38 X 106m from the earth. Take G = 6.67X10-11 N/m2/kg2",
+        "options": [
+          "646N",
+          "6.46 X 103N",
+          "686 X 105N",
+          "6.86 X 102N"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A gun fires a shell at an angle of elevation 300 with a velocity of 2 X 103. The maximum height reached by the shell and the total distance coverered when it returns to the ground level are ___m & ___m respectively. Take g = 10m/s2",
+        "options": [
+          "5 X 104 & 3.5 X 105",
+          "435 & 350",
+          "4.4 X 103 & 3.5 X 103",
+          "5 X 104 & 5 X 103"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Given the vector 𝐹⃗= 3𝑖̂ + 3𝑗̂ + 2𝑘̂ and vector 𝐵⃗⃗= 2𝑖̂ −𝑗̂ + 4𝑘̂. The angle beween F and B?",
+        "options": [
+          "280",
+          "450",
+          "590",
+          "500"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Which of the following is an example a vector",
+        "options": [
+          "14 miles per hour",
+          "14 Newton seconds",
+          "23 metre per seconds",
+          "44 meter due east"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Given the vector 𝐹⃗= 𝑖̂ + 7𝑗̂ −2𝑘̂ the magnitude of vector F is ......",
+        "options": [
+          "7.35",
+          "54",
+          "46",
+          "50"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Three masses 6kg, 2kg and 4kg are located at position (8,5), (-2,2) & (3,-2) respectively. The centre of mass of the body is ____",
+        "options": [
+          "4.7, 3",
+          "4.67, 2.17",
+          "2.17, 4.67",
+          "23, 4.7"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A paving slab has a mass of 58kg and dimension of 50mm by 600mm by 900mm. calculate the density, in kg/m3 of the material from which the paving slab is made.",
+        "options": [
+          "2.15 X 103",
+          "2.04 X 10-3",
+          "2.15 X 10-3",
+          "1 X 103"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Force of attraction between the molecules of the different kind is ____ while the one between molecules of same kind is ___",
+        "options": [
+          "Cohesion & Adhesion",
+          "Adhesion & Cohesion",
+          "Viscosity and capillarity",
+          "Surface tension & Viscosity"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The water in a storage tank is 20m above a water tap in the kitchen of a house. Calculate the pressure of the water leaving the tap. Take density of water to be 1000kg/m3 g = 9.8m/s",
+        "options": [
+          "1.96 X 103Pa",
+          "1.96 X 105 Pa",
+          "2.96 X 103 Pa",
+          "1.47 X 103 Pa"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "According to Newton's First Law of Motion,",
+        "options": [
+          "an object in motion eventually comes to a halt.",
+          "an object at rest eventually begins to move.",
+          "an object at rest remains at rest unless acted upon by a net force.",
+          "an object in motion moves in a parabolic trajectory unless acted upon by a net force."
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The resultant of rotational effect of an object about an axis is called",
+        "options": [
+          "Moment of a force",
+          "Momentum",
+          "Resultant force",
+          "Net Torque"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 2
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "Castol oil at 300C has coefficient of viscous of 2.42NSm-2 and density of 940kg/m3. Calculate the terminal velocity of a steel ball of radius 2.0mm falling under gravity in the oil, takingthe density of the steel ball as 7800kg/m3 & g = 9.8m/s2",
+        "options": [
+          "2.5 X 10-3 m/s",
+          "2.5 X 10-2 m/s",
+          "300m/s",
+          "3.0 X 10-1 m/s"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Momentum is the product of",
+        "options": [
+          "Mass and the perpendicular distance",
+          "Mass and acceleration",
+          "Mass and Velocity",
+          "Force and Inertial"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "The quation of a body rectilinear motion is𝑥= 3𝑡−7𝑡2 + 𝑡3where x isin metres t is in seconds. What is the displacement of the body between t = 0s and t = 4s; what is the average velocity for the time interval t = 2s to t = 4s?",
+        "options": [
+          "12𝑚, 20𝑚𝑠−1",
+          "12𝑚, 7𝑚𝑠−1",
+          "10𝑚, 20𝑚𝑠−1",
+          "10𝑚, 7𝑚𝑠−1"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "A pirate ship is located 560m from a fort dending the harbor entrance of an island fires shells at initial speed of 82ms-1. At what possible angle from the horizontal must shell be fired to hit the ship?",
+        "options": [
+          "200",
+          "220",
+          "250",
+          "270"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-phy101-2016-2017",
+            "year": "2016/2017",
+            "source": {
+              "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+              "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+              "page": 1
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "The quation of a body rectilinear motion is 𝑥= 3 −6𝑡+ 𝑡2where x is in metres t is in seconds. At what time is the particle at rest.",
+        "options": [
+          "2s",
+          "3.5s",
+          "3.0s",
+          "2.5s"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1718 TEST_240115_224444.pdf",
+          "sha256": "7d911ff0e1f550ad87050ba17a34215da417663e2222227044ae253598eddbd4",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/7d911ff0e1f5-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "No verified answer key was supplied. Open the original page to check mathematical notation. Repeated question stems occur only once in this import."
+  },
+  {
+    "id": "intake-20261203-phy101-2016-2017",
+    "courseCode": "PHY 101",
+    "courseLabel": "General Physics I",
+    "kind": "past",
+    "title": "PHY 101 · Semester examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "PHY 101 1617 EXAM_240115_224322.pdf",
+    "sourceReference": "PHY 101 1617 EXAM_240115_224322.pdf [SHA-256 09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 150,
+    "questions": [
+      {
+        "prompt": "Which of the following system does not perform oscillaory motion?",
+        "options": [
+          "Molecules in a solid",
+          "The pendulum of a working clock",
+          "A small stone tied to a spring and whired round",
+          "All of the above"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Which of the following is dimensionally correct?",
+        "options": [
+          "𝑥= 1 2 𝑎2𝑡",
+          "𝑥= 2𝑎𝑡",
+          "𝑥= 1 2 𝑎2𝑡2",
+          "𝑥= 2𝑎𝑡2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "During collision, the value of coefficient of resistution,e, if the bodies stick together after collision is",
+        "options": [
+          "℮= 0",
+          "℮>1",
+          "℮=1",
+          "℮<1"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "At what condion is the centre of mass equal to the centre of gravity?",
+        "options": [
+          "If the masses are equal",
+          "If the masses are in space",
+          "If the masses are not equal",
+          "If the masses are in gravitational field"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-1-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Surface tension of a liquid is determined by the following factors except",
+        "options": [
+          "Friction between molecules of different kinds",
+          "Temperature of the liquid",
+          "Medium on other side of the surface",
+          "None of the above"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A glass tube of 0.15mm is dipped in glycerin whose surface tension is 0.0632N/m. Calculate the contact angle if the glycerin rises to a height of 14cm. the density of glycerin is 1250kg/m3, g=9.8m/s2",
+        "options": [
+          "87.80",
+          "80.80",
+          "89.80",
+          "1200"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "What net torque is required to give an industrial flywheel with a moment of inertial 4.25X102kgm2 with a radius 0.2mand angular acceleration of 2.0rad/s2?",
+        "options": [
+          "8.5 × 102𝑁𝑚",
+          "85Nm",
+          "1.7 × 102𝑁𝑚",
+          "7.25 × 102𝑁𝑚"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "A lead bullet of mass 0.03kg is moving with a velocity 90m/s into a stationary lead block of mass 0.75kg. if the lead block can move freely after the impact, the final kinetic energy after the impact is",
+        "options": [
+          "5.0J",
+          "45J",
+          "35J",
+          "4.8J"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "Which of the following is false?",
+        "options": [
+          "Stress is the force per unit area of surface involved",
+          "Strain is the ratio of change in lenghtto original length",
+          "Stress is unitless",
+          "Strain is unitless"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "prompt": "How much heat is given out when a piece of iron of mass 0.05kg and specific heat capacity 460J/kgK cools from 850C to 250C",
+        "options": [
+          "1380kJ",
+          "13.08J",
+          "654J",
+          "1380J"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "a). i. Define the following terms (i) Kinematics (ii) Average velocity (iii) Instantaneous velocity (iv) Instantaneous acceleration (v) Relative velocity ii. The gravitational force of attraction F between two particles M1 and M2 separated by distance r is given as 𝐹= 𝐾−𝑥(𝑚1𝑚2)𝑦𝑟𝑧, if K is a dimensional constant and its dimension is given as 𝑀−1𝐿3𝑇−2, obtain the values of x, y, z and write the gravitational force equation. b).A force 𝐹1⃗⃗⃗⃗= 𝑖̂ + 2𝑗̂ −4𝑘 ̂𝑖𝑠 𝑎𝑑𝑑𝑒𝑑 𝑡𝑜 𝑎 𝑓𝑜𝑟𝑐𝑒 𝐹2⃗⃗⃗⃗= 3𝑖̂ −𝑗̂ + 5𝑘̂ to give a resultant vector 𝐹3⃗⃗⃗⃗ (i) what is the magnitude of the resultant vector 𝐹3⃗⃗⃗⃗ (ii) find the angle between vector 𝐹1⃗⃗⃗⃗&𝐹2⃗⃗⃗⃗ . (ii) Obtain the cross product of 𝐹2⃗⃗⃗⃗ 𝑎𝑛𝑑𝐹3⃗⃗⃗⃗ c). A particle moves along x-axis has its position varies with the time according to the expression 𝑥= 3 −2𝑡+ 3𝑡2 𝑤ℎ𝑒𝑟𝑒 𝑥 𝑖𝑠 𝑖𝑛 𝑚𝑒𝑡𝑟𝑒 𝑚 𝑎𝑛𝑑 𝑡 𝑖𝑠 𝑖𝑛 𝑠𝑒𝑐𝑜𝑛𝑑𝑠. (i) Calculate the instantaneous velocity and acceleration after 3seconds. (ii) At what time is the particle at rest",
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-2-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "a)In tabular form, write all kinematics equations to differentiate between translational and rotational movement of a body. Interpret all the parameters involved. b) A uniform disc of moment of inertial 85kgm2 and radius of gyration 4m rotates with an angular velocity of 2.0rad/sec. Determine the (i) K.E of the disc (ii) Angular Momentum and (iii) Mass of the disc c) A wheel rotates with a constant angular acceleration of 4.50rad/S2, If the angular speed of the wheel is 3.00rad/s at ti=0 i. Through what angular displacement does the wheel rotates in 2.00s. ii. Through how many revolutions has the wheel turned during this time interval? iii. What is the angular speed of the wheel at t=4.0s d) A small oil drop falls with a terminal velocity of 4 x 10-4 m/s through air, Calculate the radius of the drop. Viscosity of air = 1.8 x 10-5Nsm-2, density of oil = 900kg/m3, neglect density of air. Take g=10m/s2",
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-3-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "a).In an Atwood Machine, suppose two objects of unequal mass are hung vertically over a frictionless pulley of negligible mass as shown below: Derive the expression for the magnitude of acceleration and tension T on the rope b). A 35kg block rest on the surface of a smooth inclined plane at an angle 300 to the horizontal, a light inextensible string passing over a small smooth pulley at the top of the plane connect the block to another 15kg block. Find the resulting acceleration of the resulting motion and the tension in the string as 35kg mass slides down the plane. c). A hockey puck having a mass of 0.40kg slides on the frictionless horizontal surface of an ice rink. Two hockey sticks strike the puck simultaneously exerting the forces 𝐹1⃗⃗⃗⃗= 6𝑁 𝑎𝑡500 𝑎𝑛𝑑 𝐹2⃗⃗⃗⃗= 8𝑁 𝑎𝑡 2200 on the pluck. Taking +x-axis as the frame of reference, Determine the magnitude and direction of the acceleration?",
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-3-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "a).State the conditions of equilibrium of a body which is acted by a number of forces. b).What do you understand by mass and weight? Write an expression to show the relationship between mass and weight and hence show that 𝑔= 9.8𝑚/𝑠2 c). A traffic light weighing 130N hangs from a cable tied to two other cables fastened to a support , the upper cable makes angles of 330 and 530 with the horizontal. These upper cables are not as strong as the vertical cables, so it will break if the tension exceeds 90N. does the traffic light remain hanged in this situation or will one of the cables break?",
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-4-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "a).Find the co-ordinates of centre of gravity of particles of weight 4N, 7N, 3N and 6N at the points (3,1),(-1,2),(6,2)and (1,3) respectively. b). A bullet is shot into a wooden block suspended by strings. It lodges in the block, losing energy in its penetration, and the increase in the height of the swinging block and bullet is measured. If the masses of the bullet and block are 10g and 50kg respectively, and the swing rises 0.1m, determine the velocity of the penetrating bullet and the fraction of its energy lost during the penetration. c). A 200g block connected to a light spring for which the force constant is 5N/m is free to oscillate on a frictionless horizontal surface. The block is displaced 5.0cm from equilibrium & released from rest. Find (i) the period of the motion (ii) determine the maximum speed and acceleration (iii) express the position and acceleration as a function of time.",
+        "source": {
+          "filename": "PHY 101 1617 EXAM_240115_224322.pdf",
+          "sha256": "09a5c192e9d7e40c86fdbe2c5ce3d35ee909846ecb625a1fb503b57ba5b0194d",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/09a5c192e9d7-4-0-full.webp",
+          "alt": "Original page for this question Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "No verified answer key was supplied. Open the original page to check mathematical notation. Repeated question stems occur only once in this import."
+  },
+  {
+    "id": "intake-20261203-gst111-2016-2017",
+    "courseCode": "GST 111",
+    "courseLabel": "Communication in English",
+    "kind": "past",
+    "title": "GST 111 · GES 101 first semester examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 90,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 1–19.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-2-0-full.webp",
+          "alt": "Use of English: questions 1–19. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 20–39, including word formation.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 15
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-15-0-full.webp",
+          "alt": "Use of English: questions 20–39, including word formation. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-gst111-2017-2018-test",
+    "courseCode": "GST 111",
+    "courseLabel": "Communication in English",
+    "kind": "past",
+    "title": "GST 111 · GES 101 mid semester test · 2017/2018",
+    "year": "2017/2018",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 60,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of English: Part 2, questions 1–16.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-7-0-full.webp",
+          "alt": "Use of English: Part 2, questions 1–16. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-gst111-2017-2018-exam",
+    "courseCode": "GST 111",
+    "courseLabel": "Communication in English",
+    "kind": "past",
+    "title": "GST 111 · GES 101 first semester examination · 2017/2018",
+    "year": "2017/2018",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 1–19.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 27
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-27-0-full.webp",
+          "alt": "Use of English: questions 1–19. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: continuation, questions 20–40.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 19
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-19-0-full.webp",
+          "alt": "Use of English: continuation, questions 20–40. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-gst111-2013-2014",
+    "courseCode": "GST 111",
+    "courseLabel": "Communication in English",
+    "kind": "past",
+    "title": "GST 111 · GES 102 second semester test · 2013/2014",
+    "year": "2013/2014",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 45,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of English: objective questions 1–14.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 28
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-28-0-full.webp",
+          "alt": "Use of English: objective questions 1–14. Original question page, including printed notation and diagrams.",
+          "width": 690,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-gst111-2014-2015",
+    "courseCode": "GST 111",
+    "courseLabel": "Communication in English",
+    "kind": "past",
+    "title": "GST 111 · GES 101 first semester final examination · 2014/2015",
+    "year": "2014/2015",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 1–9.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 19
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-19-0-100-30-940-810.webp",
+          "alt": "Use of English: questions 1–9. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 10–22.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 20
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-20-0-100-30-940-810.webp",
+          "alt": "Use of English: questions 10–22. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 23–33.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 21
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-21-0-100-30-940-810.webp",
+          "alt": "Use of English: questions 23–33. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 33–48 (continued).",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 22
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-22-0-100-30-940-810.webp",
+          "alt": "Use of English: questions 33–48 (continued). Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of English: questions 49–51, including summary writing.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 23
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-23-0-100-30-940-810.webp",
+          "alt": "Use of English: questions 49–51, including summary writing. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-library-2017-2018-test",
+    "courseCode": "AUE-GST 101",
+    "courseLabel": "Use of Library",
+    "kind": "past",
+    "title": "AUE-GST 101 · GES 111 mid semester examination · 2017/2018",
+    "year": "2017/2018",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 20,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of Library: Section A and Section B.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 12
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-12-0-full.webp",
+          "alt": "Use of Library: Section A and Section B. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-library-2018-2019",
+    "courseCode": "AUE-GST 101",
+    "courseLabel": "Use of Library",
+    "kind": "past",
+    "title": "AUE-GST 101 · GES 111 first semester examination · Type C · 2018/2019",
+    "year": "2018/2019",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of Library: questions 1–19.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 30
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-30-0-full.webp",
+          "alt": "Use of Library: questions 1–19. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of Library: questions 20–42.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 14
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-14-0-full.webp",
+          "alt": "Use of Library: questions 20–42. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of Library: questions 43–60.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 18
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-18-0-full.webp",
+          "alt": "Use of Library: questions 43–60. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-library-undated",
+    "courseCode": "AUE-GST 101",
+    "courseLabel": "Use of Library",
+    "kind": "past",
+    "title": "AUE-GST 101 · GES 111 examination · Undated pages",
+    "year": "",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Use of Library: objective questions, fill-in gaps and Section D.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 8
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-8-90-full.webp",
+          "alt": "Use of Library: objective questions, fill-in gaps and Section D. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of Library: Section B and Section C.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 6
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-6-90-full.webp",
+          "alt": "Use of Library: Section B and Section C. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of Library: additional objectives and Section B.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 26
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-26-0-full.webp",
+          "alt": "Use of Library: additional objectives and Section B. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use of Library: Section C essay questions.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 25
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-25-0-full.webp",
+          "alt": "Use of Library: Section C essay questions. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-cos101-2017-2018",
+    "courseCode": "COS 101",
+    "courseLabel": "Introduction to Computing Sciences",
+    "kind": "past",
+    "title": "COS 101 · Computer in Modern Society examination · 2017/2018",
+    "year": "2017/2018",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Computer I: questions 1–9.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 24
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-24-0-full.webp",
+          "alt": "Computer I: questions 1–9. Original question page, including printed notation and diagrams.",
+          "width": 690,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Computer I: questions 10–25.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 22
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-22-0-full.webp",
+          "alt": "Computer I: questions 10–25. Original question page, including printed notation and diagrams.",
+          "width": 1080,
+          "height": 1440
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Computer I: continuation, questions 26–41.",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 21
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-21-0-full.webp",
+          "alt": "Computer I: continuation, questions 26–41. Original question page, including printed notation and diagrams.",
+          "width": 690,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-mth101-2016-2017-group-a",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "past",
+    "title": "MTH 101 · General Mathematics I · Group A examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 180,
+    "questions": [
+      {
+        "prompt": "Solve x³ − 5x² − x + 5 = 0.",
+        "options": [
+          "−1, 1 or −5",
+          "1, −1 or 5",
+          "1, 1 or 5",
+          "1, 1 or −5"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "The nth terms of two sequences are Qₙ = 3·2ⁿ⁻² and Uₘ = 3·2²ᵐ⁻³. Find the product Q₂U₂.",
+        "options": [
+          "3/5",
+          "−3/5",
+          "−2/3",
+          "2/3"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If the 7th term of an AP is twice the third term and the sum of the first four terms is 42, find the common difference.",
+        "options": [
+          "6",
+          "3",
+          "2",
+          "1"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "The first term of a GP is 12 and the 5th term is 55. Determine the 8th term and the 11th term.",
+        "options": [
+          "172, 540",
+          "167, 539",
+          "134, 456",
+          "171, 345"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the middle term of (2p − 1/(2q))¹⁰.",
+        "options": [
+          "252p⁵/q³",
+          "232p⁴/q⁵",
+          "−252p⁵/q⁵",
+          "122p⁶/q⁴"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Evaluate 2/(1 + i)⁴.",
+        "options": [
+          "2/4",
+          "4/5",
+          "−1/4",
+          "−1/2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Convert 4∠30° into rectangular form (a + bi), correct to whole numbers.",
+        "options": [
+          "5 + 2i",
+          "7 + 3i",
+          "4 + 2i",
+          "4 + i"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If one root of x³ + 2x² − 19x − 20 = 0 is 4, find the sum and product of the other roots.",
+        "options": [
+          "5, −6",
+          "4, 9",
+          "−3, 5",
+          "1, 7"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "The sum of the first n terms of an arithmetic progression is 252. If the first term is −16 and the last term is 72, find the number of terms in the series.",
+        "options": [
+          "9",
+          "8",
+          "7",
+          "6"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "In proving 1 + 3 + 5 + … + (2n + 1) = n² + 2, for which value is p(1) true? (Expression as printed.)",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "The roots of a quadratic equation are 1/3 and −2. Determine the equation.",
+        "options": [
+          "3x² − 5x − 2",
+          "2x² + 4x − 2",
+          "3x² + 7x − 2",
+          "2x² + 5x − 4"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If x² + 2x − 8 = 0 has roots α and β, find 2α − β.",
+        "options": [
+          "−10",
+          "22",
+          "−7",
+          "8"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the remainder when x³ − 2x² + 3x − 3 is divided by x² + 1.",
+        "options": [
+          "x + 3",
+          "2x − 1",
+          "2x + 1",
+          "x − 3"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Factorize completely 4abx − 2axy − 12b²x + 6bxy.",
+        "options": [
+          "2x(2b − a)(3b − y)",
+          "2x(a − 3b)(2b − y)",
+          "2x(3b − a)(2b − y)",
+          "2x(a − 3b)(y − 2b)"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If α and β are the roots of 4x² − 5x − 2 = 0, find α/β + β/α.",
+        "options": [
+          "−5.12",
+          "2.32",
+          "−4.6",
+          "8.9"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-2-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If α and β are the roots of x² − 7x + 12 = 0, find the quadratic equation whose roots are α² and β².",
+        "options": [
+          "x² − 5x − 2 = 0",
+          "x² − 25x − 144 = 0",
+          "4x² − 7x − 16 = 0",
+          "x² − 25x + 144 = 0"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the remainder when 3x³ + 5x² − 11x + 4 is divided by x ÷ 3. (Divisor as printed.)",
+        "options": [
+          "1",
+          "−4",
+          "4",
+          "−1"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Solve 3x³ + 5x² − 11x + 4 = 0 using the factor theorem. Select the printed factorization.",
+        "options": [
+          "(x − 3)(x + 1)(x + 2)",
+          "(x + 1)(x − 3)(x + 4)",
+          "(x − 1)(x − 3)(x + 2)",
+          "(x + 1)(x + 3)(x + 2)"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the middle term of (2a − 5b)⁸.",
+        "options": [
+          "650,000a⁴b²",
+          "600,000a⁴b³",
+          "700,000a⁵b⁴",
+          "700,000a⁴b⁴"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Without fully expanding (3 + x)⁷, determine the 5th term.",
+        "options": [
+          "925x⁶",
+          "345x³",
+          "535x⁵",
+          "945x⁴"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Evaluate i((1 + 3i)/(1 − 2i))² in the form a + bi.",
+        "options": [
+          "0 − 2i",
+          "2 − i",
+          "2 + 0i",
+          "2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If 2(x + iy) = 6 − 3i, find 2y + x.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If P = [[1,0,1],[3,4,5],[1,0,1]], find det(P).",
+        "options": [
+          "0",
+          "−8",
+          "8",
+          "4"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "A matrix P has inverse P⁻¹ = [[1,−3],[0,1]]. Find P.",
+        "options": [
+          "[[1,3],[0,−1]]",
+          "[[1,−3],[0,1]]",
+          "[[7,0],[4,3]]",
+          "[[−1,3],[0,−1]]"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If P = [[3,0],[2,1]] and I is a 2 × 2 unit matrix, evaluate P² − 2P + 4I.",
+        "options": [
+          "[[1,0],[0,1]]",
+          "[[9,4],[12,1]]",
+          "[[1,4],[4,1]]",
+          "[[−3,0],[0,−3]]"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If [[−x,2],[4x,1]] = [[3,3x],[4,5]], find x. (Equation as printed.)",
+        "options": [
+          "−5",
+          "−2",
+          "2",
+          "5"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Evaluate (4∠30° × 4∠60°) ÷ (16∠75° ÷ 2∠15°).",
+        "options": [
+          "4∠30°",
+          "8∠80°",
+          "5∠60°",
+          "8∠30°"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "For M = [[1,3,2],[4,5,−1],[−3,2,0]] and N = [[1,−2,3],[4,−1,5],[2,−3,−1]], evaluate 2M − 3N.",
+        "options": [
+          "[[−1,12,5],[4,7,13],[0,−5,−3]]",
+          "[[−1,0,−5],[−4,7,−17],[0,−5,3]]",
+          "[[−1,12,−5],[−4,13,−17],[−12,13,3]]",
+          "[[−1,−3,5],[4,13,−1],[−13,13,0]]"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Determine (2 + 4i)⁴ in polar form.",
+        "options": [
+          "399∠254°",
+          "339∠254°",
+          "389∠255°",
+          "299∠253°"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "If N = [[1,2,3],[2,4,6],[−3,2,0]], find det(N).",
+        "options": [
+          "0",
+          "−8",
+          "8"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 3
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-3-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "If α and β are roots of 3x² − 4x − 7 = 0, find (i) α³ + β³, (ii) α²β + αβ², (iii) α/β² + β/α².",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Expand (2a − 5b)⁸ fully by the binomial method, then divide 4a³ − 6a²b + 5b³ by 2a − b.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "If (x + 2) is a factor of x³ − ax² + 7x + 10, find a. Solve x³ − 2x² + 5x + 6 = 0 using the factor theorem.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Evaluate (i) 4/(2 + i)⁴, (ii) (1/i)((1 + 3i)/(1 − 2i))², (iii) (1 + 2i)/(i³(1 − 3i)).",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given z₁ = 2 + 4i and z₂ = 3 − 5i, express z₁ + z₂, z₂ − z₁, z₁/z₂ and z₁z₂ in the form a + bi.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Determine the modulus and argument of Z = 4 + 3i and express it in polar form. Express (7 − 5i)⁴ in rectangular form.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Prove by mathematical induction that 1² + 2² + … + n² = n(n + 1)(2n + 1)/6.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Find U₃, U₄, U₅ and U₆ from Uₙ = 3Uₙ₋₁ − Uₙ₋₂ for n > 2, with U₁ = 1 and U₂ = 3.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "The first two terms of an arithmetic series are −2 and 3. How many terms give a sum of 306?",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "In a GP, the 6th term is 8 times the 3rd term, and the sum of the 7th and 8th terms is 192. Determine the common ratio, first term and the sum of the 5th through 11th terms inclusive.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For A = [[2,3],[1,0]] and B = [[2,3],[0,1]], show that AB ≠ BA.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For P = [[1,3,1],[3,4,5],[1,6,1]] and K = [[1,7,2],[3,4,5],[1,9,1]], evaluate 2P + 3K.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Find the inverse of [[1,1,1],[2,−3,4],[3,−2,−2]].",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Use matrices to solve x + y + z = 4; 2x − 3y + 4z = 33; 3x − 2y − 2z = 2.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 4
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-4-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "notes": "Unique questions from this source variant. Questions repeated in the other group are shown only once. Printed inconsistencies are preserved; no verified answer key was supplied."
+  },
+  {
+    "id": "intake-20261203-mth101-2016-2017-group-c",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "past",
+    "title": "MTH 101 · General Mathematics I · Group C unique questions · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 150,
+    "questions": [
+      {
+        "prompt": "Let U = {x: x is a positive integer, x ≤ 10}, A = {1,2,3,4,5}, B = {3,4,5,6,7,8}, C = {2,4,6,9}. Find Aᶜ.",
+        "options": [
+          "{6,2,8,9,7}",
+          "{6,7,8,9,10}",
+          "{7,8,9,6}",
+          "{10,2,8,9,7}"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Let B = {3,4,5,6,7,8} and C = {2,4,6,9}. Find B/C.",
+        "options": [
+          "{3,5,7,8}",
+          "{7,3,5,7}",
+          "{7,3,5,6}",
+          "{10,2,8,9,7}"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Let A = {1,2,3,4,5} and C = {2,4,6,9}. Find A ⊕ C.",
+        "options": [
+          "{1,3,5,9,6}",
+          "{9,7,4,3,5}",
+          "{6,3,1,4}",
+          "{1,6,4,3,7}"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        },
+        "alsoAppearsIn": [
+          {
+            "paperId": "intake-20261203-mth101-2016-2017-group-c",
+            "year": "2016/2017",
+            "source": {
+              "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+              "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+              "page": 5
+            }
+          }
+        ]
+      },
+      {
+        "prompt": "Let A = {1,2,3,4,5}, B = {3,4,5,6,7,8} and C = {2,4,6,9}. Find (A ∪ B)/C.",
+        "options": [
+          "{1,2,8,3,7}",
+          "{3,7,8,9,6,1}",
+          "{1,8,7,5}",
+          "{1,3,5,8,7}"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the dual of De Morgan’s law (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ.",
+        "options": [
+          "(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ",
+          "(A/B)ᶜ = Aᶜ ∪ Bᶜ",
+          "(A ∩ B)ᶜ = Aᶜ/Bᶜ",
+          "(A ∩ B) ⊕ = Aᶜ ∪ Bᶜ"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the size of the power set of A = {(1,2), (8), (2), (3,7)}.",
+        "options": [
+          "4 elements",
+          "16 elements",
+          "8 elements",
+          "12 elements"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "There are 45 elements in the universal set. If n(A) = 19, n(B) = 16 and n(A ∩ B) = 6, find n(A ∪ B).",
+        "options": [
+          "23 elements",
+          "19 elements",
+          "29 elements",
+          "2 elements"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "There are 45 elements in U. If n(A) = 19, n(B) = 16 and n(A ∩ B) = 6, find n((A ∪ B)ᶜ).",
+        "options": [
+          "23 elements",
+          "19 elements",
+          "29 elements",
+          "2 elements"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "In proving 1 + 3 + 5 + … + (2n + 1) = n² + 1, for which value is p(0) true? (Expression as printed.)",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Evaluate 4/(2i²⁵) in the form a + bi.",
+        "options": [
+          "0 − 2i",
+          "2 + 0i",
+          "−2i",
+          "2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 5
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-5-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Find the value of 1 + i − 3i² + i⁷.",
+        "options": [
+          "6",
+          "3",
+          "4",
+          "2"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 6
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-6-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "Which operation on real numbers is commutative?",
+        "options": [
+          "a + b = b + a",
+          "(a + d) + c = d + a",
+          "a(b + c) = ab + ac",
+          "(a + b) + c = a + (b + c)"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 6
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-6-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "prompt": "The sum of the first 7 terms of the series 1, 4, 7, 10, 13, 15, … is given by which option? (Series as printed.)",
+        "options": [
+          "60",
+          "35",
+          "20",
+          "70"
+        ],
+        "correct": null,
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 6
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-6-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given A = {{a,b},{j},{c},{d,e,f,g}}, (i) list the elements of A, (ii) find n(A), (iii) find the power set of A.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Let N = {1,2,3,…}, A = {n: n ≤ 6}, B = {n: 4 ≤ n ≤ 9}, C = {1,3,5,7,9}, D = {2,3,5,7,8}. Find A ⊕ D, B ⊕ C, A ∩ (B ⊕ D), and (A ∩ B) ⊕ (A ∩ D).",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Given z₁ = 2 + 3i and z₂ = 2 − i, express z₁ + z₂, z₂ − z₁, z₁/z₂ and z₁z₂ in the form a + bi.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Determine the modulus and argument of Z = 5 + 2i and express it in polar form. Express (2 − 5i)⁴ in rectangular form.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "If one root of px² + qx + r = 0 is three times the other, show that 3q² = 16pr.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Expand (a − b)⁸ fully by the binomial method.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "If (x + 2) is a factor of x³ − ax² + 9x + 12, determine a.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For A = [[2,1],[1,2]] and B = [[2,0],[0,1]], show that AB ≠ BA.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "For P = [[1,3,1],[3,4,2],[1,0,1]] and K = [[1,2,2],[4,4,2],[1,1,1]], evaluate 3P + 2K.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Find the inverse of [[2,0,1],[2,1,3],[1,−2,2]].",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 7
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-7-0-100-30-940-810.webp",
+          "alt": "Original mathematics question page Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "notes": "Unique questions from this source variant. Questions repeated in the other group are shown only once. Printed inconsistencies are preserved; no verified answer key was supplied."
+  },
+  {
+    "id": "intake-20261203-chm101-2016-2017",
+    "courseCode": "CHM 101",
+    "courseLabel": "General Chemistry I",
+    "kind": "past",
+    "title": "CHM 101 · General Chemistry I examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 120,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Chemistry: Section A questions 1–11.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 12
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-12-0-100-30-940-810.webp",
+          "alt": "Chemistry: Section A questions 1–11. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Chemistry: Section A questions 12–20 and Section B questions 1–9.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 13
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-13-0-100-30-940-810.webp",
+          "alt": "Chemistry: Section A questions 12–20 and Section B questions 1–9. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Chemistry: Section B continuation and Section C theory.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 14
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-14-0-100-30-940-810.webp",
+          "alt": "Chemistry: Section B continuation and Section C theory. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-bio101-2016-2017",
+    "courseCode": "BIO 101",
+    "courseLabel": "General Biology I",
+    "kind": "past",
+    "title": "BIO 101 · General Biology I examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 70,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Biology: Section A questions 1–18.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 16
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-16-0-100-30-940-810.webp",
+          "alt": "Biology: Section A questions 1–18. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Biology: Section A continuation, Section B and Section C questions 1–2.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 17
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-17-0-100-30-940-810.webp",
+          "alt": "Biology: Section A continuation, Section B and Section C questions 1–2. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Biology: Section C questions 3–4.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 18
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-18-0-100-30-940-810.webp",
+          "alt": "Biology: Section C questions 3–4. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-bio107-2016-2017",
+    "courseCode": "BIO 107",
+    "courseLabel": "General Biology Practical I",
+    "kind": "past",
+    "title": "BIO 107 · BIO 111 practical examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 90,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Biology practical: laboratory safety and microscope diagram.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 24
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-24-0-100-30-940-810.webp",
+          "alt": "Biology practical: laboratory safety and microscope diagram. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-phy107-2016-2017",
+    "courseCode": "PHY 107",
+    "courseLabel": "General Practical Physics I",
+    "kind": "past",
+    "title": "PHY 107 · PHY 111 experimental physics I examination · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 120,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Physics practical: instruments, friction and elasticity.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 25
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-25-0-100-30-940-810.webp",
+          "alt": "Physics practical: instruments, friction and elasticity. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Physics practical: metre-rule experiment and graph.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 26
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-26-0-100-30-940-810.webp",
+          "alt": "Physics practical: metre-rule experiment and graph. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-phy107-2016-2017-alternate",
+    "courseCode": "PHY 107",
+    "courseLabel": "General Practical Physics I",
+    "kind": "past",
+    "title": "PHY 107 · PHY 111 experimental physics I · Alternate paper · 2016/2017",
+    "year": "2016/2017",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 120,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Physics practical: measurement, Archimedes principle, viscosity and elasticity.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 31
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-31-0-100-30-940-810.webp",
+          "alt": "Physics practical: measurement, Archimedes principle, viscosity and elasticity. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Physics practical: spring oscillation table and graph.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 32
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-32-0-100-30-940-810.webp",
+          "alt": "Physics practical: spring oscillation table and graph. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-phy108-undated",
+    "courseCode": "PHY 108",
+    "courseLabel": "General Practical Physics II",
+    "kind": "past",
+    "title": "PHY 108 · Experimental physics II examination · Undated",
+    "year": "",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": 60,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Experimental physics II: circuit and meter readings.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 27
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-27-0-100-30-940-810.webp",
+          "alt": "Experimental physics II: circuit and meter readings. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Experimental physics II: graphs, instruments and circuit calculations.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 28
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-28-0-100-30-940-810.webp",
+          "alt": "Experimental physics II: graphs, instruments and circuit calculations. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-bio107-undated-continuation",
+    "courseCode": "BIO 107",
+    "courseLabel": "General Biology Practical I",
+    "kind": "past",
+    "title": "BIO 107 · Biology practical · Undated continuation",
+    "year": "",
+    "source": "100level past questions_240115_232811.pdf",
+    "sourceReference": "100level past questions_240115_232811.pdf [SHA-256 4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Biology practical: preservation of animal specimens, questions 3(b)–3(f).",
+        "source": {
+          "filename": "100level past questions_240115_232811.pdf",
+          "sha256": "4132fefe7565365e5b79ee0d2433196617ee48b112d51238870fb4c86ad6de4b",
+          "page": 29
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/4132fefe7565-29-0-full.webp",
+          "alt": "Biology practical: preservation of animal specimens, questions 3(b)–3(f). Original question page, including printed notation and diagrams.",
+          "width": 1076,
+          "height": 1440
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-mth101-practice-33",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "practice",
+    "title": "MTH 101 · General Mathematics I: tutorial exercises.",
+    "year": "",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "General Mathematics I: tutorial exercises.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 33
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-33-0-100-30-940-810.webp",
+          "alt": "General Mathematics I: tutorial exercises. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-mth101-practice-34",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "practice",
+    "title": "MTH 101 · General Mathematics I: diagnostic test II.",
+    "year": "",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "General Mathematics I: diagnostic test II.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 34
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-34-0-100-30-940-810.webp",
+          "alt": "General Mathematics I: diagnostic test II. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-mth101-practice-35",
+    "courseCode": "MTH 101",
+    "courseLabel": "Elementary Mathematics I",
+    "kind": "practice",
+    "title": "MTH 101 · Trigonometry: graph and identity assignment.",
+    "year": "",
+    "source": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+    "sourceReference": "Copy1-AU FOE and FOS First semester Past Questions.pdf [SHA-256 8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Trigonometry: graph and identity assignment.",
+        "source": {
+          "filename": "Copy1-AU FOE and FOS First semester Past Questions.pdf",
+          "sha256": "8b4adf3de484d2107b8b3f5ff5ae919fdfc4c85f0e3d1eb159fe391d4982b27b",
+          "page": 35
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/8b4adf3de484-35-0-100-30-940-810.webp",
+          "alt": "Trigonometry: graph and identity assignment. Original question page, including printed notation and diagrams.",
+          "width": 1029,
+          "height": 1237
+        }
+      }
+    ],
+    "responseUnit": "part",
+    "notes": "Answer all questions shown in each part, using the original question numbers. These source pages are ungraded; handwritten annotations are not verified answers."
+  },
+  {
+    "id": "intake-20261203-physics-theory-1",
+    "courseCode": "PHY 101",
+    "courseLabel": "General Physics I",
+    "kind": "past",
+    "title": "PHY 101 · Undated theory extract · PHY001",
+    "year": "",
+    "source": "Physics_Past_Questions.pdf",
+    "sourceReference": "Physics_Past_Questions.pdf [SHA-256 ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "1a. Express the coefficient of viscosity η in terms of the internal frictional force F, surface area A, of the liquid and velocity gradient dv/dx and derive its units using dimensional analysis. 1b. An object is thrown horizontally from the top of a cliff 20 m high, with a horizontal velocity of 15 m/s. Calculate (i) The time to return to the ground (ii) The horizontal distance from the foot of the cliff at which the object strikes the ground.",
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "The original course header and year are not visible. Routed by subject: mechanics to Physics I; waves, electricity and nuclear physics to Physics II."
+  },
+  {
+    "id": "intake-20261203-physics-theory-2",
+    "courseCode": "PHY 102",
+    "courseLabel": "General Physics II",
+    "kind": "past",
+    "title": "PHY 102 · Undated theory extract · PHY002",
+    "year": "",
+    "source": "Physics_Past_Questions.pdf",
+    "sourceReference": "Physics_Past_Questions.pdf [SHA-256 ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "2a. Define wave motion. b. Sketch a transverse wave showing the following: crest, trough, wavelength, and amplitude. c. Distinguish between Mechanical and electromagnetic waves and mention 3 differences between Transverse and longitudinal waves. d. A 2 m length of a certain rope has a mass of 0.01 kg. A particle on the rope [moves] by the equation y(x, t) = 0.1 sin(3t − x − 1.0), where x and y are in meters and t is in seconds. i. Write an expression for a wave with the same amplitude, wavelength and frequency but travelling in opposite direction. ii. What is the tension on the rope and the period of the wave? iii. Find the vertical position of a particle 0.1 m from y(0,0) at t = 0.5 s.",
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-1-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "The original course header and year are not visible. Routed by subject: mechanics to Physics I; waves, electricity and nuclear physics to Physics II."
+  },
+  {
+    "id": "intake-20261203-physics-theory-3",
+    "courseCode": "PHY 102",
+    "courseLabel": "General Physics II",
+    "kind": "past",
+    "title": "PHY 102 · Undated theory extract · PHY003",
+    "year": "",
+    "source": "Physics_Past_Questions.pdf",
+    "sourceReference": "Physics_Past_Questions.pdf [SHA-256 ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "3a. Define the term “capacitance of a capacitor”; hence what are the factors that affect the value of the capacitance of a capacitor? 3b. Using band gap theory, explain the difference between insulator, conductor and semiconductor and hence explain P-N junction diode. 3c. What is the difference between P-Type and N-type semiconductor and hence explain P-N junction diode? The wording of 3b/3c is partly cut in the scan; 3b and 3c may overlap as shown.",
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "The original course header and year are not visible. Routed by subject: mechanics to Physics I; waves, electricity and nuclear physics to Physics II."
+  },
+  {
+    "id": "intake-20261203-physics-theory-4",
+    "courseCode": "PHY 102",
+    "courseLabel": "General Physics II",
+    "kind": "past",
+    "title": "PHY 102 · Undated theory extract · PHY004",
+    "year": "",
+    "source": "Physics_Past_Questions.pdf",
+    "sourceReference": "Physics_Past_Questions.pdf [SHA-256 ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83]",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "4a. Define the following: i. Mass number ii. Mass defect iii. Binding energy [6 marks] b. Determine the values of x, y and z in the nuclear reaction equations below. [4 marks] i. 222 86Rn → x 84Po + 4 yHe + energy ii. 9 4Be + 4 2He → x zC + 1 0n + energy c. Define the following: i. Radioactivity ii. Nuclear Fusion iii. Nuclear Fission [6 marks] d. State three (3) types of radiation emitted from a radioactive substance and compare their properties under the following headings in tabular form: i. nature ii. Charge iii. Mass iv. Penetrating power v. velocity [7.5 marks] e. In a certain nuclear reaction, the change in mass was 1.02 × 10−29 kg. If the speed of light is 3 × 108 m/s, calculate the energy released. [1.5 marks]",
+        "source": {
+          "filename": "Physics_Past_Questions.pdf",
+          "sha256": "ed98a46291c9ca40b8da9fc3cd0eecb31c4da673bf19eb1cf516ee4ef2299b83",
+          "page": 2
+        },
+        "sourceImage": {
+          "src": "/past-papers/intake-20261203/ed98a46291c9-2-0-full.webp",
+          "alt": "Original question page Original question page, including printed notation and diagrams.",
+          "width": 1191,
+          "height": 1684
+        }
+      }
+    ],
+    "notes": "The original course header and year are not visible. Routed by subject: mechanics to Physics I; waves, electricity and nuclear physics to Physics II."
+  }
+]

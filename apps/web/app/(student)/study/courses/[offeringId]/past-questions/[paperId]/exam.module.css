@@ -55,3 +55,9 @@
 @media (min-width: 640px) { .questionCard { padding: 22px; } .questionCard h2 { font-size: 19px; } }
 
 .writtenAnswer{display:grid;gap:10px}.writtenAnswer label{font-size:13px;font-weight:600}.writtenAnswer textarea,.writtenAnswer input{width:100%;padding:14px;border:1px solid #c8d5e5;border-radius:12px;background:white;color:#203049;font:inherit;line-height:1.6}.writtenAnswer textarea{resize:vertical;min-height:160px}.writtenAnswer :focus-visible{outline:2px solid #2864df;outline-offset:2px}.solution{margin-top:20px;padding:16px;border-radius:12px;background:#f0f6ff;font-size:14px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.solution h3{margin:0 0 10px;font-size:14px}.sourceNotice{font-size:11px;color:#667085;overflow-wrap:anywhere}
+
+.sourceFigure { margin: 16px 0; }
+.sourceImage { display: block; width: 100%; height: auto; background: white; border-radius: 8px; }
+.sourceFigure figcaption { margin-top: 8px; color: var(--color-ink-muted); font-size: 12px; line-height: 1.5; }
+.originalPage { margin: 12px 0; }
+.originalPage summary { cursor: pointer; color: var(--color-brand-primary); min-height: 36px; font-size: 13px; }

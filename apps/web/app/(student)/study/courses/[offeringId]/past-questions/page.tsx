@@ -5,34 +5,30 @@ import { useParams } from "next/navigation";
 import { ArrowLeft, ChevronRight, FileQuestion } from "lucide-react";
 import { useMemo } from "react";
 import { useCourseOverview } from "@scholau/api/react";
+import { pastPaperSession } from "@scholau/core";
 import styles from "./past-questions.module.css";
 import papers from "@/data/past-papers.json";
 
 type PastPaper = (typeof papers)[number];
-type PaperRow = { key: string; title: string; year?: number; href: string };
+type PaperRow = { key: string; title: string; href: string };
 const titleCollator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
-
-function paperYear(value: string): number | undefined {
-  const match = value.match(/\b((?:19|20)\d{2})(?:\s*[/–-]\s*(?:(?:19|20)?\d{2}))?\b/);
-  return match ? Number(match[1]) : undefined;
-}
 
 export default function PastQuestionsPage() {
   const { offeringId } = useParams<{ offeringId: string }>();
   const overview = useCourseOverview(offeringId);
   const courseCode = overview.data?.course.code;
   const coursePapers = useMemo(() => papers.filter(paper => paper.courseCode.toLowerCase() === courseCode?.toLowerCase()), [courseCode]);
-  const years = new Map<number, PaperRow[]>();
+  const years = new Map<string, { start: number; rows: PaperRow[] }>();
   const undatedPast: PaperRow[] = [];
   const practiceSets: PastPaper[] = [];
   for (const paper of coursePapers) {
-    const year = paperYear(paper.year || paper.title);
-    const row = { key: paper.id, title: paper.title, ...(year ? { year } : {}), href: `/study/courses/${offeringId}/past-questions/${paper.id}` };
-    if (paper.kind === "past" && year) years.set(year, [...(years.get(year) ?? []), row]);
+    const year = pastPaperSession(paper.year || paper.title);
+    const row = { key: paper.id, title: paper.title, href: `/study/courses/${offeringId}/past-questions/${paper.id}` };
+    if (paper.kind === "past" && year) years.set(year.label, { start: year.start, rows: [...(years.get(year.label)?.rows ?? []), row] });
     else if (paper.kind === "past") undatedPast.push(row);
     else practiceSets.push(paper);
   }
-  const yearGroups = [...years.entries()].sort((a, b) => b[0] - a[0]).map(([year, rows]) => ({ year, rows: rows.sort((a, b) => titleCollator.compare(a.title, b.title)) }));
+  const yearGroups = [...years.entries()].sort((a, b) => b[1].start - a[1].start || titleCollator.compare(b[0], a[0])).map(([year, group]) => ({ year, rows: group.rows.sort((a, b) => titleCollator.compare(a.title, b.title)) }));
   undatedPast.sort((a, b) => titleCollator.compare(a.title, b.title));
   practiceSets.sort((a, b) => titleCollator.compare(a.title, b.title));
   const hasContent = yearGroups.length > 0 || undatedPast.length > 0 || practiceSets.length > 0;
