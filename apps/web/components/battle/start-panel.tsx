@@ -82,11 +82,11 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
       <CardContent className="battle-setup-fields p-0">
         <div className="battle-setup-mode">
           <fieldset disabled={busy} className="battle-mode-picker">
-            <legend className="mb-2 text-sm font-semibold"><span className="battle-step">1</span> Choose your match</legend>
+            <legend className="mb-2 text-sm font-semibold">Match type</legend>
             <div className="grid grid-cols-2 gap-2">
               {([
                 { value: "random", label: "Quick match", description: "Random opponent" },
-                { value: "direct", label: "Challenge someone", description: "Pick opponent" },
+                { value: "direct", label: "Challenge", description: "Pick opponent" },
               ] as const).map(({ value, label, description }) => (
                 <label key={value} className="battle-mode-option">
                   <input
@@ -102,9 +102,8 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
                   />
                   <span className="battle-mode-copy">
                     <strong>{label}</strong>
-                    <small>{description}</small>
+                    <span className="sr-only">{description}</span>
                   </span>
-                  <span className="battle-mode-indicator" aria-hidden />
                 </label>
               ))}
             </div>
@@ -118,9 +117,8 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
           ) : null}
           <fieldset disabled={busy} className="battle-course-picker">
             <legend className="mb-2 text-sm font-semibold">
-              <span className="battle-step">2</span>{" "}
-              {mode === "random" ? "Choose 1 subject" : "Choose up to 3 subjects"}{" "}
-              <span className="font-normal text-ink-muted">· {selected.length}/{mode === "random" ? 1 : 3}</span>
+              {mode === "random" ? "Subject" : "Subjects"}{" "}
+              <span className="font-normal text-ink-muted">· {mode === "random" ? "Choose one" : `${selected.length}/3 selected`}</span>
             </legend>
             {courses.map((course) => (
               <label key={course.offering_id} className="battle-course-option">
@@ -133,8 +131,7 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
                   className="size-4 accent-brand-primary"
                 />
                 <span className="battle-course-copy">
-                  <strong>{course.code}</strong>
-                  <span className="battle-course-title">{course.title}</span>
+                  <span className="battle-course-name"><strong>{course.code}</strong><span className="battle-course-title">{course.title}</span></span>
                   <span className="battle-course-availability">{course.available_questions} questions</span>
                 </span>
               </label>
@@ -144,63 +141,67 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
         <div className={`battle-setup-opponent${mode === "direct" ? " battle-setup-opponent-direct" : ""}`}>
           {mode === "direct" ? (
             <div className="battle-opponent-search">
-              <h3 className="battle-opponent-heading"><span className="battle-step">3</span> Choose your opponent</h3>
-              <form
-                className="flex items-end gap-2"
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  setQuery(input.trim().replace(/^@/, ""));
-                  setOpponent(null);
-                  clearError();
-                }}
-              >
-                <label className="min-w-0 flex-1 text-sm font-semibold">
-                  Opponent’s username
-                  <Input
-                    value={input}
-                    disabled={busy}
-                    onChange={(e) => {
-                      setInput(e.target.value);
+              <h3 className="battle-opponent-heading">Opponent</h3>
+              {!opponent ? (
+                <>
+                  <form
+                    className="flex items-end gap-2"
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      setQuery(input.trim().replace(/^@/, ""));
                       setOpponent(null);
                       clearError();
                     }}
-                    placeholder="Type a username…"
-                    aria-describedby="battle-search-hint"
-                    aria-controls="battle-opponent-results"
-                    autoComplete="off"
-                    minLength={3}
-                    maxLength={60}
-                    required
-                    type="search"
-                  />
-                </label>
-                <Button type="submit" variant="outline" disabled={busy} loading={search.isFetching}>
-                  <Search className="size-4" aria-hidden />
-                  <span className="sr-only">Search opponents</span>
-                </Button>
-              </form>
-              <p id="battle-search-hint" className="text-xs text-ink-muted">3+ characters. Busy learners are marked.</p>
-              <InlineError error={search.error ?? friends.error} />
-              <div id="battle-opponent-results" className="battle-opponent-results max-h-52 overflow-y-auto" role="group" aria-label="Choose opponent" aria-busy={searching}>
-                {searching ? <p role="status" className="text-xs text-ink-muted">Finding opponents…</p> : null}
-                {normalizedInput.length === 0 && candidates.length ? <p className="text-xs font-semibold text-ink-muted">Your friends</p> : null}
-                {normalizedInput.length >= 3 && candidates.length ? <p className="text-xs font-semibold text-ink-muted">Search results</p> : null}
-                {normalizedInput.length === 0 && friends.isSuccess && !candidates.length ? (
-                  <p className="text-sm text-ink-muted">Find a learner by username to send a challenge.</p>
-                ) : null}
-                {candidates.map((person) => (
-                  <OpponentPickerOption
-                    key={person.user_id}
-                    person={person}
-                    selected={opponent?.user_id === person.user_id}
-                    disabled={busy}
-                    onChoose={() => chooseOpponent(person)}
-                  />
-                ))}
-                {!searching && normalizedInput.length >= 3 && search.isSuccess && !candidates.length ? (
-                  <p role="status" className="text-sm text-ink-muted">No opponents found. Try another username.</p>
-                ) : null}
+                  >
+                    <label className="min-w-0 flex-1 text-sm font-semibold">
+                      Opponent’s username
+                      <Input
+                        value={input}
+                        disabled={busy}
+                        onChange={(e) => {
+                          setInput(e.target.value);
+                          setOpponent(null);
+                          clearError();
+                        }}
+                        placeholder="Type a username…"
+                        aria-describedby="battle-search-hint"
+                        aria-controls="battle-opponent-results"
+                        autoComplete="off"
+                        minLength={3}
+                        maxLength={60}
+                        required
+                        type="search"
+                      />
+                    </label>
+                    <Button type="submit" variant="outline" disabled={busy} loading={search.isFetching}>
+                      <Search className="size-4" aria-hidden />
+                      <span className="sr-only">Search opponents</span>
+                    </Button>
+                  </form>
+                  <p id="battle-search-hint" className="text-xs text-ink-muted">3+ characters. Busy learners are marked.</p>
+                  <InlineError error={search.error ?? friends.error} />
+                  <div id="battle-opponent-results" className="battle-opponent-results max-h-52 overflow-y-auto" role="group" aria-label="Choose opponent" aria-busy={searching}>
+                    {searching ? <p role="status" className="text-xs text-ink-muted">Finding opponents…</p> : null}
+                    {normalizedInput.length === 0 && candidates.length ? <p className="text-xs font-semibold text-ink-muted">Your friends</p> : null}
+                    {normalizedInput.length >= 3 && candidates.length ? <p className="text-xs font-semibold text-ink-muted">Search results</p> : null}
+                    {normalizedInput.length === 0 && friends.isSuccess && !candidates.length ? (
+                      <p className="text-sm text-ink-muted">Find a learner by username to send a challenge.</p>
+                    ) : null}
+                    {candidates.map((person) => (
+                      <OpponentPickerOption
+                        key={person.user_id}
+                        person={person}
+                        selected={false}
+                        disabled={busy}
+                        onChoose={() => chooseOpponent(person)}
+                      />
+                    ))}
+                    {!searching && normalizedInput.length >= 3 && search.isSuccess && !candidates.length ? (
+                      <p role="status" className="text-sm text-ink-muted">No opponents found. Try another username.</p>
+                    ) : null}
               </div>
+                </>
+              ) : null}
               {opponent ? (
                 <div className="battle-selected-opponent" aria-live="polite">
                   <p className="text-sm">
@@ -210,6 +211,12 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
                       {opponent.online ? "Online now" : "Offline"}
                     </span>
                   </p>
+                  <Button type="button" variant="ghost" className="battle-change-opponent" disabled={busy} onClick={() => {
+                    setOpponent(null);
+                    setInput("");
+                    setQuery("");
+                    clearError();
+                  }}>Change</Button>
                   {opponentBusy ? (
                     <p className="text-sm font-semibold text-warning" role="status">
                       {opponentBattleBusyLabel(opponentBusy)}. Choose someone else to challenge.
@@ -240,16 +247,7 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
                 </NativeSelect>
               </label>
             </div>
-          ) : (
-            <p className="battle-match-note">
-              <span>
-                <strong>Quick matches are 5 questions.</strong>{" "}
-                {scope.length > 1
-                  ? "Choose one subject for random matchmaking, or challenge someone across up to three subjects."
-                  : "Choose one subject to join the matchmaking queue."}
-              </span>
-            </p>
-          )}
+          ) : null}
         </div>
         {setup.isSuccess && scope.length > 0 && !available ? (
           <Alert title="More questions needed">Choose another subject or a smaller question set.</Alert>
@@ -257,11 +255,7 @@ export function BattleStartPanel({ initialOfferingId, initialFriendId }: { cours
       </CardContent>
       <div className="battle-setup-footer">
         <div className="battle-setup-summary" aria-live="polite">
-          <div>
-            <strong>{mode === "random" ? "Quick match" : opponent ? `Challenge @${opponent.username}` : "Your challenge"}</strong>
-            <span>{scope.length ? scope.map((course) => course.code).join(" + ") : "No subject selected"}</span>
-          </div>
-          <span className="battle-summary-count">{count} questions</span>
+          <span>{scope.length ? scope.map((course) => course.code).join(" + ") : "No subject selected"} {"\u00b7"} {count} questions</span>
         </div>
         {!busy && !ready ? (
           <p id="battle-ready-hint" className="battle-ready-hint" role="status">

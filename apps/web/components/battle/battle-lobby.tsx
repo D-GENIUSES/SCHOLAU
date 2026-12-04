@@ -19,8 +19,8 @@ export default function BattleLobby() {
     <div className="battle-lobby flex flex-col gap-4">
       <header className="battle-hero">
         <div className="battle-hero-copy">
-          <Link href="/battles" className="text-sm text-brand-primary">Back to Play</Link><h1>Battles</h1>
-          <p>1v1 quizzes. Earn XP for correct answers and match results.</p>
+          <Link href="/battles" className="text-sm text-brand-primary">Back to Play</Link><h1>Battle setup</h1>
+          <p>Choose a subject and find your opponent.</p>
         </div>
       </header>
       <Suspense fallback={<LoadingState variant="lobby" label="Loading battles…" />}>
@@ -62,22 +62,19 @@ function Lobby() {
             />
           )}
         </div>
-        <BattleRulesCard />
+
       </div>
       <section aria-label="Challenges and recent battles" className="battle-community flex min-w-0 flex-col gap-4">
         <InvitationsPanel />
-        <BattleHistory />
-        <Link href="/leaderboard" className="battle-friends-link">Leaderboard <ChevronRight size={18} aria-hidden /></Link>
-        <Link
-          href="/social"
-          className="battle-friends-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[5px] focus-visible:outline-brand-primary"
-        >
-          <span>
-            <strong>Manage friends</strong>
-            <small>Find classmates and respond to requests on Social.</small>
-          </span>
-          <ChevronRight className="battle-disclosure-chevron" size={18} aria-hidden />
-        </Link>
+        <BattleRulesCard expandOnDesktop={false} />
+        <details className="battle-history-disclosure">
+          <summary>Recent battles <ChevronRight size={16} aria-hidden /></summary>
+          <BattleHistory />
+        </details>
+        <nav aria-label="More battle links" className="battle-secondary-links">
+          <Link href="/leaderboard" className="battle-friends-link">Leaderboard <ChevronRight size={14} aria-hidden /></Link>
+          <Link href="/social" className="battle-friends-link">Manage friends <ChevronRight size={14} aria-hidden /></Link>
+        </nav>
       </section>
     </div>
   );

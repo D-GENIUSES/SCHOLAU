@@ -1,0 +1,65 @@
+{
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "738"
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0",
+        "nb_frames": "724"
+      }
+    ],
+    "format": {
+      "duration": "30.785000",
+      "size": "8657428"
+    }
+  },
+  "reference": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "24/1",
+        "nb_frames": "738"
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0",
+        "nb_frames": "724"
+      }
+    ],
+    "format": {
+      "duration": "30.785000",
+      "size": "861894"
+    }
+  },
+  "audio_bitstream_identical": true,
+  "audio_sha256": "SHA256=430522b312c31ea7d41b7e61d11f6c081e50baa366667127b455a8e3777abe45",
+  "picture_frames": 738,
+  "picture_duration": 30.75,
+  "check": "passed, zero errors",
+  "review_times": [
+    0.75,
+    2.75,
+    6.75,
+    7.25,
+    8.75,
+    10.875,
+    11.75,
+    14.875,
+    17.75,
+    20.75,
+    24.75,
+    28.5
+  ]
+}

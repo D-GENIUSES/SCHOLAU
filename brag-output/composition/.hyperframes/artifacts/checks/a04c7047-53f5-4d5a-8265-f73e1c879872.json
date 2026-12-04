@@ -1,0 +1,1640 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 28,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#intro-content > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 110,
+          "y": 205,
+          "width": 412.8,
+          "height": 29
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 110,
+          "top": 205,
+          "right": 522.8,
+          "bottom": 234,
+          "width": 412.8,
+          "height": 29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "MEET YOUR NEXT LEVEL",
+        "message": "<div> \"MEET YOUR NEXT LEVEL\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#intro-content > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 110,
+          "y": 660,
+          "width": 519.02,
+          "height": 403.06
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 110,
+          "top": 660,
+          "right": 629.02,
+          "bottom": 1063.06,
+          "width": 519.02,
+          "height": 403.06
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Study.Compete. Rise.",
+        "message": "<h1> \"Study.Compete. Rise.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#intro-tags > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 130,
+          "y": 1281,
+          "width": 148.33,
+          "height": 28
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 130,
+          "top": 1281,
+          "right": 278.33,
+          "bottom": 1309,
+          "width": 148.33,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your courses",
+        "message": "<span> \"Your courses\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#intro-tags > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 332.33,
+          "y": 1281,
+          "width": 157.75,
+          "height": 28
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 332.33,
+          "top": 1281,
+          "right": 490.08,
+          "bottom": 1309,
+          "width": 157.75,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your progress",
+        "message": "<span> \"Your progress\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#intro-content > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 110,
+          "y": 1650,
+          "width": 362.91,
+          "height": 28
+        },
+        "time": 1.333,
+        "rect": {
+          "left": 110,
+          "top": 1650,
+          "right": 472.91,
+          "bottom": 1678,
+          "width": 362.91,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "BUILT FOR UNIVERSITY LIFE",
+        "message": "<div> \"BUILT FOR UNIVERSITY LIFE\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.333,
+        "lastSeen": 1.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.333
+        ]
+      },
+      {
+        "selector": "#study > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 110,
+          "y": 205,
+          "width": 190.19,
+          "height": 29
+        },
+        "time": 4,
+        "rect": {
+          "left": 110,
+          "top": 205,
+          "right": 300.19,
+          "bottom": 234,
+          "width": 190.19,
+          "height": 29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01 / STUDY",
+        "message": "<div> \"01 / STUDY\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#study-title",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 110,
+          "y": 272,
+          "width": 605.78,
+          "height": 193.44
+        },
+        "time": 4,
+        "rect": {
+          "left": 110,
+          "top": 272,
+          "right": 715.78,
+          "bottom": 465.44,
+          "width": 605.78,
+          "height": 193.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your courses. Your next move.",
+        "message": "<h1> \"Your courses. Your next move.\" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#study-panel > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 210.24,
+          "y": 1298.99,
+          "width": 241.18,
+          "height": 35.27
+        },
+        "time": 4,
+        "rect": {
+          "left": 210.24,
+          "top": 1298.99,
+          "right": 451.42,
+          "bottom": 1334.26,
+          "width": 241.18,
+          "height": 35.27
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Course materials",
+        "message": "<div> \"Course materials\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#study-panel > div:nth-of-type(3) > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 210.29,
+          "y": 1346.63,
+          "width": 280.02,
+          "height": 29.32
+        },
+        "time": 4,
+        "rect": {
+          "left": 210.29,
+          "top": 1346.63,
+          "right": 490.31,
+          "bottom": 1375.95,
+          "width": 280.02,
+          "height": 29.32
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your notes, in one place.",
+        "message": "<small> \"Your notes, in one place.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#study-panel",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 212.42,
+          "y": 1457.8,
+          "width": 295.78,
+          "height": 35.33
+        },
+        "time": 4,
+        "rect": {
+          "left": 212.42,
+          "top": 1457.8,
+          "right": 508.2,
+          "bottom": 1493.13,
+          "width": 295.78,
+          "height": 35.33
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Continue studying →",
+        "message": "<div> \"Continue studying →\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#study > div:nth-of-type(1) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 110,
+          "y": 1650,
+          "width": 494.28,
+          "height": 28
+        },
+        "time": 4,
+        "rect": {
+          "left": 110,
+          "top": 1650,
+          "right": 604.28,
+          "bottom": 1678,
+          "width": 494.28,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ONE COURSE. ONE CLEAR NEXT STEP.",
+        "message": "<div> \"ONE COURSE. ONE CLEAR NEXT STEP.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4,
+        "lastSeen": 6.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          4,
+          6.667
+        ]
+      },
+      {
+        "selector": "#practice > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 110,
+          "y": 205,
+          "width": 249.02,
+          "height": 29
+        },
+        "time": 9.333,
+        "rect": {
+          "left": 110,
+          "top": 205,
+          "right": 359.02,
+          "bottom": 234,
+          "width": 249.02,
+          "height": 29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "02 / PRACTISE",
+        "message": "<div> \"02 / PRACTISE\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.333,
+        "lastSeen": 14.667,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          9.333,
+          12,
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-title",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 110,
+          "y": 272,
+          "width": 667.63,
+          "height": 193.44
+        },
+        "time": 9.333,
+        "rect": {
+          "left": 110,
+          "top": 272,
+          "right": 777.63,
+          "bottom": 465.44,
+          "width": 667.63,
+          "height": 193.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Don't just answer. Understand.",
+        "message": "<h1> \"Don't just answer. Understand.\" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.333,
+        "lastSeen": 14.667,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          9.333,
+          12,
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-panel > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 210,
+          "y": 1235.2,
+          "width": 118.5,
+          "height": 35
+        },
+        "time": 9.333,
+        "rect": {
+          "left": 210,
+          "top": 1235.2,
+          "right": 328.5,
+          "bottom": 1270.2,
+          "width": 118.5,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "D Mass",
+        "message": "<div> \"D Mass\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.333,
+        "lastSeen": 14.667,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          9.333,
+          12,
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-explanation",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 208,
+          "y": 1345.89,
+          "width": 134.97,
+          "height": 34
+        },
+        "time": 12,
+        "rect": {
+          "left": 208,
+          "top": 1345.89,
+          "right": 342.97,
+          "bottom": 1379.89,
+          "width": 134.97,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓ Correct",
+        "message": "<div> \"✓ Correct\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12,
+        "lastSeen": 14.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12,
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-explanation > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 208,
+          "y": 1392.89,
+          "width": 397.58,
+          "height": 33
+        },
+        "time": 12,
+        "rect": {
+          "left": 208,
+          "top": 1392.89,
+          "right": 605.58,
+          "bottom": 1425.89,
+          "width": 397.58,
+          "height": 33
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "The newton is the unit of force.",
+        "message": "<p> \"The newton is the unit of force.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12,
+        "lastSeen": 14.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12,
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-modes > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 160,
+          "y": 1596,
+          "width": 166.08,
+          "height": 28
+        },
+        "time": 14.667,
+        "rect": {
+          "left": 160,
+          "top": 1596,
+          "right": 326.08,
+          "bottom": 1624,
+          "width": 166.08,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Past questions",
+        "message": "<span> \"Past questions\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.667,
+        "lastSeen": 14.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.667
+        ]
+      },
+      {
+        "selector": "#practice-modes > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 384.08,
+          "y": 1596,
+          "width": 141.62,
+          "height": 28
+        },
+        "time": 14.667,
+        "rect": {
+          "left": 384.08,
+          "top": 1596,
+          "right": 525.7,
+          "bottom": 1624,
+          "width": 141.62,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Mock exams",
+        "message": "<span> \"Mock exams\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.667,
+        "lastSeen": 14.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.667
+        ]
+      },
+      {
+        "selector": "#battle > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 110,
+          "y": 205,
+          "width": 243.7,
+          "height": 29
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 110,
+          "top": 205,
+          "right": 353.7,
+          "bottom": 234,
+          "width": 243.7,
+          "height": 29
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "03 / COMPETE",
+        "message": "<div> \"03 / COMPETE\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle-title",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 110,
+          "y": 272,
+          "width": 469.48,
+          "height": 193.44
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 110,
+          "top": 272,
+          "right": 579.48,
+          "bottom": 465.44,
+          "width": 469.48,
+          "height": 193.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Challenge a classmate.",
+        "message": "<h1> \"Challenge a classmate.\" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle-panel > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 796.81,
+          "y": 908.82,
+          "width": 58.82,
+          "height": 60.05
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 796.81,
+          "top": 908.82,
+          "right": 855.63,
+          "bottom": 968.87,
+          "width": 58.82,
+          "height": 60.05
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "L2",
+        "message": "<div> \"L2\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle-panel > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 764.71,
+          "y": 1021.91,
+          "width": 123.04,
+          "height": 33.03
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 764.71,
+          "top": 1021.91,
+          "right": 887.75,
+          "bottom": 1054.94,
+          "width": 123.04,
+          "height": 33.03
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Learner 2",
+        "message": "<p> \"Learner 2\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle-rise",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 183.72,
+          "y": 1294.47,
+          "width": 390.49,
+          "height": 44.03
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 183.72,
+          "top": 1294.47,
+          "right": 574.21,
+          "bottom": 1338.5,
+          "width": 390.49,
+          "height": 44.03
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Earn XP. Climb higher.",
+        "message": "<div> \"Earn XP. Climb higher.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle-rise > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 183.72,
+          "y": 1351.51,
+          "width": 492.51,
+          "height": 33.03
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 183.72,
+          "top": 1351.51,
+          "right": 676.23,
+          "bottom": 1384.54,
+          "width": 492.51,
+          "height": 33.03
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "See your progress on the leaderboard.",
+        "message": "<p> \"See your progress on the leaderboard.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#battle > div:nth-of-type(1) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 110,
+          "y": 1650,
+          "width": 508.39,
+          "height": 28
+        },
+        "time": 17.333,
+        "rect": {
+          "left": 110,
+          "top": 1650,
+          "right": 618.39,
+          "bottom": 1678,
+          "width": 508.39,
+          "height": 28
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "STUDY TOGETHER. PUSH EACH OTHER.",
+        "message": "<div> \"STUDY TOGETHER. PUSH EACH OTHER.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.333,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.333,
+          20
+        ]
+      },
+      {
+        "selector": "#outro-content > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 182.5,
+          "y": 798,
+          "width": 714.98,
+          "height": 92
+        },
+        "time": 22.667,
+        "rect": {
+          "left": 182.5,
+          "top": 798,
+          "right": 897.48,
+          "bottom": 890,
+          "width": 714.98,
+          "height": 92
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Study. Compete. Rise.",
+        "message": "<h1> \"Study. Compete. Rise.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "selector": "#outro-content > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 370.22,
+          "y": 1447,
+          "width": 339.55,
+          "height": 33
+        },
+        "time": 22.667,
+        "rect": {
+          "left": 370.22,
+          "top": 1447,
+          "right": 709.77,
+          "bottom": 1480,
+          "width": 339.55,
+          "height": 33
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your next level starts here.",
+        "message": "<p> \"Your next level starts here.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      },
+      {
+        "selector": "#outro-content > p:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 357.7,
+          "y": 1598,
+          "width": 364.6,
+          "height": 21
+        },
+        "time": 22.667,
+        "rect": {
+          "left": 357.7,
+          "top": 1598,
+          "right": 722.3,
+          "bottom": 1619,
+          "width": 364.6,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Music: Sascha Ende, ende.app · CC BY 4.0",
+        "message": "<p> \"Music: Sascha Ende, ende.app · CC BY 4.0\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.667,
+        "lastSeen": 22.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.667
+        ]
+      }
+    ],
+    "duration": 24,
+    "samples": [
+      1.333,
+      4,
+      6.667,
+      9.333,
+      12,
+      14.667,
+      17.333,
+      20,
+      22.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 28,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.333,
+      6.667,
+      12,
+      17.333,
+      22.667
+    ],
+    "checked": 51,
+    "passed": 51
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"BUILT FOR UNIVERSITY LIFE\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "BUILT FOR UNIVERSITY LIFE",
+        "selector": "#intro-content > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 110,
+          "y": 1663.28,
+          "width": 362.91,
+          "height": 28
+        },
+        "time": 0.25,
+        "times": [
+          0.25,
+          0.25,
+          0.875,
+          0.875
+        ],
+        "fontPx": 23,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "#intro-content > div:nth-of-type(3)",
+            "text": "BUILT FOR UNIVERSITY LIFE",
+            "fontPx": 23,
+            "time": 0.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#intro-tags > span:nth-of-type(1)",
+            "text": "Your courses",
+            "fontPx": 23,
+            "time": 0.875,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#intro-tags > span:nth-of-type(2)",
+            "text": "Your progress",
+            "fontPx": 23,
+            "time": 0.875,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#intro-content > div:nth-of-type(1)",
+            "text": "MEET YOUR NEXT LEVEL",
+            "fontPx": 24,
+            "time": 0.25,
+            "seconds": 2.75
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Lessons · Materials · Practice\" (3 words) is on screen 0.50 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Lessons · Materials · Practice",
+        "selector": "#study-course > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 210,
+          "y": 1094.12,
+          "width": 331.38,
+          "height": 37.24000000000001
+        },
+        "time": 3.367,
+        "words": 3,
+        "seconds": 0.5,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 3,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.375,
+            "opacity": 0.55,
+            "heightPx": 37
+          },
+          {
+            "time": 3.5,
+            "opacity": 0.86,
+            "heightPx": 34
+          },
+          {
+            "time": 3.625,
+            "opacity": 0.95,
+            "heightPx": 33
+          },
+          {
+            "time": 3.75,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 3.875,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 4,
+            "opacity": 1,
+            "heightPx": 29
+          },
+          {
+            "time": 4.125,
+            "opacity": 1,
+            "heightPx": 29
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Your notes, in one place.\" (5 words) is on screen 0.50 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Your notes, in one place.",
+        "selector": "#study-panel > div:nth-of-type(3) > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 217.43,
+          "y": 1393.07,
+          "width": 279.83,
+          "height": 35.950000000000045
+        },
+        "time": 3.367,
+        "words": 5,
+        "seconds": 0.5,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 3,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.375,
+            "opacity": 0.55,
+            "heightPx": 36
+          },
+          {
+            "time": 3.5,
+            "opacity": 0.86,
+            "heightPx": 34
+          },
+          {
+            "time": 3.625,
+            "opacity": 0.95,
+            "heightPx": 32
+          },
+          {
+            "time": 3.75,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 3.875,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 4,
+            "opacity": 1,
+            "heightPx": 29
+          },
+          {
+            "time": 4.125,
+            "opacity": 1,
+            "heightPx": 29
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Study Pick up where you left off. BIO 101 General Biology...\" (31 words) is on screen 4.60 s (±0.01 s), under its 7.35 s floor: hold it about 0.5 s + 0.3 s a word (9.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Study Pick up where you left off. BIO 101 General Biology Lessons · Materials · Practice Cell structure Explore the building blocks of life. Course materials Your notes, in one place. Continue studying →",
+        "selector": "#study-panel",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 222.19,
+          "y": 1503.78,
+          "width": 295.71,
+          "height": 42.33999999999992
+        },
+        "time": 3.367,
+        "words": 31,
+        "seconds": 4.602,
+        "floorSeconds": 7.35,
+        "measured": [
+          {
+            "time": 3,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.375,
+            "opacity": 0.55,
+            "heightPx": 42
+          },
+          {
+            "time": 3.5,
+            "opacity": 0.86,
+            "heightPx": 40
+          },
+          {
+            "time": 3.625,
+            "opacity": 0.95,
+            "heightPx": 38
+          },
+          {
+            "time": 3.75,
+            "opacity": 1,
+            "heightPx": 37
+          },
+          {
+            "time": 7.5,
+            "opacity": 1,
+            "heightPx": 35
+          },
+          {
+            "time": 7.625,
+            "opacity": 1,
+            "heightPx": 35
+          },
+          {
+            "time": 7.75,
+            "opacity": 1,
+            "heightPx": 35
+          },
+          {
+            "time": 7.875,
+            "opacity": 0.83,
+            "heightPx": 35
+          },
+          {
+            "time": 8,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"BIO 101\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "BIO 101",
+        "selector": "#study-course > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 226.73,
+          "y": 971.23,
+          "width": 80.64,
+          "height": 29.99
+        },
+        "time": 3.375,
+        "times": [
+          3,
+          3,
+          3.375,
+          3.375,
+          3.375,
+          3.375,
+          3.875
+        ],
+        "fontPx": 22.97,
+        "floorPx": 28,
+        "seconds": 4.625,
+        "elements": [
+          {
+            "selector": "#study-course > span:nth-of-type(1)",
+            "text": "BIO 101",
+            "fontPx": 22.97,
+            "time": 3.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#study > div:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "ONE COURSE. ONE CLEAR NEXT STEP.",
+            "fontPx": 23,
+            "time": 3,
+            "seconds": 5
+          },
+          {
+            "selector": "#study-course > small:nth-of-type(1)",
+            "text": "Lessons · Materials · Practice",
+            "fontPx": 23.97,
+            "time": 3.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#study-panel > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "Your notes, in one place.",
+            "fontPx": 23.97,
+            "time": 3.375,
+            "seconds": 4.625
+          },
+          {
+            "selector": "#study > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "01 / STUDY",
+            "fontPx": 24,
+            "time": 3,
+            "seconds": 5
+          },
+          {
+            "selector": "#study-lesson > small:nth-of-type(1)",
+            "text": "Explore the building blocks of life.",
+            "fontPx": 24,
+            "time": 3.875,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#study-panel > p:nth-of-type(1)",
+            "text": "Pick up where you left off.",
+            "fontPx": 26.96,
+            "time": 3.375,
+            "seconds": 4.625
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Explore the building blocks of life.\" (6 words) is on screen 0.07 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Explore the building blocks of life.",
+        "selector": "#study-lesson > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/study.html",
+        "bbox": {
+          "x": 210.35,
+          "y": 1203.66,
+          "width": 383.27,
+          "height": 30.1400000000001
+        },
+        "time": 3.836,
+        "words": 6,
+        "seconds": 0.07,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 3.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.75,
+            "opacity": 0.19,
+            "heightPx": 31
+          },
+          {
+            "time": 3.875,
+            "opacity": 0.69,
+            "heightPx": 30
+          },
+          {
+            "time": 4,
+            "opacity": 0.92,
+            "heightPx": 29
+          },
+          {
+            "time": 4.125,
+            "opacity": 0.98,
+            "heightPx": 29
+          },
+          {
+            "time": 4.25,
+            "opacity": 1,
+            "heightPx": 29
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"Quick practice\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Quick practice",
+        "selector": "#practice-panel > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/practice.html",
+        "bbox": {
+          "x": 204,
+          "y": 648.83,
+          "width": 163.08,
+          "height": 28
+        },
+        "time": 8.375,
+        "times": [
+          8,
+          8.375,
+          8.375,
+          11.375,
+          12.375,
+          12.375
+        ],
+        "fontPx": 23,
+        "floorPx": 28,
+        "seconds": 6.625,
+        "elements": [
+          {
+            "selector": "#practice-panel > span:nth-of-type(1)",
+            "text": "Quick practice",
+            "fontPx": 23,
+            "time": 8.375,
+            "seconds": 6.625
+          },
+          {
+            "selector": "#practice-modes > span:nth-of-type(1)",
+            "text": "Past questions",
+            "fontPx": 23,
+            "time": 12.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#practice-modes > span:nth-of-type(2)",
+            "text": "Mock exams",
+            "fontPx": 23,
+            "time": 12.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#practice > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "02 / PRACTISE",
+            "fontPx": 24,
+            "time": 8,
+            "seconds": 7
+          },
+          {
+            "selector": "#practice-panel > p:nth-of-type(1)",
+            "text": "Question 1 of 5 · Science",
+            "fontPx": 27,
+            "time": 8.375,
+            "seconds": 6.625
+          },
+          {
+            "selector": "#practice-explanation > p:nth-of-type(1)",
+            "text": "The newton is the unit of force.",
+            "fontPx": 27,
+            "time": 11.375,
+            "seconds": 3.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"STUDY TOGETHER. PUSH EACH OTHER.\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "STUDY TOGETHER. PUSH EACH OTHER.",
+        "selector": "#battle > div:nth-of-type(1) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/battle.html",
+        "bbox": {
+          "x": 110,
+          "y": 1650,
+          "width": 508.39,
+          "height": 28
+        },
+        "time": 15,
+        "times": [
+          15,
+          15,
+          15.375,
+          15.375,
+          15.375,
+          17.25
+        ],
+        "fontPx": 23,
+        "floorPx": 28,
+        "seconds": 6,
+        "elements": [
+          {
+            "selector": "#battle > div:nth-of-type(1) > div:nth-of-type(4)",
+            "text": "STUDY TOGETHER. PUSH EACH OTHER.",
+            "fontPx": 23,
+            "time": 15,
+            "seconds": 6
+          },
+          {
+            "selector": "#battle-panel > span:nth-of-type(1)",
+            "text": "Battles · Demo",
+            "fontPx": 23,
+            "time": 15.375,
+            "seconds": 5.625
+          },
+          {
+            "selector": "#battle > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "03 / COMPETE",
+            "fontPx": 24,
+            "time": 15,
+            "seconds": 6
+          },
+          {
+            "selector": "#battle-panel > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Learner 1",
+            "fontPx": 27,
+            "time": 15.375,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#battle-panel > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Learner 2",
+            "fontPx": 27,
+            "time": 15.375,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#battle-rise > p:nth-of-type(1)",
+            "text": "See your progress on the leaderboard.",
+            "fontPx": 27.01,
+            "time": 17.25,
+            "seconds": 1.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Music: Sascha Ende, ende.app · CC BY 4.0\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Music: Sascha Ende, ende.app · CC BY 4.0",
+        "selector": "#outro-content > p:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 357.7,
+          "y": 1605.43,
+          "width": 364.6,
+          "height": 21
+        },
+        "time": 21.25,
+        "times": [
+          21.25,
+          21.25
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "#outro-content > p:nth-of-type(2)",
+            "text": "Music: Sascha Ende, ende.app · CC BY 4.0",
+            "fontPx": 18,
+            "time": 21.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#outro-content > p:nth-of-type(1)",
+            "text": "Your next level starts here.",
+            "fontPx": 27,
+            "time": 21.25,
+            "seconds": 2.75
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 192
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

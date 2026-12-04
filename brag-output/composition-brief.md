@@ -1,0 +1,3 @@
+# ScholAu composition brief
+Build the storyboard in brag-plan.md. Local Hyperframes composition with one editable scene per file. Reference grammar: dark stage, blue atmosphere, floating UI, cursor actions, large minimal headlines. Preserve source product colors and original logos. No borrowed reference content or credits. UI demos use public question copy and fictional Learner 1 / Learner 2 participants. No fabricated success metrics.
+Deliver brag.mp4, brag.jpg and share-copy.txt. Check lint, runtime, layout and text contrast, inspect all scenes, render delivery quality, verify 24s/1080x1920/30fps/audio and bake a settled hero poster into frame zero.

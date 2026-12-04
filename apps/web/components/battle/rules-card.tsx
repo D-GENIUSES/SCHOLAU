@@ -5,13 +5,13 @@ import { COPY } from "@scholau/core";
 import "./battle-rules.css";
 import { Card } from "@/components/ui/card";
 
-export function BattleRulesCard({ title = "How battles work", headingLevel = "h2" }: { title?: string; headingLevel?: "h2" | "h3" }) {
+export function BattleRulesCard({ title = "How battles work", headingLevel = "h2", expandOnDesktop = true }: { title?: string; headingLevel?: "h2" | "h3"; expandOnDesktop?: boolean }) {
   const detailsRef = useRef<HTMLDetailsElement>(null);
   const TitleTag = headingLevel;
 
   useEffect(() => {
     const details = detailsRef.current;
-    if (!details) return;
+    if (!details || !expandOnDesktop) return;
     const mq = window.matchMedia("(min-width: 900px)");
     const sync = () => {
       details.open = mq.matches;
@@ -19,10 +19,10 @@ export function BattleRulesCard({ title = "How battles work", headingLevel = "h2
     sync();
     mq.addEventListener("change", sync);
     return () => mq.removeEventListener("change", sync);
-  }, []);
+  }, [expandOnDesktop]);
 
   return (
-    <Card className="battle-rules-card shadow-none">
+    <Card className={`battle-rules-card shadow-none${expandOnDesktop ? "" : " battle-rules-collapsible"}`}>
       <details ref={detailsRef} className="battle-rules-disclosure">
         <summary className="battle-rules-summary">
           <TitleTag className="battle-rules-title">{title}</TitleTag>
