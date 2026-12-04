@@ -1,13 +1,13 @@
 import type { Streak } from "@scholau/api";
-import { celebrationPayload, emitStreakCelebration } from "@/lib/streak-celebration-bus";
+import { celebrationPayload, emitStreakCelebration, streakAdvanced } from "@/lib/streak-celebration-bus";
 
-/** Celebrate each completed activity using the confirmed streak. */
+/** Celebrate the first confirmed activity of the day across all activity types. */
 export function emitStreakCelebrationForActivity(
   owner: string | undefined,
   previous: Streak | undefined,
   next: Streak | undefined,
   activityKey: string,
 ): void {
-  if (!owner || !next || !next.active_today || next.current < 1) return;
+  if (!owner || !next || !streakAdvanced(previous, next)) return;
   emitStreakCelebration(owner, celebrationPayload(previous, next), activityKey);
 }

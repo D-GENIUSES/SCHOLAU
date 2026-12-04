@@ -8,7 +8,7 @@ import { ShellFrame } from "@/components/shell/shell-frame";
 import { StatsPanel } from "@/components/home/side-panels";
 import { Button } from "@/components/ui/button";
 import { FIRST_LESSON_CELEBRATION_MS } from "./first-lesson-celebration";
-import { celebrationPayload, emitStreakCelebration } from "@/lib/streak-celebration-bus";
+import { emitStreakCelebrationForActivity } from "@/lib/emit-streak-celebration";
 import { shouldCelebrateStreak } from "@/lib/streak-celebration";
 
 /** Development-only, isolated API fixture. Never calls the connected database. */
@@ -40,7 +40,7 @@ function PreviewLesson() {
   const markComplete = () => {
     const previous = data?.streak;
     void complete.mutateAsync({ lessonVersionId: "preview-version" }).then(result => {
-      if (shouldCelebrateStreak(result)) emitStreakCelebration("preview-user", celebrationPayload(previous, result.streak), "lesson:preview");
+      if (shouldCelebrateStreak(result)) emitStreakCelebrationForActivity("preview-user", previous, result.streak, "lesson:preview");
     }).catch(() => undefined);
   };
   return <ShellFrame pathname="/home" displayName="New learner" streak={data?.streak}>

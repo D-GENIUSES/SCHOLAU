@@ -17,8 +17,8 @@ export function subscribeStreakCelebration(listener: Listener): () => void {
 }
 
 export function emitStreakCelebration(owner: string, payload: StreakCelebrationPayload, activityKey = "daily"): void {
-  if (streakCelebrationAlreadyShown(owner, payload.localDate, activityKey)) return;
-  markStreakCelebrationShown(owner, payload.localDate, activityKey);
+  if (streakCelebrationAlreadyShown(owner, payload.localDate)) return;
+  markStreakCelebrationShown(owner, payload.localDate);
   listeners.forEach((listener) => listener({ ...payload, activityKey }));
 }
 

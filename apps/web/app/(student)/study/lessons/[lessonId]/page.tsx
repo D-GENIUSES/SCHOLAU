@@ -19,7 +19,7 @@ import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/
 import { useAnalytics } from "@/lib/analytics";
 import { buildExamFlashcards, lessonCardText } from "@/lib/lesson-exam-cards";
 import { playLessonCompleteSound } from "@/lib/feedback-sounds";
-import { celebrationPayload, emitStreakCelebration } from "@/lib/streak-celebration-bus";
+import { emitStreakCelebrationForActivity } from "@/lib/emit-streak-celebration";
 import { shouldCelebrateStreak } from "@/lib/streak-celebration";
 import { cn } from "@/lib/utils";
 
@@ -102,7 +102,7 @@ function LessonReader({ lesson }: { lesson: Lesson }) {
       retry && complete.variables ? complete.variables : { lessonVersionId: lesson.lesson_version_id },
     ).then((r) => {
       if (shouldCelebrateStreak(r) && profile.data?.id) {
-        emitStreakCelebration(profile.data.id, celebrationPayload(previousStreak, r.streak), `lesson:${r.lesson_id}`);
+        emitStreakCelebrationForActivity(profile.data.id, previousStreak, r.streak, `lesson:${r.lesson_id}`);
       }
       if (!r.already_completed) {
         analytics.track({ name: "lesson_completed", lesson_id: r.lesson_id, xp_awarded: r.xp_awarded });

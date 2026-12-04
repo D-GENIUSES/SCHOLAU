@@ -37,7 +37,11 @@ try {
    for(const i of l.cells.flatMap((v,i)=>v===value?[i]:[]))await page.locator('.puzzle-cell').nth(i).click();
    await page.waitForTimeout(780);
   }
-  await closeStreak();
+  if(l===pairs[0]) await closeStreak();
+  else {
+   await page.waitForTimeout(1000);
+   assert.equal(await page.locator('.streak-celebration').count(),0,'second level does not repeat the daily animation');
+  }
   if(l===pairs[0])await page.getByRole('button',{name:'Next level',exact:true}).click();
  }
  await page.reload({waitUntil:'networkidle'});await page.waitForTimeout(1000);
@@ -47,7 +51,8 @@ try {
  for(let i=arrow.cells.length-1;i>=0;i--)await page.getByRole('button',{name:`Arrow ${i+1}`,exact:true}).press('Enter');
  await page.locator('.arrow-win[open]').waitFor();
  assert.equal(await page.locator('.streak-celebration').count(),0,'native game result is shown first');
- await closeStreak();
+ await page.waitForTimeout(1500);
+ assert.equal(await page.locator('.streak-celebration').count(),0,'switching games does not repeat the daily animation');
  assert.deepEqual(errors,[]);
- console.log('PASS: two Pair completions and an Arrow completion each animate on the same day; unchanged day count, reload deduplication and modal sequencing.');
+ console.log('PASS: only the first activity animates; later levels, reloads and switching games do not repeat the daily celebration.');
 } finally {await browser.close();}
