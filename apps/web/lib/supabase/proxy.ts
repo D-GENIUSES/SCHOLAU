@@ -29,7 +29,7 @@ export async function updateSession(request: NextRequest) {
   }
   if (isBearerApiRequest(request)) return NextResponse.next({ request });
   if (process.env.NODE_ENV === "development" && (
-    request.nextUrl.pathname === "/design-preview" || request.nextUrl.pathname === "/design-preview/play" || /^\/design-preview\/battle-flow\/[^/]+$/.test(request.nextUrl.pathname)
+    request.nextUrl.pathname === "/design-preview" || request.nextUrl.pathname === "/design-preview/play" || request.nextUrl.pathname === "/design-preview/admin" || /^\/design-preview\/battle-flow\/[^/]+$/.test(request.nextUrl.pathname)
   )) {
     return NextResponse.next({ request });
   }

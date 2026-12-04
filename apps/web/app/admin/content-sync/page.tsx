@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
@@ -62,7 +63,7 @@ export default function ContentSyncPage() {
       <div className="flex flex-wrap gap-3">
         <Button disabled={!bundle || busy} onClick={() => void run(true)}>Validate</Button>
         <Button variant="outline" disabled={!validated || busy} onClick={() => void run(false)}>Save drafts</Button>
-        <Button variant="secondary" disabled={!validated || busy} onClick={() => void run(false, true)}>Publish reviewed content</Button>
+        <Button asChild variant="secondary"><Link href="/admin/review?status=draft">Review saved drafts</Link></Button>
       </div>
       <p role="status" aria-live="polite">{busy ? "Checking sources and synchronizing this course…" : message}</p>
     </div>

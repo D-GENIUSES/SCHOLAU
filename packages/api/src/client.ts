@@ -338,6 +338,13 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
 
     /* ----------------------------------------- Admin ------------------------------------------ */
     admin: {
+      editorialReadiness: (courseId: string) => rpc<T.EditorialReadiness>("admin_editorial_readiness_v1", { p_course_id: courseId }),
+      editorialContext: () => rpc<T.EditorialContext>("admin_editorial_context_v1"),
+      editorialList: (filters: T.EditorialFilters) => rpc<{ items: T.EditorialRow[]; total: number }>("admin_editorial_list_v1", { p_filters: filters }),
+      editorialItem: (type: T.EditorialType, id: string) => rpc<T.EditorialDetail>("admin_editorial_item_v1", { p_type: type, p_id: id }),
+      editorialMutate: (a: Keyed<{ type: T.EditorialType; id: string; revision: number; action: T.EditorialAction; data: Record<string, unknown> }>) => rpc<T.EditorialDetail>("admin_editorial_mutate_v1", { p_type: a.type, p_id: a.id, p_revision: a.revision, p_action: a.action, p_data: a.data, p_request_key: a.requestKey }),
+      editorialBulkPublish: (a: Keyed<{ type: T.EditorialType; items: { id: string; revision: number }[] }>) => rpc<T.EditorialBulkResult>("admin_editorial_bulk_publish_v1", { p_type: a.type, p_items: a.items, p_request_key: a.requestKey }),
+      savedView: (a: { id?: string; name: string; filters: T.EditorialFilters; remove?: boolean }) => rpc<{ id: string }>("admin_saved_view_v1", { p_id: a.id ?? null, p_name: a.name, p_filters: a.filters, p_delete: a.remove ?? false }),
       publish: (a: Keyed<{ entityType: AdminEntityType; id: string }>) =>
         rpc<T.PublishResult>("admin_publish_v1", { p_entity_type: a.entityType, p_id: a.id, p_request_key: a.requestKey }),
       retire: (a: Keyed<{ entityType: Exclude<AdminEntityType, "battle_rules">; id: string; reason: string }>) =>

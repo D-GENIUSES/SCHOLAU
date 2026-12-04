@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Archive, Send } from "lucide-react";
 import { type ReactNode, useState } from "react";
 import { newRequestKey } from "@scholau/api";
@@ -58,7 +59,7 @@ export function PublishActions({
   return (
     <div className="flex flex-wrap gap-2">
       {status === "draft" ? (
-        <Button size={size} onClick={() => open("publish")} aria-label={`Publish ${label}`}>
+        entityType.endsWith("_version") ? <Button size={size} asChild><Link href={`/admin/review?status=draft&selected=${id}&entity=${entityType}`}>Review before publishing</Link></Button> : <Button size={size} onClick={() => open("publish")} aria-label={`Publish ${label}`}>
           <Send className="size-4" aria-hidden /> Publish
         </Button>
       ) : null}

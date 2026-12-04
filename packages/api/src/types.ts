@@ -1659,3 +1659,16 @@ export interface ClassroomMembers extends Envelope {
 }
 export type TimetableSlot = { id: string; courseId: string; day: 0 | 1 | 2 | 3 | 4 | 5 | 6; start: string; end: string; notes: string };
 export type TimetableResult = { slots: TimetableSlot[] | null; timezone: string };
+
+/** Admin editorial APIs never expose answer keys to student list queries. */
+export type EditorialType = "lesson_version" | "question_version" | "assessment_version";
+export type EditorialState = "not_reviewed" | "changes_requested" | "approved";
+export type EditorialFilters = { q?: string; course?: string; type?: EditorialType | ""; status?: string; review?: string; assignee?: string; usage?: string; page?: number; limit?: number };
+export type EditorialRow = { id: string; logical_id: string; entity_type: EditorialType; course_id: string; title: string; status: ContentStatus; version: number; revision: number; created_at: string; course_code?: string; course_title?: string; assignee_id?: string | null; assignee?: string | null; review_state?: EditorialState };
+export type EditorialDocument = { id: string; title?: string; objective?: string; estimated_minutes?: number; blocks?: LessonBlock[]; flashcards?: { front: string; back: string; tag?: string }[]; source_reference?: string | null; prompt?: string; difficulty?: string; usage?: string[]; answer_format?: string; options?: { id: string; label: string; body: string; position: number; steps: string[] }[]; answer?: { correct_option_id: string | null; explanation: string; gap_answers: { accepted_answers: string[]; [key: string]: unknown }[] | null } | null; question_ids?: string[]; question_count?: number; duration_seconds?: number | null; kind?: string };
+export type EditorialDetail = { item: EditorialRow; document: EditorialDocument; review: { state: EditorialState; assignee_id: string | null }; notes: { id: string; body: string; author: string; created_at: string }[] };
+export type EditorialContext = { courses: { id: string; code: string; title: string; drafts: number; published: number; approved: number; changes_requested: number }[]; reviewers: { id: string; name: string }[]; views: { id: string; name: string; filters: EditorialFilters }[]; counts: Record<"assigned" | "unassigned" | "changes_requested" | "drafts" | "published" | "users" | "reports" | "lecturers", number> };
+export type EditorialAction = "save" | "clone" | "assign" | "approve" | "changes_requested" | "note" | "publish";
+export type EditorialBulkResult = { items: { id: string; success: boolean; message?: string }[] };
+
+export type EditorialReadiness = { offering_id?: string; items: { lesson_id: string; version_id: string; title: string; status: string; ready: boolean; questions: number; issues: string[] }[] };

@@ -19,10 +19,12 @@ export function MaterialUploadPage({
   workspace,
   backHref,
   backLabel,
+  initialCourseId,
 }: {
   workspace: "lecturer" | "admin";
   backHref: string;
   backLabel: string;
+  initialCourseId?: string;
 }) {
   const [offerings, setOfferings] = useState<Offering[]>([]);
   const [role, setRole] = useState<"admin" | "lecturer" | null>(null);
@@ -43,6 +45,10 @@ export function MaterialUploadPage({
         const { data, error } = await supabase.rpc("get_material_ingestion_offerings_v1");
         if (error) throw error;
         setOfferings((data?.items as Offering[]) ?? []);
+        if(initialCourseId && workspace === "admin") {
+          const {data:match}=await supabase.from("course_offerings").select("id").eq("course_id",initialCourseId).limit(1).maybeSingle();
+          if(match && data?.items?.some((item: Offering)=>item.id===match.id)) setOfferingId(match.id);
+        }
         setRole((data?.role as "admin" | "lecturer") ?? null);
       } catch {
         setMessage("You need lecturer or administrator access to upload materials.");
@@ -50,7 +56,7 @@ export function MaterialUploadPage({
         setLoading(false);
       }
     })();
-  }, []);
+  }, [initialCourseId, workspace]);
 
   const pollJob = useCallback(async function pollJob(id: string) {
     const res = await fetch(`/api/material-ingestion?jobId=${encodeURIComponent(id)}`, { credentials: "same-origin" });
