@@ -1,0 +1,90 @@
+.page {
+  width: min(100%, 820px);
+  margin: 0 auto;
+  padding: 0 12px 28px;
+  color: var(--color-ink);
+}
+.header {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  align-items: center;
+  gap: 10px;
+  min-height: 62px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--color-line);
+}
+.header h1 {
+  margin: 0;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 14px;
+  background: var(--color-surface-card);
+  color: var(--color-brand-primary);
+}
+.groups { display: grid; gap: 18px; }
+.list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.paperSection { display: grid; gap: 9px; }
+.paperSection h2 { margin: 0; font-size: 13px; font-weight: 650; }
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 88px;
+  padding: 16px 18px;
+  border: 1px solid var(--color-line);
+  border-radius: 17px;
+  background: var(--color-surface-card);
+  box-shadow: 0 3px 10px rgb(15 23 42 / 4%);
+  color: inherit;
+  text-decoration: none;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  height: 38px;
+  border-radius: 6px;
+  background: var(--color-surface-card-muted, #f8f8fb);
+}
+.title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .02em;
+}
+.chevron { flex-shrink: 0; color: var(--color-ink-muted); opacity: .35; }
+.card:hover { border-color: var(--color-brand-primary); }
+.card:focus-visible, .back:focus-visible, .message button:focus-visible {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 4px;
+}
+.message, .empty { padding: 32px 18px; text-align: center; color: var(--color-ink-muted); }
+.message button { min-height: 44px; padding: 8px 18px; color: var(--color-brand-primary); }
+.empty { display: grid; justify-items: center; gap: 12px; }
+.empty strong { color: var(--color-ink); }
+.empty p { max-width: 340px; margin: 0; font-size: 14px; }
+@media (max-width: 480px) {
+  .header { min-height: 58px; margin-bottom: 16px; }
+  .card { gap: 14px; padding: 15px 14px; }
+  .title { font-size: 12px; }
+  .list { gap: 14px; }
+}
+

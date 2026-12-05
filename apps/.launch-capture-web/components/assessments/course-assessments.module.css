@@ -1,0 +1,27 @@
+.page { width: min(100%, 720px); margin: 0 auto; padding-bottom: 20px; font-size: 13px; }
+.header { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 4px; min-height: 56px; margin-bottom: 12px; border-bottom: 1px solid var(--color-line); }
+.header h1 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.4; text-align: center; overflow-wrap: anywhere; }
+.back { display: flex; min-height: 44px; align-items: center; justify-content: center; border-radius: 10px; color: var(--color-brand-primary); }
+.menu { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.card { display: flex; min-height: 60px; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-surface-card); color: var(--color-ink); font-size: 13px; font-weight: 500; text-decoration: none; }
+.icon { display: flex; width: 30px; height: 30px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 7px; background: var(--color-surface-card-muted, #f8f8fb); }
+.chevron { margin-left: auto; flex-shrink: 0; color: var(--color-ink-muted); }
+.card:hover { border-color: var(--color-brand-primary); }
+.page a:focus-visible, .page button:focus-visible, .page summary:focus-visible { outline: 2px solid var(--color-brand-primary); outline-offset: 3px; }
+.notice, .noticeLink { margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--color-line); border-radius: 10px; font-size: 12px; line-height: 1.5; }
+.notice { color: var(--color-ink-muted); }
+.noticeLink { display: flex; min-height: 44px; align-items: center; gap: 8px; color: var(--color-brand-primary); }
+.noticeLink > span { flex: 1; }
+.noticeLink > svg { flex-shrink: 0; }
+.panel { min-width: 0; padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-surface-card); }
+.panel :global(.text-sm) { font-size: 13px; }
+.panel :global(.space-y-4) > :not(:last-child) { margin-block-end: 12px; }
+.panel :global(.space-y-3) > :not(:last-child) { margin-block-end: 12px; }
+.panel :global(.rounded-control) { border-radius: 10px; }
+.panel button, .panel a { min-height: 44px; max-width: 100%; white-space: normal; }
+.panel input:not([type="checkbox"]), .panel select { min-height: 44px; font-size: 13px; }
+.panel input[type="checkbox"] { min-width: 16px; min-height: 16px; }
+.panel label:has(input[type="checkbox"]) { min-height: 44px; }
+.challengeList { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.challengeList > li { padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; }
+@media (max-width: 480px) { .page { padding-inline: 12px; } }

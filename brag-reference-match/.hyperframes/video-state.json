@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "74145871-7edc-40ea-95da-881b57521902",
-  "currentRevision": "b75d36f2-66f4-4684-a1ca-c9d7c2c04e3b",
+  "currentRevision": "73b67a6c-58d7-4194-8dc5-01a4d72d353f",
   "pendingChanges": false,
   "files": {
     "MATCH-NOTES.md": {
@@ -123,6 +123,66 @@
     "verification.json": {
       "hash": "6eed6cf07b5f0ca1e78ef5406276431976eab953d61b8bedf1f6eb84a020265d",
       "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\6e\\6eed6cf07b5f0ca1e78ef5406276431976eab953d61b8bedf1f6eb84a020265d"
+    },
+    "assets/real-pages/home.png": {
+      "hash": "40c1da75b56a00a1a8e5ac71552900fad69e6659eee64af88825dbbb77ea9da5",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\40\\40c1da75b56a00a1a8e5ac71552900fad69e6659eee64af88825dbbb77ea9da5"
+    },
+    "assets/real-pages/courses.png": {
+      "hash": "616773aacb49d1e1466909aaf3f261a8dc6049cae5d5fff22731ff3a5ed52bfe",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\61\\616773aacb49d1e1466909aaf3f261a8dc6049cae5d5fff22731ff3a5ed52bfe"
+    },
+    "assets/real-pages/battle-lobby.png": {
+      "hash": "131cfbb3d6e7b2e3f0a201106482b74fccb28a22398d7179f4ec404e75df7b7f",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\13\\131cfbb3d6e7b2e3f0a201106482b74fccb28a22398d7179f4ec404e75df7b7f"
+    },
+    "assets/real-pages/leaderboard.png": {
+      "hash": "8cb25fbd75a526e0ba1d2f4f5604f621249b33014714cb15b39a1c52c90f5c02",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\8c\\8cb25fbd75a526e0ba1d2f4f5604f621249b33014714cb15b39a1c52c90f5c02"
+    },
+    "assets/real-pages/battle.png": {
+      "hash": "cf5adef34f08e3616b59ad03ffc21a4c2e518afdcb1eb578676eb5a8ed6e4846",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\cf\\cf5adef34f08e3616b59ad03ffc21a4c2e518afdcb1eb578676eb5a8ed6e4846"
+    },
+    "assets/real-pages/public-home.png": {
+      "hash": "0ed4f3879de694452375f1a68db3a106d6bac273043490e01a4a0b5464037900",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0e\\0ed4f3879de694452375f1a68db3a106d6bac273043490e01a4a0b5464037900"
+    },
+    "assets/real-pages/play.png": {
+      "hash": "d2423dd66dde8655be25b4c97e5a33d05a3ce00722e9f37be2b5ef1f8594e07b",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\d2\\d2423dd66dde8655be25b4c97e5a33d05a3ce00722e9f37be2b5ef1f8594e07b"
+    },
+    "assets/real-pages/mobile-home.png": {
+      "hash": "5342a49615d3811b48a6eeabea09c8d67160848ef1fc81a2ac9150103c9ffd84",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\53\\5342a49615d3811b48a6eeabea09c8d67160848ef1fc81a2ac9150103c9ffd84"
+    },
+    "assets/real-pages/planner.png": {
+      "hash": "078135176ce924f633cd66be109e7051dec65859b6d8a7e78e0ffcb49f8a6a41",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\07\\078135176ce924f633cd66be109e7051dec65859b6d8a7e78e0ffcb49f8a6a41"
+    },
+    "assets/real-pages/timetable.png": {
+      "hash": "94085cb78d9615f5579ad132971dee2c434aded1b0b42b62d437b0aa0395cfac",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\94\\94085cb78d9615f5579ad132971dee2c434aded1b0b42b62d437b0aa0395cfac"
+    },
+    "assets/real-pages/flashcards.png": {
+      "hash": "0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0b\\0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252"
+    },
+    "assets/real-pages/flashcards-answer.png": {
+      "hash": "0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0b\\0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252"
+    },
+    "assets/real-pages/practice.png": {
+      "hash": "9ecf7eb1626f48073e6ea49f696f9557afca2d292b3057517ff803237d7d7843",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\9e\\9ecf7eb1626f48073e6ea49f696f9557afca2d292b3057517ff803237d7d7843"
+    },
+    "assets/real-pages/lesson.png": {
+      "hash": "903a5ffa32bf10b3c7bf36efc99e31fd42c5b4f3aff416f4ddfb920bf13485a1",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\90\\903a5ffa32bf10b3c7bf36efc99e31fd42c5b4f3aff416f4ddfb920bf13485a1"
+    },
+    "assets/real-pages/battle-setup.png": {
+      "hash": "f0721007b8594463329d66d39b5cab89b40047946bb7cac42696c0c0da9f9781",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\f0\\f0721007b8594463329d66d39b5cab89b40047946bb7cac42696c0c0da9f9781"
     }
   },
   "revisions": {
@@ -357,6 +417,300 @@
         "verification.json": {
           "before": null,
           "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\6e\\6eed6cf07b5f0ca1e78ef5406276431976eab953d61b8bedf1f6eb84a020265d"
+        }
+      }
+    },
+    "433939f7-ee3e-4fa0-be82-4ee11bde256b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415262181,
+      "endedAt": 1796415264196,
+      "files": {
+        "assets/real-pages/home.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\3f\\3f29c9ac7a54379ba6b2d18662a2b366b5ee8e4685030c3fa00fddc39b5da9b5"
+        }
+      }
+    },
+    "f252ee4d-f8be-4185-81ae-200b5f5d181a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415264471,
+      "endedAt": 1796415266481,
+      "files": {
+        "assets/real-pages/courses.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\61\\616773aacb49d1e1466909aaf3f261a8dc6049cae5d5fff22731ff3a5ed52bfe"
+        }
+      }
+    },
+    "1fda2972-d326-4f1b-af33-273c06e30653": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415266854,
+      "endedAt": 1796415268861,
+      "files": {
+        "assets/real-pages/battle-lobby.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\13\\131cfbb3d6e7b2e3f0a201106482b74fccb28a22398d7179f4ec404e75df7b7f"
+        }
+      }
+    },
+    "0fd449bb-e943-4cbc-a78e-1e5e1eec9053": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415269161,
+      "endedAt": 1796415271170,
+      "files": {
+        "assets/real-pages/leaderboard.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\8c\\8cb25fbd75a526e0ba1d2f4f5604f621249b33014714cb15b39a1c52c90f5c02"
+        }
+      }
+    },
+    "f6892c93-7e4e-437f-a98e-44ebbe9e8bb4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415275096,
+      "endedAt": 1796415277105,
+      "files": {
+        "assets/real-pages/battle.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\cf\\cf5adef34f08e3616b59ad03ffc21a4c2e518afdcb1eb578676eb5a8ed6e4846"
+        }
+      }
+    },
+    "e930d8d2-dfcd-4c7a-8365-4999c50d1dd7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415279906,
+      "endedAt": 1796415281911,
+      "files": {
+        "assets/real-pages/public-home.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0e\\0ed4f3879de694452375f1a68db3a106d6bac273043490e01a4a0b5464037900"
+        }
+      }
+    },
+    "0d065c26-3de9-44f8-a7fc-f53a4226979b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415282771,
+      "endedAt": 1796415284788,
+      "files": {
+        "assets/real-pages/play.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\d2\\d2423dd66dde8655be25b4c97e5a33d05a3ce00722e9f37be2b5ef1f8594e07b"
+        }
+      }
+    },
+    "cb46f2b9-4980-4efe-9126-4cc2fd38b8b2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415489210,
+      "endedAt": 1796415492409,
+      "files": {
+        "assets/real-pages/home.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\3f\\3f29c9ac7a54379ba6b2d18662a2b366b5ee8e4685030c3fa00fddc39b5da9b5",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce"
+        },
+        "assets/real-pages/mobile-home.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\e9\\e99227e981655e0eb296e946ca6732fb7b40c319cc8f85f70dbb86e9a3aeca19"
+        },
+        "assets/real-pages/planner.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce"
+        }
+      }
+    },
+    "4ae7ff45-4cb1-4255-82cb-22056f82c703": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415493628,
+      "endedAt": 1796415495638,
+      "files": {
+        "assets/real-pages/timetable.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce"
+        }
+      }
+    },
+    "3391c5a0-4243-46ff-ac42-ce08762b91ea": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415496791,
+      "endedAt": 1796415499534,
+      "files": {
+        "assets/real-pages/flashcards-answer.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\81\\81c54c38b11780fae6ecb37273622cfbfb1028d68fd1aeb1bd0149129398a3ea"
+        },
+        "assets/real-pages/flashcards.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\2a\\2af2dfab5ab049361ac3f2b53cc5b452acb0688a4957c23c06ea45db2d05212f"
+        }
+      }
+    },
+    "47731754-a16f-45e8-a633-049f8aa8fbc7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415501018,
+      "endedAt": 1796415503032,
+      "files": {
+        "assets/real-pages/practice.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce"
+        }
+      }
+    },
+    "d169c92b-1436-4cfa-a735-4acea941067b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415506724,
+      "endedAt": 1796415508742,
+      "files": {
+        "assets/real-pages/lesson.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\90\\903a5ffa32bf10b3c7bf36efc99e31fd42c5b4f3aff416f4ddfb920bf13485a1"
+        }
+      }
+    },
+    "f6631740-f9c4-45b4-8669-8894cac83b9e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415510138,
+      "endedAt": 1796415512151,
+      "files": {
+        "assets/real-pages/battle-setup.png": {
+          "before": null,
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\25\\256844c0f1d696c20788b2184dafe519ff5587ec335de24694879504a44394cf"
+        }
+      }
+    },
+    "756f59b3-dc27-4d29-ae84-92aab6ac9af8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415582526,
+      "endedAt": 1796415585741,
+      "files": {
+        "assets/real-pages/home.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\40\\40c1da75b56a00a1a8e5ac71552900fad69e6659eee64af88825dbbb77ea9da5"
+        },
+        "assets/real-pages/mobile-home.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\e9\\e99227e981655e0eb296e946ca6732fb7b40c319cc8f85f70dbb86e9a3aeca19",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\53\\5342a49615d3811b48a6eeabea09c8d67160848ef1fc81a2ac9150103c9ffd84"
+        },
+        "assets/real-pages/planner.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\07\\078135176ce924f633cd66be109e7051dec65859b6d8a7e78e0ffcb49f8a6a41"
+        }
+      }
+    },
+    "88c83708-0891-4fd4-b9f1-653058b41d25": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415586761,
+      "endedAt": 1796415588780,
+      "files": {
+        "assets/real-pages/timetable.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\94\\94085cb78d9615f5579ad132971dee2c434aded1b0b42b62d437b0aa0395cfac"
+        }
+      }
+    },
+    "4de537a0-dfa9-4b0d-be98-9747826dc88b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415589485,
+      "endedAt": 1796415592167,
+      "files": {
+        "assets/real-pages/flashcards-answer.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\81\\81c54c38b11780fae6ecb37273622cfbfb1028d68fd1aeb1bd0149129398a3ea",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0b\\0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252"
+        },
+        "assets/real-pages/flashcards.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\2a\\2af2dfab5ab049361ac3f2b53cc5b452acb0688a4957c23c06ea45db2d05212f",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\0b\\0b7805d835b0dd22fc3f21233c0bc6fc8c3392ad16aaeefa282aabe536c3e252"
+        }
+      }
+    },
+    "20dd073d-c4bc-4830-bf3b-c07c42c51af2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415593362,
+      "endedAt": 1796415595367,
+      "files": {
+        "assets/real-pages/practice.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\b4\\b460e33f073e63ebe714b2bfbfeaa7432a37bfddbe5f4f562c5f3d65a97281ce",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\9e\\9ecf7eb1626f48073e6ea49f696f9557afca2d292b3057517ff803237d7d7843"
+        }
+      }
+    },
+    "73b67a6c-58d7-4194-8dc5-01a4d72d353f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796415599025,
+      "endedAt": 1796415601034,
+      "files": {
+        "assets/real-pages/battle-setup.png": {
+          "before": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\25\\256844c0f1d696c20788b2184dafe519ff5587ec335de24694879504a44394cf",
+          "after": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\74145871-7edc-40ea-95da-881b57521902\\blobs\\f0\\f0721007b8594463329d66d39b5cab89b40047946bb7cac42696c0c0da9f9781"
         }
       }
     }

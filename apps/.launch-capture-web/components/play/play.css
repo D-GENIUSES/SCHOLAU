@@ -1,0 +1,243 @@
+.play-hub{
+  width:100%;
+  max-width:680px;
+  margin-inline:auto;
+  display:grid;
+  gap:16px}
+.play-hub h1{
+  font-size:24px;
+  font-weight:700;
+  letter-spacing:-.04em}
+.play-catalog{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px}
+.play-game-card{
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  min-width:0;
+  padding:16px;
+  border:1px solid var(--color-line,#e2e8f0);
+  border-radius:18px;
+  background:var(--color-surface-card,#fff);
+  transition:border-color .15s}
+.play-game-card:hover{
+  border-color:var(--color-brand-primary,#0069d9)}
+.play-game-card strong{
+  font-size:15px}
+.play-game-card>span:not(.play-game-icon){
+  font-size:12px;
+  color:var(--color-ink-muted,#64748b);
+  line-height:1.5}
+.play-game-card small{
+  font-size:11px;
+  color:var(--color-ink-muted,#64748b);
+  margin-top:auto;
+  padding-top:4px}
+.play-game-icon{
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:64px;
+  margin-bottom:3px;
+  flex-shrink:0;
+  border-radius:16px;
+  background:#eef2f5;
+  box-shadow:inset 0 1px 0 #ffffffd9,inset 0 0 0 1px #24384906}
+.play-game-icon svg{display:block;width:60px;height:60px}
+.play-game-icon--pairs{background:#f4efe9}
+.play-game-icon--battles{background:#edf1f4}
+.play-battle-card{
+  grid-column:1/-1}
+.play-quiet-link{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:13px;
+  min-height:36px;
+  color:var(--color-ink-muted,#64748b)}
+.puzzle-shell{
+  width:100%;
+  max-width:400px;
+  margin-inline:auto;
+  display:grid;
+  gap:14px}
+.puzzle-shell--arrows{
+  max-width:520px}
+.puzzle-toolbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px}
+.puzzle-board{
+  display:grid;
+  gap:7px;
+  padding:12px;
+  background:var(--color-surface-tint,#eef5ff);
+  border-radius:20px}
+.arrow-maze-board{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  border:1px solid #d5c6a9;
+  border-radius:12px;
+  background:#f6eddc;
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.22),0 8px 20px rgba(64,46,19,.08);
+  isolation:isolate}
+.arrow-maze-art{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%}
+.arrow-maze-cleared-route{
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  vector-effect:non-scaling-stroke}
+.arrow-maze-cleared-route{
+  stroke-width:2.4;
+  opacity:.9;
+  filter:drop-shadow(0 0 2px rgba(242,174,61,.26));
+  transition:opacity .2s ease}
+.arrow-maze-walls{
+  fill:none;
+  stroke:#3b2e1d;
+  stroke-width:1.55;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  vector-effect:non-scaling-stroke}
+.arrow-maze-cell{
+  position:absolute;
+  z-index:1;
+  display:grid;
+  place-items:center;
+  min-width:0;
+  min-height:0;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  background:transparent;
+  color:#342919;
+  font-size:clamp(11px,3vw,16px);
+  font-weight:700;
+  line-height:1;
+  touch-action:manipulation;
+  transition:color .12s,background .12s,transform .12s}
+.arrow-maze-cell:hover:not(:disabled){
+  background:rgba(242,174,61,.23);
+  color:#9a640b;
+  transform:scale(.88)}
+.arrow-maze-cell:focus-visible{
+  z-index:2;
+  border-radius:5px;
+  outline:2px solid #bf8120;
+  outline-offset:-2px}
+.arrow-maze-cell[data-cleared=true]{
+  visibility:hidden}
+.puzzle-cell{
+  aspect-ratio:1;
+  min-height:44px;
+  min-width:0;
+  border-radius:12px;
+  background:var(--color-surface-card,#fff);
+  border:1px solid var(--color-line,#e2e8f0);
+  font-size:25px;
+  font-weight:600;
+  color:var(--color-brand-primary,#0069d9);
+  transition:background .12s,opacity .12s}
+.arrow-maze-board .arrow-maze-cell{
+  aspect-ratio:auto;
+  min-height:0;
+  min-width:0;
+  border:0;
+  border-radius:50%;
+  background:transparent;
+  color:#342919;
+  font-size:clamp(11px,3vw,16px);
+  font-weight:700;
+  padding:0}
+.puzzle-cell[data-cleared=true]{
+  visibility:hidden}
+.puzzle-cell[data-matched=true]{
+  background:#dcfce7;
+  color:#166534}
+.puzzle-cell:focus-visible,.play-game-card:focus-visible,.play-quiet-link:focus-visible{
+  outline:2px solid var(--color-brand-primary,#0069d9);
+  outline-offset:3px}
+.puzzle-status{
+  min-height:20px;
+  font-size:12px;
+  color:var(--color-ink-muted,#64748b)}
+.puzzle-result{
+  border-radius:16px;
+  background:var(--color-surface-tint,#eef5ff);
+  padding:16px;
+  display:grid;
+  gap:10px}
+@media(prefers-reduced-motion:reduce){
+  .puzzle-cell,.play-game-card{
+  transition:none}
+}
+@media(max-width:359px){
+  .puzzle-board{
+  gap:4px;
+  padding:7px}
+.play-game-card{
+  padding:12px}
+.puzzle-cell{
+  font-size:21px}
+}
+
+
+/* Focused arrow play surface. */
+.arrow-focus-main{min-height:100dvh;background:#fff;padding:env(safe-area-inset-top) 12px env(safe-area-inset-bottom)}
+.puzzle-shell--arrows{max-width:460px;gap:0;min-height:calc(100dvh - 32px)}
+.arrow-experience{position:relative;display:flex;flex-direction:column;min-height:inherit;color:#101941;background:#fff}
+.arrow-topbar{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:12px 0 8px}
+.arrow-topbar h1{text-align:center;font-size:15px;font-weight:650}
+.arrow-topbar>a,.arrow-topbar>button{display:grid;place-items:center;width:44px;height:44px;color:#388ac5;border-radius:12px}
+.arrow-hud{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 8px;gap:16px}
+.arrow-counter,.arrow-mode{display:inline-flex;align-items:center;gap:5px;width:max-content;padding:6px 9px;background:#f0f2f8;border-radius:8px;color:#576077;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
+.arrow-mode{justify-self:end}.arrow-hearts{display:flex;gap:7px;color:#e7e9ef}.arrow-hearts svg{fill:#e7e9ef;stroke-width:1.4;transition:fill .2s}.arrow-hearts .is-full{fill:#ff4f59;stroke:#ed424d;filter:drop-shadow(0 2px 0 #dd34452b)}
+.arrow-stage{position:relative;display:grid;place-items:center;flex:1;min-height:360px;padding:48px 28px}
+.arrow-path-game{width:100%;max-width:300px;position:relative}
+.arrow-path-viewport{margin-inline:auto;width:100%;max-height:52dvh;overflow:auto;background:#fff;scrollbar-width:thin}
+.arrow-path-art{display:block;max-height:none;aspect-ratio:auto;overflow:hidden}
+.arrow-path-control{cursor:pointer;outline:none;color:#111943}
+.arrow-path-line,.arrow-path-head{fill:none;stroke:currentColor;stroke-width:.14;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.arrow-path-head{stroke-width:.16}
+.arrow-path-hit{fill:none;stroke:transparent;stroke-width:.72;stroke-linecap:round;stroke-linejoin:round;pointer-events:stroke}
+.arrow-path-control:focus-visible,.arrow-path-control[data-hint]{color:#318fe0}
+.arrow-path-control:focus-visible .arrow-path-line{stroke-width:.21}
+.arrow-path-control[data-flying]{color:#318fe0;pointer-events:none}
+.arrow-path-control[data-flying] .arrow-path-line{animation:arrow-line-exit .42s cubic-bezier(.4,0,.8,.5) forwards}
+.arrow-path-control[data-flying] .arrow-path-head-flight{animation:arrow-head-exit .42s cubic-bezier(.4,0,.8,.5) forwards}
+.arrow-path-control[data-blocked]{color:#ef5866;animation:arrow-blocked .28s ease}
+.arrow-zoom{display:flex;justify-content:center;gap:8px;margin-top:18px}.arrow-zoom button{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:#7a8aa0;background:#f5f7fa}.arrow-zoom button:disabled{opacity:.35}
+.arrow-tools{display:flex;align-items:center;justify-content:center;gap:44px;padding:12px 0 8px;color:#8b9bae}.arrow-tools button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #edf0f5;border-radius:50%}.arrow-tools button:nth-child(2){color:#cba348;background:#fffbee;border-color:#f6edcf}.arrow-tools button:disabled{opacity:.4}
+.arrow-message{min-height:30px;text-align:center;font-size:11px;color:#8490a2;padding:0 16px 10px}
+.arrow-pause{display:grid;justify-items:center;gap:18px;color:#6a7d93}.arrow-pause h2{font-size:18px;font-weight:500}
+.arrow-primary{min-height:46px;padding:12px 32px;border-radius:12px;background:#318fe0;color:#fff;font-size:14px;font-weight:650;box-shadow:0 3px 0 #1974bd}
+.arrow-praise{position:absolute;padding:8px 16px;border-radius:10px;color:#318fe0;font-size:20px;font-weight:700;background:#fff;box-shadow:0 4px 14px #23467515;animation:arrow-praise .45s ease both}
+.arrow-end-overlay,.arrow-win{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:24px;background:#f8fbffef}
+.arrow-end-card,.arrow-win-card{position:relative;width:min(100%,320px);padding:38px 28px;background:#fff;border-radius:24px;display:grid;justify-items:center;gap:18px;text-align:center;box-shadow:0 16px 60px #164d8c1a}
+.arrow-end-card>svg{color:#ff5963;fill:#ff5963}.arrow-end-card h2,.arrow-win-card h2{font-size:26px;font-weight:700}.arrow-end-card p,.arrow-win-card p{font-size:13px;color:#8590a1}.arrow-end-card>a,.arrow-win-card>a{font-size:12px;color:#7b8da2;padding:8px}
+.arrow-win{overflow:hidden;background:repeating-conic-gradient(from 0deg at 50% 45%,#ffffff08 0deg 12deg,transparent 12deg 24deg),linear-gradient(#2bb9f0,#0878e6)}
+.arrow-win-symbol{font-size:64px;line-height:1;color:#f6ce54;text-shadow:0 3px 0 #d4a32d}.arrow-win-card h2{color:#258bdb}
+.arrow-confetti{position:absolute;inset:0;pointer-events:none}.arrow-confetti i{position:absolute;top:-20px;width:7px;height:14px;border-radius:2px;animation:arrow-confetti 2.6s ease-in infinite}
+.arrow-settings{position:fixed;inset:0;margin:auto;width:min(calc(100% - 40px),340px);padding:24px;border:0;border-radius:20px;color:#253650;box-shadow:0 20px 80px #172a4b26}.arrow-settings::backdrop{background:#16294255;backdrop-filter:blur(3px)}
+.arrow-settings-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.arrow-settings-title h2{font-size:20px;font-weight:650}.arrow-settings-title button{padding:8px}.arrow-setting-row{display:flex;align-items:center;gap:12px;width:100%;padding:16px 0;border-bottom:1px solid #edf0f5;font-size:14px}.arrow-setting-row span{margin-left:auto;color:#318fe0}.arrow-settings>p{font-size:12px;color:#8490a2;line-height:1.6;margin-top:20px}
+.arrow-experience button:focus-visible,.arrow-experience a:focus-visible{outline:2px solid #318fe0;outline-offset:3px}.arrow-experience button:not(:disabled){cursor:pointer}
+@keyframes arrow-line-exit{to{stroke-dashoffset:var(--flight-distance)}}
+@keyframes arrow-head-exit{to{transform:translate(var(--flight-x),var(--flight-y))}}
+@keyframes arrow-blocked{25%,75%{transform:translateX(.12px)}50%{transform:translateX(-.12px)}}
+@keyframes arrow-praise{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+@keyframes arrow-confetti{to{translate:30px 105dvh;rotate:480deg}}
+@media(min-width:768px){.arrow-focus-main{padding-top:24px}.puzzle-shell--arrows{min-height:calc(100dvh - 48px)}.arrow-path-game{max-width:320px}}
+@media(prefers-reduced-motion:reduce){.arrow-path-control[data-flying] .arrow-path-line,.arrow-path-control[data-flying] .arrow-path-head-flight{animation-duration:.01s}.arrow-confetti{display:none}.arrow-praise,.arrow-path-control[data-blocked]{animation:none}}
+
+.arrow-end-overlay,.arrow-win{margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;color:#101941}
+
+.arrow-win-preview{width:160px;height:170px;max-height:24dvh}

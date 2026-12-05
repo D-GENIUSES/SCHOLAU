@@ -16736,5 +16736,3135 @@
       }
     ],
     "notes": "The original course header and year are not visible. Routed by subject: mechanics to Physics I; waves, electricity and nuclear physics to Physics II."
+  },
+  {
+    "id": "gst-201-philosophy-chapter-1",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 1: The Concept of Education",
+    "source": "philosophy ch 1-5. (1).pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "According to Ellen G. White, education is fundamentally:",
+        "options": [
+          "The pursuit of academic credentials",
+          "Preparation for professional employment",
+          "Harmonious development of physical, mental, and spiritual powers",
+          "Accumulation of factual knowledge through schooling"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "The Latin etymological roots “educare/educere” of education essentially mean:",
+        "options": [
+          "To examine and test rigorously",
+          "To bring up, rear, or lead out",
+          "To read extensively and write proficiently",
+          "To discipline and correct behavior"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "The triune concept of education comprehensively includes:",
+        "options": [
+          "Education as right, responsibility, and privilege",
+          "Education as process, product, and discipline",
+          "Education as science, art, and philosophy",
+          "Education as formal, informal, and non-formal"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "Socrates’ definition of education as “the kindling of a flame, not the filling of a vessel” fundamentally emphasizes:",
+        "options": [
+          "Systematic coverage of curriculum content",
+          "Fostering innate curiosity and critical thinking capacities",
+          "Teacher-centered knowledge transmission",
+          "Standardized assessment methodologies"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "Traditional African education was distinctively characterized by:",
+        "options": [
+          "Exclusively formal institutional structures",
+          "Beginning in infancy and continuing throughout lifetime",
+          "Sole focus on vocational skill acquisition",
+          "Rejection of oral tradition methodologies"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "The affective domain in educational taxonomy primarily addresses:",
+        "options": [
+          "Knowledge acquisition and comprehension",
+          "Attitudes, values, and belief systems",
+          "Physical skill development",
+          "Social interaction patterns"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "According to the chapter’s analysis, education is explicitly NOT:",
+        "options": [
+          "Confined to formal institutional settings",
+          "Merely accumulative knowledge gathering",
+          "A lifelong developmental process",
+          "Both a and b above"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "The three “Hs” of education metaphorically represent:",
+        "options": [
+          "Home, school, and community environments",
+          "Hand, head, and heart development",
+          "Hearing, seeing, and doing activities",
+          "History, humanities, and sciences curriculum"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "Non-formal education is specifically described as:",
+        "options": [
+          "Highly structured institutional learning",
+          "Unconscious socialization processes",
+          "Structured intentional learning without formal qualifications",
+          "Traditional cultural transmission methods"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "Martin Luther King Jr. emphasized that national prosperity fundamentally depends on:",
+        "options": [
+          "Economic revenue abundance",
+          "Military fortification strength",
+          "Cultivated, enlightened citizens with character",
+          "Technological advancement capacity"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "Education as a “process” specifically refers to:",
+        "options": [
+          "The total accumulated human experience",
+          "How education achieves positive character change",
+          "Organized bodies of transmissible knowledge",
+          "Final learning outcomes and products"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "The psychomotor domain primarily involves:",
+        "options": [
+          "Knowledge comprehension and application",
+          "Value formation and moral development",
+          "Physical skills and coordination abilities",
+          "Social relationship building"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "Gandhi’s definition emphasizes education as:",
+        "options": [
+          "Character formation exclusively",
+          "All-round drawing out of the best",
+          "Creation of sound mind in sound body",
+          "Progressive development of innate powers"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "Formal education is characterized by all EXCEPT:",
+        "options": [
+          "Strict control and regulation",
+          "Curriculum-centered approach",
+          "Examination-oriented assessment",
+          "Spontaneous unconscious acquisition"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "The cognitive domain’s highest level according to Bloom is:",
+        "options": [
+          "Comprehension",
+          "Application",
+          "Analysis",
+          "Evaluation"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "Informal education primarily occurs through:",
+        "options": [
+          "Structured classroom instruction",
+          "Socialization and living experiences",
+          "Planned training programs",
+          "Certified course completion"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "Education aims to dispel:",
+        "options": [
+          "Practical skills",
+          "Superstitious beliefs",
+          "Cultural heritage",
+          "Vocational training"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "The national education goal in Nigeria includes:",
+        "options": [
+          "Eliminating cultural heritage",
+          "Incultating national consciousness",
+          "Promoting individual isolation",
+          "Discouraging skill acquisition"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "Education as a “discipline” involves:",
+        "options": [
+          "Daily life experiences",
+          "Organized knowledge transmission",
+          "Unconscious learning processes",
+          "Random skill acquisition"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "The chapter concludes that proper education should make individuals:",
+        "options": [
+          "Reflectors of others’ thoughts",
+          "Critical and innovative thinkers",
+          "Passive knowledge recipients",
+          "Isolated from society"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-2",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 2: Overview of Philosophy",
+    "source": "philosophy ch 1-5. (1).pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Etymologically, “philosophy” derives from Greek words meaning:",
+        "options": [
+          "Knowledge pursuit",
+          "Reality study",
+          "Wisdom love",
+          "Truth seeking"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 6
+        }
+      },
+      {
+        "prompt": "The philosophical branch examining ultimate reality and existence is:",
+        "options": [
+          "Epistemology",
+          "Metaphysics",
+          "Ethics",
+          "Aesthetics"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 6
+        }
+      },
+      {
+        "prompt": "Immanuel Kant’s four fundamental questions exclude:",
+        "options": [
+          "What can I know?",
+          "What should I do?",
+          "What is happiness?",
+          "What is the human being?"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "The philosophical function involving prediction based on data is:",
+        "options": [
+          "Critical function",
+          "Prognostic function",
+          "Methodological function",
+          "Ideological function"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "Prescriptive philosophy primarily establishes:",
+        "options": [
+          "Abstract reality concepts",
+          "Value assessment standards",
+          "Linguistic analysis methods",
+          "Historical interpretations"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "The Gettier problem fundamentally challenges:",
+        "options": [
+          "Truth definitions",
+          "Justice concepts",
+          "Justified true belief as knowledge",
+          "Reality nature"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "Utilitarianism as prescriptive philosophy emphasizes:",
+        "options": [
+          "Divine command adherence",
+          "Overall happiness maximization",
+          "Individual self-interest pursuit",
+          "Cultural tradition preservation"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "An essential philosopher characteristic NOT included is:",
+        "options": [
+          "Inquisitive mindset",
+          "Blind authority acceptance",
+          "Critical thinking capacity",
+          "Intellectual courage"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "The epistemological function primarily involves:",
+        "options": [
+          "Knowledge interpretation and authentication",
+          "Societal transformation",
+          "Ideological system creation",
+          "Aesthetic value exploration"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "Analytic philosophy is characterized by:",
+        "options": [
+          "Consciousness abstract reasoning",
+          "Conceptual and linguistic clarity",
+          "Moral principle establishment",
+          "Social trend prediction"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "Metaphysics specifically investigates:",
+        "options": [
+          "Knowledge acquisition methods",
+          "Reality nature and existence",
+          "Moral principle development",
+          "Logical reasoning structures"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "Aesthetics primarily examines:",
+        "options": [
+          "Political governance theories",
+          "Beauty and art nature",
+          "Knowledge justification",
+          "Ethical conduct principles"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "Logic in philosophy concerns:",
+        "options": [
+          "Emotional experience analysis",
+          "Reasoning validity principles",
+          "Social organization theories",
+          "Historical interpretation methods"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "Political philosophy investigates:",
+        "options": [
+          "Artistic expression forms",
+          "Governance and justice theories",
+          "Knowledge acquisition limits",
+          "Moral character development"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The methodological function controls:",
+        "options": [
+          "Value system development",
+          "Goal achievement approaches",
+          "Knowledge transmission",
+          "Social change processes"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The critical function involves:",
+        "options": [
+          "Prediction model creation",
+          "Phenomenon evaluation and conclusion",
+          "Knowledge integration",
+          "Ideology exploration"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The integrating function:",
+        "options": [
+          "Creates new ideological systems",
+          "Accumulates and compiles knowledge",
+          "Predicts future developments",
+          "Challenges existing beliefs"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "Speculative philosophy typically employs:",
+        "options": [
+          "Experimental verification",
+          "Abstract reasoning methods",
+          "Statistical analysis",
+          "Historical documentation"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 11
+        }
+      },
+      {
+        "prompt": "The value-orientation function is closely related to:",
+        "options": [
+          "Epistemology and metaphysics",
+          "Axiology, ethics and aesthetics",
+          "Logic and mathematics",
+          "Politics and economics"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 11
+        }
+      },
+      {
+        "prompt": "Philosophy’s educational function aims to:",
+        "options": [
+          "Eliminate individual differences",
+          "Influence view formation",
+          "Standardize thinking patterns",
+          "Restrict intellectual exploration"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-3",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 3: Learning Theories",
+    "source": "philosophy ch 1-5. (1).pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Roger Saljo identified learning as “making sense or abstracting meaning” as:",
+        "options": [
+          "Quantitative knowledge increase",
+          "Information memorization",
+          "Relating subject matter to real world",
+          "Skill acquisition and retention"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "In Bloom’s taxonomy, differentiating facts from opinions represents:",
+        "options": [
+          "Comprehension level",
+          "Application level",
+          "Analysis level",
+          "Evaluation level"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "Behaviorist learning theory fundamentally emphasizes:",
+        "options": [
+          "Internal cognitive processes",
+          "Observable behavioral changes",
+          "Self-directed discovery",
+          "Social interaction effects"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "Piaget’s cognitive development stages exclude:",
+        "options": [
+          "Sensorimotor stage",
+          "Preoperational stage",
+          "Concrete operational stage",
+          "Metacognitive stage"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "Robert Gagné’s highest learning type is:",
+        "options": [
+          "Signal learning",
+          "Concept learning",
+          "Rule learning",
+          "Problem-solving"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "Humanistic learning theory advocates:",
+        "options": [
+          "Teacher-centered instruction",
+          "Standardized testing emphasis",
+          "Student choice and self-direction",
+          "Behavioral modification techniques"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "Social learning theory emphasizes learning through:",
+        "options": [
+          "Classical conditioning",
+          "Observation and imitation",
+          "Cognitive restructuring",
+          "Psychoanalytic processes"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "Constructivism posits that knowledge is:",
+        "options": [
+          "Teacher-transmitted",
+          "Learner-constructed through experience",
+          "Innately predetermined",
+          "Reinforcement-acquired"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "The affective domain excludes:",
+        "options": [
+          "Receiving phenomena",
+          "Valuing processes",
+          "Character development",
+          "Problem-solving skills"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "Training is distinguished from education as:",
+        "options": [
+          "Thinking vs. doing learning",
+          "Theoretical vs. practical",
+          "Formal vs. informal",
+          "Individual vs. group"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "Learning as “quantitative knowledge increase” refers to:",
+        "options": [
+          "Storing reproducible information",
+          "Knowing extensive information",
+          "Acquiring usable facts",
+          "Interpreting reality differently"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "The psychomotor domain’s “adaptation” level involves:",
+        "options": [
+          "Sensory information application",
+          "Readiness to act",
+          "Skill modification for special events",
+          "New movement pattern creation"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Behaviorism’s fundamental principles include:",
+        "options": [
+          "Internal thought priority",
+          "Environment shaping behavior",
+          "Innate knowledge structures",
+          "Social construction emphasis"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Cognitive learning theory focuses on:",
+        "options": [
+          "Observable stimulus-response",
+          "Mental information processing",
+          "Emotional experience effects",
+          "Social interaction patterns"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Gagné’s “verbal association” learning involves:",
+        "options": [
+          "Conditioned response acquisition",
+          "Stimulus-response connection",
+          "Identification and naming",
+          "Multiple discrimination"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Humanistic learning requires:",
+        "options": [
+          "Competitive environments",
+          "Safe learning environments",
+          "Strict discipline systems",
+          "Standardized curricula"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Social learning requires:",
+        "options": [
+          "Isolation from influences",
+          "Attention and retention",
+          "Unconscious assimilation",
+          "Biological maturation"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Cognitive constructivism emphasizes:",
+        "options": [
+          "Social negotiation meaning",
+          "Individual knowledge construction",
+          "Cultural tool mediation",
+          "Behavioral conditioning"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Vygotsky’s zone of proximal development highlights:",
+        "options": [
+          "Independent performance",
+          "Collaborative performance improvement",
+          "Biological constraints",
+          "Emotional development"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Learning domains classification was pioneered by:",
+        "options": [
+          "Socrates",
+          "Benjamin Bloom",
+          "John Dewey",
+          "Maria Montessori"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 17
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-4",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 4: Philosophy and Education Relationship",
+    "source": "philosophy ch 1-5. (1).pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "The fundamental philosophy-education relationship is:",
+        "options": [
+          "Complete separation",
+          "Philosophical educational foundation",
+          "Educational philosophical proof",
+          "Philosophical education subset"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 17
+        }
+      },
+      {
+        "prompt": "Socrates’ primary educational method was:",
+        "options": [
+          "Established truth lecturing",
+          "Critical thinking questioning",
+          "Text memorization",
+          "Spiritual meditation"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 17
+        }
+      },
+      {
+        "prompt": "Plato’s “philosopher-kings” concept refers to:",
+        "options": [
+          "Religious leadership",
+          "Youth-trained wise rulers",
+          "Wealthy aristocracy",
+          "Military leadership"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "John Locke’s “tabula rasa” suggests:",
+        "options": [
+          "Innate ideas",
+          "Blank slate mind",
+          "Predetermined destiny",
+          "Divine pre-knowledge"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "Rousseau’s “negative education” emphasizes:",
+        "options": [
+          "Wrong behavior punishment",
+          "Societal corruption protection",
+          "Formal education elimination",
+          "Vocational skill focus"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "John Dewey’s progressive education emphasizes:",
+        "options": [
+          "Rote memorization",
+          "Experiential learning",
+          "Teacher-centered instruction",
+          "Standardized testing"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "Maria Montessori’s approach focuses on:",
+        "options": [
+          "Strict discipline",
+          "Child-centered self-direction",
+          "Academic competition",
+          "Traditional lectures"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Howard Gardner revolutionized education with:",
+        "options": [
+          "Emotional intelligence",
+          "Multiple intelligences theory",
+          "Behavior modification",
+          "Cognitive stages"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Nel Noddings’ philosophy centers on:",
+        "options": [
+          "Care ethics",
+          "Critical theory",
+          "Existentialism",
+          "Utilitarianism"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Aristotle emphasized education for:",
+        "options": [
+          "Technical skills",
+          "Moral and intellectual virtues",
+          "Religious devotion",
+          "Political ambition"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "Socrates emphasized:",
+        "options": [
+          "Absolute knowledge possession",
+          "Humility and ignorance admission",
+          "Religious dogma acceptance",
+          "Political conformity"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "Plato’s tripartite soul includes:",
+        "options": [
+          "Reason, spirit, appetite",
+          "Mind, body, soul",
+          "Thought, action, emotion",
+          "Knowledge, wisdom, understanding"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "Aristotle advocated for:",
+        "options": [
+          "Identical education for all",
+          "Individualized education",
+          "Religious-only education",
+          "Military-focused education"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "St. Augustine emphasized:",
+        "options": [
+          "Faith and reason separation",
+          "Faith and reason integration",
+          "Reason over faith",
+          "Faith over reason"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "John Locke emphasized:",
+        "options": [
+          "Parental education involvement",
+          "Institutional education only",
+          "Self-education exclusion",
+          "Religious education dominance"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Jean-Jacques Rousseau advocated:",
+        "options": [
+          "Societal conformity",
+          "Natural development",
+          "Strict discipline",
+          "Religious training"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Immanuel Kant emphasized education for:",
+        "options": [
+          "Economic productivity",
+          "Truth and virtue pursuit",
+          "Political obedience",
+          "Social conformity"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "John Dewey viewed education as:",
+        "options": [
+          "Life preparation",
+          "Life itself",
+          "Religious training",
+          "Vocational training"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 22
+        }
+      },
+      {
+        "prompt": "Maria Montessori emphasized:",
+        "options": [
+          "Teacher-dominated instruction",
+          "Sensory and hands-on learning",
+          "Abstract theoretical learning",
+          "Competitive learning environments"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 22
+        }
+      },
+      {
+        "prompt": "Philosophy’s educational impact includes:",
+        "options": [
+          "Curriculum structure",
+          "Teaching methods",
+          "Student development programs",
+          "All above"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 22
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-5",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 5: Biblical Foundations",
+    "source": "philosophy ch 1-5. (1).pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "The biblical first school was established in:",
+        "options": [
+          "Jerusalem Temple",
+          "Garden of Eden",
+          "Egyptian pyramids",
+          "Babylonian temples"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "True education’s ultimate source is:",
+        "options": [
+          "Human reasoning",
+          "Scientific discovery",
+          "Biblical God knowledge",
+          "Cultural traditions"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Edenic manual labor primarily served for:",
+        "options": [
+          "Disobedience punishment",
+          "Economic wealth generation",
+          "Physical and character development",
+          "Social hierarchy establishment"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Jesus as “Master Teacher” came to:",
+        "options": [
+          "Establish formal schools",
+          "Restore God knowledge",
+          "Focus on spiritual matters only",
+          "Reject previous education"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Bible-based education is “wholesome” through developing:",
+        "options": [
+          "Spiritual aspects only",
+          "Mental, physical, social, spiritual dimensions",
+          "Academic skills exclusively",
+          "Vocational abilities only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Prophet schools were established for all EXCEPT:",
+        "options": [
+          "Corruption barrier",
+          "Spiritual and mental welfare",
+          "National prosperity promotion",
+          "Family education replacement"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "The Bible educates by:",
+        "options": [
+          "Providing spiritual guidance only",
+          "Addressing all human concern subjects",
+          "Focusing on religious rituals only",
+          "Rejecting secular knowledge"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Bible-based education prepares for:",
+        "options": [
+          "Selfish wealth accumulation",
+          "God and humanity selfless service",
+          "Personal salvation exclusivity",
+          "Worldly responsibility rejection"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Biblical education’s four human dimensions are:",
+        "options": [
+          "Physical, emotional, financial, social",
+          "Mental, physical, social, spiritual",
+          "Academic, vocational, recreational, religious",
+          "Personal, familial, communal, national"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "Contemporary education should:",
+        "options": [
+          "Reject biblical principles",
+          "Pattern after biblical model",
+          "Focus on scientific knowledge only",
+          "Separate from spiritual aspects"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "The Edenic school’s teacher was:",
+        "options": [
+          "Adam",
+          "Eve",
+          "God",
+          "Angels"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "Israelite education focused on:",
+        "options": [
+          "Academic excellence",
+          "Character and industry",
+          "Political leadership",
+          "Military training"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Prophet schools were sustained by:",
+        "options": [
+          "Temple taxes",
+          "Agricultural and mechanical work",
+          "Royal funding",
+          "Foreign donations"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Jesus’ early development included growth in:",
+        "options": [
+          "Wisdom and stature",
+          "Political influence",
+          "Economic power",
+          "Military strategy"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "The Bible is described as:",
+        "options": [
+          "Limited spiritual guide",
+          "Complete divine human education",
+          "Historical document only",
+          "Cultural artifact"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Bible-based education produces:",
+        "options": [
+          "Self-serving individuals",
+          "Thoroughly equipped persons",
+          "Academically skilled only",
+          "Vocationally trained only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "Biblical education aims for:",
+        "options": [
+          "Present life only",
+          "Future life only",
+          "Present and future life",
+          "Neither present nor future"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "The law of God was paramount in:",
+        "options": [
+          "Greek education",
+          "Roman education",
+          "Israelite education",
+          "Egyptian education"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "Jesus prioritized:",
+        "options": [
+          "Family customs",
+          "Pharisaic influence",
+          "Scriptural obedience",
+          "Political correctness"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "Wholesome education is:",
+        "options": [
+          "Accidental product",
+          "Chance outcome",
+          "Biblically principled",
+          "Naturally occurring"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy ch 1-5. (1).pdf",
+          "sha256": "24452c22321fe1337f8ee640d1078a55725ee165b3442b69534e2a700b42ad38",
+          "page": 28
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-6",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 6: Seventh-day Adventist Philosophy of Education",
+    "source": "philosophy 6-10.pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "The historical roots of SDA education can be traced back to:",
+        "options": [
+          "The Protestant Reformation of the 16th century",
+          "The Millerite movement and Great Disappointment of 1844",
+          "The Catholic educational reforms of the 19th century",
+          "The Enlightenment period in Europe"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "Ellen G. White viewed the primary aim of Adventist education as:",
+        "options": [
+          "Socioeconomic advancement and career preparation",
+          "Leading people back to God and restoring God’s image in them",
+          "Academic excellence and intellectual development",
+          "Political empowerment and social change"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "The SDA philosophy of education is fundamentally:",
+        "options": [
+          "Student-centered",
+          "Christ-centered",
+          "Bible-centered",
+          "Community-centered"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "According to SDA educational philosophy, the work of education and redemption are:",
+        "options": [
+          "Completely separate endeavors",
+          "One and the same in the highest sense",
+          "Complementary but distinct processes",
+          "Temporally sequential activities"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 1
+        }
+      },
+      {
+        "prompt": "The SDA epistemology is rooted in:",
+        "options": [
+          "Scientific empiricism and rational inquiry",
+          "Biblical authority and divine revelation",
+          "Cultural traditions and historical practices",
+          "Personal experience and subjective interpretation"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "The SDA view of education’s time dimension spans:",
+        "options": [
+          "From birth to death",
+          "From kindergarten to university",
+          "From childhood to adulthood",
+          "From birth through eternity"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "SDA holistic education engages all human faculties EXCEPT:",
+        "options": [
+          "Intellectual and moral",
+          "Spiritual and vocational",
+          "Political and economic",
+          "Pragmatic and industrial"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "A key characteristic of SDA education is developing students who are:",
+        "options": [
+          "Reflectors of teachers’ thoughts",
+          "Thinkers rather than mere reflectors of others’ thoughts",
+          "Skilled memorizers of biblical texts",
+          "Obedient followers of institutional authority"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 2
+        }
+      },
+      {
+        "prompt": "Biblical integration in SDA education means:",
+        "options": [
+          "Using the Bible as one reference among many",
+          "Viewing all knowledge through the lens of Scripture",
+          "Teaching Bible classes alongside secular subjects",
+          "Applying biblical principles only to moral education"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "Wholistic development in SDA education encompasses:",
+        "options": [
+          "Physical, intellectual, emotional, and spiritual dimensions",
+          "Academic, vocational, and technical skills",
+          "Cognitive, affective, and psychomotor domains",
+          "Social, cultural, and political awareness"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "Service-oriented education in SDA philosophy emphasizes:",
+        "options": [
+          "Academic achievement for personal advancement",
+          "Community service as fundamental Christian expression",
+          "Political activism for social justice",
+          "Professional success for institutional benefit"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 3
+        }
+      },
+      {
+        "prompt": "Healthful living in SDA education includes:",
+        "options": [
+          "Vegetarianism and abstinence from harmful substances",
+          "Intensive athletic training and competition",
+          "Medical career preparation and research",
+          "Alternative medicine and holistic therapies"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "Studies show that SDA school students tend to excel in:",
+        "options": [
+          "Technological innovation and entrepreneurship",
+          "Moral reasoning and character development",
+          "Political leadership and public speaking",
+          "Artistic creativity and cultural expression"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "The SDA educational network globally includes approximately:",
+        "options": [
+          "1,000 schools total",
+          "5,663 elementary schools and 106 universities",
+          "500 schools across 50 countries",
+          "10,000 educational institutions worldwide"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "The “redemptive aim” of SDA education refers to:",
+        "options": [
+          "Financial redemption through education",
+          "Restoring human beings into God’s image",
+          "Redeeming failed educational systems",
+          "Social redemption through community service"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 4
+        }
+      },
+      {
+        "prompt": "SDA education prepares students for service:",
+        "options": [
+          "Only in this present world",
+          "Only in the world to come",
+          "Both in this world and the world to come",
+          "Primarily in church ministry"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "The principle of “unity of all truth” in SDA education means:",
+        "options": [
+          "All religions contain equal truth",
+          "All truth is God’s truth and cannot contradict the Bible",
+          "Scientific truth supersedes religious truth",
+          "Truth is relative to cultural context"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "SDA education involves partnership between:",
+        "options": [
+          "Schools and government only",
+          "Parents, pastors, and teachers",
+          "Churches and communities only",
+          "Students and teachers exclusively"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "The ultimate foundation of SDA education is:",
+        "options": [
+          "Educational psychology research",
+          "Philosophical traditions",
+          "Biblical principles and writings of Ellen G. White",
+          "Cultural heritage and traditions"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 5
+        }
+      },
+      {
+        "prompt": "SDA education seeks to develop individuals who are:",
+        "options": [
+          "Successful professionals and wealthy citizens",
+          "Academically excellent and spiritually shallow",
+          "Balanced in spiritual, intellectual, physical, and social development",
+          "Specialized experts in narrow fields"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-7",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 7: The Strength of Wholistic Education",
+    "source": "philosophy 6-10.pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Wholistic education emphasizes the development of:",
+        "options": [
+          "Intellectual abilities only",
+          "Intellectual, emotional, physical, and spiritual dimensions",
+          "Vocational and technical skills primarily",
+          "Social and political awareness exclusively"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 6
+        }
+      },
+      {
+        "prompt": "The Seventh-day Adventist Church conceptualizes wholistic education as education of the:",
+        "options": [
+          "Body, mind, and soul",
+          "Head, heart, and hand",
+          "Spirit, truth, and life",
+          "Past, present, and future"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 6
+        }
+      },
+      {
+        "prompt": "Education of the “Head” primarily focuses on:",
+        "options": [
+          "Emotional intelligence and empathy",
+          "Physical health and fitness",
+          "Mental faculties and thinking power",
+          "Spiritual discernment and wisdom"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "According to the chapter, good mental health affects:",
+        "options": [
+          "Only academic performance",
+          "Only personal relationships",
+          "Lifestyle, physical health, and social relationships",
+          "Only economic productivity"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "Education of the “Heart” is described as:",
+        "options": [
+          "Cardiovascular health and exercise",
+          "The citadel of thoughts and actions",
+          "Emotional manipulation skills",
+          "Romantic relationship education"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "The biblical basis for heart education includes:",
+        "options": [
+          "Physical heart anatomy studies",
+          "Hiding God’s word in the heart",
+          "Emotional intelligence training",
+          "Cardiovascular exercise programs"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 7
+        }
+      },
+      {
+        "prompt": "Education of the “Hand” symbolizes:",
+        "options": [
+          "Artistic expression only",
+          "Practical skills and manual labor",
+          "Handwriting improvement",
+          "Surgical medical training"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "The first divine assignment involving manual labor was:",
+        "options": [
+          "Building the ark",
+          "Dressing and keeping the Garden of Eden",
+          "Constructing the temple",
+          "Making sacrifices"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "Ancient Egyptian education was characterized as:",
+        "options": [
+          "Theoretical and abstract",
+          "Practical, technical, and utilitarian",
+          "Exclusively religious and spiritual",
+          "Focused only on political leadership"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 8
+        }
+      },
+      {
+        "prompt": "Moses was described as “learned in all the wisdom of the Egyptians,” indicating he received:",
+        "options": [
+          "Narrow religious training only",
+          "Comprehensive wholistic education",
+          "Military strategy exclusively",
+          "Basic literacy skills only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "Babylonian education included all EXCEPT:",
+        "options": [
+          "Literature and language",
+          "Astrology and magical arts",
+          "Engineering and architecture",
+          "Chaldean cultural studies"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "The Greek concept of “scholeio” reveals that education was associated with:",
+        "options": [
+          "Labor and toil",
+          "Leisure and reflection",
+          "Military training",
+          "Economic production"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "According to Ellen White, true education has to do with:",
+        "options": [
+          "The whole being and whole period of existence",
+          "Academic achievement only",
+          "Vocational preparation for this life",
+          "Spiritual development exclusively"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 9
+        }
+      },
+      {
+        "prompt": "The ultimate source of true education is identified as:",
+        "options": [
+          "Human research and discovery",
+          "Cultural traditions and heritage",
+          "Yahweh God Himself",
+          "Scientific investigation"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The original purpose of human creation included:",
+        "options": [
+          "Limited development of faculties",
+          "Continual increase in capacity and vigor",
+          "Static existence without growth",
+          "Isolation from divine communion"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "Sin’s effect on human capacity included:",
+        "options": [
+          "Enhanced mental capabilities",
+          "Weakened physical and mental powers",
+          "Improved spiritual vision",
+          "Expanded learning capacity"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The great object of education and life is:",
+        "options": [
+          "Wealth accumulation",
+          "Political power",
+          "Restoring God’s image in humanity",
+          "Scientific discovery"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 10
+        }
+      },
+      {
+        "prompt": "The law of love calls for devotion of:",
+        "options": [
+          "Mind only to God’s service",
+          "Body, mind, and soul to God’s service",
+          "Resources only to humanitarian causes",
+          "Time only to religious activities"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 11
+        }
+      },
+      {
+        "prompt": "After humanity’s fall, God provided knowledge primarily through:",
+        "options": [
+          "Direct communion only",
+          "His written word",
+          "Philosophical reasoning",
+          "Cultural traditions"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 11
+        }
+      },
+      {
+        "prompt": "True education should train youth to be:",
+        "options": [
+          "Reflectors of others’ thoughts",
+          "Thinkers and masters of circumstances",
+          "Obedient followers of tradition",
+          "Specialized technical experts"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 11
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-8",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 8: Christian Curriculum Design and Instruction",
+    "source": "philosophy 6-10.pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Christian education is described as:",
+        "options": [
+          "Acquiring specific skills only",
+          "The harmonious development of physical, mental, and spiritual powers",
+          "Preparation for professional life exclusively",
+          "Theological training for clergy"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "The ultimate source of wisdom and knowledge in Christian education is:",
+        "options": [
+          "Human intellectual achievement",
+          "Scientific research",
+          "God and Jesus Christ",
+          "Cultural heritage"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "The Edenic school established by God featured:",
+        "options": [
+          "Structured classroom instruction",
+          "God as Teacher and nature as lesson book",
+          "Formal curriculum and examinations",
+          "Professional educational administrators"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "The first subject in the Eden school curriculum was:",
+        "options": [
+          "Mathematics and science",
+          "Language and communication",
+          "Morality and spiritual obedience",
+          "Agriculture and horticulture"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 12
+        }
+      },
+      {
+        "prompt": "The two special trees in Eden represented:",
+        "options": [
+          "Biological diversity",
+          "Perpetual existence and moral testing",
+          "Agricultural experimentation",
+          "Aesthetic beauty only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "Manual labor in the Eden curriculum involved:",
+        "options": [
+          "Punitive measures for disobedience",
+          "Dressing and keeping the garden",
+          "Building infrastructure",
+          "Manufacturing goods"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "Nature study in Eden included:",
+        "options": [
+          "Laboratory experiments only",
+          "Naming creatures and studying God’s works",
+          "Geological formations exclusively",
+          "Astronomical observations only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 13
+        }
+      },
+      {
+        "prompt": "The School of Israel emphasized:",
+        "options": [
+          "Parental responsibility in education",
+          "Institutional schooling only",
+          "Professional teachers exclusively",
+          "Government-controlled education"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "Essential subjects in Israelite education included:",
+        "options": [
+          "God’s law and industrial education",
+          "Foreign languages and cultures",
+          "Political science and economics",
+          "Military strategy exclusively"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "Schools of the Prophets were established during the time of:",
+        "options": [
+          "Moses and Aaron",
+          "Samuel, Elijah, and Elisha",
+          "David and Solomon",
+          "Isaiah and Jeremiah"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "The curriculum of prophetic schools included:",
+        "options": [
+          "Trade learning and practical life training",
+          "Theoretical philosophy only",
+          "Political administration exclusively",
+          "Military strategy primarily"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 14
+        }
+      },
+      {
+        "prompt": "The primary strategy for integrating faith and learning requires:",
+        "options": [
+          "Advanced academic degrees",
+          "Personal love relationship with God",
+          "Government funding and support",
+          "Technological resources"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "According to Deuteronomy, God’s words must first be:",
+        "options": [
+          "Memorized verbatim",
+          "Internalized in the teacher’s heart",
+          "Translated into multiple languages",
+          "Analyzed critically by scholars"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Quality Christian education requires teachers to:",
+        "options": [
+          "Have perfect moral character",
+          "Be transformed by God’s word",
+          "Possess advanced academic credentials",
+          "Follow standardized curricula"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "Teaching “diligently” involves:",
+        "options": [
+          "Occasional instruction",
+          "Effort, perseverance, and commitment to excellence",
+          "Casual conversation about religious topics",
+          "Infrequent religious discussions"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 15
+        }
+      },
+      {
+        "prompt": "The curriculum dimensions in Deuteronomy include guidance for:",
+        "options": [
+          "Actions, thoughts, spiritual and social development",
+          "Academic achievement only",
+          "Vocational training exclusively",
+          "Religious rituals only"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Critical thinking in education involves all EXCEPT:",
+        "options": [
+          "Reasoning and problem-solving",
+          "Analysis and evaluation of information",
+          "Blind acceptance of authority",
+          "Creating new ideas from existing ones"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Discernment is described as:",
+        "options": [
+          "Emotional reaction to situations",
+          "The ability to obtain sharp perceptions or judge well",
+          "Quick decision-making without reflection",
+          "Automatic acceptance of traditional views"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "The FIRE writing concept includes:",
+        "options": [
+          "Focus, Identify, Reframe, Exchange",
+          "Form, Interpret, Review, Edit",
+          "Find, Inquire, Research, Express",
+          "Frame, Investigate, Relate, Examine"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 16
+        }
+      },
+      {
+        "prompt": "Christian curriculum should educate the:",
+        "options": [
+          "Hand, head, and heart",
+          "Memory, logic, and speech",
+          "Senses, emotions, and will",
+          "Spirit, mind, and body"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 17
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-9",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 9: Truth and Knowledge Theories",
+    "source": "philosophy 6-10.pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Epistemology is the branch of philosophy that studies:",
+        "options": [
+          "The nature of reality and existence",
+          "Moral values and ethical principles",
+          "The nature and scope of knowledge",
+          "Political systems and governance"
+        ],
+        "correct": 2,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 17
+        }
+      },
+      {
+        "prompt": "The correspondence theory of truth states that truth is:",
+        "options": [
+          "What works in practice",
+          "Agreement between statement and actual state of affairs",
+          "Consistency with other accepted judgments",
+          "Socially constructed consensus"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 17
+        }
+      },
+      {
+        "prompt": "The coherence theory of truth evaluates truth based on:",
+        "options": [
+          "Practical utility and satisfactory results",
+          "Logical consistency with other judgments",
+          "Empirical verification through senses",
+          "Divine revelation and authority"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "The pragmatic theory of truth emphasizes:",
+        "options": [
+          "Abstract logical consistency",
+          "What works out in practice with satisfactory results",
+          "Correspondence with objective reality",
+          "Traditional authority and heritage"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "Universal truths are characterized as:",
+        "options": [
+          "Relative to individual perspectives",
+          "Valid across cultures and time periods",
+          "Socially constructed agreements",
+          "Subject to continuous change"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "In truth tables, the conjunction connective “AND” is true only when:",
+        "options": [
+          "Both input statements are true",
+          "At least one input statement is true",
+          "Both input statements are false",
+          "The first statement is true"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 18
+        }
+      },
+      {
+        "prompt": "The disjunction connective “OR” is false only when:",
+        "options": [
+          "Both input statements are true",
+          "Both input statements are false",
+          "The first statement is false",
+          "The second statement is false"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Epistemology combines Greek words meaning:",
+        "options": [
+          "Truth and reality",
+          "Knowledge and study",
+          "Wisdom and love",
+          "Reason and logic"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Rationalism emphasizes knowledge acquisition through:",
+        "options": [
+          "Sensory experience only",
+          "Logical reasoning and deduction",
+          "Divine revelation exclusively",
+          "Cultural traditions"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 19
+        }
+      },
+      {
+        "prompt": "Empiricism asserts that all learning should come from:",
+        "options": [
+          "Abstract reasoning alone",
+          "Observations and experiences",
+          "Traditional authority",
+          "Intuitive insights"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "The scientific method involves:",
+        "options": [
+          "Revelation and faith",
+          "Observation, hypothesis, experiment, analysis",
+          "Traditional authority acceptance",
+          "Emotional intuition only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "Skepticism maintains that:",
+        "options": [
+          "All knowledge is easily attainable",
+          "Some or all knowledge is impossible to attain",
+          "Only scientific knowledge is valid",
+          "Traditional knowledge is always reliable"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "Intuitive knowledge involves:",
+        "options": [
+          "Systematic logical analysis",
+          "Immediate insight without conscious reasoning",
+          "Sensory experience accumulation",
+          "Authoritative instruction acceptance"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 20
+        }
+      },
+      {
+        "prompt": "The law of non-contradiction states that:",
+        "options": [
+          "All things are identical",
+          "Contradictory statements cannot both be true",
+          "Middle positions are always false",
+          "Everything is relative to perspective"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Empirical knowledge is acquired through:",
+        "options": [
+          "Divine revelation only",
+          "The five sense organs",
+          "Logical deduction exclusively",
+          "Traditional authority"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Knowledge-how refers to:",
+        "options": [
+          "Theoretical understanding",
+          "Possession of practical skills",
+          "Familiarity with information",
+          "Propositional knowledge"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Argumentum ad hominem involves:",
+        "options": [
+          "Logical reasoning from evidence",
+          "Attack on the person rather than argument",
+          "Appeal to appropriate authority",
+          "Emotional appeal to sympathy"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 21
+        }
+      },
+      {
+        "prompt": "Argumentum ad populum is an appeal to:",
+        "options": [
+          "Logical consistency",
+          "Emotional majority opinion",
+          "Expert authority",
+          "Scientific evidence"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 22
+        }
+      },
+      {
+        "prompt": "Argumentum ad baculum uses:",
+        "options": [
+          "Force or threat of force",
+          "Logical deduction",
+          "Empirical evidence",
+          "Traditional wisdom"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 22
+        }
+      },
+      {
+        "prompt": "Ignoratio elenchi occurs when an argument:",
+        "options": [
+          "Provides relevant conclusions",
+          "Reaches evidentially irrelevant conclusions",
+          "Uses perfect logical structure",
+          "Appeals to appropriate authority"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 22
+        }
+      }
+    ]
+  },
+  {
+    "id": "gst-201-philosophy-chapter-10",
+    "courseCode": "GST 201",
+    "courseLabel": "Philosophy and Education",
+    "kind": "practice",
+    "title": "GST 201 · Chapter 10: Traditional Schools of Philosophy and Education",
+    "source": "philosophy 6-10.pdf",
+    "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
+    "answerKeyAvailable": true,
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "prompt": "Idealism posits that reality is fundamentally:",
+        "options": [
+          "Material and physical",
+          "Mental or spiritual in nature",
+          "Socially constructed",
+          "Scientifically measurable only"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Plato’s “Allegory of the Cave” illustrates:",
+        "options": [
+          "Political oppression and revolution",
+          "Journey from ignorance to knowledge",
+          "Scientific discovery process",
+          "Social conformity pressures"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Descartes’ famous principle “Cogito ergo sum” means:",
+        "options": [
+          "I believe therefore I know",
+          "I think therefore I am",
+          "I experience therefore I learn",
+          "I feel therefore I exist"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Berkeley’s subjective idealism argued that:",
+        "options": [
+          "Physical objects exist independently",
+          "To be is to be perceived",
+          "Reality is purely material",
+          "Only mathematical truths are real"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 23
+        }
+      },
+      {
+        "prompt": "Kant’s transcendental idealism distinguished between:",
+        "options": [
+          "Religious and secular knowledge",
+          "Nominal and phenomenal reality",
+          "Empirical and intuitive knowledge",
+          "Scientific and artistic truth"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Idealism in education emphasizes:",
+        "options": [
+          "Vocational skills training only",
+          "Mind-centered learning and moral development",
+          "Physical education exclusively",
+          "Technical knowledge acquisition"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Realism asserts that reality exists:",
+        "options": [
+          "Only in the mind",
+          "Independently of human perception",
+          "As social construction only",
+          "Through divine revelation exclusively"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 24
+        }
+      },
+      {
+        "prompt": "Aristotle’s concept of “form” and “matter” proposed that:",
+        "options": [
+          "Only forms have reality",
+          "Form cannot exist without matter",
+          "Matter can exist without form",
+          "Both form and matter constitute reality"
+        ],
+        "correct": 3,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "Thomas Aquinas integrated:",
+        "options": [
+          "Buddhist and Christian philosophy",
+          "Aristotelian philosophy with Christian theology",
+          "Platonic ideals with scientific method",
+          "Eastern and Western mystical traditions"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "Francis Bacon advocated for:",
+        "options": [
+          "Deductive reasoning exclusively",
+          "Inductive approach starting with observables",
+          "Religious revelation as only knowledge source",
+          "Skeptical rejection of all knowledge claims"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "John Locke’s concept of “tabula rasa” means:",
+        "options": [
+          "Innate ideas at birth",
+          "Blank slate mind at birth",
+          "Predetermined destiny",
+          "Divine pre-programming"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 25
+        }
+      },
+      {
+        "prompt": "Alfred North Whitehead emphasized education with:",
+        "options": [
+          "Abstract concepts unrelated to experience",
+          "”Living ideas” relevant to learners’ experiences",
+          "Rote memorization of facts",
+          "Traditional authority acceptance"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Bertrand Russell emphasized philosophy based on:",
+        "options": [
+          "Mystical intuition only",
+          "Mathematical quantification and verification",
+          "Traditional religious authority",
+          "Emotional subjective experience"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Realist education aims for learners to understand material reality through:",
+        "options": [
+          "Divine revelation only",
+          "Rigorous inquiry processes",
+          "Social consensus building",
+          "Emotional intuition"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Neo-Scholasticism emerged as a response to:",
+        "options": [
+          "The Protestant Reformation",
+          "The rediscovery of Aristotle’s writings",
+          "The Scientific Revolution",
+          "The Enlightenment period"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 26
+        }
+      },
+      {
+        "prompt": "Thomas Aquinas argued that when human reason reaches limits:",
+        "options": [
+          "Knowledge becomes impossible",
+          "Faith plays a complementary role",
+          "Skepticism is the only option",
+          "Emotion should guide decisions"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "Neo-Scholasticism’s primary educational goal is to:",
+        "options": [
+          "Promote radical social change",
+          "Produce professionals and scientists",
+          "Encourage religious mysticism only",
+          "Reject all traditional knowledge"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "A strength of Neo-Scholasticism is its emphasis on:",
+        "options": [
+          "The transient nature of values",
+          "The enduring nature of truth and value",
+          "Complete relativism of knowledge",
+          "Rejection of rational inquiry"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "A weakness of Neo-Scholasticism is its:",
+        "options": [
+          "Balanced view of human development",
+          "Unbalanced emphasis on mental/spiritual aspects",
+          "Overemphasis on physical education",
+          "Rejection of all traditional values"
+        ],
+        "correct": 1,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 27
+        }
+      },
+      {
+        "prompt": "Traditional philosophical schools continue to influence contemporary education by emphasizing:",
+        "options": [
+          "Mind, morality, and pursuit of universal truths",
+          "Complete rejection of traditional values",
+          "Exclusive focus on technological skills",
+          "Relativism and subjective experience only"
+        ],
+        "correct": 0,
+        "source": {
+          "filename": "philosophy 6-10.pdf",
+          "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
+          "page": 28
+        }
+      }
+    ]
   }
 ]
