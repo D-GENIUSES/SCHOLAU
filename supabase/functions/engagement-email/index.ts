@@ -1,6 +1,12 @@
 const app = "https://scholau.com";
 
 const messages = {
+  academic: {
+    subject: "Finish setting up your ScholAu study profile",
+    title: "Your study profile is waiting",
+    body: "Hello, we noticed you signed up earlier but haven't finished adding your academic details. Add your university, faculty, department and current semester so we can help you find relevant courses. Sign in to continue where you left off.",
+    path: "/onboarding",
+  },
   notifications: {
     subject: "Stay up to date with ScholAu",
     title: "Get reminders from your courses",
@@ -28,7 +34,7 @@ async function matchesSecret(value: string, expected: string) {
 function unsubscribePage(token: string, confirmed = false) {
   const content = confirmed
     ? "<p>You’re unsubscribed from ScholAu study reminders.</p>"
-    : `<p>Stop receiving ScholAu study and notification setup reminders.</p><form method="post" action="?unsubscribe=${token}"><button type="submit">Unsubscribe</button></form>`;
+    : `<p>Stop receiving ScholAu study, academic profile and notification setup reminders.</p><form method="post" action="?unsubscribe=${token}"><button type="submit">Unsubscribe</button></form>`;
   return new Response(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ScholAu email preferences</title><main style="max-width:32rem;margin:4rem auto;padding:1rem;font:16px system-ui;color:#172b49"><h1>ScholAu email preferences</h1>${content}</main></html>`, {
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" },
   });
