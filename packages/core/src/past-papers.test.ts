@@ -1,7 +1,33 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { isPaperAnswerCorrect, isPaperAnswerPresent, isPaperQuestionScorable, pastPaperSession, type PastPaper } from "./past-papers";
+import { isPaperAnswerCorrect, isPaperAnswerPresent, isPaperQuestionScorable, pastPaperCourseKey, pastPaperSession, type PastPaper } from "./past-papers";
+
+test("Adeleke included first-semester courses all have correctly labelled question sets", () => {
+  const papers: PastPaper[] = JSON.parse(readFileSync(new URL("../../../apps/web/data/past-papers.json", import.meta.url), "utf8"));
+  const audit = JSON.parse(readFileSync(new URL("../../../imports/adeleke-first-semester-coverage.json", import.meta.url), "utf8"));
+  for (const course of audit.courses) {
+    assert.ok(!audit.excludedFaculties.includes(course.faculty));
+    assert.ok(papers.some(p => pastPaperCourseKey(p.courseCode) === pastPaperCourseKey(course.code) && p.questions.length > 0), course.code);
+  }
+  assert.equal(pastPaperCourseKey("GST 201"), pastPaperCourseKey("AUE-GST 201"));
+  assert.equal(pastPaperCourseKey("AUE-GES 100"), pastPaperCourseKey("AUE-GST 100"));
+  assert.notEqual(pastPaperCourseKey("GST 111"), pastPaperCourseKey("AUE-GST 101"));
+  assert.notEqual(pastPaperCourseKey("GST 112"), pastPaperCourseKey("AUE-GST 102"));
+  const authored = papers.filter(p => p.id.startsWith("adeleke-20261206-"));
+  assert.equal(authored.length,20);
+  for (const paper of authored) {
+    assert.equal(paper.kind,"practice");
+    assert.equal(paper.year,"");
+    assert.match(paper.notes!,/not past university examination/);
+    assert.equal(paper.questions.length,5);
+    for (const question of paper.questions) {
+      assert.equal(question.solution?.provenance,"authored");
+      assert.ok(isPaperQuestionScorable(question));
+    }
+  }
+  assert.ok(papers.filter(p => p.id.startsWith("gst-201-philosophy-chapter-")).every(p => p.courseCode === "AUE-GST 201"));
+});
 
 test("academic sessions keep both years and undated papers stay undated", () => {
   assert.deepEqual(pastPaperSession("2017/2018"), { label: "2017/2018", start: 2017 });
