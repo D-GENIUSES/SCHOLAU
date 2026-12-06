@@ -1,4 +1,12 @@
 export type PaperSource = { sha256: string; filename: string; page: number };
+
+/** Explicitly verified legacy codes only; unrelated GST subjects stay separate. */
+export function pastPaperCourseKey(code: string): string {
+  const key = code.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (key === "gst201") return "auegst201";
+  if (key === "aueges100") return "auegst100";
+  return key;
+}
 type QuestionBase = {
   prompt: string;
   sourceImage?: { src: string; alt: string; width: number; height: number };

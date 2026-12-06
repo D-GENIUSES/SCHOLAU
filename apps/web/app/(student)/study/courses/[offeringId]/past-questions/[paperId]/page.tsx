@@ -11,7 +11,7 @@ import { newRequestKey } from "@scholau/api";
 import { celebrateActivity } from "@/lib/celebrate-activity";
 import { useCourseOverview, useScholauApi, useProfile } from "@scholau/api/react";
 import paperData from "@/data/past-papers.json";
-import { isPaperAnswerPresent, isPaperQuestionScorable, isPaperAnswerCorrect, type PastPaper, type PaperAnswer } from "@scholau/core";
+import { pastPaperCourseKey, isPaperAnswerPresent, isPaperQuestionScorable, isPaperAnswerCorrect, type PastPaper, type PaperAnswer } from "@scholau/core";
 import styles from "./exam.module.css";
 
 const papers = paperData as PastPaper[];
@@ -22,7 +22,7 @@ export default function PastPaperExamPage() {
   const { offeringId, paperId } = useParams<{ offeringId: string; paperId: string }>();
   const overview = useCourseOverview(offeringId);
   const paper = papers.find(item => item.id === paperId) as Paper | undefined;
-  const matchesCourse = paper && overview.data?.course.code.toLowerCase() === paper.courseCode.toLowerCase();
+  const matchesCourse = paper && pastPaperCourseKey(overview.data?.course.code ?? "") === pastPaperCourseKey(paper.courseCode);
   return <main className={styles.page}>
     <header className={styles.header}>
       <Link href={`/study/courses/${offeringId}/past-questions`} aria-label="Back to past questions" className={styles.back}><ArrowLeft size={20} /></Link>

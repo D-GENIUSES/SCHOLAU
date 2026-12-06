@@ -51,6 +51,16 @@ const page = await browser.newPage(); page.setDefaultTimeout(12000); page.on("pa
 let checks = 0; const eq = (a, b) => { assert.deepEqual(a, b); checks++; };
 const url = `http://127.0.0.1:${server.address().port}`;
 try {
+  await page.goto(url+'/papers?course=AUE-GST%20201');
+  await page.getByRole('heading',{name:'AUE-GST 201 Past Questions',exact:true}).waitFor();
+  eq(await page.getByRole('link',{name:/AUE-GST 201 · Chapter/}).count(),10);
+  await page.goto(url+'/?paperId=gst-201-philosophy-chapter-1&course=AUE-GST%20201');
+  await page.getByRole('group',{name:'Answer options'}).waitFor(); checks++;
+  await page.goto(url+'/papers?course=AUE-GES%20100');
+  await page.getByRole('link',{name:/AUE-GST 100/}).waitFor(); checks++;
+  await page.goto(url+'/?paperId=adeleke-20261206-acc-101-practice&course=ACC%20101');
+  await page.getByText('Original introductory practice questions with explanations. These are not past university examination questions.',{exact:true}).waitFor();
+  await page.getByRole('group',{name:'Answer options'}).waitFor(); checks++;
   await page.goto(url+'/papers');
   await page.getByRole('heading',{name:'2025/2026',exact:true}).waitFor();
   await page.getByRole('link',{name:/Mid-semester/}).waitFor();

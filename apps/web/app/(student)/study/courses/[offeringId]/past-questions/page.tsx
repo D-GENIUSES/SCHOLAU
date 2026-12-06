@@ -5,7 +5,7 @@ import { useParams } from "next/navigation";
 import { ArrowLeft, ChevronRight, FileQuestion } from "lucide-react";
 import { useMemo } from "react";
 import { useCourseOverview } from "@scholau/api/react";
-import { pastPaperSession } from "@scholau/core";
+import { pastPaperCourseKey, pastPaperSession } from "@scholau/core";
 import styles from "./past-questions.module.css";
 import papers from "@/data/past-papers.json";
 
@@ -17,7 +17,7 @@ export default function PastQuestionsPage() {
   const { offeringId } = useParams<{ offeringId: string }>();
   const overview = useCourseOverview(offeringId);
   const courseCode = overview.data?.course.code;
-  const coursePapers = useMemo(() => papers.filter(paper => paper.courseCode.toLowerCase() === courseCode?.toLowerCase()), [courseCode]);
+  const coursePapers = useMemo(() => papers.filter(paper => pastPaperCourseKey(paper.courseCode) === pastPaperCourseKey(courseCode ?? "")), [courseCode]);
   const years = new Map<string, { start: number; rows: PaperRow[] }>();
   const undatedPast: PaperRow[] = [];
   const practiceSets: PastPaper[] = [];

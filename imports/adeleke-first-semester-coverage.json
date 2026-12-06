@@ -1,0 +1,430 @@
+{
+  "university": "Adeleke University",
+  "level": 100,
+  "semester": 1,
+  "excludedFaculties": [
+    "Faculty of Arts",
+    "Faculty of Engineering",
+    "Faculty of Law"
+  ],
+  "courses": [
+    {
+      "code": "AUE-GST 100",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 101",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "Use of Library"
+    },
+    {
+      "code": "BIO 101",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "General Biology I"
+    },
+    {
+      "code": "BIO 107",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "General Biology Practical I"
+    },
+    {
+      "code": "CHM 101",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "General Chemistry I"
+    },
+    {
+      "code": "CHM 107",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "Practical Chemistry I"
+    },
+    {
+      "code": "GST 111",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "Communication in English"
+    },
+    {
+      "code": "MTH 101",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "Elementary Mathematics I"
+    },
+    {
+      "code": "PHY 101",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "General Physics I"
+    },
+    {
+      "code": "PHY 107",
+      "departments": "Medicine and Surgery (MBBS)",
+      "faculty": "College of Medicine",
+      "title": "General Practical Physics I"
+    },
+    {
+      "code": "AUE-GST 100",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Use of Library"
+    },
+    {
+      "code": "BIO 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "General Biology I"
+    },
+    {
+      "code": "BIO 107",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "General Biology Practical I"
+    },
+    {
+      "code": "CHM 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "General Chemistry I"
+    },
+    {
+      "code": "CHM 107",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Practical Chemistry I"
+    },
+    {
+      "code": "COS 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Introduction to Computing Sciences"
+    },
+    {
+      "code": "GST 111",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Communication in English"
+    },
+    {
+      "code": "MTH 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "Elementary Mathematics I"
+    },
+    {
+      "code": "PHY 101",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "General Physics I"
+    },
+    {
+      "code": "PHY 107",
+      "departments": "Pharmacy (PharmD)",
+      "faculty": "College of Pharmacy",
+      "title": "General Practical Physics I"
+    },
+    {
+      "code": "AUE-GST 100",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Use of Library"
+    },
+    {
+      "code": "AUE-GST 131",
+      "departments": "Medical Laboratory Science, Nursing Sciences",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Environment and Sustainable Development"
+    },
+    {
+      "code": "BIO 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "General Biology I"
+    },
+    {
+      "code": "BIO 107",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "General Biology Practical I"
+    },
+    {
+      "code": "CHM 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "General Chemistry I"
+    },
+    {
+      "code": "CHM 107",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Practical Chemistry I"
+    },
+    {
+      "code": "COS 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Introduction to Computing Sciences"
+    },
+    {
+      "code": "GST 111",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Communication in English"
+    },
+    {
+      "code": "MTH 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "Elementary Mathematics I"
+    },
+    {
+      "code": "PHY 101",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "General Physics I"
+    },
+    {
+      "code": "PHY 107",
+      "departments": "Anatomy, Health Information Management, Medical Laboratory Science, Nursing Sciences, Physiology, Public Health",
+      "faculty": "Faculty of Basic Medical Sciences",
+      "title": "General Practical Physics I"
+    },
+    {
+      "code": "ACC 101",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Principles of Accounting I"
+    },
+    {
+      "code": "AMS 101",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Principles of Management"
+    },
+    {
+      "code": "AUE-ECO 105",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Quantitative Maths"
+    },
+    {
+      "code": "AUE-GST 100",
+      "departments": "Accounting, Business Administration, Economics, Finance / Banking and Finance, Library and Information Science, Mass Communication, Office and Information Management, Political Science, Public Administration",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 101",
+      "departments": "Accounting, Business Administration, Economics, Finance / Banking and Finance, Library and Information Science, Mass Communication, Office and Information Management, Political Science, Public Administration",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Use of Library"
+    },
+    {
+      "code": "AUE-GST 201",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Philosophy of Education"
+    },
+    {
+      "code": "AUE-MCM 111",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Media Convergence"
+    },
+    {
+      "code": "BUA 101",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Business I"
+    },
+    {
+      "code": "CMS 101",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Human Communication"
+    },
+    {
+      "code": "ECO 101",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Principles of Economics I"
+    },
+    {
+      "code": "ECO 103",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introductory Mathematics I"
+    },
+    {
+      "code": "ENT 211",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Entrepreneurship and Innovation"
+    },
+    {
+      "code": "GET 201",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Applied Electricity I"
+    },
+    {
+      "code": "GET 203",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Engineering Graphics and Solid Modelling I"
+    },
+    {
+      "code": "GET 205",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Fundamentals of Fluid Mechanics"
+    },
+    {
+      "code": "GET 207",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Applied Mechanics"
+    },
+    {
+      "code": "GET 209",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Engineering Mathematics I"
+    },
+    {
+      "code": "GET 211",
+      "departments": "Economics",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Computing and Software Engineering"
+    },
+    {
+      "code": "GST 111",
+      "departments": "Accounting, Business Administration, Economics, Finance / Banking and Finance, Library and Information Science, Mass Communication, Office and Information Management, Political Science, Public Administration",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Communication in English"
+    },
+    {
+      "code": "MCM 101",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Foundations of Broadcasting and Film"
+    },
+    {
+      "code": "MCM 103",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Advertising"
+    },
+    {
+      "code": "MCM 105",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Book Publishing"
+    },
+    {
+      "code": "MCM 107",
+      "departments": "Mass Communication",
+      "faculty": "Faculty of Business and Social Sciences",
+      "title": "Introduction to Photojournalism"
+    },
+    {
+      "code": "AUE-GES 100",
+      "departments": "Microbiology",
+      "faculty": "Faculty of Science",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 100",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Students Life Seminar"
+    },
+    {
+      "code": "AUE-GST 101",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Use of Library"
+    },
+    {
+      "code": "BIO 101",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "General Biology I"
+    },
+    {
+      "code": "BIO 107",
+      "departments": "Microbiology",
+      "faculty": "Faculty of Science",
+      "title": "General Biology Practical I"
+    },
+    {
+      "code": "CHM 101",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "General Chemistry I"
+    },
+    {
+      "code": "CHM 107",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Practical Chemistry I"
+    },
+    {
+      "code": "COS 101",
+      "departments": "Computer Information Systems, Computer Science, Cybersecurity, Information Technology, Microbiology, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Introduction to Computing Sciences"
+    },
+    {
+      "code": "GST 111",
+      "departments": "Biochemistry, Biological Science, Chemistry, Computer Information Systems, Computer Science, Cybersecurity, Food Science and Technology, Information Technology, Mathematics, Microbiology, Physics, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Communication in English"
+    },
+    {
+      "code": "MTH 101",
+      "departments": "Computer Information Systems, Computer Science, Cybersecurity, Information Technology, Microbiology, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Elementary Mathematics I"
+    },
+    {
+      "code": "PHY 101",
+      "departments": "Computer Information Systems, Computer Science, Cybersecurity, Information Technology, Microbiology, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "General Physics I"
+    },
+    {
+      "code": "PHY 107",
+      "departments": "Computer Information Systems, Computer Science, Cybersecurity, Information Technology, Microbiology, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "General Practical Physics I"
+    },
+    {
+      "code": "STA 111",
+      "departments": "Computer Information Systems, Computer Science, Cybersecurity, Information Technology, Software Engineering",
+      "faculty": "Faculty of Science",
+      "title": "Descriptive Statistics"
+    }
+  ],
+  "catalogueReview": [
+    "Economics has ENT 211 and GET 201/203/205/207/209/211 assigned at 100 level; verify against approved curriculum."
+  ],
+  "practiceNote": "Coverage includes original practice; it does not imply historical examination papers exist for every course."
+}

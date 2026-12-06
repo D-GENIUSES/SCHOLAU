@@ -16739,10 +16739,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-1",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 1: The Concept of Education",
+    "title": "AUE-GST 201 · Chapter 1: The Concept of Education",
     "source": "philosophy ch 1-5. (1).pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
     "answerKeyAvailable": true,
@@ -17052,10 +17052,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-2",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 2: Overview of Philosophy",
+    "title": "AUE-GST 201 · Chapter 2: Overview of Philosophy",
     "source": "philosophy ch 1-5. (1).pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
     "answerKeyAvailable": true,
@@ -17365,10 +17365,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-3",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 3: Learning Theories",
+    "title": "AUE-GST 201 · Chapter 3: Learning Theories",
     "source": "philosophy ch 1-5. (1).pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
     "answerKeyAvailable": true,
@@ -17678,10 +17678,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-4",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 4: Philosophy and Education Relationship",
+    "title": "AUE-GST 201 · Chapter 4: Philosophy and Education Relationship",
     "source": "philosophy ch 1-5. (1).pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
     "answerKeyAvailable": true,
@@ -17991,10 +17991,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-5",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 5: Biblical Foundations",
+    "title": "AUE-GST 201 · Chapter 5: Biblical Foundations",
     "source": "philosophy ch 1-5. (1).pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy ch 1-5. (1).pdf",
     "answerKeyAvailable": true,
@@ -18304,10 +18304,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-6",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 6: Seventh-day Adventist Philosophy of Education",
+    "title": "AUE-GST 201 · Chapter 6: Seventh-day Adventist Philosophy of Education",
     "source": "philosophy 6-10.pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
     "answerKeyAvailable": true,
@@ -18617,10 +18617,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-7",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 7: The Strength of Wholistic Education",
+    "title": "AUE-GST 201 · Chapter 7: The Strength of Wholistic Education",
     "source": "philosophy 6-10.pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
     "answerKeyAvailable": true,
@@ -18930,10 +18930,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-8",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 8: Christian Curriculum Design and Instruction",
+    "title": "AUE-GST 201 · Chapter 8: Christian Curriculum Design and Instruction",
     "source": "philosophy 6-10.pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
     "answerKeyAvailable": true,
@@ -19243,10 +19243,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-9",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 9: Truth and Knowledge Theories",
+    "title": "AUE-GST 201 · Chapter 9: Truth and Knowledge Theories",
     "source": "philosophy 6-10.pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
     "answerKeyAvailable": true,
@@ -19556,10 +19556,10 @@
   },
   {
     "id": "gst-201-philosophy-chapter-10",
-    "courseCode": "GST 201",
+    "courseCode": "AUE-GST 201",
     "courseLabel": "Philosophy and Education",
     "kind": "practice",
-    "title": "GST 201 · Chapter 10: Traditional Schools of Philosophy and Education",
+    "title": "AUE-GST 201 · Chapter 10: Traditional Schools of Philosophy and Education",
     "source": "philosophy 6-10.pdf",
     "sourceReference": "imports/gst-201-philosophy/philosophy 6-10.pdf",
     "answerKeyAvailable": true,
@@ -19863,6 +19863,1706 @@
           "filename": "philosophy 6-10.pdf",
           "sha256": "05f45b10bf43fa16b051a2b4a71e50a7eb1c98d9bfaaa0f3e2606e1a4a7ffad4",
           "page": 28
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-acc-101-practice",
+    "courseCode": "ACC 101",
+    "courseLabel": "Principles of Accounting I",
+    "kind": "practice",
+    "title": "ACC 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Which equation expresses the accounting equation?",
+        "options": [
+          "Assets = Liabilities + Equity",
+          "Assets = Revenue + Expenses",
+          "Equity = Assets + Liabilities",
+          "Liabilities = Assets + Equity"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Assets are financed by creditors and owners.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "A business buys equipment for cash. What is the immediate effect on total assets?",
+        "options": [
+          "They increase by the purchase price",
+          "They decrease by the purchase price",
+          "They become equal to revenue",
+          "No change"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Cash decreases and equipment increases by the same amount.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which statement reports income and expenses for a period?",
+        "options": [
+          "Bank statement",
+          "Purchase order",
+          "Income statement",
+          "Statement of financial position"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "The income statement measures financial performance over a period.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Under accrual accounting, revenue is generally recognised when it is earned, rather than when what happens?",
+        "options": [
+          "A budget is prepared",
+          "Cash is received",
+          "An expense is recorded",
+          "A ledger is opened"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Accrual accounting separates recognition from the timing of cash movements.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "An increase in an asset account is normally recorded on which side?",
+        "options": [
+          "Debit",
+          "Credit",
+          "Neither side",
+          "Both sides of the same account"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Asset accounts normally have debit balances.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-ams-101-practice",
+    "courseCode": "AMS 101",
+    "courseLabel": "Principles of Management",
+    "kind": "practice",
+    "title": "AMS 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Which management function sets objectives and decides how to achieve them?",
+        "options": [
+          "Planning",
+          "Controlling",
+          "Staffing alone",
+          "Auditing alone"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Planning establishes objectives and courses of action.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Assigning tasks and establishing reporting relationships is primarily which function?",
+        "options": [
+          "Forecasting sales alone",
+          "Controlling",
+          "Bookkeeping",
+          "Organising"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Organising arranges work and responsibilities.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Comparing actual performance with standards is part of which management function?",
+        "options": [
+          "Organising only",
+          "Advertising",
+          "Controlling",
+          "Recruiting"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Control detects deviations so corrective action can be taken.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does span of control describe?",
+        "options": [
+          "The distance between offices",
+          "The number of direct reports a manager supervises",
+          "The number of company products",
+          "The length of a financial year"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Span of control concerns direct supervisory relationships.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which leadership style invites employees to participate in decisions?",
+        "options": [
+          "Democratic",
+          "Autocratic",
+          "Dictatorial",
+          "Non-participative"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Democratic leadership involves team participation.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-aue-eco-105-practice",
+    "courseCode": "AUE-ECO 105",
+    "courseLabel": "Introduction to Quantitative Maths",
+    "kind": "practice",
+    "title": "AUE-ECO 105 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "If 3x + 5 = 20, what is x?",
+        "options": [
+          "5",
+          "3",
+          "15",
+          "25"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Subtract 5 and divide 15 by 3.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "A price rises from 200 to 250. What is the percentage increase?",
+        "options": [
+          "20%",
+          "50%",
+          "5%",
+          "25%"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "The increase is 50; 50 divided by 200 is 25%.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "If total cost C = 100 + 4q, what is the cost at q = 25?",
+        "options": [
+          "104",
+          "400",
+          "200",
+          "125"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Substitute q = 25: 100 + 4(25) = 200.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the slope of y = 7 - 2x?",
+        "options": [
+          "-7",
+          "-2",
+          "7",
+          "2"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "In y = mx + b, the coefficient m is the slope.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the arithmetic mean of 2, 4, 6 and 8?",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "20"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Their sum is 20 and there are four values.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-aue-gst-131-practice",
+    "courseCode": "AUE-GST 131",
+    "courseLabel": "Environment and Sustainable Development",
+    "kind": "practice",
+    "title": "AUE-GST 131 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Which description best expresses sustainable development?",
+        "options": [
+          "Meeting present needs while preserving future generations' ability to meet theirs",
+          "Using all available resources immediately",
+          "Stopping all economic activity",
+          "Replacing all ecosystems with buildings"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Sustainability considers present welfare and future capacity.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which energy source is renewable?",
+        "options": [
+          "Coal",
+          "Crude oil",
+          "Natural gas",
+          "Solar energy"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Sunlight is replenished naturally on human timescales.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does biodiversity refer to?",
+        "options": [
+          "Only the amount of rainfall",
+          "The total area of roads",
+          "The variety of living organisms and ecosystems",
+          "Only the number of people in a city"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Biodiversity includes variation within species, between species and among ecosystems.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which action is the first priority in the waste hierarchy?",
+        "options": [
+          "Discarding reusable products",
+          "Preventing or reducing waste",
+          "Landfilling waste",
+          "Burning mixed waste"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Avoiding waste reduces the need for treatment and disposal.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Excess nutrients entering a lake can cause which process?",
+        "options": [
+          "Eutrophication",
+          "Desalination",
+          "Plate tectonics",
+          "Condensation"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Nutrient enrichment can cause algal blooms and oxygen depletion.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-aue-mcm-111-practice",
+    "courseCode": "AUE-MCM 111",
+    "courseLabel": "Introduction to Media Convergence",
+    "kind": "practice",
+    "title": "AUE-MCM 111 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is media convergence?",
+        "options": [
+          "The integration of formerly separate media technologies and practices",
+          "The end of all print publishing",
+          "A ban on online reporting",
+          "Using only one communication channel"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Convergence brings media formats, tools and workflows together.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "A story combining text, audio and video is an example of what?",
+        "options": [
+          "Audio-only broadcasting",
+          "Print-only production",
+          "A private telephone call",
+          "Multimedia storytelling"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Multimedia uses several forms of expression in one presentation.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What distinguishes user-generated content?",
+        "options": [
+          "It cannot appear online",
+          "It is always professionally edited",
+          "It is created by audience members or users",
+          "It must be produced by a television station"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Users produce and share such content themselves.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the digital divide?",
+        "options": [
+          "A method of audio editing",
+          "Unequal access to digital technologies and the skills to use them",
+          "The boundary between two printed pages",
+          "The difference between two camera lenses"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Access and digital skills vary across social groups and locations.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which practice helps verify a widely shared online claim?",
+        "options": [
+          "Checking it against independent reliable sources",
+          "Assuming popularity proves accuracy",
+          "Copying it without checking",
+          "Relying only on the headline"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Independent corroboration reduces the risk of spreading misinformation.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-bua-101-practice",
+    "courseCode": "BUA 101",
+    "courseLabel": "Introduction to Business I",
+    "kind": "practice",
+    "title": "BUA 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Which business form is owned by one individual?",
+        "options": [
+          "Sole proprietorship",
+          "Public corporation",
+          "Cooperative society",
+          "Partnership"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "A sole proprietor owns and operates the business individually.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is profit in a simple income calculation?",
+        "options": [
+          "Assets minus sales",
+          "Expenses minus revenue",
+          "Revenue plus expenses",
+          "Revenue minus expenses"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Profit is the excess of income over costs for the period.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which business function focuses on identifying and satisfying customer needs?",
+        "options": [
+          "Stock counting alone",
+          "Internal auditing alone",
+          "Marketing",
+          "Payroll alone"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Marketing connects products and services to customer needs.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Who is a stakeholder?",
+        "options": [
+          "Only competitors",
+          "A person or group that affects or is affected by the business",
+          "Only the chief executive",
+          "Only shareholders"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Stakeholders include employees, customers, owners and other affected groups.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does limited liability generally mean for a shareholder?",
+        "options": [
+          "Personal exposure to company debts is generally limited to the investment commitment",
+          "The company cannot incur debt",
+          "All business losses are paid by employees",
+          "Shareholders are guaranteed profits"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Limited liability separates company obligations from shareholders' personal assets, subject to legal exceptions.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-cms-101-practice",
+    "courseCode": "CMS 101",
+    "courseLabel": "Introduction to Human Communication",
+    "kind": "practice",
+    "title": "CMS 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "In the communication process, who encodes the initial message?",
+        "options": [
+          "Sender",
+          "Receiver only",
+          "Bystander",
+          "Noise source"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The sender converts ideas into communicable symbols.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is feedback?",
+        "options": [
+          "Any interruption in transmission",
+          "The original channel",
+          "The sender's address",
+          "The receiver's response to a message"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Feedback helps the sender assess reception and understanding.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which is an example of nonverbal communication?",
+        "options": [
+          "A spoken lecture",
+          "A printed notice",
+          "Facial expression",
+          "A written essay"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Facial expressions convey meaning without words.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does noise mean in a communication model?",
+        "options": [
+          "The intended message",
+          "Anything that interferes with communication",
+          "Only loud music",
+          "Only radio signals"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Noise may be physical, semantic or psychological.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is interpersonal communication?",
+        "options": [
+          "Communication between people",
+          "Communication only within one's own thoughts",
+          "Transmission between machines only",
+          "Mass printing without an audience"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Interpersonal communication concerns exchanges between individuals.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-eco-101-practice",
+    "courseCode": "ECO 101",
+    "courseLabel": "Principles of Economics I",
+    "kind": "practice",
+    "title": "ECO 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is opportunity cost?",
+        "options": [
+          "The value of the next best alternative forgone",
+          "Every possible alternative added together",
+          "Only the money already spent",
+          "The accounting profit earned"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Choosing one use of scarce resources sacrifices the next best option.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Other things equal, a rise in a good's own price normally causes what?",
+        "options": [
+          "An increase in demand",
+          "A decrease in supply",
+          "No movement along the demand curve",
+          "A decrease in quantity demanded"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "The law of demand relates higher prices to lower quantities demanded.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is market equilibrium?",
+        "options": [
+          "A situation with no producers",
+          "A situation with no consumers",
+          "The price and quantity at which quantity demanded equals quantity supplied",
+          "The highest possible price"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "At equilibrium planned purchases and sales coincide.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which is a factor of production?",
+        "options": [
+          "A sales receipt",
+          "Labour",
+          "Retail price",
+          "Consumer demand"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Labour contributes human effort to production.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Scarcity exists because what is true?",
+        "options": [
+          "Resources are limited relative to wants",
+          "All resources are free",
+          "Human wants are always fully satisfied",
+          "Only poor countries have wants"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Scarcity requires choices about resource allocation.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-eco-103-practice",
+    "courseCode": "ECO 103",
+    "courseLabel": "Introductory Mathematics I",
+    "kind": "practice",
+    "title": "ECO 103 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Solve 2x - 6 = 10.",
+        "options": [
+          "8",
+          "2",
+          "5",
+          "16"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Adding 6 gives 2x = 16, so x = 8.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "If f(x) = x squared + 1, what is f(3)?",
+        "options": [
+          "7",
+          "9",
+          "4",
+          "10"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Three squared is 9; adding 1 gives 10.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the derivative of 5x squared with respect to x?",
+        "options": [
+          "5",
+          "10x squared",
+          "10x",
+          "5x"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "The power rule gives 5 times 2x.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "If revenue R(q) = 12q, what is revenue from 10 units?",
+        "options": [
+          "1.2",
+          "120",
+          "22",
+          "12"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Revenue is price multiplied by quantity.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "For sets A = {1,2} and B = {2,3}, what is their intersection?",
+        "options": [
+          "{2}",
+          "{1,2,3}",
+          "{1,3}",
+          "The empty set"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The intersection contains elements common to both sets.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-ent-211-practice",
+    "courseCode": "ENT 211",
+    "courseLabel": "Entrepreneurship and Innovation",
+    "kind": "practice",
+    "title": "ENT 211 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is a value proposition?",
+        "options": [
+          "A statement of the benefit a business offers its customers",
+          "A list of employee birthdays",
+          "Only the business address",
+          "A guarantee of unlimited profit"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "It explains why a customer should choose the offering.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the main purpose of market research?",
+        "options": [
+          "To eliminate all business risk",
+          "To guarantee a loan",
+          "To avoid customer feedback",
+          "To understand customers, competitors and demand"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Research supplies evidence for business decisions.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is a minimum viable product?",
+        "options": [
+          "A product that cannot be changed",
+          "A product sold without any customer testing",
+          "A basic offering used to test important assumptions with users",
+          "A final product with every possible feature"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "An MVP supports early learning with limited development effort.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "At break-even, which relationship holds?",
+        "options": [
+          "Profit equals revenue",
+          "Total revenue equals total cost",
+          "Revenue is zero",
+          "Fixed cost equals variable cost in every business"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Break-even means neither profit nor loss.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is cash flow?",
+        "options": [
+          "The movement of money into and out of a business",
+          "The value of machinery only",
+          "The total number of customers",
+          "The amount of profit in every case"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Cash flow tracks receipts and payments, which can differ from accounting profit.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-201-practice",
+    "courseCode": "GET 201",
+    "courseLabel": "Applied Electricity I",
+    "kind": "practice",
+    "title": "GET 201 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Ohm's law for a resistor is which equation?",
+        "options": [
+          "V = IR",
+          "V = I/R",
+          "R = VI",
+          "I = VR"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Voltage equals current multiplied by resistance.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the equivalent resistance of 2 ohm and 3 ohm resistors in series?",
+        "options": [
+          "1.2 ohms",
+          "6 ohms",
+          "1 ohm",
+          "5 ohms"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Series resistances add directly.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "A 10 ohm resistor carries 2 A. What power does it dissipate?",
+        "options": [
+          "5 W",
+          "200 W",
+          "40 W",
+          "20 W"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Power I squared R equals 4 times 10.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Kirchhoff's current law follows conservation of what?",
+        "options": [
+          "Temperature",
+          "Electric charge",
+          "Mass alone",
+          "Angular momentum"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Current entering a junction equals current leaving it.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the SI unit of capacitance?",
+        "options": [
+          "Farad",
+          "Henry",
+          "Ohm",
+          "Watt"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Capacitance is measured in farads.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-203-practice",
+    "courseCode": "GET 203",
+    "courseLabel": "Engineering Graphics and Solid Modelling I",
+    "kind": "practice",
+    "title": "GET 203 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What does orthographic projection represent?",
+        "options": [
+          "An object using separate perpendicular views",
+          "Only a perspective photograph",
+          "Only the colour of a surface",
+          "An object using a single curved line"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Orthographic views show the object along perpendicular viewing directions.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "A drawing scale of 1:2 means what?",
+        "options": [
+          "The drawing is twice the actual linear size",
+          "The drawing is full size",
+          "The object has no dimensions",
+          "The drawing is half the actual linear size"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "One unit on the drawing represents two units on the object.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What do hidden lines normally indicate?",
+        "options": [
+          "Only the outermost visible outline",
+          "Dimensions written in text",
+          "Edges not directly visible in the view",
+          "Cutting tools"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Hidden lines show concealed features.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which operation commonly creates a prismatic solid from a two-dimensional profile?",
+        "options": [
+          "Text justification",
+          "Extrusion",
+          "Colour correction",
+          "Audio sampling"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Extrusion extends a planar profile through a distance.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the purpose of dimensioning an engineering drawing?",
+        "options": [
+          "To specify sizes and positions needed to make or inspect the part",
+          "To decorate the border",
+          "To replace every view",
+          "To hide manufacturing information"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Dimensions communicate required geometry.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-205-practice",
+    "courseCode": "GET 205",
+    "courseLabel": "Fundamentals of Fluid Mechanics",
+    "kind": "practice",
+    "title": "GET 205 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Density is defined as what?",
+        "options": [
+          "Mass per unit volume",
+          "Force per unit area",
+          "Volume per unit mass",
+          "Mass multiplied by volume"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Density equals mass divided by volume.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "The SI unit of pressure is what?",
+        "options": [
+          "Joule",
+          "Watt",
+          "Kilogram",
+          "Pascal"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "A pascal is one newton per square metre.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "In a stationary liquid of constant density, pressure increases with what?",
+        "options": [
+          "Container width only",
+          "Time alone",
+          "Depth",
+          "Surface colour"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Hydrostatic pressure increases by density times gravity times depth.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "For steady incompressible flow in a pipe, reducing cross-sectional area causes average velocity to do what?",
+        "options": [
+          "Become independent of flow rate",
+          "Increase",
+          "Decrease",
+          "Remain zero"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Continuity requires area times velocity to remain constant.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What property describes a fluid's resistance to shear deformation?",
+        "options": [
+          "Viscosity",
+          "Electrical resistance",
+          "Specific heat only",
+          "Surface colour"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Viscosity relates shear stress to the rate of deformation.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-207-practice",
+    "courseCode": "GET 207",
+    "courseLabel": "Applied Mechanics",
+    "kind": "practice",
+    "title": "GET 207 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Newton's second law for constant mass is which equation?",
+        "options": [
+          "Resultant force = mass times acceleration",
+          "Force = mass divided by acceleration",
+          "Force = velocity divided by time",
+          "Force = mass times displacement"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The resultant force determines acceleration through F = ma.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the moment of a force about a point?",
+        "options": [
+          "Force divided by speed",
+          "Mass times velocity",
+          "Work divided by time",
+          "Force times its perpendicular distance from the point"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "The perpendicular lever arm determines the turning effect.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "For a rigid body in static equilibrium, which condition is required?",
+        "options": [
+          "Only one force may act",
+          "Mass must be zero",
+          "Both resultant force and resultant moment are zero",
+          "Only speed must be large"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Static equilibrium requires translational and rotational balance.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the SI unit of work?",
+        "options": [
+          "Metre per second",
+          "Joule",
+          "Newton",
+          "Pascal"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "A joule is one newton metre of work.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is linear momentum?",
+        "options": [
+          "Mass times velocity",
+          "Mass times acceleration",
+          "Force times distance",
+          "Energy divided by mass"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Momentum is a vector equal to mv.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-209-practice",
+    "courseCode": "GET 209",
+    "courseLabel": "Engineering Mathematics I",
+    "kind": "practice",
+    "title": "GET 209 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is the derivative of sin x, with x measured in radians?",
+        "options": [
+          "cos x",
+          "-cos x",
+          "tan x",
+          "-sin x"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The standard derivative of sine is cosine.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is an indefinite integral of 2x?",
+        "options": [
+          "2 + C",
+          "2x squared + C",
+          "x + C",
+          "x squared + C"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Differentiating x squared gives 2x.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the determinant of the matrix with rows (1,2) and (3,4)?",
+        "options": [
+          "10",
+          "-10",
+          "-2",
+          "2"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "For a two-by-two matrix the determinant is ad - bc: 4 - 6.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the magnitude of the vector (3,4)?",
+        "options": [
+          "25",
+          "5",
+          "7",
+          "1"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Its magnitude is the square root of 3 squared plus 4 squared.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is i squared, where i is the imaginary unit?",
+        "options": [
+          "-1",
+          "1",
+          "0",
+          "i"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The imaginary unit is defined by i squared = -1.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-get-211-practice",
+    "courseCode": "GET 211",
+    "courseLabel": "Computing and Software Engineering",
+    "kind": "practice",
+    "title": "GET 211 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is an algorithm?",
+        "options": [
+          "A finite sequence of clearly specified steps for solving a problem",
+          "Only a programming language",
+          "A computer's power cable",
+          "A random collection of commands"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "An algorithm describes a systematic solution.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which construct repeats a set of instructions?",
+        "options": [
+          "Comment",
+          "Constant declaration alone",
+          "File extension",
+          "Loop"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Loops implement repeated execution.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is the purpose of software testing?",
+        "options": [
+          "To replace all requirements",
+          "To remove the need for design",
+          "To detect defects and check behaviour against expectations",
+          "To prove every program has no defects"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Tests provide evidence about behaviour and reveal failures.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does version control track?",
+        "options": [
+          "The physical weight of a computer",
+          "Changes to files over time",
+          "Only battery level",
+          "Only internet speed"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Version control supports history, collaboration and recovery.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which data structure follows last-in, first-out behaviour?",
+        "options": [
+          "Stack",
+          "Queue",
+          "Unordered set",
+          "Relational table by definition"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "The most recently pushed stack item is popped first.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-mcm-101-practice",
+    "courseCode": "MCM 101",
+    "courseLabel": "Foundations of Broadcasting and Film",
+    "kind": "practice",
+    "title": "MCM 101 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "Which medium primarily communicates through sound alone?",
+        "options": [
+          "Radio",
+          "Silent film",
+          "Printed newspaper",
+          "Photo exhibition"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Radio programming is designed for listening.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is a storyboard?",
+        "options": [
+          "A list of cinema ticket prices",
+          "An audio amplifier",
+          "A broadcasting licence",
+          "A sequence of visual panels planning shots"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Storyboards visualise a planned sequence before filming.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is post-production?",
+        "options": [
+          "Only selecting a location",
+          "Only writing the first script",
+          "Work such as editing and sound mixing after recording",
+          "Only casting before filming"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Post-production assembles and refines recorded material.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does a close-up usually emphasise?",
+        "options": [
+          "The complete geographical setting",
+          "A subject's detail or facial expression",
+          "An entire city skyline",
+          "Only the horizon"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Close framing draws attention to a specific detail.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is diegetic sound?",
+        "options": [
+          "Sound belonging to the story world",
+          "Every piece of background music added for the audience",
+          "Only silence between scenes",
+          "Sound outside the recording file"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Characters can potentially hear sound that exists within their world.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-mcm-103-practice",
+    "courseCode": "MCM 103",
+    "courseLabel": "Introduction to Advertising",
+    "kind": "practice",
+    "title": "MCM 103 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is a target audience?",
+        "options": [
+          "The group a campaign intends to reach",
+          "Only the advertiser's staff",
+          "Every person equally in every campaign",
+          "Only the printing company"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Audience definition guides message and media choices.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is a call to action?",
+        "options": [
+          "A list of production equipment",
+          "A record of staff attendance",
+          "A description of printing ink",
+          "A prompt telling the audience what to do next"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "It invites an action such as visiting, subscribing or buying.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does advertising reach measure?",
+        "options": [
+          "Only the cost of production",
+          "Only the number of words in the slogan",
+          "The number of distinct people exposed to an advertisement",
+          "The number of colours in an advertisement"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Reach counts unique audience members exposed.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is advertising frequency?",
+        "options": [
+          "The total price of a product",
+          "How often an audience member is exposed to a message over a period",
+          "The physical size of a poster",
+          "The number of employees in an agency"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Frequency concerns repeated exposure.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which practice is consistent with truthful advertising?",
+        "options": [
+          "Making claims supported by evidence",
+          "Inventing customer testimonials",
+          "Hiding all material limitations",
+          "Presenting guesses as guaranteed results"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Substantiated claims help audiences make informed choices.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-mcm-105-practice",
+    "courseCode": "MCM 105",
+    "courseLabel": "Introduction to Book Publishing",
+    "kind": "practice",
+    "title": "MCM 105 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What is the main purpose of copyediting?",
+        "options": [
+          "Improving consistency, grammar and clarity in a manuscript",
+          "Printing the final book",
+          "Selling printing machines",
+          "Binding pages together"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Copyediting improves the text before final production.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is proofreading primarily concerned with?",
+        "options": [
+          "Choosing every author's topic",
+          "Negotiating every sales contract",
+          "Manufacturing paper",
+          "Finding remaining errors in prepared proofs"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Proofreading catches errors near the end of production.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does ISBN identify?",
+        "options": [
+          "A publisher's bank account",
+          "The author's age",
+          "A specific book edition and format",
+          "Every reader individually"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Different editions or formats generally receive distinct ISBNs.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is typesetting?",
+        "options": [
+          "Interviewing authors",
+          "Arranging text and other material into page layouts",
+          "Recording a soundtrack",
+          "Shipping books to shops"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Typesetting prepares the visual arrangement of pages.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What is a publishing royalty?",
+        "options": [
+          "A payment to a rights holder based on agreed use or sales terms",
+          "A compulsory fee paid by every reader to a library",
+          "The price of printing ink",
+          "An editor's job title"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Royalties compensate rights holders according to their agreement.",
+          "provenance": "authored"
+        }
+      }
+    ]
+  },
+  {
+    "id": "adeleke-20261206-mcm-107-practice",
+    "courseCode": "MCM 107",
+    "courseLabel": "Introduction to Photojournalism",
+    "kind": "practice",
+    "title": "MCM 107 · Introductory practice",
+    "year": "",
+    "source": "ScholAu-authored practice",
+    "sourceReference": "scripts/build-adeleke-first-semester-practice.py",
+    "answerKeyAvailable": true,
+    "durationMinutes": 10,
+    "notes": "Original introductory practice questions with explanations. These are not past university examination questions.",
+    "questions": [
+      {
+        "prompt": "What does shutter speed control?",
+        "options": [
+          "The duration of exposure",
+          "Only the lens focal length",
+          "Only the subject's distance",
+          "The photographer's position"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Shutter speed sets how long light reaches the sensor.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which setting generally helps freeze fast motion?",
+        "options": [
+          "A slower shutter speed in every case",
+          "A longer exposure",
+          "Turning off focus in every case",
+          "A faster shutter speed"
+        ],
+        "correct": 3,
+        "solution": {
+          "text": "Short exposure reduces motion blur.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "What does aperture describe?",
+        "options": [
+          "The number of photos on a card",
+          "The caption length",
+          "The lens opening that admits light",
+          "The camera's storage capacity"
+        ],
+        "correct": 2,
+        "solution": {
+          "text": "Aperture affects light transmission and depth of field.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which caption practice supports accurate photojournalism?",
+        "options": [
+          "Treating rumours as facts",
+          "Identifying verified people, place and context",
+          "Guessing the subject's identity",
+          "Adding events not shown or verified"
+        ],
+        "correct": 1,
+        "solution": {
+          "text": "Accurate captions give reliable context for the image.",
+          "provenance": "authored"
+        }
+      },
+      {
+        "prompt": "Which edit can misrepresent a news photograph?",
+        "options": [
+          "Removing a person to change the meaning of the scene",
+          "Correcting a neutral colour cast without changing content",
+          "Adjusting exposure without obscuring facts",
+          "Resizing while preserving content"
+        ],
+        "correct": 0,
+        "solution": {
+          "text": "Removing significant content changes the factual representation.",
+          "provenance": "authored"
         }
       }
     ]
