@@ -58,7 +58,7 @@ export function SignUpForm({ next, context }: { next?: string; context?: AuthCon
       email: values.email,
       password: values.password,
       options: {
-        data: { username: values.username, display_name: values.username, ...registrationAcademicMetadata(values), ...legal.metadata() },
+        data: { username: values.username, ...registrationAcademicMetadata(values), ...legal.metadata() },
         emailRedirectTo: `${window.location.origin}/auth/confirm?${new URLSearchParams({ next: destination })}`,
       },
     });
