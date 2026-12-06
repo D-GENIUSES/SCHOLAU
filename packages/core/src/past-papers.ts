@@ -8,6 +8,8 @@ export function pastPaperCourseKey(code: string): string {
   return key;
 }
 type QuestionBase = {
+  option_explanations?: Record<string, string>;
+  note_references?: import("./practice-correction").CourseNoteReference[];
   prompt: string;
   sourceImage?: { src: string; alt: string; width: number; height: number };
   marks?: number;

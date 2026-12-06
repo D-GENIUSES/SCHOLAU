@@ -61,7 +61,6 @@ export default async function PublicTopicPage({ params }: { params: Promise<{ of
                 report={{ targetType: "technical", reference: `${found.course.code} / ${found.topic.slug} / ${question.logical_question_key}` }}
               />
             </div>
-            <p className="text-sm text-ink-muted">{question.source_reference}</p>
           </li>
         ))}
       </ol>

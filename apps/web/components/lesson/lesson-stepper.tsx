@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import type { LessonBlock } from "@scholau/core";
+import { lessonSectionId, type LessonBlock } from "@scholau/core";
 import { splitLessonIntoSteps } from "@/lib/lesson-steps";
 import { normalizeNoteBlocks } from "@/lib/lesson-note-blocks";
 import { LessonBlocks } from "./blocks";
@@ -9,7 +9,7 @@ import { LessonBlocks } from "./blocks";
 export function LessonStepper({ blocks, lessonId, version }: { blocks: LessonBlock[]; lessonId: string; version: string }) {
   const allCheckpoints = blocks.filter((block) => block.type === "checkpoint");
   const source = { kind: "checkpoint" as const, lessonId, version };
-  const steps = useMemo(() => splitLessonIntoSteps(normalizeNoteBlocks(blocks)), [blocks]);
+  const steps = useMemo(() => splitLessonIntoSteps(normalizeNoteBlocks(blocks.map((block, index) => ({ ...block, section_id: lessonSectionId(block, index) })))), [blocks]);
   const [index, setIndex] = useState(0);
   useEffect(() => {
     const pages = Array.from(document.querySelectorAll<HTMLElement>("[data-reader-page]"));
@@ -17,7 +17,11 @@ export function LessonStepper({ blocks, lessonId, version }: { blocks: LessonBlo
     let saved = 0;
     try { saved = Number(localStorage.getItem(key)); } catch {}
     if (new URLSearchParams(location.search).get("focus") === "worked_example") saved = steps.findIndex(s => s.blocks.some(b => b.type === "worked_example" || (b.type === "callout" && b.tone === "example")));
-    if (saved > 0) pages[saved]?.scrollIntoView();
+    const params = new URLSearchParams(location.search);
+    const section = params.get("version") === version ? params.get("section") : null;
+    const target = section ? document.getElementById(section) : null;
+    if (target) target.scrollIntoView();
+    else if (saved > 0) pages[saved]?.scrollIntoView();
     function track() {
       let i = 0;
       pages.forEach((p,n) => { if (p.getBoundingClientRect().top < innerHeight * .4) i = n; });

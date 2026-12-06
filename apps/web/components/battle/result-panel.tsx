@@ -1,7 +1,7 @@
 "use client";
 
 import { MathText } from "@/components/math/math-text";
-import { SolutionWalkthrough } from "@/components/math/solution-walkthrough";
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { XpProgressCard } from "@/components/xp/xp-progress";
 
 import { BookOpen, CheckCircle2, ChevronUp, MinusCircle, XCircle, Trophy, Swords } from "lucide-react";
@@ -156,7 +156,7 @@ export function RoundRow({ round, battleId }: { round: BattleRound; battleId: st
         {correction.isPending ? <p role="status" className="text-sm text-ink-muted">Loading answer…</p> : correction.isError ? <div><p role="alert" className="text-sm text-ink-muted">Couldn’t load this answer.</p><Button type="button" variant="link" size="sm" onClick={() => void correction.refetch()}>Try again</Button></div> : <>
           <div><p className="battle-correction-label">Your answer</p><p className="whitespace-pre-wrap break-words text-sm"><MathText text={correction.data.my_answer ?? "No answer submitted"} /></p></div>
           <div><p className="battle-correction-label">Correct answer</p><p className="whitespace-pre-wrap break-words text-sm font-semibold"><MathText text={correction.data.correct_answer ?? "Answer unavailable"} /></p></div>
-          <SolutionWalkthrough steps={correction.data.steps} explanation={correction.data.explanation || "An explanation hasn’t been added for this question yet."} />
+          <PracticeCorrection correction={correction.data} options={correction.data.options} correctOptionId={correction.data.correct_option_id} selectedOptionId={round.my_option_id} />
         </>}
       </div> : null}
     </li>

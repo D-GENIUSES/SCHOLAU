@@ -15,5 +15,6 @@ export function shuffleIndexedChoices<T>(options: readonly T[], correctIndex: nu
   return {
     options: order.map((index) => options[index]!),
     correctIndex: order.indexOf(correctIndex),
+    order,
   };
 }

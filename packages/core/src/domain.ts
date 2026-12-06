@@ -44,7 +44,7 @@ export type AdminEntityType =
   | "battle_rules";
 
 /** Structured lesson blocks (server-validated; rendered only from these allowed types). */
-export type LessonBlock =
+export type LessonBlock = { section_id?: string } & (
   | { type: "equation"; expression: string; reading?: string }
   | { type: "worked_example"; title: string; problem: string;
       steps: { calculation: string; explanation: string; reading?: string }[];
@@ -56,8 +56,8 @@ export type LessonBlock =
   | { type: "image"; path: string; alt: string; caption?: string }
   | { type: "callout"; text: string; tone?: "info" | "tip" | "warning" | "example"; title?: string }
   /** Low-stakes self-check. Answers are visible in lesson data; no XP or assessment credit. */
-  | { type: "checkpoint"; question: string; options: string[]; correct_index: number; explanation: string }
-  | { type: "code"; code: string; language?: string };
+  | { type: "checkpoint"; question: string; options: string[]; correct_index: number; explanation: string; option_explanations?: Record<string, string>; note_references?: import("./practice-correction").CourseNoteReference[] }
+  | { type: "code"; code: string; language?: string });
 
 export const LIVE_BATTLE_STATES: readonly BattleState[] = ["waiting", "ready", "countdown", "active"];
 export const TERMINAL_BATTLE_STATES: readonly BattleState[] = ["finished", "cancelled", "voided"];

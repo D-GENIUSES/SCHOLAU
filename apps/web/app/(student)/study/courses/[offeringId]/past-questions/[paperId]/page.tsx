@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
+import { indexedCorrectionOptions } from "@scholau/core";
 import Image from "next/image";
 import { useParams } from "next/navigation";
 import { ArrowLeft, Check, Circle, CircleCheck, Flag, X } from "lucide-react";
@@ -107,7 +109,6 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
       <button type="button" className={styles.endButton} onClick={() => setConfirmEnd(true)}>End Exam</button>
     </div>
     {timeExpired ? <p className={styles.timeUp} role="status">Time is up. End the exam to review your answers.</p> : null}
-    {paper.notes ? <p className={styles.sourceNotice}>{paper.notes}</p> : null}
     <p className={styles.progress}>{unit} {index + 1} of {paper.questions.length}<span>{answered} answered</span></p>
     <section className={styles.questionCard} aria-labelledby="question-prompt">
       <p className={styles.questionNumber}>{unit.toUpperCase()} {String(index + 1).padStart(2, "0")}</p>
@@ -117,9 +118,7 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
           <Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} />
         </a><figcaption>Original questions · Select the page to zoom. Number your answers as printed.</figcaption>
       </figure> : <details className={styles.originalPage}><summary>View original question page</summary><a href={question.sourceImage.src} target="_blank" rel="noopener noreferrer"><Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} /></a></details> : null}
-      {question.alsoAppearsIn?.length ? <p className={styles.sourceNotice}>Also appears in: {[...new Set(question.alsoAppearsIn.map(item => item.year || "Undated paper"))].join(", ")}. Shown once.</p> : null}
       {question.marks ? <p>{question.marks} marks · {question.type === "written" ? "Self-assessment" : ""}</p> : null}
-      {question.source ? <p className={styles.sourceNotice}>Source: {question.source.filename}, page/slide {question.source.page}</p> : null}
       {question.type === "written" || question.type === "fill_in_gap" ? <div className={styles.writtenAnswer}>
         <label htmlFor="paper-response">{question.type === "written" ? (paper.responseUnit === "part" ? "Your answers for this part" : "Your answer") : "Complete the blank"}</label>
         {question.type === "written" ? <textarea id="paper-response" rows={7} maxLength={20000} value={typeof answers[index] === "string" ? answers[index] : ""} disabled={timeExpired || showResult} onChange={event => setAnswers(previous => ({ ...previous, [index]: event.target.value }))} />
@@ -137,11 +136,12 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
       </div>}
       {showResult && question.type !== "written" && question.type !== "fill_in_gap" && question.correct != null ? <p className={styles.answerNotice}><Check size={16} /> Correct answer: {String.fromCharCode(65 + question.correct)}</p> : null}
       {showResult && (question.solution || (question.type === "written" && question.rubric)) ? <div className={styles.solution}>
-        <h3>{question.solution?.provenance === "official" ? "Source-provided solution / marking guide" : "Study explanation (authored)"}</h3>
+        <h3>{question.solution?.provenance === "official" ? "Solution / marking guide" : "Study explanation"}</h3>
         <p>{question.solution?.text}</p>
         {question.type === "written" ? <><p>{question.rubric}</p><p>Compare your response with this guide. Written answers are not automatically graded.</p></> : null}
-        {question.solution?.source ? <small>{question.solution.source.filename}, page/slide {question.solution.source.page}</small> : null}
       </div> : showResult && question.type === "written" ? <p>No verified solution is available. This written answer is not automatically graded.</p> : null}
+      {showResult && question.type !== "written" && question.type !== "fill_in_gap" && question.correct != null ? <PracticeCorrection correction={{ option_explanations: question.option_explanations, note_references: question.note_references }} options={indexedCorrectionOptions(question.options)} correctOptionId={String(question.correct)} selectedOptionId={typeof answers[index] === "number" ? String(answers[index]) : null} showUnanswered /> : null}
+      {showResult && (question.type === "written" || question.type === "fill_in_gap") ? <PracticeCorrection correction={{ note_references: question.note_references }} /> : null}
       <nav className={styles.nextRow} aria-label="Question navigation">
         <button type="button" className={styles.previous} disabled={index === 0} onClick={() => select(index - 1)}>Previous</button>
         <button type="button" className={styles.next} onClick={() => select(index + 1)} disabled={index === paper.questions.length - 1}>Next <span aria-hidden>→</span></button>

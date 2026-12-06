@@ -32,6 +32,7 @@ export function normalizeNoteBlocks(blocks: LessonBlock[]): LessonBlock[] {
       }
     }
     flushCode();
+    if (result[0] && block.section_id) result[0] = { ...result[0], section_id: block.section_id };
     return result;
   });
 }

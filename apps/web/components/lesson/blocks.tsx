@@ -1,5 +1,6 @@
 "use client";
 
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { Equation, MathText } from "@/components/math/math-text";
 import { WorkedExample } from "@/components/math/worked-example";
 
@@ -39,7 +40,7 @@ export function LessonBlocks({
   return (
     <div className="lesson-reading">
       {normalizeNoteBlocks(blocks).map((block, index) => {
-        if (block.type !== "checkpoint") return <Block key={index} block={block} />;
+        if (block.type !== "checkpoint") return <div key={index} id={block.section_id} className="scroll-mt-6"><Block block={block} /></div>;
         const checkpoint = allCheckpoints.indexOf(block) + 1;
         const actions = source && checkpoint ? checkpointActions(source, checkpoint) : undefined;
         return <LessonCheckpoint key={JSON.stringify([index, block])} block={block} actions={actions} />;
@@ -140,7 +141,7 @@ function LessonCheckpoint({ block, actions }: { block: Checkpoint; actions?: { s
     {!checked ? <Button className="mt-3" disabled={selected === null} onClick={() => setChecked(true)}>Check answer</Button> : null}
     <div aria-live="polite" role="status" className="mt-3">
       {checked ? <><p className="font-bold">{correct ? "Correct." : "Not quite."}</p>
-        <p className="mt-2"><MathText text={block.explanation} /></p>
+        <PracticeCorrection correction={block} options={shuffled.options.map((body, index) => ({ id: String(shuffled.order[index]), body }))} correctOptionId={String(block.correct_index)} selectedOptionId={selected === null ? null : String(shuffled.order[selected])} />
         {!correct ? <><p className="mt-2">Correct answer: <MathText text={shuffled.options[shuffled.correctIndex] ?? "Unavailable"} /></p><Button className="mt-3" variant="outline" onClick={() => { setSelected(null); setChecked(false); }}>Try again</Button></> : null}
       </> : null}
     </div>

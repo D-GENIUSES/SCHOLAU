@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LessonBlocks } from "@/components/lesson/blocks";
-import { CourseCrumb, CourseFrame, EditorialNote } from "@/components/public-course/course-frame";
+import { CourseCrumb, CourseFrame } from "@/components/public-course/course-frame";
 import { publicCatalog, publicLesson } from "@/lib/public-courses/catalog";
 import { SITE_URL } from "@/lib/seo";
 import { socialMetadata } from "@/lib/social-preview";
@@ -35,8 +35,6 @@ export default async function PublicLessonPage({ params }: { params: Promise<{ o
       <p className="content-label">{found.course.code} lesson</p>
       <h1>{found.lesson.title}</h1>
       <p>{found.lesson.objective}</p>
-      <EditorialNote status={found.lesson.editorial_status} />
-      <p className="text-sm text-ink-muted">{found.lesson.source}</p>
       <LessonBlocks blocks={found.lesson.blocks as LessonBlock[]} source={{ kind: "catalog-checkpoint", course: found.course.slug, courseCode: found.course.code, topic: found.topic.slug, lesson: found.lesson.slug }} />
     </CourseFrame>
   );

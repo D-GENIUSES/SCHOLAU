@@ -1,4 +1,5 @@
-import { SolutionWalkthrough } from "@/components/math/solution-walkthrough";
+import { PracticeCorrection } from "./practice-correction";
+import type { PracticeCorrection as Correction } from "@scholau/core";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { Badge } from "@/components/ui/misc";
 import { cn } from "@/lib/utils";
@@ -20,13 +21,17 @@ export function AnswerFeedback({
   explanation,
   steps,
   className,
-  animate = false,
+  animate = false, correction, options, correctOptionId, selectedOptionId,
 }: {
   correct: boolean;
   explanation: string | null | undefined;
   steps?: string[] | null;
   className?: string;
   animate?: boolean;
+  correction?: Correction;
+  options?: { id: string; body: string }[];
+  correctOptionId?: string | null;
+  selectedOptionId?: string | null;
 }) {
   return (
     <div
@@ -41,7 +46,7 @@ export function AnswerFeedback({
         {correct ? "Correct" : "Incorrect"}
       </p>
       <div className="text-ink">
-        <SolutionWalkthrough explanation={explanation} steps={steps} />
+        <PracticeCorrection correction={correction ?? { explanation, steps }} options={options} correctOptionId={correctOptionId} selectedOptionId={selectedOptionId} />
       </div>
     </div>
   );

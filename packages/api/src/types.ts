@@ -6,6 +6,8 @@
 
  */
 
+import type { PracticeCorrection, CourseNoteReference, ResolvedCourseNote } from "@scholau/core";
+
 import type {
 
   ActivityKind,
@@ -473,7 +475,7 @@ export interface AttemptQuestion {
 
   saved: { option_id: Uuid | null; text_answer?: string | null; answer_revision: number; locked: boolean } | null;
 
-  feedback: { is_correct: boolean; correct_option_id: Uuid | null; correct_text_answer?: string | null; explanation: string; steps?: string[] } | null;
+  feedback: (PracticeCorrection & { is_correct: boolean; correct_option_id: Uuid | null; correct_text_answer?: string | null; explanation: string; steps?: string[] }) | null;
 
 }
 
@@ -566,7 +568,7 @@ export interface SaveAnswersResult extends Envelope {
 
 
 
-export interface ReviewCheckResult extends Envelope {
+export interface ReviewCheckResult extends Envelope, PracticeCorrection {
 
   attempt_id: Uuid;
 
@@ -740,7 +742,9 @@ export interface BattleCurrentQuestion {
   my_text_answer?: string | null;
 }
 
-export interface BattleCorrection extends Envelope {
+export interface BattleCorrection extends Envelope, PracticeCorrection {
+  options?: AttemptOption[];
+  correct_option_id?: Uuid | null;
   position: number;
   answer_format: "standard" | "worked_solution" | "fill_in_gap";
   my_answer: string | null;
@@ -1672,3 +1676,6 @@ export type EditorialAction = "save" | "clone" | "assign" | "approve" | "changes
 export type EditorialBulkResult = { items: { id: string; success: boolean; message?: string }[] };
 
 export type EditorialReadiness = { offering_id?: string; items: { lesson_id: string; version_id: string; title: string; status: string; ready: boolean; questions: number; issues: string[] }[] };
+
+export type PracticeNoteReference = CourseNoteReference;
+export type PracticeNotesResult = { notes: ResolvedCourseNote[] };

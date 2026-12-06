@@ -1,7 +1,6 @@
 import { QuestionActions } from "@/components/question-actions";
 import { MathText } from "@/components/math/math-text";
-import Link from "next/link";
-import { SolutionWalkthrough } from "@/components/math/solution-walkthrough";
+import { PracticeCorrection } from "./practice-correction";
 import type { AttemptQuestion } from "@scholau/api";
 import { cn } from "@/lib/utils";
 import { CorrectnessBadge } from "./answer-feedback";
@@ -13,7 +12,7 @@ function optionLabel(q: AttemptQuestion, optionId: string | null | undefined): s
   return o ? `${String.fromCharCode(65 + i)}. ${o.body}` : null;
 }
 
-export function ResultQuestion({ question, total, reteach, study }: { question: AttemptQuestion; total: number; study?: boolean; reteach?: { lesson_id: string; lesson_title: string } }) {
+export function ResultQuestion({ question, total, study }: { question: AttemptQuestion; total: number; study?: boolean; reteach?: { lesson_id: string; lesson_title: string } }) {
   const yours = question.saved?.text_answer ?? optionLabel(question, question.saved?.option_id);
   const fb = question.feedback;
   const correct = fb?.correct_text_answer ?? optionLabel(question, fb?.correct_option_id);
@@ -53,16 +52,15 @@ export function ResultQuestion({ question, total, reteach, study }: { question: 
           <details className="rounded-control bg-surface-page p-3" open>
             <summary className="cursor-pointer font-semibold">Explain this mistake</summary>
             <p className="mt-2 text-sm text-ink-muted">Your answer was <MathText text={yours ?? "blank"} />. Compare it with the correct answer and follow the explanation below.</p>
-            <div className="mt-3"><SolutionWalkthrough explanation={fb.explanation} steps={fb.steps} /></div>
+            <div className="mt-3"><PracticeCorrection correction={fb} options={question.options} correctOptionId={fb.correct_option_id} selectedOptionId={question.saved?.option_id} /></div>
           </details>
         ) : (
           <div className="rounded-control bg-surface-page p-3">
-            <SolutionWalkthrough explanation={fb.explanation} steps={fb.steps} />
+            <PracticeCorrection correction={fb} options={question.options} correctOptionId={fb.correct_option_id} selectedOptionId={question.saved?.option_id} />
           </div>
         )
       ) : null}
       {!fb ? <p className="text-sm text-ink-muted">Answer details aren&apos;t available for this result.</p> : null}
-      {fb && !isCorrect && reteach ? <Link className="font-semibold text-brand-primary underline" href={"/study/lessons/" + reteach.lesson_id + "?focus=worked_example"}>Revisit the lesson example: {reteach.lesson_title}</Link> : null}
     </article>
   );
 }

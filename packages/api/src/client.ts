@@ -173,6 +173,7 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
         p_request_key: a.requestKey,
       }),
     /** Owner view of an attempt (active or finalized) according to the feedback policy. */
+    resolvePracticeNotes: (references: T.PracticeNoteReference[]) => rpc<T.PracticeNotesResult>("resolve_practice_notes_v1", { p_references: references }),
     getAttempt: (attemptId: string) => rpc<T.Attempt>("get_attempt_result_v1", { p_attempt_id: attemptId }),
 
     listCourseQuizzes: (offeringId: string, offset = 0) =>

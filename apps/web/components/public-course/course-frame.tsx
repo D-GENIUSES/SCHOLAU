@@ -18,8 +18,3 @@ export function CourseCrumb({ course, topic, lesson }: { course: { slug: string;
   );
 }
 
-export function EditorialNote({ status }: { status?: "corrected" | "flagged" | null }) {
-  if (status === "corrected") return <p className="text-sm text-ink-muted">Source note: corrected against the supplied pages.</p>;
-  if (status === "flagged") return <p className="text-sm text-ink-muted">Source note: flagged. Uncertain or incomplete source text was not invented.</p>;
-  return null;
-}
