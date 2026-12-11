@@ -337,6 +337,7 @@ function DraftEditor({
           usage: doc.usage,
           source_reference: doc.source_reference,
           options: doc.options,
+          note_references: doc.note_references ?? [],
           correct_position: correct,
           explanation: doc.answer?.explanation ?? "",
           gap_answers: doc.answer?.gap_answers,
@@ -404,7 +405,7 @@ function DraftEditor({
                 </summary>
                 <ObjectEditor
                   label="Block"
-                  value={block as unknown as Json}
+                  value={(block.type === "checkpoint" ? { ...block, option_explanations: Object.fromEntries(block.options.map((_, n) => [String(n), block.option_explanations?.[String(n)] ?? ""])) } : block) as unknown as Json}
                   onChange={(v) =>
                     update({
                       blocks: doc.blocks?.map((b, j) =>
@@ -610,6 +611,7 @@ function DraftEditor({
                     >
                       Remove option
                     </Button>
+                    <label>Why this option is correct or incorrect<Textarea maxLength={4000} value={opt.explanation ?? ""} onChange={e => update({ options: doc.options?.map((o, j) => i === j ? { ...o, explanation: e.target.value } : o) })} /></label>
                     {doc.answer_format === "worked_solution" ? (
                       <ObjectEditor
                         label="Steps"

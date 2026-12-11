@@ -1,7 +1,7 @@
 "use client";
 
 import { MathText } from "@/components/math/math-text";
-import { SolutionWalkthrough } from "@/components/math/solution-walkthrough";
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
 
 import { ArrowLeft, CheckCircle2, XCircle } from "lucide-react";
 import Link from "next/link";
@@ -15,7 +15,7 @@ import questions from "./material-questions.json";
 import starterQuestions from "./starter-questions.json";
 import universitySamples from "./university-samples.json";
 
-export type GuestMaterialQuestion = typeof questions[number];
+export type GuestMaterialQuestion = typeof questions[number] & { option_explanations?: Record<string, string>; option_ids?: string[] };
 export const guestQuizCourses = [...new Map(questions.map(q => [q.courseCode, {
   code: q.courseCode, title: q.courseTitle, level: q.level,
 }])).values()].sort((a, b) => a.level - b.level || a.code.localeCompare(b.code));
@@ -44,7 +44,7 @@ export function chooseGuestQuestions(course: string, random = Math.random): Gues
 
 function withShuffledOptions(question: GuestMaterialQuestion, random: () => number): GuestMaterialQuestion {
   const shuffled = shuffleIndexedChoices(question.options, question.correct, random);
-  return { ...question, options: shuffled.options, correct: shuffled.correctIndex };
+  return { ...question, options: shuffled.options, correct: shuffled.correctIndex, option_ids: shuffled.order.map(String) };
 }
 
 export function MaterialQuiz() {
@@ -102,7 +102,7 @@ export function MaterialQuiz() {
       </fieldset>
       {checked ? <div className={`practice-feedback ${selected === q.correct ? "correct" : "incorrect"}`} role="status">
         {selected === q.correct ? <CheckCircle2 className="size-5 shrink-0" aria-hidden /> : <XCircle className="size-5 shrink-0" aria-hidden />}
-        <div className="min-w-0"><strong>{selected === q.correct ? "Correct" : "Incorrect"}</strong><div className="mt-1"><SolutionWalkthrough explanation={q.explanation} /></div></div>
+        <div className="min-w-0"><strong>{selected === q.correct ? "Correct" : "Incorrect"}</strong><div className="mt-1"><PracticeCorrection correction={q} options={q.options.map((body, index) => ({ id: q.option_ids?.[index] ?? String(index), body }))} correctOptionId={q.option_ids?.[q.correct] ?? String(q.correct)} selectedOptionId={selected === null ? null : q.option_ids?.[selected] ?? String(selected)} /></div></div>
       </div> : null}
       <Button onClick={checked ? next : check} disabled={!checked && selected === null} className="self-start">{checked ? index === quiz.length - 1 ? "See results" : "Next question" : "Check answer"}</Button>
     </div> : null}

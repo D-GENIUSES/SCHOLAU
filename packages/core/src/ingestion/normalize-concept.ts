@@ -64,6 +64,7 @@ function normalizeOptions(raw: unknown, answer?: string, steps?: unknown): { opt
       if (!body) continue;
       const lab = asString(o.label) ?? label;
       const opt: Record<string, unknown> = { label: lab, body };
+      if (asString(o.explanation)) opt.explanation = asString(o.explanation);
       const ownSteps = stringifySteps(o.steps);
       if (ownSteps) opt.steps = ownSteps;
       else if (answer && body === answer.trim() && stepStrings) opt.steps = stepStrings;
@@ -156,7 +157,7 @@ function normalizeBlock(raw: unknown): Record<string, unknown> | null {
       const idx = options.findIndex((o) => o === answer);
       if (idx >= 0) correct_index = idx;
     }
-    return { type, question, options: options.slice(0, 6), correct_index, explanation };
+    return { type, question, options: options.slice(0, 6), correct_index, explanation, ...(asRecord(b.option_explanations) ? { option_explanations: b.option_explanations } : {}) };
   }
   if (type === "code") {
     const code = asString(b.code) ?? asString(b.text);
@@ -312,6 +313,7 @@ function ensureTeachingCompleteness(input: {
       type: "checkpoint",
       question: asString(q.prompt),
       options: bodies.slice(0, 6),
+      option_explanations: Object.fromEntries(opts.map((o, i) => [String(i), asString(asRecord(o)?.explanation) ?? ""])),
       correct_index,
       explanation: asString(q.explanation) ?? "See the lesson.",
     });

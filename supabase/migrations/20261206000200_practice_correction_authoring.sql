@@ -1,10 +1,21 @@
 begin;
 
 -- Invalidate editorial approvals when private feedback changes, just as answer-key edits do.
+create function private.practice_correction_revision() returns trigger
+language plpgsql security definer set search_path='' as $$
+declare version_id uuid;
+begin
+  version_id:=case when tg_op='DELETE' then old.question_version_id else new.question_version_id end;
+  perform 1 from public.question_versions where id=version_id for update;
+  -- Published content remains immutable; its separately stored enrichment has its own audit event.
+  update public.question_versions set editorial_revision=editorial_revision+1 where id=version_id and status='draft';
+  return null;
+end $$;
+revoke all on function private.practice_correction_revision() from public,anon,authenticated;
 create trigger editorial_child_revision after insert or update or delete on private.question_option_explanations
-for each row execute function private.editorial_child_revision();
+for each row execute function private.practice_correction_revision();
 create trigger editorial_child_revision after insert or update or delete on private.question_note_references
-for each row execute function private.editorial_child_revision();
+for each row execute function private.practice_correction_revision();
 
 do $$ declare definition text; marker text; begin
   definition:=pg_get_functiondef('public.admin_editorial_item_v1(text,uuid)'::regprocedure);
@@ -79,7 +90,7 @@ begin
     end if;
     insert into private.question_note_references values(p_version,(item->>'lesson_version_id')::uuid,item->>'section_id');
   end loop;
-  perform private.audit(actor,'practice_correction_backfill','question_version',p_version,p_request_key,before_value,private.practice_correction(p_version));
+  perform private.audit(actor,'practice_correction_backfill','question_version',p_version,p_request_key,null,jsonb_build_object('before',before_value,'after',private.practice_correction(p_version)));
   return private.envelope(private.practice_correction(p_version),p_request_key);
 end $$;
 revoke all on function public.admin_save_practice_correction_v1(uuid,jsonb,jsonb,uuid) from public,anon;

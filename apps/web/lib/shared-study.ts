@@ -17,6 +17,9 @@ export type SharedStudyQuestion = {
   report: StudyReport;
 };
 export type SharedStudyFeedback = {
+  option_explanations?: Record<string, string>;
+  correct_option_id?: string | null;
+  note_references?: import("@scholau/core").CourseNoteReference[];
   correct: boolean;
   answer: string;
   explanation: string;

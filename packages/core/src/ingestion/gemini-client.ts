@@ -49,7 +49,12 @@ export async function generateConceptFromSource(input: GeminiGenerateInput): Pro
     const text = response.text?.trim();
     if (!text) throw new Error("Empty Gemini response");
     const parsed = parseGeminiConceptResult(parseGeminiJsonText(text), { courseCode: input.courseCode });
+    const correctionErrors = [
+      ...parsed.blocks.filter(b => b.type === "checkpoint").flatMap(b => b.options.some((_, i) => !b.option_explanations?.[String(i)]?.trim()) ? ["Checkpoint option explanations are incomplete"] : []),
+      ...[...parsed.learning_questions, ...parsed.battle_questions].flatMap(q => "options" in q && q.options?.some(o => !o.explanation?.trim()) ? ["Question option explanations are incomplete"] : []),
+    ];
     const errors = [
+      ...correctionErrors,
       ...validateTeachingLessonBlocks(parsed.blocks, { courseCode: input.courseCode }),
       ...validateIngestionBattleQuestions(parsed.battle_questions),
     ];

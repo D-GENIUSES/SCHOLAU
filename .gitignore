@@ -58,3 +58,6 @@ apps/web/private/course-materials/
 .maths-verification/
 
 .lecturer-verification/
+
+# Local practice correction generation receipts and browser artifacts
+output/practice-corrections/

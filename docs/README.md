@@ -5,6 +5,8 @@ The [main README](../README.md) covers installation and development commands. Th
 | Guide | Scope |
 | --- | --- |
 | [Architecture](architecture.md) | Layers, dependencies, and organization rules. |
+| [Mobile architecture](mobile-architecture.md) | Native components, shared contracts, security boundaries, synchronization and release gates. |
+| [Mobile dependency inventory](mobile-architecture-inventory.md) | Generated page, HTTP endpoint, RPC and browser-storage evidence. |
 | [Account erasure](features/account-erasure.md) | Privacy and data deletion. |
 | [Legal policy drafts](operations/legal-policies.md) | Public policies, registration acceptance, guardian verification and release prerequisites. |
 | [Lecturer registration](features/lecturer-registration.md) | Applications and approvals. |

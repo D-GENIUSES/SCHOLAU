@@ -29,6 +29,7 @@ type CatalogEntry = {
   correctId?: string;
   gapAnswers?: string[];
   explanation: string;
+  option_explanations?: Record<string, string>;
 };
 
 function sourceKey(source: CatalogSource) {
@@ -79,6 +80,7 @@ function makeCatalogIndex() {
           correctId: item.correct_option,
           gapAnswers,
           explanation: item.explanation,
+          option_explanations: item.option_explanations,
         });
       }
       for (const lesson of topic.lessons) {
@@ -97,6 +99,7 @@ function makeCatalogIndex() {
             },
             correctId: String(block.correct_index),
             explanation: block.explanation,
+            option_explanations: block.option_explanations,
           });
         });
       }
@@ -203,6 +206,8 @@ async function resolveLink(token: string, answer: string | null) {
         correct: entry.gapAnswers.some((alias) => normalizeAnswer(alias) === normalizeAnswer(answer)),
         answer: entry.gapAnswers[0],
         explanation: entry.explanation,
+      correct_option_id: entry.correctId,
+      option_explanations: entry.option_explanations,
       };
     }
     const correctOption = entry.question.options.find((option) => option.id === entry.correctId);
@@ -211,6 +216,8 @@ async function resolveLink(token: string, answer: string | null) {
       correct: answer === correctOption.id,
       answer: correctOption.body,
       explanation: entry.explanation,
+      correct_option_id: entry.correctId,
+      option_explanations: entry.option_explanations,
     };
   }
   if (!z.uuid().safeParse(token).success) return null;

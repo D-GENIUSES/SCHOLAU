@@ -5,6 +5,7 @@ export type PublicQuestion = {
   logical_question_key: string;
   prompt: string;
   explanation: string;
+  option_explanations?: Record<string, string>;
   course_code: string;
   source_reference: string;
   answer_format: "standard" | "fill_in_gap";

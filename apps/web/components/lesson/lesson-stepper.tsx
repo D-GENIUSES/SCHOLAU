@@ -7,9 +7,10 @@ import { normalizeNoteBlocks } from "@/lib/lesson-note-blocks";
 import { LessonBlocks } from "./blocks";
 
 export function LessonStepper({ blocks, lessonId, version }: { blocks: LessonBlock[]; lessonId: string; version: string }) {
-  const allCheckpoints = blocks.filter((block) => block.type === "checkpoint");
+  const anchoredBlocks = useMemo(() => blocks.map((block, index) => ({ ...block, section_id: lessonSectionId(block, index) })), [blocks]);
+  const allCheckpoints = anchoredBlocks.filter((block) => block.type === "checkpoint");
   const source = { kind: "checkpoint" as const, lessonId, version };
-  const steps = useMemo(() => splitLessonIntoSteps(normalizeNoteBlocks(blocks.map((block, index) => ({ ...block, section_id: lessonSectionId(block, index) })))), [blocks]);
+  const steps = useMemo(() => splitLessonIntoSteps(normalizeNoteBlocks(anchoredBlocks)), [anchoredBlocks]);
   const [index, setIndex] = useState(0);
   useEffect(() => {
     const pages = Array.from(document.querySelectorAll<HTMLElement>("[data-reader-page]"));

@@ -23,6 +23,7 @@ export const lessonBlockSchema = z.discriminatedUnion("type", [
     question: standaloneQuestionText.min(1),
     options: z.array(standaloneQuestionText.min(1)).min(2).max(6),
     correct_index: z.number().int().min(0).max(5),
+    option_explanations: z.record(z.string(), standaloneQuestionText.min(1).max(4000)).optional(),
     explanation: standaloneQuestionText.min(1),
   }),
   z.object({ type: z.literal("list"), items: z.array(z.string().min(1)).min(1) }),
@@ -36,7 +37,7 @@ export const ingestionFlashcardSchema = z.object({
   tag: z.enum(["focus", "section", "tip", "checkpoint", "diagram", "recap"]).optional(),
 });
 
-const mcqOptionsSchema = z.array(z.object({ label: z.string(), body: standaloneQuestionText.min(1), steps: z.array(z.string()).optional() })).min(2).max(6);
+const mcqOptionsSchema = z.array(z.object({ label: z.string(), body: standaloneQuestionText.min(1), explanation: standaloneQuestionText.min(1).max(4000).optional(), steps: z.array(z.string()).optional() })).min(2).max(6);
 
 const standardBattleSchema = z.object({
   course_code: z.string().optional(),

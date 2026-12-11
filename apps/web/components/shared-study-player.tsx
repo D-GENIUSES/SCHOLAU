@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { QuestionOptions } from "@/components/attempt/question-options";
 import { MathText } from "@/components/math/math-text";
-import { SolutionWalkthrough } from "@/components/math/solution-walkthrough";
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { QuestionActions } from "@/components/question-actions";
 import { Button } from "@/components/ui/button";
 import type { SharedStudyFeedback, SharedStudyQuestion, StudyLink } from "@/lib/shared-study";
@@ -83,7 +83,7 @@ export function SharedStudyPlayer({
           <div className="mt-5 flex flex-col gap-3 rounded-control bg-surface-tint p-4">
             <p className="font-bold">{feedback.correct ? "You got it!" : "Not quite."}</p>
             <p className="break-words text-sm"><strong>Correct answer</strong> <MathText text={feedback.answer} /></p>
-            <SolutionWalkthrough explanation={feedback.explanation} steps={feedback.steps} />
+            <PracticeCorrection correction={feedback} options={question.options} correctOptionId={feedback.correct_option_id} selectedOptionId={answer} />
           </div>
         ) : null}
       </div>

@@ -14,15 +14,6 @@ export function PracticeCorrection({ correction, options = [], correctOptionId, 
   selectedOptionId?: string | null;
   showUnanswered?: boolean;
 }) {
-  const api = useScholauApi();
-  const references = correction.note_references ?? [];
-  const notes = useQuery({
-    queryKey: ["scholau", "correction-notes", references],
-    queryFn: () => api.resolvePracticeNotes(references),
-    enabled: references.length > 0,
-    staleTime: 0,
-    retry: false,
-  });
   return <div className="flex min-w-0 flex-col gap-3 text-ink">
     <SolutionWalkthrough explanation={correction.explanation} steps={correction.steps} />
     {showUnanswered && !selectedOptionId ? <p className="text-sm text-ink-muted">Not answered</p> : null}
@@ -41,8 +32,23 @@ export function PracticeCorrection({ correction, options = [], correctOptionId, 
         </li>;
       })}
     </ol> : null}
-    {references.length > 0 && notes.data?.notes.map(note => <a key={`${note.lesson_version_id}:${note.section_id}`} className="text-sm font-semibold text-brand-primary underline" href={courseNoteHref(note)} target="_blank" rel="noopener noreferrer">
-      Read more in course notes: {note.lesson_title} — {note.section_title}<span className="sr-only"> (opens in a new tab)</span>
-    </a>)}
+    {correction.note_references?.length ? <CorrectionNotes references={correction.note_references} /> : null}
   </div>;
+}
+
+function CorrectionNotes({ references }: { references: NonNullable<Correction["note_references"]> }) {
+  const api = useScholauApi();
+  const notes = useQuery({
+    queryKey: ["scholau", "correction-notes", references],
+    queryFn: () => api.resolvePracticeNotes(references),
+    enabled: references.length > 0,
+    staleTime: 0,
+    gcTime: 0,
+    retry: false,
+  });
+  return <>
+    {!notes.isError && !notes.isFetching && references.length > 0 && notes.data?.notes.map(note => <a key={`${note.lesson_version_id}:${note.section_id}`} className="text-sm font-semibold text-brand-primary underline" href={courseNoteHref(note)} target="_blank" rel="noopener noreferrer">
+      Read more in course notes: {note.lesson_title} : {note.section_title}<span className="sr-only"> (opens in a new tab)</span>
+    </a>)}
+  </>;
 }

@@ -195,7 +195,7 @@ try {
       difficulty: "beginner",
       usage: ["practice"],
       source_reference: "Test source",
-      options: q.document.options,
+      options: q.document.options.map((o, i) => ({ ...o, explanation: i === 0 ? "Adding the two pairs gives four objects." : "Five exceeds the total of the two pairs by one." })),
       correct_position: 1,
       explanation: "2 + 2 equals 4.",
       gap_answers: null,

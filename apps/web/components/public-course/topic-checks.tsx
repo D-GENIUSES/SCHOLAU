@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { MathText } from "@/components/math/math-text";
 import Link from "next/link";
 import type { PublicQuestion } from "@/lib/public-courses/catalog";
@@ -84,6 +85,7 @@ export function TopicChecks({
         <p>Pre-test {preScore} of {pre.length}. Post-test {postScore} of {post.length}. Change {postScore - preScore}.</p>
         <p>{saved}</p>
         <p><Link href="/study/gaps">Open your saved gap report</Link></p>
+        {[...pre, ...post].map((q, index) => <details key={`${index}:${q.logical_question_key}`} className="mt-4"><summary><MathText text={q.prompt} /></summary><PracticeCorrection correction={q} options={q.options?.map(o => ({ id: o.label, body: o.body }))} correctOptionId={q.correct_option} selectedOptionId={answers[q.logical_question_key]} showUnanswered /></details>)}
       </section>
     );
   }

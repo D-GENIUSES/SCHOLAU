@@ -691,7 +691,13 @@
           "THE UNLEAVENED BREAD DAY",
           "THE DAY OF TRUMPETS"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The Seventh-day Sabbath is viewed in many theological contexts as a moral law established at creation that remains valid for believers.",
+          "1": "The Day of Atonement is a Jewish ceremonial holiday that Christian theology typically considers fulfilled by the sacrifice of Christ.",
+          "2": "The Feast of Unleavened Bread is an Old Testament festival that is generally viewed as part of the ceremonial law superseded in the New Testament.",
+          "3": "The Day of Trumpets is a specific Hebrew liturgical event that mainstream Christian doctrine regards as having been replaced by the New Covenant."
+        }
       },
       {
         "prompt": "The formula developed to calculate the degree of happiness in utilitarianism is called",
@@ -701,7 +707,13 @@
           "INTEGRAL CALCULUS",
           "HAPPINESS CALCULUS"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Felicific calculus is the formal name for Jeremy Bentham's method of calculating the total pleasure or pain produced by an action.",
+          "1": "Although utilitarianism is the theory, 'utilitarianistic calculus' is not the standard academic name for the formula.",
+          "2": "Integral calculus is a mathematical discipline involving derivatives and integrals, unrelated to ethical pleasure calculations.",
+          "3": "While it aims to measure happiness, 'happiness calculus' is a descriptive phrase rather than the technical philosophical term."
+        }
       },
       {
         "prompt": "THE FORMULA FOR CALCULATING THE DEGREE OF PLEASURE IN HEDONISM IS CALLED______",
@@ -711,7 +723,13 @@
           "PYTHAGORAS THEOREM",
           "PLEASURIC CALCULUS"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The hedonistic calculus, also known as the felicific calculus, is the algorithm developed by Bentham to quantify pleasure in utilitarian ethics.",
+          "1": "Thomas Aquinas was a scholastic philosopher known for natural law, not for creating a quantitative calculus for pleasure.",
+          "2": "Pythagoras' theorem is a mathematical formula used to find the lengths of sides in a right-angled triangle.",
+          "3": "This is an invented term and is not used in the study of hedonistic or utilitarian ethics."
+        }
       },
       {
         "prompt": "THE NAME OF THE MAIN PROPONENT OF UTILITARIANISM IS ___",
@@ -721,7 +739,13 @@
           "CHARLES DARWIN",
           "ST. AUGUSTINE"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Thomas Aquinas is the key figure of Natural Law theory, which focuses on divine and inherent moral laws rather than utility.",
+          "1": "Jeremy Bentham is the primary founder of utilitarianism, proposing the principle of 'the greatest happiness for the greatest number.'",
+          "2": "Charles Darwin was a naturalist who developed the theory of evolution, not a proponent of utilitarian ethical theory.",
+          "3": "St. Augustine was an early Christian theologian whose work focused on faith, grace, and the City of God."
+        }
       },
       {
         "prompt": "PROPINQUITY IN THE FORMULA FOR CALCULATING HEDONISM MEANS________",
@@ -731,7 +755,13 @@
           "WHA IS THE CAUSE OF THE PLEASURE?",
           "THE AMOUNT OF MONEY THE PLEASURE WILL COST"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Propinquity measures the temporal distance of a pleasure, assessing how soon it will occur in relation to the action.",
+          "1": "The question of whether the pleasure will actually occur is covered by the 'Certainty or Uncertainty' variable in Bentham's calculus.",
+          "2": "The cause of the pleasure is not one of the seven quantitative variables defined in the hedonistic calculus.",
+          "3": "The calculus measures psychological and physical pleasure/pain intensities, not the monetary cost of the activity."
+        }
       },
       {
         "prompt": "FECUNDITY IN THE FORMULA USED IN CALCULATING HEDONISM MEANS ____________",
@@ -741,7 +771,13 @@
           "THE PROBABILITY THAT THE PLEASURE WILL LEAD TO OTHER PLEASURE",
           "THE PROBABILITY THAT THE COST OF PLEASURE WILL RISE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Fecundity refers to the consequences of a sensation rather than its initial cause.",
+          "1": "The concept of a 'center' of pleasure is not a recognized part of Bentham's seven criteria for measuring utility.",
+          "2": "Fecundity is the chance that a pleasure will be followed by more sensations of the same kind (pleasures leading to more pleasures).",
+          "3": "The hedonistic calculus deals with the intensity and duration of feelings, not the financial or economic costs of experiences."
+        }
       },
       {
         "prompt": "WHCIH OF THE FLLOWING IS NOT A BRANCH OF ETHICS?",
@@ -751,7 +787,13 @@
           "PROVOCATIVE ETHICS",
           "METAETHICS"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Descriptive ethics is the empirical study of people's moral beliefs and behaviors.",
+          "1": "Normative ethics is the branch that investigates the set of questions that arise when considering how one ought to act.",
+          "2": "Provocative ethics is not a recognized academic branch or division within the study of philosophy.",
+          "3": "Metaethics is the branch that explores the status, foundations, and properties of moral utterances and attitudes."
+        }
       },
       {
         "prompt": "THE BELIEF THAT ETHICS IS UNIVERSAL AND THE SAME REGARDLESS OF TIME, PLACE AND CIRCUKSTANCES IS DESCRIBED AS",
@@ -761,7 +803,13 @@
           "MORAL RELATIVISM",
           "MORAL PLURALISM"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Moral objectivism is the view that moral principles are valid for everyone and do not change based on individual or cultural perspective.",
+          "1": "Moral subjectivism argues that ethical judgments are relative to the individual's feelings or opinions.",
+          "2": "Moral relativism suggests that morality is determined by cultural or societal norms rather than universal truths.",
+          "3": "Moral pluralism is the idea that there are several values which may be equally correct and fundamental yet in conflict with each other."
+        }
       },
       {
         "prompt": "THE ETHICAL THEORY THAT BELIEVES THAT GOD'S LAW IS THE BASIS OF MORALITY IS KNOWN AS______",
@@ -771,7 +819,13 @@
           "DIVINE COMMAND ETHICS",
           "FANATICAL ETHICS"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Teleological ethics evaluates the morality of an action based on its purpose or the end goal it is intended to achieve.",
+          "1": "Consequential ethics determines whether an act is right or wrong based on the good or bad outcomes it produces.",
+          "2": "Divine Command Ethics is a theory that asserts an action's moral value is determined by whether it follows the laws or commands of God.",
+          "3": "Fanatical ethics is not a formal ethical framework; it describes an obsessive or uncritical zeal for a particular belief system."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING IS NOT A FUNCTION OF RELIGION",
@@ -791,7 +845,13 @@
           "DEISM",
           "ANIMISM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Pantheism is the philosophical belief that the entire universe is identical with divinity, rather than spirits inhabiting individual objects.",
+          "1": "Atheism is the absence of belief in any deities or spiritual beings.",
+          "2": "Deism is the belief in a creator who does not intervene in the world or maintain a life force within nature.",
+          "3": "Animism is the belief that all elements of the natural world, including rocks and plants, possess a spiritual essence or life force."
+        }
       },
       {
         "prompt": "HE BELIEF THAT CERTAIN ASPECTS OF NATURE, EITHER ANIMATE, INANIMATE OR HUMANS HAVE A LIFE FORCE THAT MAKES THEM SPECIAL IS CALLED",
@@ -801,7 +861,13 @@
           "POLYTHEISM",
           "MONOLATRY"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Dynamism is the belief in an impersonal, supernatural force that can reside in and give special power to certain people or objects.",
+          "1": "Evolution theory is a scientific explanation for the development of biological diversity through natural processes over time.",
+          "2": "Polytheism is the worship of or belief in multiple distinct deities.",
+          "3": "Monolatry is the worship of a single god while acknowledging that other gods may exist."
+        }
       },
       {
         "prompt": "THE ETHICAL THEORY THAT BELIEVES DUTY OR LAW IS THE SOURCE OF ETHICS IS CALLED",
@@ -811,7 +877,13 @@
           "APPLIED ETHICS",
           "CONSEQUENTIALISM"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Situational ethics suggests that moral decisions should be guided by the context of a situation and the principle of love rather than rigid rules.",
+          "1": "Deontological ethics is a duty-based framework where the morality of an action is based on its adherence to a rule, law, or duty.",
+          "2": "Applied ethics is the practical application of moral theories to specific, real-world controversies like medicine or business.",
+          "3": "Consequentialism is a moral theory that judges the rightness of an act solely by the results it achieves."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING IS NOT AN OPEN THEIST",
@@ -821,7 +893,13 @@
           "PAUL TILLICH",
           "RICHARD RICE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "David Basinger is a philosopher who has written extensively to defend the logical foundations of the open theism perspective.",
+          "1": "Clark Pinnock was a leading theologian instrumental in defining and popularizing the contemporary movement of open theism.",
+          "2": "Paul Tillich was a 20th-century existentialist theologian known for his work on the 'Ground of Being,' which is distinct from the tenets of open theism.",
+          "3": "Richard Rice is a theologian who authored foundational texts that helped initiate the modern debate on the openness of God."
+        }
       },
       {
         "prompt": "IDENTIFY AN ODD PLACE IN THE LIST OF NAMES BELOW",
@@ -831,7 +909,13 @@
           "SHRINE",
           "TOWN HALL"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "A church is a religious building specifically dedicated to Christian congregational worship and prayer.",
+          "1": "A mosque is a sacred place of worship for followers of Islam to perform prayers and rituals.",
+          "2": "A shrine is a holy site or structure dedicated to a specific deity, ancestor, or saint across many religious traditions.",
+          "3": "A town hall is a secular municipal building used for local government administration and community business."
+        }
       },
       {
         "prompt": "AFRICAN TRADITIONAL RELIGION BELIEVES IN ONE OF THE FOLLOWING",
@@ -841,7 +925,13 @@
           "BAPTISM",
           "TRINITY"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Reincarnation is a common belief in many African Traditional Religions, where ancestors are believed to return to the world in new bodies within their families.",
+          "1": "Canonization is the specific institutional process in the Catholic Church for officially declaring a deceased person a saint.",
+          "2": "Baptism is a Christian ritual of initiation using water that does not originate from indigenous African belief systems.",
+          "3": "The Trinity is a specific Christian theological doctrine that defines God as three distinct persons in one essence."
+        }
       },
       {
         "prompt": "THE SCRIPTURE OF BUDDHISM IS",
@@ -851,7 +941,13 @@
           "TRIPITAKA",
           "TENAK"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "The Vedas are the oldest and most authoritative sacred texts of the Hindu religion.",
+          "1": "The Torah consists of the foundational five books of the Hebrew Bible used in Judaism.",
+          "2": "The Tripitaka, meaning 'Three Baskets,' is the traditional collection of scriptures that form the Buddhist canon.",
+          "3": "The Tenak (Tanakh) is the acronym for the Hebrew Bible, which serves as the central scripture for the Jewish faith."
+        }
       },
       {
         "prompt": "THE SCRIPTURE OF HINDUISM IS",
@@ -861,7 +957,13 @@
           "TRIPITAKA",
           "TENAK"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The Vedas are a large body of ancient religious texts that are the primary scriptures of Hinduism.",
+          "1": "The Torah is the primary scripture of Judaism, containing the Mosaic law and teachings.",
+          "2": "The Tripitaka is the collection of teachings used as the scriptural authority in Buddhism.",
+          "3": "The Tenak is the canonical collection of Jewish texts, also known as the Hebrew Bible."
+        }
       },
       {
         "prompt": "THE BIBLICAL SABBATH DAY IS",
@@ -871,7 +973,13 @@
           "ANY DAY CHOSEN",
           "OF NO SPIRITUAL IMPORTANCE"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "In the biblical creation narrative and the Ten Commandments, the seventh day of the week (Saturday) is designated as the Sabbath.",
+          "1": "Sunday is the day most Christians observe for worship to celebrate the resurrection, but it is not the seventh-day Sabbath mentioned in the Old Testament.",
+          "2": "The biblical text commands the observance of a specific seventh day rather than suggesting any day of the week can be chosen as the Sabbath.",
+          "3": "The Sabbath is presented in the Bible as a major spiritual institution and a sign of the covenant between God and His people."
+        }
       },
       {
         "prompt": "THE PRACTICE OF APPEASING THE GODS BY GIVING FOOD ITEMS AND KILLING ANIMALS IN AFRICAN TRADIONAL RELIGION IS",
@@ -881,7 +989,13 @@
           "MAGIC",
           "FETISHISM"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Sacrifice is the ritualized offering of items like food or animals to deities or ancestors to seek favor or maintain spiritual balance.",
+          "1": "Incantation refers to the use of specific spoken words or chants believed to have magical or spiritual power.",
+          "2": "Magic is the attempt to influence natural or supernatural events through rituals, spells, or secret knowledge.",
+          "3": "Fetishism is the belief that certain inanimate objects possess inherent magical powers or are inhabited by spirits."
+        }
       },
       {
         "prompt": "IN AFRICAN TRADITIONAL RELIGION, ONE OF THE FOLLOWING IS NOT USED IN SACRIFICES",
@@ -891,7 +1005,13 @@
           "FOOD",
           "COW DUNG"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Human sacrifice was historically practiced in specific, high-stakes rituals in some African traditional societies to appease powerful deities.",
+          "1": "Drink offerings, known as libations, are a standard part of sacrificial rituals used to honor ancestors and spirits in ATR.",
+          "2": "Food items like grains, fruits, or meat from slaughtered animals are common offerings used to maintain relationships with the spiritual realm.",
+          "3": "Cow dung is a waste product used for fuel or building material and is not recognized as a sacrificial gift intended to appease the gods."
+        }
       },
       {
         "prompt": "ALL THE BELOW ARE SOURCES OF SIN EXCEPT",
@@ -901,7 +1021,13 @@
           "GENETICAL HERITAGE",
           "ECONOMIC STRUGGLE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Animal nature refers to the biological instincts and primal drives that can lead to behavior classified as sinful when not regulated by moral reasoning.",
+          "1": "Theological perspectives, such as those of Paul Tillich, suggest that the anxiety born of human finiteness and mortality often drives individuals to sin.",
+          "2": "Genetic heritage is a biological concept referring to inherited DNA, whereas sin is traditionally viewed as a result of moral choice or spiritual condition rather than genetic determinism.",
+          "3": "Economic struggle refers to the social and material pressures that may tempt individuals to commit acts of dishonesty or theft to survive."
+        }
       },
       {
         "prompt": "THE PLACE OF WORSHIP OF JUDAISM LOCATED IN JERUSALEM IS CALLED",
@@ -911,7 +1037,13 @@
           "SHRINE",
           "MISHNAH"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Synagogues are local houses of assembly for Jewish prayer and study that can be found in any community.",
+          "1": "The Holy Temple (Beit HaMikdash) was the central, singular site of Jewish ritual and sacrifice located on Mount Moriah in Jerusalem.",
+          "2": "A shrine is a general term for a holy place associated with a specific person or event and is not the specific name for the Jewish central place of worship.",
+          "3": "The Mishnah is a written collection of Jewish oral traditions and legal rulings, not a physical location or building."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING IS NOT A PILLAR OF ISLAM",
@@ -921,7 +1053,13 @@
           "GOING TO MECCA AT LEAST ONCE IN A LIFE TIME IF AFFORDABLE",
           "PROPAGATE THE KNOWLEDGE OF ALLAH WITH YOUR MEANS"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Salah, or performing ritual prayers five times daily, is the second pillar of Islam.",
+          "1": "Zakat, the mandatory giving of a portion of one's wealth to help the poor and needy, is the third pillar of Islam.",
+          "2": "Hajj, the pilgrimage to the holy city of Mecca, is the fifth pillar of Islam required of those who are able.",
+          "3": "While Dawah (inviting others to Islam) and spreading knowledge are highly valued in the faith, they are not one of the five formal pillars."
+        }
       },
       {
         "prompt": "THE BELIEF THAT GOD DOES NOT EXIST IS KNOWN AS",
@@ -931,7 +1069,13 @@
           "DEISM",
           "THEISM"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Atheism is the specific philosophical position that denies the existence of any deities or gods.",
+          "1": "Agnosticism is the view that the existence of God is unknown or cannot be proven through human reason.",
+          "2": "Deism is the belief in a supreme being who created the universe but does not intervene in its subsequent operation.",
+          "3": "Theism is the belief in the existence of at least one god, especially a creator who maintains a personal relationship with the world."
+        }
       },
       {
         "prompt": "THE PROCESSS THROUGH WHCIH AUTHORS OF THE BIBLE RECIEVED THE CONTENT OF THEIR WRITINGS IS CALLED",
@@ -941,7 +1085,13 @@
           "DOCUMENTATION",
           "INSPIRATON"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Canonization is the historical process through which various religious writings were selected and authorized as official scripture.",
+          "1": "Authorization refers to the official approval or sanctioning of a specific translation or version of a religious text by an ecclesiastical body.",
+          "2": "Documentation is the general act of recording, preserving, or providing evidence in written form.",
+          "3": "Inspiration is the theological doctrine that God or a divine influence guided the biblical authors to record specific truths and messages."
+        }
       },
       {
         "prompt": "THE PROCESS OF ACTIVELY TAKING A PERSON�S LIFE WHICH MEANS �GOOD DEATH� IS",
@@ -951,7 +1101,13 @@
           "MURDER",
           "EUTHANASIA"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Infanticide is the intentional act of killing an infant, which is distinct from the medical context of ending a life to prevent suffering.",
+          "1": "Suicide is the act of intentionally taking one's own life.",
+          "2": "Murder is the unlawful premeditated killing of one human being by another.",
+          "3": "Euthanasia is derived from the Greek words 'eu' (good) and 'thanatos' (death) and refers to the practice of ending a life to relieve pain and suffering."
+        }
       },
       {
         "prompt": "THE BRANCH OF PHILOSOPHY THAT STUDIES WHAT IS MORALY ACCEPTABLE OR UNACCEPTABLE IS CALLED",
@@ -961,7 +1117,13 @@
           "ETHICS",
           "LAW"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Logic is the branch of philosophy that studies the principles of valid inference and correct reasoning.",
+          "1": "Spirituality refers to the personal search for meaning or the human spirit's connection to the divine, rather than the formal study of morality.",
+          "2": "Ethics is the branch of philosophy that investigates the nature of morality and distinguishes between right and wrong behavior.",
+          "3": "Law is a system of rules created and enforced by social or governmental institutions to regulate conduct, which may or may not align with ethics."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING IS THE BEST RESPONSE OF RELIGION TO POVERTY AND BACKWARDNESS IN THE SOCIETY",
@@ -971,7 +1133,13 @@
           "SOCIAL JUSTICE",
           "CHARITY"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Indifference represents a failure of religion to engage with human suffering and does nothing to improve societal conditions.",
+          "1": "While prayer is a core religious practice, it addresses spiritual needs rather than actively reforming the material structures that cause poverty.",
+          "2": "Social justice is considered the best response because it seeks to rectify the systemic inequalities and corruption that lead to poverty and backwardness.",
+          "3": "Charity provides temporary relief for individuals but often fails to address the root causes of widespread economic backwardness."
+        }
       },
       {
         "prompt": "THE CORE OF THE ETHICS OF JESUS IS ___________",
@@ -981,7 +1149,13 @@
           "SCIENCE",
           "LOVE"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Judgment is a theme in Christian theology, but it is secondary to the foundational ethical principles of grace and mercy.",
+          "1": "Fear is generally discouraged in Jesus's teachings, which emphasize faith and the perfect love that casts out fear.",
+          "2": "Science is a modern empirical method for understanding the physical world and was not the focus of Jesus's moral teachings.",
+          "3": "The commandment to love God and love one's neighbor as oneself is the central pillar of the ethical system taught by Jesus."
+        }
       },
       {
         "prompt": "IDENTIFY THE ODD ITEM OUT OF THE FOLLOWING",
@@ -991,7 +1165,13 @@
           "QUR'AN",
           "MISHNAH"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "The Vedas are the foundational and most sacred primary scriptures of Hinduism.",
+          "1": "The Tripitaka (Three Baskets) is the traditional term for the primary canonical scriptures of the Buddhist faith.",
+          "2": "The Qur'an is the central religious text of Islam, believed by Muslims to be the verbatim word of God.",
+          "3": "The Mishnah is a collection of oral traditions and legal interpretations; unlike the others, it is considered a secondary codification or commentary rather than the primary foundational revelation (the Torah) of its faith."
+        }
       },
       {
         "prompt": "THE DIFFERENT BRANDS OF CHRISTIANITY ARE GENERALLY CALLED:",
@@ -1001,7 +1181,13 @@
           "SECTS",
           "BRANCHES"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Cults is a pejorative term usually used to describe religious groups with highly unconventional beliefs or manipulative leadership.",
+          "1": "Denominations is the standard term for the various recognized and established branches of the Christian church, such as Methodists or Catholics.",
+          "2": "Sects refers to smaller, often newer or breakaway groups that hold differing views from an established mainstream religious body.",
+          "3": "Branches is a general descriptive term, but it lacks the specific ecclesiastical and organizational meaning that 'denominations' provides."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING IS A FACTOR THAT CAUSES AND PROMOTES POVERTY IN NIGERIA",
@@ -1011,7 +1197,13 @@
           "INVLOVEMENT OF RELIGIOUS LEADERS IN POLITICS",
           "RELIGIOUS GROUPS� INDIFFERENCE TO SOCIETAL ILLS"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "While specific to certain regions, religious groups forming parties is a political strategy that does not inherently cause poverty.",
+          "1": "High levels of education for girls are statistically proven to reduce poverty and improve economic stability in a society.",
+          "2": "The involvement of religious leaders in politics is a matter of governance and influence, but is not considered a direct cause of poverty in this context.",
+          "3": "When religious groups are indifferent to corruption and societal ills, they fail to act as a moral check on power, allowing economic stagnation and poverty to flourish."
+        }
       },
       {
         "prompt": "THE ATTRIBUTE OF GOD THAT DESCRIBES GOD AS UNCHANGING IS",
@@ -1021,7 +1213,13 @@
           "IMMUTABILITY",
           "OMNIPOTENT"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Immortality refers specifically to the quality of being exempt from death or ending, which is distinct from the concept of remaining unchanged.",
+          "1": "Inerrancy is a term usually applied to the Bible, asserting that the scriptures are free from error in their original manuscripts.",
+          "2": "Immutability is the theological attribute defining God as unchanging in His nature, character, and will over time.",
+          "3": "Omnipotence describes God as having unlimited power or being all-powerful, rather than focusing on the stability of His nature."
+        }
       },
       {
         "prompt": "THE PHENOMENON THAT DESCRIBES THE WORLD AS SHRINKING AND CLOSELY CONNECTED WHERE WHAT HAPPENS IN ONE PART OF THE WORLD AFFECTS OTHER PART ALMOST IMMEDIATELY IS CALLED",
@@ -1031,7 +1229,13 @@
           "GLOBALIZATION",
           "SOCIAL MEDIA"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Interference refers to the act of obstructing or hindering a process, which does not describe global connectivity.",
+          "1": "Industrialization is the process of developing industries and manufacturing in a country, which is a driver of global change but not the name of the connectivity phenomenon itself.",
+          "2": "Globalization is the process of international integration arising from the interchange of world views, products, and ideas, creating a \"global village.\"",
+          "3": "Social media refers to the digital platforms used for communication, which facilitate globalization but do not encompass the entire phenomenon of global shrinking."
+        }
       },
       {
         "prompt": "THE FOLLOWING STEPS ARE NECESSARY FOR ENJOYING GLOBAL PEACE EXCEPT",
@@ -1041,7 +1245,13 @@
           "GLOBAL BAN ON RELIGION",
           "MUTUAL RESPECT"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Religious tolerance involves acknowledging and supporting the right of others to practice their faith, which is a cornerstone of peace.",
+          "1": "Religious dialogue encourages communication and understanding between different faith traditions to resolve conflicts.",
+          "2": "A global ban on religion would likely infringe upon fundamental human rights and incite significant social conflict rather than promoting peace.",
+          "3": "Mutual respect ensures that different groups value one another's dignity, which is essential for maintaining a peaceful global society."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING STATEMENTS IS TRUE?",
@@ -1051,7 +1261,13 @@
           "RELIGION AND SCIENCE ARE ALWAYS INCOMPATIBLE",
           "RELIGION, IF WELL PRACTICED CONTRIBUTES POSITIVELY TO NATIONAL DEVELOPMENT"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Religion has historically played a significant role in Nigeria's political landscape, influencing policy, leadership, and social mobilization.",
+          "1": "While religion can be misused, it also provides ethical frameworks and social services that many people find beneficial and constructive.",
+          "2": "Religion and science often address different types of questions (purpose vs. mechanism) and many individuals and traditions find them to be complementary.",
+          "3": "When practiced with a focus on ethics, integrity, and social harmony, religion provides a moral foundation that supports national growth and stability."
+        }
       },
       {
         "prompt": "THE ONLY BIBLICAL SEXUAL ORIENTATION IS",
@@ -1061,7 +1277,13 @@
           "HETEROSEXUALITY",
           "HOMOSEXUALITY"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Bisexuality involves attraction to more than one gender and is not presented as the normative standard in biblical texts.",
+          "1": "Celibacy is a lifestyle choice of abstaining from marriage and sexual relations, rather than being an innate sexual orientation.",
+          "2": "Traditional biblical interpretation views heterosexuality, within the context of marriage between a man and a woman, as the intended design for human sexuality.",
+          "3": "Homosexuality refers to attraction between members of the same sex, which traditional biblical perspectives generally treat as a departure from the established created order."
+        }
       },
       {
         "prompt": "ACCORDING TO THE CHRISTIAN IDEAL, SEX IS GOOD AS LONG AS",
@@ -1071,7 +1293,13 @@
           "IT WILL NOT LEAD TO UNWANTED PREGNANCY",
           "IT IS CONSENSUAL"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The Christian ideal establishes that sexual intimacy is a gift intended exclusively for the covenant of marriage between a man and a woman.",
+          "1": "While adulthood is necessary for legal consent, Christian doctrine requires the specific commitment of marriage regardless of the age of the individuals.",
+          "2": "The prevention of pregnancy is a practical concern but does not fulfill the moral requirements of the Christian ideal for sexual conduct.",
+          "3": "Consent is a mandatory ethical requirement for any sexual act, but it is not the sole condition required for sex to be considered \"good\" or moral in Christian ethics."
+        }
       },
       {
         "prompt": "THE IDEA THAT THE CONTENT OF THE BIBLE WAS DICTATED TO THE AUTHOR IS CALLED",
@@ -1081,7 +1309,13 @@
           "THOUGHT INSPIRATION",
           "DIRECT INSPIRATION"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Dictation inspiration (or the mechanical theory) describes the author as a passive tool, but it is often considered a subset or extreme form of verbal inspiration.",
+          "1": "Verbal inspiration is the doctrine that the Holy Spirit's influence extends to the actual words used by the biblical authors, ensuring divine accuracy.",
+          "2": "Thought inspiration suggests only the concepts were divinely provided, which contradicts the idea that the specific words or content were dictated.",
+          "3": "Direct inspiration is a general term and does not specifically denote the theological theory concerning the dictation of words."
+        }
       },
       {
         "prompt": "THE IDEA THAT THE CONTENT OF THE BIBLE WAS GIVEN TO THE AUTHOR IN FORM OF IDEA, BUT THE WORDS ARE CHOSEN BY THE AUTHOR IS CALLED",
@@ -1091,7 +1325,13 @@
           "VERBAL INSPIRATION",
           "THOUGHT INSPIRATION"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Conceptual inspiration is synonymous with thought inspiration, but \"Thought Inspiration\" is the standard terminology used in this specific curriculum.",
+          "1": "Oral inspiration usually refers to the divine guidance of spoken traditions before they were written down.",
+          "2": "Verbal inspiration maintains that the specific words themselves were chosen or overseen by God, rather than being left to the author's choice.",
+          "3": "Thought inspiration is the view that God provided the underlying ideas or messages, while allowing the human authors to use their own language and style to express them."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING STATEMENTS IS TRUE REGARDING THE BIBLE?",
@@ -1101,7 +1341,13 @@
           "SOME OF THE OLD TESTAMENT AUTHORS ALSO WROTE SOME NEW TESTAMENT BOOKS",
           "THE NEW TESTAMENT WAS WRITTEN IN HEBREW"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "The Old Testament provides the historical and theological foundation for Christian belief and is considered essential scripture by the church.",
+          "1": "The New Testament relies heavily on the Old Testament for its context, as it fulfills the prophecies, covenants, and laws established in the earlier books.",
+          "2": "The Old and New Testaments were written centuries apart, making it chronologically impossible for the same authors to have written both.",
+          "3": "The New Testament was written in Koine Greek, which was the common language of the Mediterranean world at the time."
+        }
       },
       {
         "prompt": "THE CATEGORY OF DEFINITION THAT SEES RELIGIONS AS A TOOL FOR SPECIFIC FUNCTIONS IN THE SOCIETY IS____",
@@ -1111,7 +1357,13 @@
           "FUNCTIONAL DEFINITION OF RELIGION",
           "DESCRIPTIVE DEFINITION OF RELIGION"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Teleological definitions focus on the ultimate end, purpose, or design of the universe and human existence.",
+          "1": "Prime Mover is a philosophical concept regarding the initial cause of all motion and existence, rather than a sociological definition of religion.",
+          "2": "Functional definitions of religion identify it by the social or psychological role it plays, such as providing social cohesion or emotional comfort.",
+          "3": "Descriptive definitions focus on the observable characteristics and components of religion, such as rituals and specific beliefs, rather than its utility."
+        }
       },
       {
         "prompt": "ACCORDING TO CHRISTIANITY THE SOLUTION TO SIN AND THE PATH TO SALVATION IS BY",
@@ -1121,7 +1373,13 @@
           "PRAY AND FAST OFTEN",
           "ACCEPT THE ATONING SACRIFICE OF JESUS AND HIS LORDSHIP BY FAITH"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Social justice is seen as a fruit of faith and a Christian duty, but it is not the primary means of personal salvation in Christian theology.",
+          "1": "Mainstream Christianity teaches that human deeds alone cannot earn salvation because humanity is inherently fallen; salvation is a gift of grace.",
+          "2": "Prayer and fasting are important spiritual disciplines for growth, but they are not the foundation for the atonement of sin.",
+          "3": "Christianity teaches that salvation is achieved by grace through faith in the death and resurrection of Jesus Christ as the payment for sin."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING STATEMENTS IS FALSE?",
@@ -1131,7 +1389,13 @@
           "JUDAISM IS OLDER THAN CHRISTIANITY",
           "AFRICAN TRADITIONAL RELIGION HAS NO KNOWN FOUNDER"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Islam emerged in the 7th century AD, several hundred years after the establishment of Christianity in the 1st century AD.",
+          "1": "Hinduism is considered the world's oldest living religion with roots in the Vedic period (c. 1500 BCE), while Buddhism emerged later in the 6th century BCE.",
+          "2": "Judaism is the parent religion of Christianity and began thousands of years before the birth of Jesus.",
+          "3": "African Traditional Religion is indigenous and communal, having evolved over millennia within various ethnic groups without a single historical founder."
+        }
       },
       {
         "prompt": "THE SOCIOLOGIST WHO SEES RELIGION AS A SOCIAL CONSTRUCT IS ___________",
@@ -1141,7 +1405,13 @@
           "THOMAS AQUINAS",
           "EMILE DURKHEIM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Karl Marx viewed religion as an ideological tool used by the ruling class to maintain social control rather than a constructive social framework.",
+          "1": "Karl Barth was a neo-orthodox theologian who focused on the transcendence of God and divine revelation rather than sociological construction.",
+          "2": "Thomas Aquinas was a medieval philosopher and theologian who approached religion through natural law and scholastic reasoning.",
+          "3": "Emile Durkheim argued that religion is a social product where the 'sacred' represents the values and collective consciousness of a society."
+        }
       },
       {
         "prompt": "THE BELIEF IN ONE GOD BUT NOT DENYING THE EXISTENCE OF OTHER GODS AND NOT OBJECT TO OTHER CULTURES WORSHIPPING OTHER GODS IS CALLED",
@@ -1151,7 +1421,13 @@
           "MONOTHEISM",
           "HENOTHEISM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "This term appears to be a misspelling and is not a standard theological concept in comparative religion.",
+          "1": "Monolatry is the consistent worship of one god while acknowledging others exist, but it often lacks the broader cultural tolerance described in the question.",
+          "2": "Monotheism is the strict belief that only one God exists and that all other gods are false or non-existent.",
+          "3": "Henotheism is the devotion to a single primary god while accepting the existence of other deities and the validity of others' worship."
+        }
       },
       {
         "prompt": "ACCORDING TO KARL MARX, THE CURE FOR RELIGION IS",
@@ -1161,7 +1437,13 @@
           "SOCIAL/ECONOMIC JUSTICE",
           "DISTRIBUTING OPIUM TO PEOPLE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Marx described the 'sigh of the oppressed creature' as a symptom of suffering, not as a cure for the religious impulse.",
+          "1": "Marx sought the total abolition of the class system rather than the reform of political appointments within a capitalist structure.",
+          "2": "Marx believed that if the material conditions causing suffering were removed through economic justice, religion would naturally disappear as it would no longer be needed.",
+          "3": "Marx used opium as a metaphor for how religion numbs the pain of the working class; he did not suggest distributing actual drugs."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING IS MOST KNOWN WITH THE ONTOLOGICAL ARGUENT IN SUPPORT OF THE EXISTENCE OF GOD?",
@@ -1171,7 +1453,13 @@
           "ST. THOMAS AQUINAS",
           "ST. DARWIN"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "St. Augustine is known for his work on original sin and the city of God, rather than formulating the ontological argument.",
+          "1": "St. Anselm of Canterbury formulated the ontological argument, defining God as 'that than which nothing greater can be conceived' to prove His existence through logic.",
+          "2": "St. Thomas Aquinas rejected the ontological argument and instead proposed the five cosmological and teleological 'ways'.",
+          "3": "Charles Darwin was a naturalist who developed the theory of evolution by natural selection and did not support ontological arguments for deity."
+        }
       },
       {
         "prompt": "WHO PROPOUNDED THE EVOLUTION THEORY?",
@@ -1181,7 +1469,13 @@
           "CHARLES DWAINE",
           "CHARLES DARWIN"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "This is a phonetic misspelling of the name Darwin and does not refer to a historical scientist.",
+          "1": "This is an incorrect variation of the surname Darwin and holds no scientific relevance.",
+          "2": "This is an incorrect name and does not identify the author of the theory of evolution.",
+          "3": "Charles Darwin is the English naturalist who propounded the theory of evolution through natural selection in 'On the Origin of Species'."
+        }
       },
       {
         "prompt": "THE ATTRIBUTE OF GOD THAT DESCRIBES GOD'S UNCHANGING NATURE IS CALLED________",
@@ -1191,7 +1485,13 @@
           "IMORTABILITY",
           "IMMUNEABILITY"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Immutability is the divine attribute stating that God is unchanging in his character, will, and essential being.",
+          "1": "Immortality refers to the quality of living forever or being exempt from death, rather than the lack of change.",
+          "2": "This is a misspelling or non-standard term that does not represent a recognized theological attribute.",
+          "3": "This term is not a theological concept; it appears to be a blend of 'immune' and 'ability'."
+        }
       },
       {
         "prompt": "THE ATTRIBUTE THAT GOD CANNOT DIE IS CALLED",
@@ -1201,7 +1501,13 @@
           "IMORTABILITY",
           "IMMUNEABILITY"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Immutability refers to God's unchanging nature and character, not specifically His inability to die.",
+          "1": "Immortality is the attribute of being deathless or possessing unending life, which in theology applies to God's eternal nature.",
+          "2": "This is a misspelling of immortality and is not a valid theological term.",
+          "3": "This is a non-existent term and does not describe any divine attribute regarding life or death."
+        }
       },
       {
         "prompt": "THE ATTRIBUTE THAT GOD KNOWS EVERYTHING IS CALLED______",
@@ -1221,7 +1527,13 @@
           "INCOURIGIBILITY",
           "INERRANCE"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Omnipotence refers to the attribute of having unlimited power, rather than the inability to make mistakes.",
+          "1": "This is not a recognized theological or philosophical term for divine perfection.",
+          "2": "Incorrigibility refers to a person or behavior that cannot be corrected or reformed, which does not define divine infallibility.",
+          "3": "Inerrancy or inerrance describes the state of being free from error, often used to describe God's nature or the accuracy of scripture."
+        }
       },
       {
         "prompt": "OPEN THEISM BELIEVES THE FOLLOWING EXCEPT",
@@ -1231,7 +1543,13 @@
           "GOD DOES NOT KNOW THE FUTURE BECAUSE THE FUTURE DOES NOT EXIST",
           "GOD KNOWS THE PAST AND PRESENT COMPLETELY"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Open theism is a branch of evangelical theology that affirms the existence of a personal God.",
+          "1": "Open theism rejects the classical view of immutability, arguing instead that God is 'open' to being affected by human actions and prayers.",
+          "2": "This is a core tenet of Open theism, suggesting that because humans have free will, the future is not yet settled for God to know it exhaustively.",
+          "3": "Open theists believe God has perfect and complete knowledge of everything that has happened and is currently happening."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING BEST DESCRIBES GOD�S ATTITUDE TO HUMANITY",
@@ -1241,7 +1559,13 @@
           "GOD LOVES EVERYONE ALTHOUGH WILL DESTROY THOSE WHO REFUSE HIS PLAN OF SALVATION",
           "GOD IS INDIFFERENT TO THE BEHAVIOURS OF HUMANS BECAUSE THEY ARE NATURALLY SINFUL"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "This suggests conditional love, which contradicts the theological premise of unconditional grace found in many religious traditions.",
+          "1": "This describes antinomianism, which is generally rejected as it suggests God's love precludes moral judgment or discipline.",
+          "2": "This reflects a common theological synthesis where God's universal love is offered to all, yet human rejection of that love leads to judgment.",
+          "3": "Indifference contradicts the concept of a personal or providential God who cares for and interacts with His creation."
+        }
       },
       {
         "prompt": "RELIGION IS BEST APPRECIATED IN THE SOCIETY WHEN",
@@ -1251,7 +1575,13 @@
           "WHEN PEOPLE�S LIVES AND THE SOCIETY ARE POSITIVELY TRANSFORMED",
           "WHEN EVERY CITIZEN IS ABLE TO KNOW THE DOCTRINES OF THEIR RELIGIONS"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "While prayer is a religious practice, external rituals alone do not necessarily demonstrate the value of religion to the wider society.",
+          "1": "The construction of physical structures is a secondary ritualistic or economic activity that does not inherently improve social welfare.",
+          "2": "The social-functional value of religion is best realized when it leads to moral improvement and the positive development of the community.",
+          "3": "Mere intellectual knowledge of doctrine does not guarantee that religion is serving a beneficial role in the public sphere."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING STATEMENTS BEST DESCRIBES THE EFFECT OF GLOBALIZATION AND INDUSTRIALIZATION?",
@@ -1261,7 +1591,13 @@
           "THERE IS LESS RELIGIOUS AND POLITICAL TENSION",
           "THERE NO MORE INTER-RACIAL TENSIONS"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Globalization and industrialization facilitate the movement of people and information, leading to increased interaction between diverse faiths and cultures.",
+          "1": "Global connectivity actually increases awareness of diversity through media, travel, and migration.",
+          "2": "Increased contact between diverse groups often leads to more religious and political friction, not less.",
+          "3": "Tensions between different races and ethnicities persist and are sometimes exacerbated by the rapid changes brought by globalization."
+        }
       },
       {
         "prompt": "THE SCRIPTURE OF HINDUISM IS CALLED",
@@ -1271,7 +1607,13 @@
           "QUR'AN",
           "NABIM"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The Vedas are the oldest and most authoritative scriptures of Hinduism, written in Sanskrit.",
+          "1": "The Torah is the primary scripture of Judaism, comprising the first five books of the Hebrew Bible.",
+          "2": "The Qur'an is the central religious text of Islam, believed by Muslims to be a revelation from God.",
+          "3": "Nevi'im (often transliterated as Nabim) is the second main division of the Hebrew Bible, representing the Prophets."
+        }
       },
       {
         "prompt": "PROPHET MOHAMMED IS WAS BORN AND GREW UP IN",
@@ -1281,7 +1623,13 @@
           "MEDINA",
           "QATAR"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "While the Prophet traveled to Syria for trade in his youth, he was not born or raised there.",
+          "1": "Prophet Mohammed was born in Mecca around 570 CE and spent his early life and initial years of prophethood there.",
+          "2": "Medina is the city where the Prophet migrated during the Hijra and established the first Islamic state, but it was not his birthplace.",
+          "3": "Qatar is a country in the Arabian Peninsula that is not the historical site of the Prophet's birth or upbringing."
+        }
       },
       {
         "prompt": "WHICH OF THE FLLOWING STATEMENTS IS TRUE OF ISLAM'S DEVELOPMENT?",
@@ -1291,7 +1639,13 @@
           "MEDINA IS THE BIRTH PLACE OF PROPHET MOHAMMED AND ISLAM",
           "PROPHET MOHAMMED WAS 40 YEARS OLD WHEN HE BEGAN TO RECEIVE MESSAGES ABOUT ISLAM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Islam faced significant persecution and opposition from the Quraish tribe in Mecca during its early years.",
+          "1": "Aminah was the mother of Prophet Mohammed; his first wife was a wealthy widow named Khadijah.",
+          "2": "Mecca, not Medina, is the birthplace of Prophet Mohammed and the location of the first revelations.",
+          "3": "According to Islamic tradition, Prophet Mohammed was 40 years old when he received the first revelation from the Angel Gabriel in the Cave of Hira."
+        }
       },
       {
         "prompt": "THE FOUNDER OF BUDDHISM CAME TO CONCLUSION THAT THE PATH TO SALVATION IS",
@@ -1301,7 +1655,13 @@
           "MEDITATION",
           "SACRIFICE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Siddhartha Gautama practiced extreme asceticism for years but eventually rejected it as a path to enlightenment, favoring the Middle Way.",
+          "1": "This is a core tenet of Christianity, not Buddhism, which does not focus on a personal savior figure for salvation.",
+          "2": "The Buddha achieved enlightenment through deep meditation under the Bodhi tree, identifying it as the primary tool for attaining Nirvana.",
+          "3": "The Buddha rejected the Vedic practice of animal sacrifice, viewing it as harmful and unnecessary for spiritual liberation."
+        }
       },
       {
         "prompt": "WHICH OF THE FOLLOWING IS THE ODD ONE?",
@@ -1311,7 +1671,13 @@
           "OBSERVE PRAYERS 5 TIME DAILY",
           "OBSERVE THE FEAST OF FEAST OF TABERNACLES"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Fasting during the holy month of Ramadan is Sawm, one of the Five Pillars of Islam.",
+          "1": "Almsgiving, or Zakat, is the mandatory giving of a portion of one's wealth to the poor and is one of the Five Pillars of Islam.",
+          "2": "Performing the five daily prayers, or Salat, is a fundamental requirement and one of the Five Pillars of Islam.",
+          "3": "The Feast of Tabernacles (Sukkot) is a Jewish holiday and is not associated with the pillars or practices of Islam."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING BELIEFS ARE SHARED BY AFRICAN TRADITIONAL RELIGION, HINDUISM AND BUDDHISM",
@@ -1321,7 +1687,13 @@
           "HELL, THE ETERNAL FIRE OF DAMNATION",
           "REINCARNATION"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "While sacrifice exists in various forms, it is not considered the primary 'path to salvation' in Buddhism.",
+          "1": "Ma’at is a concept of truth, balance, and justice specific to ancient Egyptian religion.",
+          "2": "The concept of an eternal fire of damnation is a hallmark of Abrahamic faiths, whereas Hinduism and Buddhism view 'hells' as temporary states.",
+          "3": "Reincarnation, the cycle of birth and rebirth, is a foundational belief in Hinduism and Buddhism and is also widely held in African Traditional Religion."
+        }
       },
       {
         "prompt": "WHAT CONCEPT IS COMMON TO JUDAISM, ISLAM AND CHRISTIANITY IN THE FOLLOWING?",
@@ -1331,7 +1703,13 @@
           "GOD WAS NOT BEGOTTEN AND BEGETS NO ONE",
           "INCARNATION OF GOD"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "While Islam and Christianity recognize Jesus as a prophet/messenger, Judaism does not accept him as a prophet.",
+          "1": "Judaism, Christianity, and Islam are all Abrahamic religions defined by their belief in a single, unique God.",
+          "2": "The doctrine that God 'begets not, nor is he begotten' is a specific Islamic teaching (Surah Al-Ikhlas) that directly contradicts the Christian belief in the Son of God.",
+          "3": "The Incarnation is the specifically Christian belief that God became flesh in Jesus Christ; this is rejected by both Judaism and Islam."
+        }
       },
       {
         "prompt": "THE SCRIPTURE OF JUDAISM HAS HOW MANY BASIC DIVISIONS?",
@@ -1341,7 +1719,13 @@
           "3",
           "4"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "The Tanakh consists of more than one section to encompass the Law, the Prophets, and the Writings.",
+          "1": "While the Bible is often divided into Old and New Testaments in Christianity, the Hebrew Bible (Tanakh) is categorized into three parts.",
+          "2": "The Hebrew scripture, the Tanakh, is divided into three sections: Torah (Law), Nevi'im (Prophets), and Ketuvim (Writings).",
+          "3": "The structure of the Hebrew Bible is traditionally tripartite, not divided into four basic sections."
+        }
       },
       {
         "prompt": "THE NAMES OF THE DIVISIONS OF JUDAISM SCRIPTURE IS/ARE:",
@@ -1351,7 +1735,13 @@
           "TORAH, THE PROPHETS AND THE HOLY WRITINGS",
           "THE OLD AND THE NEW TESTAMENT"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "The Vedas are Hindu scriptures, and the Gemarah and Mishnah are parts of the Talmud, not the primary divisions of the Tanakh.",
+          "1": "The Tripitaka is Buddhist, the Vedas are Hindu, and the Qur'an is Islamic; they are not divisions of Jewish scripture.",
+          "2": "The Tanakh is an acronym for its three divisions: Torah (the Law), Nevi'im (the Prophets), and Ketuvim (the Holy Writings).",
+          "3": "The Old and New Testaments are the divisions of the Christian Bible; Judaism does not recognize the New Testament as scripture."
+        }
       },
       {
         "prompt": "JESUS CHRIST WAS BORN AROUND",
@@ -1371,7 +1761,13 @@
           "STONE AGE",
           "AGE OF ENLIGHTMENT"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "The term 'Dark Ages' is a traditional, though now debated, name used to describe the Medieval period, particularly its early centuries.",
+          "1": "The 'Rebirth' refers to the Renaissance, the cultural movement that followed the Medieval period.",
+          "2": "The Stone Age refers to the prehistoric period characterized by the use of stone tools, thousands of years before the Medieval era.",
+          "3": "The Age of Enlightenment was an intellectual movement of the 17th and 18th centuries, occurring long after the Medieval period."
+        }
       },
       {
         "prompt": "HINDUISM ORIGINATED IN WHAT COUNTRY?",
@@ -1381,7 +1777,13 @@
           "PAKISTAN",
           "INDIA"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Nigeria is known for various indigenous religions, but it is not the geographical origin of Hinduism.",
+          "1": "China is the place of origin for Taoism and Confucianism, but not Hinduism.",
+          "2": "While the Indus Valley civilization occupied parts of modern-day Pakistan, the development and center of Hinduism are historically tied to India.",
+          "3": "Hinduism originated in India through the synthesis of Vedic traditions and local Indian cultures over several millennia."
+        }
       },
       {
         "prompt": "GOD'S LOVE IS BEST DESCRIBED IN THE BIBLE AS:",
@@ -1391,7 +1793,13 @@
           "PHILLIA",
           "AGAPE"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Eros refers to passionate or romantic love, which is not the term used in the Bible for God's love.",
+          "1": "Storge refers to natural affection, such as the bond between family members.",
+          "2": "Philia describes the love between friends or equals.",
+          "3": "Agape is the Greek word used throughout the New Testament to describe God's unconditional, sacrificial, and divine love for humanity."
+        }
       },
       {
         "prompt": "THE ATTITUDES OF MILLENNIALS TO RELIGION IS BEST DESCRIBED AS",
@@ -1401,7 +1809,13 @@
           "ABSOLUTELY UNSPIRITIUAL",
           "LESS RELIGIOUS COMPARED TO MODERNISM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "While some millennials are religious, demographic data generally shows a decline in traditional religious fervor in this group.",
+          "1": "Millennials are often characterized by higher levels of tolerance and inclusivity regarding different belief systems.",
+          "2": "Many millennials describe themselves as 'spiritual but not religious,' so claiming they are 'absolutely unspiritual' is inaccurate.",
+          "3": "Sociological studies indicate that millennials are less likely to participate in organized religion compared to previous generations from the modern era."
+        }
       },
       {
         "prompt": "THE PRINTING PRESS WAS INVENTED DURING WHCIH CULTURAL MOVEMENT?",
@@ -1411,7 +1825,13 @@
           "AGE OF REASON",
           "MODERNISM"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "The Dark Ages preceded the invention of the movable type printing press by several centuries.",
+          "1": "The printing press was invented by Johannes Gutenberg around 1440 during the Renaissance, also known as the period of 'Rebirth'.",
+          "2": "The Age of Reason occurred in the 17th and 18th centuries, long after the printing press had already transformed Europe.",
+          "3": "Modernism is a much later cultural movement beginning in the late 19th century."
+        }
       },
       {
         "prompt": "THE DESCRIPTION OF GOD IN TERMS SIMILAR TO HUMAN FORM IS CALLED_____",
@@ -1421,7 +1841,13 @@
           "ANTHROPOMORPHISM",
           "HUMNISM"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Anthropology is the scientific study of human beings, their biology, and their cultures.",
+          "1": "Theocentrism is a philosophical or religious perspective that places God as the central focus of all existence.",
+          "2": "Anthropomorphism is the attribution of human characteristics, emotions, or physical forms to non-human entities like God.",
+          "3": "Humanism is a philosophy that emphasizes human reason, ethics, and social justice over divine or supernatural matters."
+        }
       },
       {
         "prompt": "HEJIRAH IN ISLAM HISTORICALLY TOOK PLACE IN WHICH YEAR?",
@@ -1431,7 +1857,13 @@
           "622 CE",
           "662 CE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "571 CE is the year traditionally associated with the birth of the Prophet Muhammad.",
+          "1": "622 BCE is thousands of years before the historical emergence of Islam.",
+          "2": "The Hejirah, the migration of Muhammad and his followers from Mecca to Medina, took place in 622 CE.",
+          "3": "662 CE is a date that falls during the Umayyad Caliphate, decades after the actual migration occurred."
+        }
       },
       {
         "prompt": "_______________ ARE STORIES TOLD AND BELIEVED AS TRUE BY A CULTURE TO EXPLAIN THE WORLD AND ITS MYSTERIES",
@@ -1441,7 +1873,13 @@
           "MYTHS",
           "MYSTERY"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Mythology is the collective study or body of myths, not a single story; additionally, the term is misspelled here.",
+          "1": "Methodology refers to the systematic study of methods used in a particular field of research.",
+          "2": "Myths are traditional narratives that cultures use to explain the origins of the world, natural phenomena, and spiritual truths.",
+          "3": "A mystery is something that remains unknown, unexplained, or secret."
+        }
       },
       {
         "prompt": "__________ DEFINED RELIGION AS A MEANS BY WHICH GOD AS SPIRIT AND MAN'S ESSENTIAL SELF COMMUNICATE",
@@ -1451,7 +1889,13 @@
           "AFRED WHITEHEAD",
           "BOLAJI IDOWU"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "This name is not associated with the provided theological definition of religion.",
+          "1": "This is not a recognized author or scholar linked to this specific definition.",
+          "2": "Alfred North Whitehead defined religion as 'what the individual does with his own solitariness'.",
+          "3": "Bolaji Idowu was a prominent Nigerian theologian who defined religion as a means of communication between God as Spirit and man's essential self."
+        }
       },
       {
         "prompt": "_________ DEFINED RELIGION AS WHAT AN INDIVIDUAL DOES WITH HIS SOLITARINESS",
@@ -1461,7 +1905,13 @@
           "ALFRED WHITEHEAD",
           "ARISTOTLE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "This appears to be a humorous distractor name and is not associated with any formal definition of religion.",
+          "1": "This is likely a name used as a distractor and does not represent a recognized figure in the philosophy of religion.",
+          "2": "Alfred North Whitehead, a mathematician and philosopher, famously stated that 'religion is what the individual does with his own solitariness.'",
+          "3": "Aristotle focused on religion in the context of the 'Prime Mover' and social virtue, rather than defining it through individual solitariness."
+        }
       },
       {
         "prompt": "ACCORDING TO ___________, RELIGION IS THE FEELINGS OF ABSOLUTE DEPENDENCE",
@@ -1481,7 +1931,13 @@
           "FORMAL AND INFORMAL",
           "FUNCTIONAL AND SUBSTANTIVE"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "These are not standard academic terms used to categorize the various definitions of religion.",
+          "1": "While 'functional' is a category, 'subtractive' is not a recognized classification in religious studies.",
+          "2": "While religion has formal and informal aspects, these are not the broad categories used to group formal definitions.",
+          "3": "Scholars typically classify definitions as functional (what religion does for people) or substantive (what religion essentially is)."
+        }
       },
       {
         "prompt": "RELIGION ACCORDING TO _________ IS THE SIGH OF THE OPPRESSED CREATURES",
@@ -1491,7 +1947,13 @@
           "EMILE DURKHEIM",
           "CARL MAXIMUM"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Karl Marx used this phrase to describe religion as a coping mechanism for the hardships of the proletariat under capitalism.",
+          "1": "Karl Barth was a neo-orthodox theologian who viewed religion as a human attempt to reach God, but did not use the 'sigh of the oppressed' phrase.",
+          "2": "Emile Durkheim defined religion in sociological terms as a unified system of beliefs and practices relative to sacred things.",
+          "3": "This appears to be a phonetic distractor name based on Karl Marx."
+        }
       },
       {
         "prompt": "THE RELIGIOUS ARGUMENT IN SUPPORT OF THE EXISTENCE OF GOD WAS PROPOUNDED BY ________",
@@ -1501,7 +1963,13 @@
           "ST. AUGUSTINE",
           "PASTOR OLUGBENGA EFUNTADE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "St. Paul's writings focus on theology and faith rather than philosophical proofs or specific 'religious arguments' for God's existence.",
+          "1": "This is likely a distractor name, potentially confusing St. Augustine with Augustus Caesar.",
+          "2": "St. Augustine of Hippo provided early philosophical reflections on God's existence, including the argument from the existence of eternal truths.",
+          "3": "This name appears to be a local distractor and is not an established figure in historical philosophy or theology."
+        }
       },
       {
         "prompt": "COSMOLOGICAL ARGUMENT IN SUPPORT OF THE EXISTENCE OF GOD WAS GIVEN BY _________",
@@ -1511,7 +1979,13 @@
           "TOMAS AQUINAS",
           "THOMAS AQUINAS"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "This is a misspelled distractor name and not the correct name of the medieval philosopher.",
+          "1": "This is a wordplay distractor and not the name of a philosopher.",
+          "2": "This is a variant spelling of the philosopher's name, but it is less conventional than the standard English spelling.",
+          "3": "Thomas Aquinas famously formulated the 'Five Ways' (Quinque viae), which are the classic expressions of the Cosmological argument."
+        }
       },
       {
         "prompt": "ANOTHER NAME FOR COSMOLOGICAL ARGUMENT IS ___________",
@@ -1521,7 +1995,13 @@
           "ARGUMENT OF CAUSE",
           "ARGUMENT OFCOURSE"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "While the name relates to the cosmos, 'Cosmos Argument' is not a standard formal name for this proof.",
+          "1": "The argument seeks an uncaused cause, but 'Uncaused Argument' is not its standard academic title.",
+          "2": "The Cosmological argument is often called the 'Argument from Causality' because it asserts that every effect must have an initial cause.",
+          "3": "This is a play on the phrase 'of course' and has no relevance to philosophical discourse."
+        }
       },
       {
         "prompt": "COSMOLOGICAL ARGUMENT EMANATED FROM THE ADOPTION OF ARISTOTLE'S PHILOSOPHY OF THE ____________",
@@ -1531,7 +2011,13 @@
           "PRIME MOVER",
           "ONTOLOGICAL ARGUMENT"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Process philosophy is a modern movement associated with Alfred North Whitehead, not the ancient philosophy of Aristotle.",
+          "1": "Primary beliefs are a general concept in epistemology and do not describe Aristotle's specific cosmological foundation.",
+          "2": "Aristotle's concept of the 'Unmoved Mover' or 'Prime Mover' served as the logical basis for later Cosmological arguments.",
+          "3": "The Ontological argument is a different type of proof based on the definition of God, rather than on external observation of motion or cause."
+        }
       },
       {
         "prompt": "IN DEFENCE TO OBJECTIONS TO COSMOLOGICAL ARGUMENT, GOD IS SAID TO BE THE ONLY ___",
@@ -1541,7 +2027,13 @@
           "ON COURSE CAUSE",
           "UNCAUSED CAUSE"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "This is a nonsensical phrase used as a distractor and has no place in the logical structure of the argument.",
+          "1": "A 'caused cause' would imply an infinite regress, which the Cosmological argument specifically tries to avoid.",
+          "2": "This is a phonetic distractor that does not reflect any philosophical concept.",
+          "3": "The Cosmological argument concludes that there must be an 'Uncaused Cause' (God) that started the chain of causality without being caused itself."
+        }
       },
       {
         "prompt": "DURING THE RENAISSANCE, THERE WAS A SHIFT FROM",
@@ -1551,7 +2043,13 @@
           "PHYSICS TO CHEMISTRY",
           "EUROCENTRICISM TO AFROCENTRICISM"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "The Renaissance was characterized by shifts in philosophy and art, not a shift between these two specific social sciences.",
+          "1": "The Renaissance marked a transition from a God-centered (theocentric) worldview to one centered on human potential and achievement (anthropocentric).",
+          "2": "While scientific thought advanced, the defining intellectual shift of the Renaissance was not a move from physics to chemistry.",
+          "3": "The Renaissance was primarily a European movement and did not involve a shift toward Afrocentrism."
+        }
       },
       {
         "prompt": "THE BRANCH OF PHILOSOPHY THAT DEALS WITH HOW HUMANS KNOW TRUTH AND ACQUIRE KNOWLEDGE IS _______",
@@ -1561,7 +2059,13 @@
           "METAPHYSICS",
           "EPISTEMOLOGY"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Ethics is the branch of philosophy that deals with moral principles, right and wrong, and human conduct.",
+          "1": "Information science is a modern technical field, not one of the traditional branches of philosophy.",
+          "2": "Metaphysics deals with the fundamental nature of reality and existence, rather than the process of knowing truth.",
+          "3": "Epistemology is the specific branch of philosophy dedicated to the study of knowledge, its nature, origins, and limitations."
+        }
       },
       {
         "prompt": "THE SPIRITUAL LEADER OR HEAD OF AN ORACLE CULT IN THE AFRICAN INDIGENOUS RELIGION IS REFERRED TO AS A",
@@ -1571,7 +2075,13 @@
           "PRIEST",
           "OCCULTIST"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Pastor is a term primarily used in Christian denominations to refer to an ordained leader of a congregation.",
+          "1": "Bishop is a high-ranking member of the Christian clergy who usually oversees a diocese.",
+          "2": "Priest is the general designation for an individual authorized to perform the sacred rituals of a religion, including acting as a mediator in African Indigenous Religion.",
+          "3": "Occultist refers to a practitioner of supernatural or magical arts and does not serve as a formal title for a religious head in traditional African contexts."
+        }
       },
       {
         "prompt": "THE RITE OF POURING DRINK OFFERING IN ORDER TO APPEASE OR INVOKE ACTIONS OF SPIRITS IN AFRICAN TRADITIONAL RELIGION IS CALLED _____",
@@ -1581,7 +2091,13 @@
           "LIBATION",
           "LIBERATION"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Ritual is a broad term for any sequence of activities involving gestures, words, and objects performed in a sequestered place.",
+          "1": "Sacrifice refers to the act of offering food, objects, or the lives of animals to a higher power as an act of propitiation or worship.",
+          "2": "Libation is the specific ritual act of pouring a liquid, such as water or wine, as an offering to a deity or spirit.",
+          "3": "Liberation is the act of setting someone free from imprisonment, slavery, or oppression and is not a religious offering of drink."
+        }
       },
       {
         "prompt": "THE HIGHEST GOOD TO THE GREATEST NUMBER IS A PRINCIPLE IN WHICH OF THE FOLLOWING ETHICAL THEORIES?",
@@ -1591,7 +2107,13 @@
           "DIVINE COMMAND ETHICS",
           "SITUATIONISM"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Hedonism is a school of thought that argues that pleasure is the primary or most important intrinsic good.",
+          "1": "Utilitarianism is a normative ethical theory that determines right from wrong by focusing on outcomes, specifically aiming for the greatest happiness for the greatest number.",
+          "2": "Divine Command Ethics posits that an action's status as morally good is equivalent to whether it is commanded by God.",
+          "3": "Situationism, or situational ethics, argues that moral decision-making should be based upon the specific context of a situation rather than fixed laws."
+        }
       },
       {
         "prompt": "THE WORD GOSPEL LITERALLY MEANS:",
@@ -1601,7 +2123,13 @@
           "GOOD NEWS",
           "CHRISTIAN MUSIC"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Preaching is the delivery of a religious address or discourse to an assembled group of people.",
+          "1": "A sermon is a specific oration or lecture by a member of a religious institution, usually based on a scriptural passage.",
+          "2": "The word gospel is derived from the Old English 'god-spel', which translates the Greek 'euangelion', literally meaning 'good news'.",
+          "3": "Christian music is a genre of music written to express either personal or communal belief regarding Christian life and faith."
+        }
       },
       {
         "prompt": "THE SCRIPTURE OF ISLAM IS",
@@ -1611,7 +2139,13 @@
           "QUA�RAN",
           "QUR�AN"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Quran is a standard English spelling, but it lacks the punctuation used to represent the specific Arabic glottal stop.",
+          "1": "This option appears to be a typographical error resulting from incorrect character encoding.",
+          "2": "This option appears to be a typographical error and does not match standard transliteration conventions for the Islamic scripture.",
+          "3": "Qur'an is the transliterated spelling that uses an apostrophe to represent the 'hamza', or glottal stop, found in the original Arabic name of the scripture."
+        }
       },
       {
         "prompt": "���. IS THE ETHICS THAT DETERMINES THE RIGHT THING TO DO BY THE EXPECTED CONSEQUENCE OF THE ACTION",
@@ -1621,7 +2155,13 @@
           "CONSEQUENTIALISM",
           "HEDONISM"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Situational ethics suggests that the morality of an action is determined by its specific context, often motivated by love, rather than just consequences.",
+          "1": "Utilitarianism is a specific branch of consequentialism that focuses on maximizing overall utility or happiness.",
+          "2": "Consequentialism is the class of normative ethical theories holding that the consequences of one's conduct are the ultimate basis for any judgment about the rightness or wrongness of that conduct.",
+          "3": "Hedonism is an ethical theory that focuses on the pursuit of pleasure as the highest good, rather than a broad focus on all consequences."
+        }
       },
       {
         "prompt": "RELIGION USUALLY DERIVE ITS SENSE OF MORALITY ON ________",
@@ -1631,7 +2171,13 @@
           "ETHICS REVELATION",
           "CHRISTIAN REVELATION"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Divine Command Ethics is the view that morality is dependent upon God and that moral obligation consists in obedience to God's commands.",
+          "1": "Moral revelation refers to the disclosure of moral truths by a divine source, but it is not the name of the ethical theory described.",
+          "2": "Ethics revelation is not a standard term in ethical philosophy or religious studies.",
+          "3": "Christian revelation refers specifically to the truths revealed by God through Jesus Christ and the Bible, rather than a general ethical framework."
+        }
       },
       {
         "prompt": "__________ JUDGES THE RIGHT THING TO DO BY WHAT GIVES MAXIMUM PLEASURE",
@@ -1641,7 +2187,13 @@
           "UTILITARIANISM",
           "HEDONISM"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Situationism argues that the right action is the most loving one given the specific circumstances of a case.",
+          "1": "Totalitarianism is a political system where the state recognizes no limits to its authority and strives to regulate every aspect of public and private life.",
+          "2": "Utilitarianism focuses on the greatest good for the greatest number, which may require sacrificing individual pleasure.",
+          "3": "Hedonism is the ethical theory that pleasure (in the sense of the satisfaction of desires) is the highest good and proper aim of human life."
+        }
       },
       {
         "prompt": "ONE OF THE FOLLOWING IS NOT A REASON WHY SOME PEOPLE DO NOT BELIEVE IN GOD",
@@ -1651,7 +2203,13 @@
           "SCIENCE HAS NOT PROVEN GOD'S EXISTENCE",
           "TELEOLOGICAL ARGUMENT"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "The existence of natural disasters is often used in the 'argument from evil' to justify atheism or the lack of belief in a benevolent God.",
+          "1": "Personal suffering and loss frequently lead individuals to question or reject the existence of a deity.",
+          "2": "The lack of empirical or scientific evidence is a primary logical foundation for atheism and agnosticism.",
+          "3": "The teleological argument, or argument from design, is an argument for the existence of God based on perceived evidence of deliberate design in the natural world."
+        }
       }
     ]
   },
@@ -1675,7 +2233,13 @@
           "Not communicating at all",
           "Using your own language"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "A translator converts one language to another, directly removing the linguistic barrier between parties who do not share a common tongue.",
+          "1": "Writing a letter merely changes the medium of communication and does not solve the underlying issue if the recipient does not understand the language used.",
+          "2": "Avoiding communication entirely does not overcome the barrier; it simply prevents the transmission of information.",
+          "3": "Using your own language when the other party does not understand it reinforces the communication barrier rather than overcoming it."
+        }
       },
       {
         "prompt": "2. Which of the following is NOT a communication barrier?",
@@ -1685,7 +2249,13 @@
           "Financial barrier",
           "Organisational barrier"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Linguistic barriers are obstacles to communication caused by differences in language, dialect, or technical terminology.",
+          "1": "Interpersonal barriers are traits or psychological factors within individuals, such as bias or poor listening, that hinder effective communication.",
+          "2": "Financial barriers relate to the cost of communication tools, but in standard communication theory, they are not categorized as a fundamental barrier to the act of communication itself.",
+          "3": "Organisational barriers refer to structural or procedural issues within a company or group that prevent information from flowing correctly."
+        }
       },
       {
         "prompt": "3. Straight body posture shows what?",
@@ -1695,7 +2265,13 @@
           "Confidence",
           "Humility"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "While pride can involve an upright posture, it is typically associated with additional non-verbal cues like a tilted head or dismissive expressions.",
+          "1": "Professionalism is a set of behaviors and skills; while good posture is a part of it, posture alone does not define professionalism.",
+          "2": "A straight and upright body posture is a universal non-verbal signal of self-assurance, alertness, and confidence.",
+          "3": "Humility is often conveyed through more closed or lowered body language, such as slightly rounded shoulders or downward-leaning posture."
+        }
       },
       {
         "prompt": "4. Which of the following is a positive facial expression?",
@@ -1715,7 +2291,13 @@
           "Jargons",
           "Simple"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Acronyms should be avoided unless they are universally known or previously defined, as they can exclude or confuse the receiver.",
+          "1": "Technical language is appropriate only for specialized audiences and often acts as a barrier in general communication.",
+          "2": "Jargon refers to specialized terminology that is difficult for outsiders to understand, leading to frequent misinterpretations.",
+          "3": "Simple words ensure that the message is clear, accessible, and easily understood by the widest possible audience."
+        }
       },
       {
         "prompt": "6. Sending a letter is which type of communication?",
@@ -1725,7 +2307,13 @@
           "Speaking",
           "Reading"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Listening is the process of receiving and interpreting oral or audio information rather than producing a physical document.",
+          "1": "Sending a letter involves encoding a message into text, which is the defining characteristic of written communication.",
+          "2": "Speaking is a form of oral communication where messages are transmitted through vocal sounds.",
+          "3": "Reading is the act of decoding and interpreting written information that has already been sent."
+        }
       },
       {
         "prompt": "7. Which of the following is not an element of the communication cycle?",
@@ -1735,7 +2323,13 @@
           "Time",
           "Sender"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "The channel is the medium or pathway, such as air or a digital network, used to transmit the message from sender to receiver.",
+          "1": "The receiver is the essential component who decodes and interprets the message sent by the source.",
+          "2": "While time affects the context and delivery of a message, it is not a standard structural component of the communication cycle model.",
+          "3": "The sender is the primary element who initiates the communication by encoding an idea into a message."
+        }
       },
       {
         "prompt": "8. Written communication can be classified in which type of communication?",
@@ -1745,7 +2339,13 @@
           "Visual",
           "None of these"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Non-verbal communication refers to messages sent without words, such as body language, gestures, and facial expressions.",
+          "1": "Verbal communication encompasses any message that uses words, including both spoken language and written text.",
+          "2": "Visual communication relies on images, diagrams, or symbols to convey meaning, which is distinct from using alphanumeric text.",
+          "3": "This is incorrect because written communication is a widely recognized category of verbal communication."
+        }
       },
       {
         "prompt": "9. ……………………. is the exchange of messages in the communication cycle.",
@@ -1765,7 +2365,13 @@
           "speak",
           "all of these"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Reading is a critical receptive skill used to decode and understand written information.",
+          "1": "Writing is a productive skill required to encode thoughts into a permanent textual format for others to consume.",
+          "2": "Speaking is a productive oral skill used to transmit messages verbally in real-time interactions.",
+          "3": "Effective communication requires a combination of reading, writing, speaking, and listening to ensure messages are both sent and received accurately."
+        }
       },
       {
         "prompt": "11. Which of the following is an example of negative feedback?",
@@ -1775,7 +2381,13 @@
           "Your Dance skill is not really good. You have to practise more.",
           "None of the above"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "This is a brief piece of constructive feedback that encourages improvement without being explicitly critical of existing skill.",
+          "1": "This is an example of sandwich feedback, combining a positive observation with a suggestion for further improvement.",
+          "2": "This is considered negative feedback because it focuses primarily on the lack of skill and defines the current state as 'not good'.",
+          "3": "This is incorrect because the previous option provides a clear example of feedback that focuses on deficiencies."
+        }
       },
       {
         "prompt": "12. …………. is not a communication barrier?",
@@ -1795,7 +2407,13 @@
           "receiver",
           "programming"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "The sender is the initiator who creates and encodes the message to start the cycle.",
+          "1": "The message is the core information or data being moved from one person to another in the cycle.",
+          "2": "The receiver is the person who decodes and processes the message, completing the basic path of communication.",
+          "3": "Programming is a technical process related to computer software development and is not a part of human communication models."
+        }
       },
       {
         "prompt": "14. Which of the following is quick and clear method of communication",
@@ -1805,7 +2423,13 @@
           "face-to-face informal communication",
           "business meetings"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "E-mail is clear but can suffer from delays in response time and lacks the immediate tone and body language of speaking.",
+          "1": "Notices and posters are one-way methods that provide information but do not allow for the quick two-way clarification found in dialogue.",
+          "2": "Face-to-face communication is the fastest way to get clarity because it provides instant feedback and allows for non-verbal cues.",
+          "3": "Business meetings can be clear, but they are often time-consuming to organize and execute compared to a quick informal chat."
+        }
       },
       {
         "prompt": "15. Which method is good for taking leave in the office.",
@@ -1815,7 +2439,13 @@
           "e-mail",
           "business meetings"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Websites are typically used for public information or general company updates rather than private, individual employee requests.",
+          "1": "Notices and posters are public announcements and are inappropriate for handling personal administrative matters like a leave of absence.",
+          "2": "E-mail is the standard professional method for requesting leave because it provides a formal, dated record for HR and management.",
+          "3": "Business meetings are intended for collaborative work and strategy, making them an inefficient venue for simple individual leave requests."
+        }
       },
       {
         "prompt": "16. The word Commūnicāre means ______ in Latin.",
@@ -1825,7 +2455,13 @@
           "to present",
           "to sacrifice"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "To deliver implies the act of transporting or handing over a message, which is a component of transmission but not the root Latin definition.",
+          "1": "The Latin verb 'communicare' literally means 'to share' or 'to make common,' reflecting the goal of creating shared understanding.",
+          "2": "To present refers to the act of showing or offering something for inspection, which does not capture the etymological root of communal sharing.",
+          "3": "To sacrifice refers to a ritual offering or giving up something of value, which is etymologically unrelated to the word communication."
+        }
       },
       {
         "prompt": "17. To understand the message properly the receiver need to ____________ the message properly.",
@@ -1835,7 +2471,13 @@
           "listen",
           "ignore"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Transmission is the sender's act of sending a message through a channel, not the receiver's process of internalizing it.",
+          "1": "Throwing is a physical action that does not describe the cognitive or sensory processing required for communication.",
+          "2": "Listening is an active sensory and cognitive process that allows a receiver to accurately perceive and interpret the sender's message.",
+          "3": "Ignoring a message is a failure to engage with the communication process, making understanding impossible."
+        }
       },
       {
         "prompt": "18. Keeping shoulders straight right and body relaxed is an example of:",
@@ -1845,7 +2487,13 @@
           "Gesture",
           "Eye contact"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Facial expressions involve movements of the facial muscles to convey emotion, rather than the alignment of the torso and limbs.",
+          "1": "Posture refers to the specific carriage and position of the body, which communicates attitudes like confidence or attentiveness.",
+          "2": "Gestures are specific movements of the hands, arms, or head used to emphasize a point, distinct from the overall body stance.",
+          "3": "Eye contact is a specific visual interaction between individuals and does not describe the physical arrangement of the shoulders or body."
+        }
       },
       {
         "prompt": "19. Aural communication is based on ………..",
@@ -1855,7 +2503,13 @@
           "Facial expressions",
           "Listening and Hearing"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Body language is a visual form of non-verbal communication that does not rely on the auditory (aural) system.",
+          "1": "While tone of voice is part of the auditory signal, 'aural' broadly encompasses the entire sensory reception of sound.",
+          "2": "Facial expressions are visual cues observed by the eyes and are not part of the aural communication channel.",
+          "3": "Aural communication is centered on the sense of hearing and the cognitive process of listening to sound-based messages."
+        }
       },
       {
         "prompt": "20. Visual communication are dependent on what factors?",
@@ -1865,7 +2519,13 @@
           "Posture",
           "Body language"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Visual communication utilizes graphic elements like signs and pictures that are perceived through sight to convey information.",
+          "1": "Text messages are primarily a form of written verbal communication, although they are perceived visually.",
+          "2": "Posture is a form of non-verbal kinesics rather than a designed visual aid or symbol-based communication method.",
+          "3": "Body language consists of physical movements and gestures that are classified as non-verbal communication rather than visual graphic design."
+        }
       },
       {
         "prompt": "21. What is the final step in the communication cycle?",
@@ -1875,7 +2535,13 @@
           "Feedback",
           "Receiving"
         ],
-        "correct": 2
+        "correct": 2,
+        "option_explanations": {
+          "0": "Encoding is the initial stage where the sender converts a thought into a symbolic code for transmission.",
+          "1": "Decoding is an intermediate stage where the receiver interprets the symbols received into a meaningful message.",
+          "2": "Feedback is the final stage of the loop where the receiver responds, allowing the sender to verify if the message was understood.",
+          "3": "Receiving is the stage where the message reaches the receiver via a channel, occurring before decoding and feedback."
+        }
       },
       {
         "prompt": "22. Which type of feedback supports student development from their current level of achievement?",
@@ -1885,7 +2551,13 @@
           "Non-Specific Feedback",
           "None of the above"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "Specific feedback identifies what was done correctly but may lack the detailed guidance on how to bridge the gap to the next level.",
+          "1": "Descriptive feedback provides detailed information about a student's current performance and specific actionable steps for improvement.",
+          "2": "Non-specific feedback, such as 'good job,' provides no developmental information to help a student progress.",
+          "3": "This is incorrect as descriptive feedback is the standard pedagogical tool for supporting student development."
+        }
       },
       {
         "prompt": "24. It is a word used in place of a noun that is",
@@ -1895,7 +2567,13 @@
           "Adverb",
           "Preposition"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "A pronoun is a part of speech used as a substitute for a noun or noun phrase to refer to persons or things already mentioned.",
+          "1": "A verb is a word that expresses an action, occurrence, or state of being, rather than serving as a noun substitute.",
+          "2": "An adverb is a modifier that describes how, when, or where an action occurs, typically modifying verbs or adjectives.",
+          "3": "A preposition shows the relationship between a noun and another part of the sentence, often indicating direction, time, or location."
+        }
       },
       {
         "prompt": "25. A word used to express emotion and is often followed by an exclamation mack is called",
@@ -1905,7 +2583,13 @@
           "Adverb 1996",
           "Interjection"
         ],
-        "correct": 3
+        "correct": 3,
+        "option_explanations": {
+          "0": "Prepositions link nouns to other words to show relationships and are not used to express sudden emotions.",
+          "1": "Conjunctions are used to join words or phrases together and do not function as emotional exclamations.",
+          "2": "Adverbs modify other words to provide context on manner or time; the inclusion of '1996' in the option appears to be a typographical error.",
+          "3": "Interjections are words or short phrases used to express strong, sudden emotions and are frequently followed by an exclamation mark."
+        }
       },
       {
         "prompt": "26. Which part of the sentence contains two independent clauses joined by conjunction?",
@@ -1915,7 +2599,13 @@
           "Complex Sentences",
           "Compound-Complex Sentences"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Compound sentences link two or more independent clauses together using a coordinating conjunction or a semicolon.",
+          "1": "Simple sentences contain only a single independent clause and do not use conjunctions to join multiple clauses.",
+          "2": "Complex sentences consist of one independent clause and at least one dependent (subordinate) clause.",
+          "3": "Compound-complex sentences must contain at least two independent clauses and one or more dependent clauses."
+        }
       },
       {
         "prompt": "27. The process in which the receiver interprets and understands the message is called ………….",
@@ -1925,7 +2615,13 @@
           "Feedback",
           "None of these"
         ],
-        "correct": 0
+        "correct": 0,
+        "option_explanations": {
+          "0": "Decoding is the mental process used by the receiver to translate the sender's symbols or signs back into meaningful thoughts.",
+          "1": "Encoding is the sender's process of turning an internal thought into an external message using symbols or language.",
+          "2": "Feedback is the response sent from the receiver back to the sender, not the internal process of interpretation.",
+          "3": "This is incorrect because decoding is the standard technical term for the receiver's interpretation process."
+        }
       },
       {
         "prompt": "28. ……….. is an instance of non-verbal communication.",
@@ -1935,7 +2631,13 @@
           "A notice",
           "An e-mail"
         ],
-        "correct": 1
+        "correct": 1,
+        "option_explanations": {
+          "0": "A speech relies on spoken words and language, which categorizes it as verbal communication.",
+          "1": "Proximity, or proxemics, is a non-verbal cue that communicates relationships or power dynamics through the use of physical space.",
+          "2": "A notice uses written text to convey its message, making it a form of verbal communication rather than non-verbal.",
+          "3": "An e-mail is a written electronic message that uses language and words to communicate, classifying it as verbal."
+        }
       },
       {
         "prompt": "29. Which of the following is an example of oral communication?",

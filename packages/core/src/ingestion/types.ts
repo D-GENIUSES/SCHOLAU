@@ -25,7 +25,7 @@ export type IngestionQuestion = {
   answer_format?: "standard" | "worked_solution" | "fill_in_gap";
   battle_seconds?: number;
   battle_reading_seconds?: number;
-  options?: { label: string; body: string; steps?: string[] }[];
+  options?: { label: string; body: string; explanation?: string; steps?: string[] }[];
   correct_option?: string;
   gaps?: IngestionGap[];
 };
