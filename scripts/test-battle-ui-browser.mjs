@@ -168,9 +168,11 @@ try {
   await a.getByRole("button", { name: "I'm ready", exact: true }).click();
   await a.getByRole("button", { name: "You're ready", exact: true }).waitFor();
   state = "active"; expired = false; started = Date.now(); await sync();
+  await a.getByLabel("Battle options", { exact: true }).click();
   await a.getByRole("button", { name: "Forfeit", exact: true }).click();
   await a.getByRole("button", { name: "Stay", exact: true }).click();
   check(state === "active", "Dismiss forfeit preserves match");
+  await a.getByLabel("Battle options", { exact: true }).click();
   await a.getByRole("button", { name: "Forfeit", exact: true }).click();
   await a.getByRole("button", { name: "Forfeit battle", exact: true }).click();
   await a.getByRole("heading", { name: "You lost", exact: true }).waitFor();

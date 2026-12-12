@@ -3,12 +3,12 @@
 import { MathText } from "@/components/math/math-text";
 
 
-import { Check, Flag, RefreshCw, Swords } from "lucide-react";
+import { Check, Flag, MoreHorizontal, RefreshCw, Swords } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode, Ref } from "react";
 import type { Battle, BattleParticipant } from "@scholau/api";
 import { COPY } from "@scholau/core";
-import { Alert } from "@/components/ui/alert";
+import { useAfter } from "./hooks";
 import { Avatar } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { ConfirmDialog } from "@/components/ui/dialog";
@@ -31,10 +31,12 @@ export function BattleTopBar({
   battle,
   live,
   onLeave,
+  connection,
 }: {
   battle: Battle | undefined;
   live: boolean;
   onLeave: () => void;
+  connection?: ReactNode;
 }) {
   return (
     <div className="flex min-w-0 items-center justify-between gap-3 py-1">
@@ -43,7 +45,7 @@ export function BattleTopBar({
           <Swords className="size-5" strokeWidth={1.8} aria-hidden />
         </span>
         <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1">
-          <p className="text-base font-bold tracking-tight text-ink sm:text-2xl">Battle arena</p>
+          <p className="text-base font-semibold tracking-tight text-ink">Battle</p>
           {battle ? (
         <span
           role="status"
@@ -56,11 +58,13 @@ export function BattleTopBar({
           <span>{battle.state === "active" ? "Live" : STATE_LABEL[battle.state]}</span>
         </span>
       ) : null}
+          {connection}
         </div>
       </div>
-      {live && battle && battle.participants.length === 2 ? <Button size="sm" variant="danger-outline" className="min-h-11 shrink-0 px-3" onClick={onLeave}>
-        <Flag className="size-4" aria-hidden />Forfeit
-      </Button> : null}
+      {live && battle && battle.participants.length === 2 ? <details className="relative shrink-0">
+        <summary aria-label="Battle options" className="flex size-11 cursor-pointer list-none items-center justify-center rounded-lg text-ink-muted [&::-webkit-details-marker]:hidden"><MoreHorizontal className="size-5" aria-hidden /></summary>
+        <div className="absolute right-0 z-30 mt-1 rounded-xl border border-line bg-surface-card p-1 shadow-sm"><Button size="sm" variant="ghost" className="min-h-11 text-danger" onClick={event => { event.currentTarget.closest("details")?.removeAttribute("open"); onLeave(); }}><Flag className="size-4" aria-hidden />Forfeit</Button></div>
+      </details> : null}
     </div>
   );
 }
@@ -290,19 +294,7 @@ export function LeaveBattleDialog({
 }
 
 export function ReconnectBanner({ onRefresh, refreshing, offline = false, delayed = false }: { onRefresh: () => void; refreshing: boolean; offline?: boolean; delayed?: boolean }) {
-  return (
-    <Alert
-      tone="warning"
-      role="status"
-      title={offline ? "Network issue: you are offline" : delayed ? "Battle updates are delayed" : COPY.battle.reconnecting}
-      action={
-        <Button size="sm" variant="secondary" onClick={onRefresh} loading={refreshing}>
-          {refreshing ? null : <RefreshCw className="size-4" aria-hidden />}
-          Refresh
-        </Button>
-      }
-    >
-      {offline ? "Check your connection. We will reconnect automatically." : "Reconnecting to the battle. Your connection or the server may be slow."} The battle timer continues while reconnecting.
-    </Alert>
-  );
+  const persistent = useAfter(5000);
+  if (!offline && !delayed && !persistent) return null;
+  return <span role="status" className="inline-flex items-center text-xs text-ink-muted"><button type="button" onClick={onRefresh} disabled={refreshing} aria-label="Connecting. Retry connection" className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 focus-visible:outline-2 focus-visible:outline-brand-primary"><RefreshCw className="size-3.5" aria-hidden />Connecting…</button></span>;
 }

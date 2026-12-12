@@ -5,15 +5,15 @@ import type { Battle, BattleParticipant } from "@scholau/api";
 import { Avatar } from "@/components/ui/avatar";
 import { cn } from "@/lib/utils";
 
-export function BattleScoreboard({ battle, result, footer, preview = false }: { battle: Pick<Battle, "participants">; result?: ReactNode; footer?: ReactNode; preview?: boolean }) {
+export function BattleScoreboard({ battle, result, footer, preview = false }: { battle: Pick<Battle, "participants"> & { state?: Battle["state"] }; result?: ReactNode; footer?: ReactNode; preview?: boolean }) {
   const me = battle.participants.find((p) => p.is_me);
   const opponent = battle.participants.find((p) => !p.is_me);
   return (
     <section aria-label="Battle players" className="battle-scoreboard flex min-w-0 flex-col gap-3 rounded-2xl border border-brand-primary/20 bg-surface-card p-3 sm:p-4">
       <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2">
-        <Player participant={me} preview={preview} />
+        <Player participant={me} preview={preview} ready={battle.state === "ready"} />
         <span className="flex size-9 items-center justify-center rounded-full bg-surface-page text-xs font-bold text-ink-muted">VS</span>
-        <Player participant={opponent} preview={preview} reverse reactionAnchor={opponent?.user_id} />
+        <Player participant={opponent} preview={preview} ready={battle.state === "ready"} reverse reactionAnchor={opponent?.user_id} />
       </div>
       {result}
       {footer}
@@ -25,23 +25,24 @@ function Player({
   participant,
   reverse,
   reactionAnchor,
-  preview,
+  preview, ready,
 }: {
   participant?: BattleParticipant;
   reverse?: boolean;
   reactionAnchor?: string;
   preview: boolean;
+  ready?: boolean;
 }) {
   const name = participant?.display_name ?? "Opponent";
   return (
     <div
       id={reactionAnchor ? `battle-player-${reactionAnchor}` : undefined}
-      className={cn("relative flex min-w-0 flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-3", reverse && "items-end text-right sm:flex-row-reverse")}
+      className={cn("relative flex min-w-0 items-center gap-2", reverse && "flex-row-reverse text-right")}
     >
     <Avatar name={name} path={participant?.avatar_path} size={32} />
-    <div className="w-full min-w-0 sm:w-auto">
+    <div className="min-w-0">
       <p className="truncate text-sm font-semibold sm:text-base" title={name}>{name}</p>
-      {preview ? null : <p className="text-xs text-ink-muted">{participant?.correct_count != null ? <><strong className="text-xl font-bold tabular-nums text-brand-primary sm:text-2xl">{participant.correct_count}</strong> correct</> : participant?.is_me ? "You" : "Challenger"}</p>}
+      {ready ? <p className="text-xs text-ink-muted">{participant?.ready ? "Ready" : "Not ready"}</p> : preview ? null : <p className="text-xs text-ink-muted">{participant?.correct_count != null ? <><strong className="text-xl font-bold tabular-nums text-brand-primary sm:text-2xl">{participant.correct_count}</strong> correct</> : participant?.is_me ? "You" : "Challenger"}</p>}
     </div>
   </div>
   );

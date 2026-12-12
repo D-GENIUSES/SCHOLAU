@@ -113,16 +113,16 @@ export function BattleReactionBar({ battle, className }: { battle: Battle; class
           {bubbleEmoji}
         </div>
       ) : null}
-      <div className="flex flex-wrap items-center justify-center gap-2 border-t border-line pt-3">
-        <span className="mr-auto text-xs font-semibold text-ink-muted">Taunts</span>
+      <div className="flex flex-wrap items-center justify-center gap-1">
+
         {REACTIONS.map((r) => (
           <Button
             key={r.id}
             type="button"
-            variant={sentFlash === r.id ? "primary" : "outline"}
+            variant={sentFlash === r.id ? "secondary" : "ghost"}
             size="sm"
             className="min-h-11 min-w-11 px-2 leading-none"
-            style={{ fontSize: 24 }}
+            style={{ fontSize: 18 }}
             disabled={send.isPending}
             aria-label={r.label}
             onClick={() => {

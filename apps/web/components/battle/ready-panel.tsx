@@ -1,9 +1,9 @@
 "use client";
-import Link from "next/link";
-import { CheckCircle2, CircleDashed } from "lucide-react";
-import type { Battle, BattleParticipant } from "@scholau/api";
+
+import { CheckCircle2 } from "lucide-react";
+import type { Battle } from "@scholau/api";
 import { useReadyBattle } from "@scholau/api/react";
-import { Avatar } from "@/components/ui/avatar";
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { LiveRegion } from "@/components/ui/misc";
@@ -20,17 +20,12 @@ export function ReadyPanel({ battle, refetch }: { battle: Battle; refetch: () =>
   return (
     <Card className="rounded-2xl border-brand-primary/20 shadow-none">
       <CardHeader className="gap-2 rounded-t-2xl bg-surface-tint pb-4 sm:pb-4">
-        <CardTitle as="h2" className="break-words">{opponent ? "Your opponent is here" : "Opponent found"}</CardTitle>
-        <CardDescription>{battle.courses?.map((c) => c.code).join(" + ") ?? battle.course?.code} · {battle.round_count} questions · Reading time, then 5–15 seconds each</CardDescription>
+        <CardTitle as="h2" className="break-words">{opponent ? "Ready to play?" : "Opponent found"}</CardTitle>
+        <CardDescription>{battle.courses?.map((c) => c.code).join(" + ") ?? battle.course?.code} · {battle.round_count} questions</CardDescription>
       </CardHeader>
-      <CardContent className="flex flex-col gap-5 pt-4 sm:pt-4">
-        <ul className="flex flex-col gap-2" aria-label="Ready status">
-          {battle.participants.map((p) => (
-            <ReadyRow key={p.seat} participant={p} />
-          ))}
-        </ul>
+      <CardContent className="flex flex-col gap-3 pt-4 sm:pt-4">
         <CountdownBar remainingMs={remaining} totalMs={Math.max(30_000, remaining)} label="Time left to get ready" warnBelowMs={3000} />
-        <p className="text-sm text-ink-muted">If both players aren&apos;t ready in time, the battle is cancelled with no XP.</p>
+        <p className="text-sm text-ink-muted">Both players need to be ready before time runs out.</p>
         <Button
           size="lg"
           className="min-h-12 text-base"
@@ -59,25 +54,5 @@ export function ReadyPanel({ battle, refetch }: { battle: Battle; refetch: () =>
         </details>
       </CardContent>
     </Card>
-  );
-}
-function ReadyRow({ participant: p }: { participant: BattleParticipant }) {
-  return (
-    <li className="flex items-center gap-3 rounded-control border border-line p-3">
-      <Link href={p.user_id ? `/people/${p.user_id}` : "/people"} className="flex min-w-0 flex-1 items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-brand-primary" aria-label={`View ${p.display_name}'s public profile`}><Avatar name={p.display_name} path={p.avatar_path} size={32} />
-      <span className="min-w-0 flex-1 truncate font-semibold">
-        {p.display_name}
-        {p.is_me ? <span className="font-normal text-ink-muted"> (you)</span> : null}
-      </span></Link>
-      {p.ready ? (
-        <span className="inline-flex items-center gap-1 text-sm font-semibold text-success">
-          <CheckCircle2 className="size-4" aria-hidden /> Ready
-        </span>
-      ) : (
-        <span className="inline-flex items-center gap-1 text-sm font-semibold text-ink-muted">
-          <CircleDashed className="size-4" aria-hidden /> Not ready yet
-        </span>
-      )}
-    </li>
   );
 }

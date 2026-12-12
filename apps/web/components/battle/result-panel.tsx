@@ -43,8 +43,8 @@ export function ResultPanel({ battle, celebrate = false }: { battle: Battle; cel
       {celebrate && !voided && (result === "win" || result === "loss") ? <BattleResultCelebration key={battle.battle_id} result={result} /> : null}
       <Card className="overflow-hidden rounded-2xl border-brand-primary/20 shadow-none">
         <CardHeader className="items-center gap-3 bg-surface-tint pb-5 text-center sm:pb-5">
-          <span className="flex size-14 items-center justify-center rounded-2xl bg-surface-card text-brand-primary">{result === "win" ? <Trophy className="size-7" aria-hidden /> : <Swords className="size-7" aria-hidden />}</span>
-          <CardTitle as="h2" className="text-2xl">
+          <span className="flex size-10 items-center justify-center rounded-2xl bg-surface-card text-brand-primary">{result === "win" ? <Trophy className="size-5" aria-hidden /> : <Swords className="size-5" aria-hidden />}</span>
+          <CardTitle as="h2" className="text-xl">
             {headline?.text ?? "Battle complete"}
           </CardTitle>
           {battle.courses?.length ? <p className="text-ink-muted">{battle.courses.map((c) => c.code).join(" + ")}</p> : battle.course ? <p className="text-ink-muted">{battle.course.code}: {battle.course.title}</p> : null}
@@ -73,7 +73,7 @@ export function ResultPanel({ battle, celebrate = false }: { battle: Battle; cel
             <Link href={`/battles?offering=${encodeURIComponent(battle.offering_id)}`}>Play again</Link>
           </Button>
           <Button asChild variant="outline" className="min-h-11 flex-1">
-            <Link href="/battles">Back to battles</Link>
+            {battle.rounds?.length ? <a href="#rounds-heading">Review answers</a> : <Link href="/battles">Back to battles</Link>}
           </Button>
           <ReportDialog targetType="battle" targetId={battle.battle_id} triggerLabel="Report battle" title="Report this battle" />
         </CardFooter>
@@ -189,7 +189,7 @@ export function CancelledPanel({ battle }: { battle: Battle }) {
   return (
     <Card>
       <CardHeader className="items-center text-center">
-        <CardTitle as="h2" className="text-2xl">
+        <CardTitle as="h2" className="text-xl">
           Battle cancelled
         </CardTitle>
       </CardHeader>
@@ -202,7 +202,7 @@ export function CancelledPanel({ battle }: { battle: Battle }) {
           <Link href={`/battles?offering=${encodeURIComponent(battle.offering_id)}`}>Try again</Link>
         </Button>
         <Button asChild variant="outline">
-          <Link href="/battles">Back to battles</Link>
+          {battle.rounds?.length ? <a href="#rounds-heading">Review answers</a> : <Link href="/battles">Back to battles</Link>}
         </Button>
       </CardFooter>
     </Card>

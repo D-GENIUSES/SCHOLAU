@@ -48,7 +48,7 @@ export default function BattlePage() {
   const [slowRequestAt, setSlowRequestAt] = useState(-1);
   useEffect(() => {
     if (!q.isFetching) return;
-    const timer = window.setTimeout(() => setSlowRequestAt(q.dataUpdatedAt), 2500);
+    const timer = window.setTimeout(() => setSlowRequestAt(q.dataUpdatedAt), 5000);
     return () => window.clearTimeout(timer);
   }, [q.isFetching, q.dataUpdatedAt]);
   const slowRequest = q.isFetching && slowRequestAt === q.dataUpdatedAt;
@@ -164,8 +164,8 @@ export default function BattlePage() {
   return (
     <div className="battle-experience flex min-w-0 flex-col gap-3 sm:gap-4">
       <h1 className="sr-only">{battle?.course ? `${battle.course.code} battle` : "Battle"}</h1>
-      <BattleTopBar battle={battle} live={live} onLeave={() => setLeaveOpen(true)} />
-      {live && (disconnected || q.isError || slowRequest) ? <ReconnectBanner offline={!online} delayed={!disconnected} onRefresh={() => void refetch()} refreshing={q.isFetching} /> : null}
+      <BattleTopBar battle={battle} live={live} onLeave={() => setLeaveOpen(true)} connection={live && (disconnected || q.isError || slowRequest) ? <ReconnectBanner offline={!online} delayed={slowRequest} onRefresh={() => void refetch()} refreshing={q.isFetching} /> : null} />
+
       {battle && battle.participants.length === 2 ? (
         <BattleScoreboard battle={battle} preview={!live} result={<BattleRoundResultStrip result={battle.latest_round_result} />} footer={live && battle.state !== "waiting" ? <BattleReactionBar battle={battle} /> : null} />
       ) : null}
