@@ -1,0 +1,3743 @@
+[
+  {
+    "logical_question_key": "maths201-20261212-001",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Determine the domain of y = sqrt(1 - x^2).",
+    "options": [
+      {
+        "label": "A",
+        "body": "(-1, 1)"
+      },
+      {
+        "label": "B",
+        "body": "[1, infinity)"
+      },
+      {
+        "label": "C",
+        "body": "All real numbers"
+      },
+      {
+        "label": "D",
+        "body": "[-1, 1]"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "1-x^2 >= 0 gives -1 <= x <= 1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 1; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      1
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-002",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Determine the domain of y = (x - 1)/(x - 2).",
+    "options": [
+      {
+        "label": "A",
+        "body": "All real numbers"
+      },
+      {
+        "label": "B",
+        "body": "(2, infinity)"
+      },
+      {
+        "label": "C",
+        "body": "All real numbers except 2"
+      },
+      {
+        "label": "D",
+        "body": "All real numbers except 1"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Only the denominator restricts x: x-2 must not be zero.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 2; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      2
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-003",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the domain of y = 1/sqrt((1 - x)(x - 2)).",
+    "options": [
+      {
+        "label": "A",
+        "body": "All real numbers except 1 and 2"
+      },
+      {
+        "label": "B",
+        "body": "(1, 2)"
+      },
+      {
+        "label": "C",
+        "body": "[1, 2]"
+      },
+      {
+        "label": "D",
+        "body": "(-infinity, 1) union (2, infinity)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "(1-x)(x-2) must be strictly positive, which holds only for 1<x<2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 3; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      3
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-004",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the domain of y = sqrt((1 - x)(x - 2)).",
+    "options": [
+      {
+        "label": "A",
+        "body": "[1, 2]"
+      },
+      {
+        "label": "B",
+        "body": "(1, 2)"
+      },
+      {
+        "label": "C",
+        "body": "(-infinity, 1] union [2, infinity)"
+      },
+      {
+        "label": "D",
+        "body": "All real numbers"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "(1-x)(x-2) >= 0 holds for 1<=x<=2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 4; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      4
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-005",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the domain of y = 1/sqrt(x).",
+    "options": [
+      {
+        "label": "A",
+        "body": "[0, infinity)"
+      },
+      {
+        "label": "B",
+        "body": "All real numbers"
+      },
+      {
+        "label": "C",
+        "body": "(-infinity, 0)"
+      },
+      {
+        "label": "D",
+        "body": "(0, infinity)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "The denominator sqrt(x) is real and nonzero exactly when x>0.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 5; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      5
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-006",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the domain of y = 1/sqrt(1 - x).",
+    "options": [
+      {
+        "label": "A",
+        "body": "(1, infinity)"
+      },
+      {
+        "label": "B",
+        "body": "All real numbers except 1"
+      },
+      {
+        "label": "C",
+        "body": "(-infinity, 1)"
+      },
+      {
+        "label": "D",
+        "body": "(-infinity, 1]"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "1-x must be strictly positive, giving x<1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 6; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      6
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-007",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the domain of the piecewise function f(x) = x^2 for x < 0; f(x) = x for 0 <= x <= 1; f(x) = 1/x for x > 1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "[0, 1]"
+      },
+      {
+        "label": "B",
+        "body": "All real numbers"
+      },
+      {
+        "label": "C",
+        "body": "All real numbers except 0"
+      },
+      {
+        "label": "D",
+        "body": "[0, infinity)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Require the radicand to be nonnegative, and strictly positive if its square root is a denominator. Exclude zero denominators. For the piecewise function, the three specified branches cover every real number.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 7; adapted to MCQ",
+    "lesson_title": "Domains of real functions",
+    "source_numbers": [
+      7
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-008",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f(x)=3x-1 at a=1, which choice of delta proves continuity for every epsilon>0?",
+    "options": [
+      {
+        "label": "A",
+        "body": "delta = epsilon/3"
+      },
+      {
+        "label": "B",
+        "body": "delta = epsilon"
+      },
+      {
+        "label": "C",
+        "body": "delta = 3epsilon"
+      },
+      {
+        "label": "D",
+        "body": "delta = 1 for every epsilon"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "The difference |f(x)-f(a)| is 3|x-a|. Thus |x-a|<epsilon/3 implies |f(x)-f(a)|<epsilon.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 8; adapted to MCQ",
+    "lesson_title": "Continuity and epsilon-delta limits",
+    "source_numbers": [
+      8
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-009",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f(x)=3x+2 at a=4, which choice of delta proves continuity for every epsilon>0?",
+    "options": [
+      {
+        "label": "A",
+        "body": "delta = epsilon"
+      },
+      {
+        "label": "B",
+        "body": "delta = 3epsilon"
+      },
+      {
+        "label": "C",
+        "body": "delta = 1 for every epsilon"
+      },
+      {
+        "label": "D",
+        "body": "delta = epsilon/3"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "The difference |f(x)-f(a)| is 3|x-a|. Thus |x-a|<epsilon/3 implies |f(x)-f(a)|<epsilon.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 9; adapted to MCQ",
+    "lesson_title": "Continuity and epsilon-delta limits",
+    "source_numbers": [
+      9
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-010",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which bound proves that sin(x) is continuous at every real a?",
+    "options": [
+      {
+        "label": "A",
+        "body": "sin(x)=sin(a) for all x"
+      },
+      {
+        "label": "B",
+        "body": "sin(x) is undefined at a=0"
+      },
+      {
+        "label": "C",
+        "body": "|sin(x)-sin(a)| <= |x-a|"
+      },
+      {
+        "label": "D",
+        "body": "|sin(x)-sin(a)| = 1"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "The sine difference identity and |sin t|<=|t| give the bound; delta=epsilon proves continuity.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 10; adapted to MCQ",
+    "lesson_title": "Continuity and epsilon-delta limits",
+    "source_numbers": [
+      10
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-011",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which theorem proves continuity of sin^2(x) from continuity of sin(x)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "Every periodic function is continuous"
+      },
+      {
+        "label": "B",
+        "body": "A product of continuous functions is continuous"
+      },
+      {
+        "label": "C",
+        "body": "A quotient is continuous even when its denominator is zero"
+      },
+      {
+        "label": "D",
+        "body": "Every bounded function is continuous"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "sin^2(x)=sin(x)sin(x), and sine is continuous everywhere.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 11; adapted to MCQ",
+    "lesson_title": "Continuity and epsilon-delta limits",
+    "source_numbers": [
+      11
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-012",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim(x->1) [(x^2 - 1)/(x - 1)].",
+    "options": [
+      {
+        "label": "A",
+        "body": "2"
+      },
+      {
+        "label": "B",
+        "body": "0"
+      },
+      {
+        "label": "C",
+        "body": "1"
+      },
+      {
+        "label": "D",
+        "body": "Does not exist"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Cancel x-1 for x!=1 to obtain x+1; its limit is 2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 12; adapted to MCQ",
+    "lesson_title": "Meaning of limits and indeterminate 0/0",
+    "source_numbers": [
+      12
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-013",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim(x->1) [(sqrt(x) - 1)/(x - 1)].",
+    "options": [
+      {
+        "label": "A",
+        "body": "1"
+      },
+      {
+        "label": "B",
+        "body": "0"
+      },
+      {
+        "label": "C",
+        "body": "Does not exist"
+      },
+      {
+        "label": "D",
+        "body": "1/2"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Rationalization gives 1/(sqrt(x)+1), whose limit is 1/2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 13; adapted to MCQ",
+    "lesson_title": "Meaning of limits and indeterminate 0/0",
+    "source_numbers": [
+      13
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-014",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "What is lim(x->0) cos(1/x)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "It is 1"
+      },
+      {
+        "label": "B",
+        "body": "It is -1"
+      },
+      {
+        "label": "C",
+        "body": "It does not exist: sequences approaching 0 give values 1 and -1"
+      },
+      {
+        "label": "D",
+        "body": "It is 0"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "For x_n=1/(2pi n), cos(1/x_n)=1; for y_n=1/((2n+1)pi), it is -1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 14; adapted to MCQ",
+    "lesson_title": "Meaning of limits and indeterminate 0/0",
+    "source_numbers": [
+      14
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-015",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "What happens to 1/x as x approaches 0?",
+    "options": [
+      {
+        "label": "A",
+        "body": "Negative infinity from both sides"
+      },
+      {
+        "label": "B",
+        "body": "No two-sided limit; the one-sided limits have opposite signs"
+      },
+      {
+        "label": "C",
+        "body": "0"
+      },
+      {
+        "label": "D",
+        "body": "Positive infinity from both sides"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "1/x tends to positive infinity from the right and negative infinity from the left.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 15; adapted to MCQ",
+    "lesson_title": "Meaning of limits and indeterminate 0/0",
+    "source_numbers": [
+      15
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-016",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which delta proves lim(x->1)(4x-2)=2 for every epsilon>0?",
+    "options": [
+      {
+        "label": "A",
+        "body": "delta = epsilon/4"
+      },
+      {
+        "label": "B",
+        "body": "delta = epsilon"
+      },
+      {
+        "label": "C",
+        "body": "delta = 4epsilon"
+      },
+      {
+        "label": "D",
+        "body": "delta = 2epsilon"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "|(4x-2)-2|=4|x-1|, so delta=epsilon/4 suffices.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 16; adapted to MCQ",
+    "lesson_title": "Continuity and epsilon-delta limits",
+    "source_numbers": [
+      16
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-017",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\left(3 x + 2\\right)^{4}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{81 x^{5}}{5} - 54 x^{4} - 72 x^{3} - 48 x^{2} - 16 x\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{162 x^{5}}{5} + 108 x^{4} + 144 x^{3} + 96 x^{2} + 32 x\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{81 x^{5}}{5} + 54 x^{4} + 72 x^{3} + 48 x^{2} + 17 x\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{81 x^{5}}{5} + 54 x^{4} + 72 x^{3} + 48 x^{2} + 16 x\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Substitute the inner linear expression and include its reciprocal derivative. Differentiating the correct option returns \\(\\left(3 x + 2\\right)^{4}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 17; adapted to MCQ",
+    "lesson_title": "Integration by substitution",
+    "source_numbers": [
+      17
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-018",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\left(4 x - 3\\right)^{2}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{32 x^{3}}{3} - 24 x^{2} + 18 x\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{16 x^{3}}{3} - 12 x^{2} + 10 x\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{16 x^{3}}{3} - 12 x^{2} + 9 x\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{16 x^{3}}{3} + 12 x^{2} - 9 x\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Substitute the inner linear expression and include its reciprocal derivative. Differentiating the correct option returns \\(\\left(4 x - 3\\right)^{2}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 18; adapted to MCQ",
+    "lesson_title": "Integration by substitution",
+    "source_numbers": [
+      18
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-019",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\cos{\\left(3 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x + \\frac{\\sin{\\left(3 x \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{\\sin{\\left(3 x \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{\\sin{\\left(3 x \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{2 \\sin{\\left(3 x \\right)}}{3}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Substitute the inner linear expression and include its reciprocal derivative. Differentiating the correct option returns \\(\\cos{\\left(3 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 19; adapted to MCQ",
+    "lesson_title": "Integration by substitution",
+    "source_numbers": [
+      19
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-020",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{5 x + 2}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{e^{5 x + 2}}{5}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{e^{5 x + 2}}{5}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{2 e^{5 x + 2}}{5}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(x + \\frac{e^{5 x + 2}}{5}\\) + C"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Substitute the inner linear expression and include its reciprocal derivative. Differentiating the correct option returns \\(e^{5 x + 2}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 20; adapted to MCQ",
+    "lesson_title": "Integration by substitution",
+    "source_numbers": [
+      20
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-021",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{2} \\log{\\left(x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{x^{3} \\log{\\left(x \\right)}}{3} + \\frac{x^{3}}{9}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{2 x^{3} \\log{\\left(x \\right)}}{3} - \\frac{2 x^{3}}{9}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{x^{3} \\log{\\left(x \\right)}}{3} - \\frac{x^{3}}{9} + x\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{3} \\log{\\left(x \\right)}}{3} - \\frac{x^{3}}{9}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{2} \\log{\\left(x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 21; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      21
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-022",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{2} e^{3 x}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2 \\left(9 x^{2} - 6 x + 2\\right) e^{3 x}}{27}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(x + \\frac{\\left(9 x^{2} - 6 x + 2\\right) e^{3 x}}{27}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{\\left(9 x^{2} - 6 x + 2\\right) e^{3 x}}{27}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{\\left(9 x^{2} - 6 x + 2\\right) e^{3 x}}{27}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{2} e^{3 x}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 22; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      22
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-023",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{5 x} \\sin{\\left(3 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x + \\frac{5 e^{5 x} \\sin{\\left(3 x \\right)}}{34} - \\frac{3 e^{5 x} \\cos{\\left(3 x \\right)}}{34}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{5 e^{5 x} \\sin{\\left(3 x \\right)}}{34} - \\frac{3 e^{5 x} \\cos{\\left(3 x \\right)}}{34}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{5 e^{5 x} \\sin{\\left(3 x \\right)}}{34} + \\frac{3 e^{5 x} \\cos{\\left(3 x \\right)}}{34}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{5 e^{5 x} \\sin{\\left(3 x \\right)}}{17} - \\frac{3 e^{5 x} \\cos{\\left(3 x \\right)}}{17}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(e^{5 x} \\sin{\\left(3 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 23; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      23
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-024",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{4} \\cos{\\left(2 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{x^{4} \\sin{\\left(2 x \\right)}}{2} + x^{3} \\cos{\\left(2 x \\right)} - \\frac{3 x^{2} \\sin{\\left(2 x \\right)}}{2} - \\frac{3 x \\cos{\\left(2 x \\right)}}{2} + \\frac{3 \\sin{\\left(2 x \\right)}}{4}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{x^{4} \\sin{\\left(2 x \\right)}}{2} - x^{3} \\cos{\\left(2 x \\right)} + \\frac{3 x^{2} \\sin{\\left(2 x \\right)}}{2} + \\frac{3 x \\cos{\\left(2 x \\right)}}{2} - \\frac{3 \\sin{\\left(2 x \\right)}}{4}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x^{4} \\sin{\\left(2 x \\right)} + 2 x^{3} \\cos{\\left(2 x \\right)} - 3 x^{2} \\sin{\\left(2 x \\right)} - 3 x \\cos{\\left(2 x \\right)} + \\frac{3 \\sin{\\left(2 x \\right)}}{2}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{4} \\sin{\\left(2 x \\right)}}{2} + x^{3} \\cos{\\left(2 x \\right)} - \\frac{3 x^{2} \\sin{\\left(2 x \\right)}}{2} - \\frac{3 x \\cos{\\left(2 x \\right)}}{2} + x + \\frac{3 \\sin{\\left(2 x \\right)}}{4}\\) + C"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{4} \\cos{\\left(2 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 24; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      24
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-025",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{3} \\log{\\left(x + 4 \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{x^{4} \\log{\\left(x + 4 \\right)}}{4} + \\frac{x^{4}}{16} - \\frac{x^{3}}{3} + 2 x^{2} - 16 x + 64 \\log{\\left(x + 4 \\right)}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{x^{4} \\log{\\left(x + 4 \\right)}}{2} - \\frac{x^{4}}{8} + \\frac{2 x^{3}}{3} - 4 x^{2} + 32 x - 128 \\log{\\left(x + 4 \\right)}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{x^{4} \\log{\\left(x + 4 \\right)}}{4} - \\frac{x^{4}}{16} + \\frac{x^{3}}{3} - 2 x^{2} + 17 x - 64 \\log{\\left(x + 4 \\right)}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{4} \\log{\\left(x + 4 \\right)}}{4} - \\frac{x^{4}}{16} + \\frac{x^{3}}{3} - 2 x^{2} + 16 x - 64 \\log{\\left(x + 4 \\right)}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{3} \\log{\\left(x + 4 \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 25; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      25
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-026",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{4} e^{3 x}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2 \\left(27 x^{4} - 36 x^{3} + 36 x^{2} - 24 x + 8\\right) e^{3 x}}{81}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(x + \\frac{\\left(27 x^{4} - 36 x^{3} + 36 x^{2} - 24 x + 8\\right) e^{3 x}}{81}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{\\left(27 x^{4} - 36 x^{3} + 36 x^{2} - 24 x + 8\\right) e^{3 x}}{81}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{\\left(27 x^{4} - 36 x^{3} + 36 x^{2} - 24 x + 8\\right) e^{3 x}}{81}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{4} e^{3 x}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 26; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      26
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-027",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{2 x} \\cos{\\left(4 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x + \\frac{e^{2 x} \\sin{\\left(4 x \\right)}}{5} + \\frac{e^{2 x} \\cos{\\left(4 x \\right)}}{10}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{e^{2 x} \\sin{\\left(4 x \\right)}}{5} + \\frac{e^{2 x} \\cos{\\left(4 x \\right)}}{10}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{e^{2 x} \\sin{\\left(4 x \\right)}}{5} - \\frac{e^{2 x} \\cos{\\left(4 x \\right)}}{10}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{2 e^{2 x} \\sin{\\left(4 x \\right)}}{5} + \\frac{e^{2 x} \\cos{\\left(4 x \\right)}}{5}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(e^{2 x} \\cos{\\left(4 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 3, entries 27; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      27
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-028",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x \\log{\\left(x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{x^{2} \\log{\\left(x \\right)}}{2} - \\frac{x^{2}}{4}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{x^{2} \\log{\\left(x \\right)}}{2} + \\frac{x^{2}}{4}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x^{2} \\log{\\left(x \\right)} - \\frac{x^{2}}{2}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{2} \\log{\\left(x \\right)}}{2} - \\frac{x^{2}}{4} + x\\) + C"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x \\log{\\left(x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries [28, 36]; adapted to MCQ",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      28,
+      36
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-029",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\frac{5 x - 10}{x^{2} - 3 x - 4}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- 2 \\log{\\left(\\left|{x - 4}\\right| \\right)} - 3 \\log{\\left(\\left|{x + 1}\\right| \\right)}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(4 \\log{\\left(\\left|{x - 4}\\right| \\right)} + 6 \\log{\\left(\\left|{x + 1}\\right| \\right)}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x + 2 \\log{\\left(\\left|{x - 4}\\right| \\right)} + 3 \\log{\\left(\\left|{x + 1}\\right| \\right)}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(2 \\log{\\left(\\left|{x - 4}\\right| \\right)} + 3 \\log{\\left(\\left|{x + 1}\\right| \\right)}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(\\frac{5 x - 10}{x^{2} - 3 x - 4}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 29; adapted to MCQ",
+    "lesson_title": "Partial fractions with distinct linear factors",
+    "source_numbers": [
+      29
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-030",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\frac{1}{x^{2} + x - 2}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2 \\log{\\left(\\left|{x - 1}\\right| \\right)}}{3} - \\frac{2 \\log{\\left(\\left|{x + 2}\\right| \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(x + \\frac{\\log{\\left(\\left|{x - 1}\\right| \\right)}}{3} - \\frac{\\log{\\left(\\left|{x + 2}\\right| \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{\\log{\\left(\\left|{x - 1}\\right| \\right)}}{3} - \\frac{\\log{\\left(\\left|{x + 2}\\right| \\right)}}{3}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{\\log{\\left(\\left|{x - 1}\\right| \\right)}}{3} + \\frac{\\log{\\left(\\left|{x + 2}\\right| \\right)}}{3}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(\\frac{1}{x^{2} + x - 2}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 30; adapted to MCQ",
+    "lesson_title": "Partial fractions with distinct linear factors",
+    "source_numbers": [
+      30
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-031",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\frac{2 x + 4}{x^{3} - 2 x^{2}}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x - 2 \\log{\\left(\\left|{x}\\right| \\right)} + 2 \\log{\\left(\\left|{x - 2}\\right| \\right)} + \\frac{2}{x}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- 2 \\log{\\left(\\left|{x}\\right| \\right)} + 2 \\log{\\left(\\left|{x - 2}\\right| \\right)} + \\frac{2}{x}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(2 \\log{\\left(\\left|{x}\\right| \\right)} - 2 \\log{\\left(\\left|{x - 2}\\right| \\right)} - \\frac{2}{x}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- 4 \\log{\\left(\\left|{x}\\right| \\right)} + 4 \\log{\\left(\\left|{x - 2}\\right| \\right)} + \\frac{4}{x}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(\\frac{2 x + 4}{x^{3} - 2 x^{2}}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 31; adapted to MCQ",
+    "lesson_title": "Partial fractions with distinct linear factors",
+    "source_numbers": [
+      31
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-032",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\frac{x^{2} + x - 2}{3 x^{3} - x^{2} + 3 x - 1}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2 \\log{\\left(x^{2} + 1 \\right)}}{5} - \\frac{7 \\log{\\left(\\left|{x - \\frac{1}{3}}\\right| \\right)}}{15} + \\frac{3 \\operatorname{atan}{\\left(x \\right)}}{5}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{2 \\log{\\left(x^{2} + 1 \\right)}}{5} + \\frac{7 \\log{\\left(\\left|{x - \\frac{1}{3}}\\right| \\right)}}{15} - \\frac{3 \\operatorname{atan}{\\left(x \\right)}}{5}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{4 \\log{\\left(x^{2} + 1 \\right)}}{5} - \\frac{14 \\log{\\left(\\left|{x - \\frac{1}{3}}\\right| \\right)}}{15} + \\frac{6 \\operatorname{atan}{\\left(x \\right)}}{5}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(x + \\frac{2 \\log{\\left(x^{2} + 1 \\right)}}{5} - \\frac{7 \\log{\\left(\\left|{x - \\frac{1}{3}}\\right| \\right)}}{15} + \\frac{3 \\operatorname{atan}{\\left(x \\right)}}{5}\\) + C"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(\\frac{x^{2} + x - 2}{3 x^{3} - x^{2} + 3 x - 1}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 32; adapted to MCQ",
+    "lesson_title": "Partial fractions with distinct linear factors",
+    "source_numbers": [
+      32
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-033",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int \\frac{3 x^{4} + 4 x^{3} + 16 x^{2} + 20 x + 9}{\\left(x + 2\\right) \\left(x^{2} + 3\\right)^{2}}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\log{\\left(\\left|{x^{3} + 2 x^{2} + 3 x + 6}\\right| \\right)} + \\frac{2}{x^{2} + 3}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(2 \\log{\\left(\\left|{x^{3} + 2 x^{2} + 3 x + 6}\\right| \\right)} - \\frac{4}{x^{2} + 3}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x + \\log{\\left(\\left|{x^{3} + 2 x^{2} + 3 x + 6}\\right| \\right)} - \\frac{2}{x^{2} + 3}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\log{\\left(\\left|{x^{3} + 2 x^{2} + 3 x + 6}\\right| \\right)} - \\frac{2}{x^{2} + 3}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(\\frac{3 x^{4} + 4 x^{3} + 16 x^{2} + 20 x + 9}{\\left(x + 2\\right) \\left(x^{2} + 3\\right)^{2}}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 33; adapted to MCQ",
+    "lesson_title": "Partial fractions with distinct linear factors",
+    "source_numbers": [
+      33
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-034",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{2} \\cos{\\left(2 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{2} \\sin{\\left(2 x \\right)} + x \\cos{\\left(2 x \\right)} - \\frac{\\sin{\\left(2 x \\right)}}{2}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{x^{2} \\sin{\\left(2 x \\right)}}{2} + \\frac{x \\cos{\\left(2 x \\right)}}{2} + x - \\frac{\\sin{\\left(2 x \\right)}}{4}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{x^{2} \\sin{\\left(2 x \\right)}}{2} + \\frac{x \\cos{\\left(2 x \\right)}}{2} - \\frac{\\sin{\\left(2 x \\right)}}{4}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{x^{2} \\sin{\\left(2 x \\right)}}{2} - \\frac{x \\cos{\\left(2 x \\right)}}{2} + \\frac{\\sin{\\left(2 x \\right)}}{4}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{2} \\cos{\\left(2 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 34; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      34
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-035",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{x} \\cos{\\left(x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x + \\frac{e^{x} \\sin{\\left(x \\right)}}{2} + \\frac{e^{x} \\cos{\\left(x \\right)}}{2}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{e^{x} \\sin{\\left(x \\right)}}{2} + \\frac{e^{x} \\cos{\\left(x \\right)}}{2}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{e^{x} \\sin{\\left(x \\right)}}{2} - \\frac{e^{x} \\cos{\\left(x \\right)}}{2}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(e^{x} \\sin{\\left(x \\right)} + e^{x} \\cos{\\left(x \\right)}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(e^{x} \\cos{\\left(x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 35; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      35
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-037",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{- x} \\cos{\\left(3 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{3 e^{- x} \\sin{\\left(3 x \\right)}}{10} + \\frac{e^{- x} \\cos{\\left(3 x \\right)}}{10}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{3 e^{- x} \\sin{\\left(3 x \\right)}}{5} - \\frac{e^{- x} \\cos{\\left(3 x \\right)}}{5}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x + \\frac{3 e^{- x} \\sin{\\left(3 x \\right)}}{10} - \\frac{e^{- x} \\cos{\\left(3 x \\right)}}{10}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{3 e^{- x} \\sin{\\left(3 x \\right)}}{10} - \\frac{e^{- x} \\cos{\\left(3 x \\right)}}{10}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(e^{- x} \\cos{\\left(3 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 37; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      37
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-038",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int e^{- 2 x} \\sin{\\left(3 x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{4 e^{- 2 x} \\sin{\\left(3 x \\right)}}{13} - \\frac{6 e^{- 2 x} \\cos{\\left(3 x \\right)}}{13}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(x - \\frac{2 e^{- 2 x} \\sin{\\left(3 x \\right)}}{13} - \\frac{3 e^{- 2 x} \\cos{\\left(3 x \\right)}}{13}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{2 e^{- 2 x} \\sin{\\left(3 x \\right)}}{13} - \\frac{3 e^{- 2 x} \\cos{\\left(3 x \\right)}}{13}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{2 e^{- 2 x} \\sin{\\left(3 x \\right)}}{13} + \\frac{3 e^{- 2 x} \\cos{\\left(3 x \\right)}}{13}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(e^{- 2 x} \\sin{\\left(3 x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 38; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      38
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-039",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x e^{x}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x + \\left(x - 1\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left(x - 1\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\left(x - 1\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(2 \\left(x - 1\\right) e^{x}\\) + C"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x e^{x}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 39; adapted to MCQ",
+    "lesson_title": "Reduction formulas for exponential integrals",
+    "source_numbers": [
+      39
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-040",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{3} e^{x}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left(x^{3} - 3 x^{2} + 6 x - 6\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\left(x^{3} - 3 x^{2} + 6 x - 6\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(2 \\left(x^{3} - 3 x^{2} + 6 x - 6\\right) e^{x}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(x + \\left(x^{3} - 3 x^{2} + 6 x - 6\\right) e^{x}\\) + C"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{3} e^{x}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 40; adapted to MCQ",
+    "lesson_title": "Reduction formulas for exponential integrals",
+    "source_numbers": [
+      40
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-041",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{2} \\sin{\\left(x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{2} \\cos{\\left(x \\right)} - 2 x \\sin{\\left(x \\right)} - 2 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(- 2 x^{2} \\cos{\\left(x \\right)} + 4 x \\sin{\\left(x \\right)} + 4 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(- x^{2} \\cos{\\left(x \\right)} + 2 x \\sin{\\left(x \\right)} + x + 2 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- x^{2} \\cos{\\left(x \\right)} + 2 x \\sin{\\left(x \\right)} + 2 \\cos{\\left(x \\right)}\\) + C"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{2} \\sin{\\left(x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 41; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      41
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-042",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int x^{3} \\cos{\\left(x \\right)}\\, dx\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(2 x^{3} \\sin{\\left(x \\right)} + 6 x^{2} \\cos{\\left(x \\right)} - 12 x \\sin{\\left(x \\right)} - 12 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "B",
+        "body": "\\(x^{3} \\sin{\\left(x \\right)} + 3 x^{2} \\cos{\\left(x \\right)} - 6 x \\sin{\\left(x \\right)} + x - 6 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "C",
+        "body": "\\(x^{3} \\sin{\\left(x \\right)} + 3 x^{2} \\cos{\\left(x \\right)} - 6 x \\sin{\\left(x \\right)} - 6 \\cos{\\left(x \\right)}\\) + C"
+      },
+      {
+        "label": "D",
+        "body": "\\(- x^{3} \\sin{\\left(x \\right)} - 3 x^{2} \\cos{\\left(x \\right)} + 6 x \\sin{\\left(x \\right)} + 6 \\cos{\\left(x \\right)}\\) + C"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Apply integration by parts, repeating as needed; for rational integrands first use partial fractions. Differentiating the correct option returns \\(x^{3} \\cos{\\left(x \\right)}\\). Work on an interval where the integrand is defined; C is arbitrary.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 42; adapted to MCQ",
+    "lesson_title": "Reduction formulas for trigonometric products",
+    "source_numbers": [
+      42
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-043",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For y = (2x + 7)^(-3), obtain the successive derivatives y_1, y_2 and y_3.",
+    "options": [
+      {
+        "label": "A",
+        "body": "-6(2x+7)^(-3), 48(2x+7)^(-3), -480(2x+7)^(-3)"
+      },
+      {
+        "label": "B",
+        "body": "-6(2x+7)^(-4), 48(2x+7)^(-5), -480(2x+7)^(-6)"
+      },
+      {
+        "label": "C",
+        "body": "-3(2x+7)^(-4), 12(2x+7)^(-5), -60(2x+7)^(-6)"
+      },
+      {
+        "label": "D",
+        "body": "6(2x+7)^(-4), 48(2x+7)^(-5), 480(2x+7)^(-6)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Apply the power rule and multiply by the inner derivative 2 at every differentiation.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 43; adapted to MCQ",
+    "lesson_title": "Successive and nth derivatives",
+    "source_numbers": [
+      43
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-044",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the n-th derivative of y = 8/(x + 2). Take n >= 1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(8 \\left(-1\\right)^{n} \\left(x + 2\\right)^{- n - 1} n!\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- 8 \\left(-1\\right)^{n} \\left(x + 2\\right)^{- n - 1} n!\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{8 \\left(-1\\right)^{n} \\left(x + 2\\right)^{- n - 1} n!}{n + 1}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(8 \\left(-1\\right)^{n} \\left(x + 2\\right) \\left(x + 2\\right)^{- n - 1} n!\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Each derivative lowers the power by one and multiplies by the current exponent and the inner derivative. Assume n is a positive integer.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 44; adapted to MCQ",
+    "lesson_title": "Successive and nth derivatives",
+    "source_numbers": [
+      44
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-045",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the n-th derivative of y = 9/(2x + 3). Take n >= 1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- 9 \\left(-1\\right)^{n} 2^{n} \\left(2 x + 3\\right)^{- n - 1} n!\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{9 \\left(-1\\right)^{n} 2^{n} \\left(2 x + 3\\right)^{- n - 1} n!}{n + 1}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(9 \\left(-1\\right)^{n} 2^{n} \\left(2 x + 3\\right) \\left(2 x + 3\\right)^{- n - 1} n!\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(9 \\left(-1\\right)^{n} 2^{n} \\left(2 x + 3\\right)^{- n - 1} n!\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Each derivative lowers the power by one and multiplies by the current exponent and the inner derivative. Assume n is a positive integer.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 45; adapted to MCQ",
+    "lesson_title": "Successive and nth derivatives",
+    "source_numbers": [
+      45
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-046",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the n-th derivative of y = x^2/((x + 2)(2x + 3)). Take n >= 1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left(-1\\right)^{n} \\left(\\frac{9 \\cdot 2^{n} \\left(2 x + 3\\right)^{- n - 1}}{2} - 4 \\left(x + 2\\right)^{- n - 1}\\right) n! + \\frac{1}{2}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left(-1\\right)^{n} \\left(\\frac{9 \\cdot 2^{n} \\left(2 x + 3\\right)^{- n - 1}}{2} + 4 \\left(x + 2\\right)^{- n - 1}\\right) n!\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left(-1\\right)^{n} \\left(\\frac{9 \\cdot 2^{n} \\left(2 x + 3\\right)^{- n - 1}}{2} - 4 \\left(x + 2\\right)^{- n - 1}\\right) n!\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\left(-1\\right)^{n} \\left(\\frac{9 \\cdot 2^{n} \\left(2 x + 3\\right)^{- n - 1}}{2} - 4 \\left(x + 2\\right)^{- n - 1}\\right) n!\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "First write y=1/2-4/(x+2)+(9/2)/(2x+3). The constant vanishes for n>=1; differentiate each reciprocal.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 46; adapted to MCQ",
+    "lesson_title": "Successive and nth derivatives",
+    "source_numbers": [
+      46
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-047",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Verify Rolle's Theorem for f(x) = 4x^3 + x^2 - 4x - 1 on [-1, 1], and find the roots of f'(x) in the interval. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "-1/2 and 1/2"
+      },
+      {
+        "label": "B",
+        "body": "-2/3 and 1/2"
+      },
+      {
+        "label": "C",
+        "body": "-1 and 1"
+      },
+      {
+        "label": "D",
+        "body": "0 only"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "f(-1)=f(1)=0 and f'(x)=12x^2+2x-4. Its roots are -2/3 and 1/2, both interior.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 47; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      47
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-048",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Verify Rolle's Theorem for f(x) = x^2(1 - x^2) on [0, 1]. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "1/sqrt(2)"
+      },
+      {
+        "label": "B",
+        "body": "0"
+      },
+      {
+        "label": "C",
+        "body": "1/2"
+      },
+      {
+        "label": "D",
+        "body": "1"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Endpoint values are zero; f'(x)=2x-4x^3 vanishes at the interior point 1/sqrt(2).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 48; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      48
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-049",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Verify Rolle's Theorem for f(x) = e^x sin(x) on [0, pi]. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "pi/4"
+      },
+      {
+        "label": "B",
+        "body": "pi/2"
+      },
+      {
+        "label": "C",
+        "body": "pi"
+      },
+      {
+        "label": "D",
+        "body": "3pi/4"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Endpoint values vanish. f'(x)=e^x(sin x+cos x)=0 gives 3pi/4 in (0,pi).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 49; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      49
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-050",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Verify Rolle's Theorem for f(x) = cos^2(x) on [-pi/4, pi/4]. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "-pi/4"
+      },
+      {
+        "label": "B",
+        "body": "pi/2"
+      },
+      {
+        "label": "C",
+        "body": "0"
+      },
+      {
+        "label": "D",
+        "body": "pi/4"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "The endpoint values are both 1/2, and f'(x)=-sin(2x) vanishes at 0.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 50; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      50
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-051",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Use the Mean Value Theorem for f(x) = (x - 1)(x - 2)(x - 3) on [0, 4]. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "0 and 4"
+      },
+      {
+        "label": "B",
+        "body": "2-sqrt(21)/3 and 2+sqrt(21)/3"
+      },
+      {
+        "label": "C",
+        "body": "1 and 3"
+      },
+      {
+        "label": "D",
+        "body": "2 only"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "The secant slope is (6-(-6))/4=3. Solve 3x^2-12x+11=3 to obtain 2 +/- sqrt(21)/3.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 51; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      51
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-052",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For x>0, which MVT bound proves 0<1/ln(1+x)-1/x<1?",
+    "options": [
+      {
+        "label": "A",
+        "body": "x/(1+x) < ln(1+x) < x"
+      },
+      {
+        "label": "B",
+        "body": "ln(1+x)>x for all x>0"
+      },
+      {
+        "label": "C",
+        "body": "ln(1+x)<0 for all x>0"
+      },
+      {
+        "label": "D",
+        "body": "ln(1+x)=x for all x>0"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "MVT on [1,1+x] gives ln(1+x)=x/c with 1<c<1+x. Taking positive reciprocals yields 0<1/ln(1+x)-1/x<1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 52; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      52
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-053",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(\\left(x + 1\\right)^{n}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{n^{4} x^{4}}{24} + \\frac{n^{3} x^{4}}{4} - \\frac{n^{3} x^{3}}{6} - \\frac{11 n^{2} x^{4}}{24} + \\frac{n^{2} x^{3}}{2} - \\frac{n^{2} x^{2}}{2} + \\frac{n x^{4}}{4} - \\frac{n x^{3}}{3} + \\frac{n x^{2}}{2} - n x - 1\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{n^{4} x^{4}}{24} - \\frac{n^{3} x^{4}}{4} + \\frac{n^{3} x^{3}}{6} + \\frac{11 n^{2} x^{4}}{24} - \\frac{n^{2} x^{3}}{2} + \\frac{n^{2} x^{2}}{2} - \\frac{n x^{4}}{4} + \\frac{n x^{3}}{3} - \\frac{n x^{2}}{2} + n x + x^{4} + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{n^{4} x^{4}}{24} - \\frac{n^{3} x^{4}}{4} + \\frac{n^{3} x^{3}}{6} + \\frac{11 n^{2} x^{4}}{24} - \\frac{n^{2} x^{3}}{2} + \\frac{n^{2} x^{2}}{2} - \\frac{n x^{4}}{4} + \\frac{n x^{3}}{3} - \\frac{n x^{2}}{2} + n x + 2\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{n^{4} x^{4}}{24} - \\frac{n^{3} x^{4}}{4} + \\frac{n^{3} x^{3}}{6} + \\frac{11 n^{2} x^{4}}{24} - \\frac{n^{2} x^{3}}{2} + \\frac{n^{2} x^{2}}{2} - \\frac{n x^{4}}{4} + \\frac{n x^{3}}{3} - \\frac{n x^{2}}{2} + n x + 1\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 53; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      53
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-054",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(\\sin{\\left(x \\right)}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{4} - \\frac{x^{3}}{6} + x\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{x^{3}}{6} + x + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{x^{3}}{6} + x\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{3}}{6} - x\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 54; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      54
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-055",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(\\sqrt[4]{x + 1}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{77 x^{4}}{2048} + \\frac{7 x^{3}}{128} - \\frac{3 x^{2}}{32} + \\frac{x}{4} + 2\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{77 x^{4}}{2048} + \\frac{7 x^{3}}{128} - \\frac{3 x^{2}}{32} + \\frac{x}{4} + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{77 x^{4}}{2048} - \\frac{7 x^{3}}{128} + \\frac{3 x^{2}}{32} - \\frac{x}{4} - 1\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{1971 x^{4}}{2048} + \\frac{7 x^{3}}{128} - \\frac{3 x^{2}}{32} + \\frac{x}{4} + 1\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 55; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      55
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-056",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(e^{x}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{x^{4}}{24} + \\frac{x^{3}}{6} + \\frac{x^{2}}{2} + x + 1\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{x^{4}}{24} - \\frac{x^{3}}{6} - \\frac{x^{2}}{2} - x - 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{25 x^{4}}{24} + \\frac{x^{3}}{6} + \\frac{x^{2}}{2} + x + 1\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{x^{4}}{24} + \\frac{x^{3}}{6} + \\frac{x^{2}}{2} + x + 2\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 56; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      56
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-057",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(\\cos{\\left(3 x \\right)}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{27 x^{4}}{8} + \\frac{9 x^{2}}{2} - 1\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{35 x^{4}}{8} - \\frac{9 x^{2}}{2} + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{27 x^{4}}{8} - \\frac{9 x^{2}}{2} + 2\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{27 x^{4}}{8} - \\frac{9 x^{2}}{2} + 1\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 57; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      57
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-058",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Which is the Maclaurin polynomial through degree 4 for \\(- \\sin{\\left(3 x \\right)}\\)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{4} + \\frac{9 x^{3}}{2} - 3 x\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{9 x^{3}}{2} - 3 x + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{9 x^{3}}{2} - 3 x\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{9 x^{3}}{2} + 3 x\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Use f^(k)(0)/k! as the coefficient of x^k. For the binomial series, |x|<1 is sufficient.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 58; adapted to MCQ",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      58
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-059",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let h=x-(-4). Which is the Taylor polynomial through degree 3 of \\(e^{- x}\\) in powers of h?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{h^{3} e^{4}}{6} + \\frac{h^{2} e^{4}}{2} - h e^{4} + 1 + e^{4}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{h^{3} e^{4}}{6} + \\frac{h^{2} e^{4}}{2} - h e^{4} + e^{4}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{h^{3} e^{4}}{6} - \\frac{h^{2} e^{4}}{2} + h e^{4} - e^{4}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{h^{3} e^{4}}{6} + \\frac{h^{2} e^{4}}{2} - h e^{4} + h + e^{4}\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Set h=x-a and use the coefficients f^(k)(a)/k!. Terms beyond the requested degree are omitted.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 59; adapted to MCQ",
+    "lesson_title": "Taylor expansion about a nonzero point",
+    "source_numbers": [
+      59
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-060",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let h=x-(2). Which is the Taylor polynomial through degree 3 of \\(\\log{\\left(x \\right)}\\) in powers of h?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{h^{3}}{24} - \\frac{h^{2}}{8} + \\frac{h}{2} + \\log{\\left(2 \\right)}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{h^{3}}{24} + \\frac{h^{2}}{8} - \\frac{h}{2} - \\log{\\left(2 \\right)}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{h^{3}}{24} - \\frac{h^{2}}{8} + \\frac{3 h}{2} + \\log{\\left(2 \\right)}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{h^{3}}{24} - \\frac{h^{2}}{8} + \\frac{h}{2} + \\log{\\left(2 \\right)} + 1\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Set h=x-a and use the coefficients f^(k)(a)/k!. Terms beyond the requested degree are omitted.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 60; adapted to MCQ",
+    "lesson_title": "Taylor expansion about a nonzero point",
+    "source_numbers": [
+      60
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-061",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let h=x-(pi/6). Which is the Taylor polynomial through degree 3 of \\(\\sin{\\left(x \\right)}\\) in powers of h?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{\\sqrt{3} h^{3}}{12} + \\frac{h^{2}}{4} - \\frac{\\sqrt{3} h}{2} - \\frac{1}{2}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{\\sqrt{3} h^{3}}{12} - \\frac{h^{2}}{4} + \\frac{\\sqrt{3} h}{2} + h + \\frac{1}{2}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{\\sqrt{3} h^{3}}{12} - \\frac{h^{2}}{4} + \\frac{\\sqrt{3} h}{2} + \\frac{3}{2}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{\\sqrt{3} h^{3}}{12} - \\frac{h^{2}}{4} + \\frac{\\sqrt{3} h}{2} + \\frac{1}{2}\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Set h=x-a and use the coefficients f^(k)(a)/k!. Terms beyond the requested degree are omitted.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 61; adapted to MCQ",
+    "lesson_title": "Taylor expansion about a nonzero point",
+    "source_numbers": [
+      61
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-062",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let h=x-(-1). Which is the exact expansion of \\(x^{5} + 2 x^{4} - x^{2} + x + 1\\) in powers of h?",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(h^{5} - 3 h^{4} + 2 h^{3} + h^{2} + h\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(h^{5} - 3 h^{4} + 2 h^{3} + h^{2} + 1\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(h^{5} - 3 h^{4} + 2 h^{3} + h^{2}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- h^{5} + 3 h^{4} - 2 h^{3} - h^{2}\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Set h=x-a and use the coefficients f^(k)(a)/k!. This polynomial expansion is exact.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 62; adapted to MCQ",
+    "lesson_title": "Taylor expansion about a nonzero point",
+    "source_numbers": [
+      62
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-063",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Given y = x^3/3 - x^2/2 - 2x + 5, find the stationary points and determine their types.",
+    "options": [
+      {
+        "label": "A",
+        "body": "No stationary points"
+      },
+      {
+        "label": "B",
+        "body": "Local maximum (-1, 37/6); local minimum (2, 5/3)"
+      },
+      {
+        "label": "C",
+        "body": "Local minimum (-1, 37/6); local maximum (2, 5/3)"
+      },
+      {
+        "label": "D",
+        "body": "Local maximum (0, 5); local minimum (1, 17/6)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "y'=x^2-x-2=(x+1)(x-2); y''=2x-1 is negative at -1 and positive at 2. Substitution gives the stated heights.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries [63, 67]; adapted to MCQ",
+    "lesson_title": "Stationary points and the second derivative test",
+    "source_numbers": [
+      63,
+      67
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-064a",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the real stationary points of y=2x^3-3x^2+4x-1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "No real stationary points"
+      },
+      {
+        "label": "B",
+        "body": "A maximum at x=0"
+      },
+      {
+        "label": "C",
+        "body": "A minimum at x=1"
+      },
+      {
+        "label": "D",
+        "body": "Stationary points at x=1 and x=2"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "y'=6x^2-6x+4 has discriminant 36-96<0 and is always positive.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 64; adapted to MCQ",
+    "lesson_title": "Stationary points and the second derivative test",
+    "source_numbers": [
+      64
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-064b",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For y=x(x-1)/(x-2), classify its stationary points (x!=2).",
+    "options": [
+      {
+        "label": "A",
+        "body": "Local maximum at x=2-sqrt(2); local minimum at x=2+sqrt(2)"
+      },
+      {
+        "label": "B",
+        "body": "Local minimum at x=2-sqrt(2); local maximum at x=2+sqrt(2)"
+      },
+      {
+        "label": "C",
+        "body": "A stationary point at x=2 only"
+      },
+      {
+        "label": "D",
+        "body": "No stationary points"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "y=x+1+2/(x-2), so y'=1-2/(x-2)^2 and y''=4/(x-2)^3. The heights are 3-2sqrt(2) and 3+2sqrt(2).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 64; adapted to MCQ",
+    "lesson_title": "Stationary points and the second derivative test",
+    "source_numbers": [
+      64
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-066",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f(x) = |x - 2||x - 3|, show the minimum values at x = 2 and x = 3 and determine the maximum value between them.",
+    "options": [
+      {
+        "label": "A",
+        "body": "Minimum 1/4 at x=5/2; maxima 0 at the endpoints"
+      },
+      {
+        "label": "B",
+        "body": "The function has a global maximum of 1/4"
+      },
+      {
+        "label": "C",
+        "body": "Minima 0 at x=2 and 3; maximum between them is 1/4 at x=5/2"
+      },
+      {
+        "label": "D",
+        "body": "Minima 1 at x=2 and 3; maximum 2 at x=5/2"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "On [2,3], f=(x-2)(3-x)=1/4-(x-5/2)^2. Outside this interval the function is unbounded above.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 66; adapted to MCQ",
+    "lesson_title": "Stationary points and the second derivative test",
+    "source_numbers": [
+      66
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-068",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the point(s) of inflexion of y = x^3/3 - x^2/2 - 2x + 5.",
+    "options": [
+      {
+        "label": "A",
+        "body": "(1/2, 47/12)"
+      },
+      {
+        "label": "B",
+        "body": "(0, 5)"
+      },
+      {
+        "label": "C",
+        "body": "(-1, 37/6)"
+      },
+      {
+        "label": "D",
+        "body": "(2, 5/3)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "y''=2x-1 changes sign at x=1/2; substitution gives y=47/12.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 68; adapted to MCQ",
+    "lesson_title": "Inflection points require a change of concavity",
+    "source_numbers": [
+      68
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-069",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the point(s) of inflexion of y = 3x^5 - 5x^4 + x + 4.",
+    "options": [
+      {
+        "label": "A",
+        "body": "(0, 4) only"
+      },
+      {
+        "label": "B",
+        "body": "(0, 4) and (1, 3)"
+      },
+      {
+        "label": "C",
+        "body": "No inflection points"
+      },
+      {
+        "label": "D",
+        "body": "(1, 3) only"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "y''=60x^2(x-1). The sign changes at x=1 but not at x=0.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 69; adapted to MCQ",
+    "lesson_title": "Inflection points require a change of concavity",
+    "source_numbers": [
+      69
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-070",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the values of x at which points of inflexion occur for y = x^4 - 10x^2 + 2x + 4.",
+    "options": [
+      {
+        "label": "A",
+        "body": "x = 0 only"
+      },
+      {
+        "label": "B",
+        "body": "x = -5 and 5"
+      },
+      {
+        "label": "C",
+        "body": "x = -sqrt(15)/3 and sqrt(15)/3"
+      },
+      {
+        "label": "D",
+        "body": "x = -sqrt(5) and sqrt(5)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "y''=12x^2-20 changes sign at x=+/-sqrt(5/3).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 70; adapted to MCQ",
+    "lesson_title": "Inflection points require a change of concavity",
+    "source_numbers": [
+      70
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-071",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find the values of x at which points of inflexion occur for y = e^(-2x)(2x^2 + 2x + 1).",
+    "options": [
+      {
+        "label": "A",
+        "body": "No inflection points"
+      },
+      {
+        "label": "B",
+        "body": "x = 0 and x = 1"
+      },
+      {
+        "label": "C",
+        "body": "x = -1 and 1"
+      },
+      {
+        "label": "D",
+        "body": "x = 1/2 only"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "y'= -4x^2 e^(-2x); y''=8x(x-1)e^(-2x) changes sign at both 0 and 1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 71; adapted to MCQ",
+    "lesson_title": "Inflection points require a change of concavity",
+    "source_numbers": [
+      71
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-072",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim((x,y)->(2,-1)) [x^2 - 2xy + 3y^2 - 4x + 3y - 6].",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(-6\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(-5\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(-7\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(-4\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "The expression is continuous at the target point, so substitute the coordinates.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 72; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      72
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-073",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim((x,y)->(2,3)) (x + y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(6\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(4\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(7\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(5\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "The expression is continuous at the target point, so substitute the coordinates.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 73; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      73
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-074",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim((x,y)->(2,1)) (3x^2 + 4y - 5).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(10\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(13\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(11\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(12\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "The expression is continuous at the target point, so substitute the coordinates.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 74; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      74
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-075",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate lim((x,y)->(2,1)) [(x + y)/(x - y)].",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(5\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(3\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(4\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(2\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "The expression is continuous at the target point, so substitute the coordinates.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 75; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      75
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-076",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f(x,y)=(3x+2y)/(x+y+1), what happens at (5,-3)?",
+    "options": [
+      {
+        "label": "A",
+        "body": "It is continuous and f(5,-3)=3"
+      },
+      {
+        "label": "B",
+        "body": "It is discontinuous because the denominator is zero"
+      },
+      {
+        "label": "C",
+        "body": "It is continuous and f(5,-3)=9"
+      },
+      {
+        "label": "D",
+        "body": "The limit exists but differs from f(5,-3)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "At (5,-3), the denominator is 3 and the numerator is 9; a quotient of polynomials is continuous where its denominator is nonzero.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 76; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      76
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-077",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Examine whether f(x,y) = x^2 + 4y for (x,y) != (1,2), and f(1,2) = 0, is continuous at (1,2).",
+    "options": [
+      {
+        "label": "A",
+        "body": "Continuous because the assigned value is 0"
+      },
+      {
+        "label": "B",
+        "body": "Continuous because the limit is 0"
+      },
+      {
+        "label": "C",
+        "body": "The limit does not exist"
+      },
+      {
+        "label": "D",
+        "body": "Discontinuous: the limit is 9 but the assigned value is 0"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "The polynomial x^2+4y tends to 1+8=9, which differs from f(1,2)=0.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 77; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      77
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-079",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=2xy/sqrt(x^2+y^2) away from the origin and f(0,0)=0, which establishes continuity?",
+    "options": [
+      {
+        "label": "A",
+        "body": "The function is unbounded near the origin"
+      },
+      {
+        "label": "B",
+        "body": "|f(x,y)| <= sqrt(x^2+y^2), so the limit is 0"
+      },
+      {
+        "label": "C",
+        "body": "The limit is 1"
+      },
+      {
+        "label": "D",
+        "body": "The limit depends on the straight-line path"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Use 2|xy|<=x^2+y^2. Dividing by sqrt(x^2+y^2) gives a bound tending to zero.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 79; adapted to MCQ",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      79
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-080",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=\\(\\cos{\\left(x y \\right)}\\), find the ordered pair (f_x, f_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - y \\sin{\\left(x y \\right)}, \\  - x \\sin{\\left(x y \\right)}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( y \\sin{\\left(x y \\right)}, \\  - x \\sin{\\left(x y \\right)}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( - y \\sin{\\left(x y \\right)}, \\  x \\sin{\\left(x y \\right)}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( - 2 y \\sin{\\left(x y \\right)}, \\  - 2 x \\sin{\\left(x y \\right)}\\right)\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Hold the other variable constant. The derivatives are f_x=\\(- y \\sin{\\left(x y \\right)}\\) and f_y=\\(- x \\sin{\\left(x y \\right)}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 80; adapted to MCQ",
+    "lesson_title": "Partial derivatives: hold other variables fixed",
+    "source_numbers": [
+      80
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-081",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=\\(x^{2} + y^{2}\\), find the ordered pair (f_x, f_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - 2 x, \\  2 y\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( 2 x, \\  - 2 y\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( 4 x, \\  4 y\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( 2 x, \\  2 y\\right)\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Hold the other variable constant. The derivatives are f_x=\\(2 x\\) and f_y=\\(2 y\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 5, entries 81; adapted to MCQ",
+    "lesson_title": "Partial derivatives: hold other variables fixed",
+    "source_numbers": [
+      81
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-082",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=\\(e^{x^{2} + y^{2}}\\), find the ordered pair (f_x, f_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( 2 x e^{x^{2} + y^{2}}, \\  - 2 y e^{x^{2} + y^{2}}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( 4 x e^{x^{2} + y^{2}}, \\  4 y e^{x^{2} + y^{2}}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( 2 x e^{x^{2} + y^{2}}, \\  2 y e^{x^{2} + y^{2}}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( - 2 x e^{x^{2} + y^{2}}, \\  2 y e^{x^{2} + y^{2}}\\right)\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Hold the other variable constant. The derivatives are f_x=\\(2 x e^{x^{2} + y^{2}}\\) and f_y=\\(2 y e^{x^{2} + y^{2}}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries [82, 94]; adapted to MCQ",
+    "lesson_title": "Partial derivatives: hold other variables fixed",
+    "source_numbers": [
+      82,
+      94
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-083",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=\\(\\left(x - y\\right) \\left(x + y\\right)\\), find the ordered pair (f_x, f_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( 4 x, \\  - 4 y\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( 2 x, \\  - 2 y\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( - 2 x, \\  - 2 y\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( 2 x, \\  2 y\\right)\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Hold the other variable constant. The derivatives are f_x=\\(2 x\\) and f_y=\\(- 2 y\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries [83, 92]; adapted to MCQ",
+    "lesson_title": "Partial derivatives: hold other variables fixed",
+    "source_numbers": [
+      83,
+      92
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-093",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For f=\\(\\frac{3 x^{2} + y}{x y}\\), find the ordered pair (f_x, f_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - \\frac{6}{y} + \\frac{3 x^{2} + y}{x^{2} y}, \\  \\frac{1}{x y} - \\frac{3 x^{2} + y}{x y^{2}}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( \\frac{6}{y} - \\frac{3 x^{2} + y}{x^{2} y}, \\  - \\frac{1}{x y} + \\frac{3 x^{2} + y}{x y^{2}}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( \\frac{12}{y} - \\frac{2 \\left(3 x^{2} + y\\right)}{x^{2} y}, \\  \\frac{2}{x y} - \\frac{2 \\left(3 x^{2} + y\\right)}{x y^{2}}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( \\frac{6}{y} - \\frac{3 x^{2} + y}{x^{2} y}, \\  \\frac{1}{x y} - \\frac{3 x^{2} + y}{x y^{2}}\\right)\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Hold the other variable constant. The derivatives are f_x=\\(\\frac{6}{y} - \\frac{3 x^{2} + y}{x^{2} y}\\) and f_y=\\(\\frac{1}{x y} - \\frac{3 x^{2} + y}{x y^{2}}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 93; adapted to MCQ",
+    "lesson_title": "Sum, product and quotient rules for partial derivatives",
+    "source_numbers": [
+      93
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-084",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If u=e^x(x cos y-y sin y), find u_xx+u_yy.",
+    "options": [
+      {
+        "label": "A",
+        "body": "0"
+      },
+      {
+        "label": "B",
+        "body": "2e^x cos(y)"
+      },
+      {
+        "label": "C",
+        "body": "e^x(x cos(y)-y sin(y))"
+      },
+      {
+        "label": "D",
+        "body": "2e^x sin(y)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "u_xx=e^x((x+2)cos y-y sin y) and u_yy=e^x(-(x+2)cos y+y sin y), which cancel.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 84; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      84
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-085",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If u = e^(xyz), find the mixed third partial derivative with respect to x, y and z.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{2} y^{2} z^{2} e^{x y z} + 3 x y z e^{x y z} + 2 e^{x y z}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- x^{2} y^{2} z^{2} e^{x y z} - 3 x y z e^{x y z} - e^{x y z}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(x^{2} y^{2} z^{2} e^{x y z} + 3 x y z e^{x y z}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(x^{2} y^{2} z^{2} e^{x y z} + 3 x y z e^{x y z} + e^{x y z}\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Differentiate once in each variable, applying the product rule each time. The result is e^(xyz)(1+3xyz+x^2y^2z^2).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 85; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      85
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-087",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=ln(x^2+y^2+z^2), away from the origin, what is the common value of x u_yz, y u_zx and z u_xy?",
+    "options": [
+      {
+        "label": "A",
+        "body": "0"
+      },
+      {
+        "label": "B",
+        "body": "-4xyz/(x^2+y^2+z^2)^2"
+      },
+      {
+        "label": "C",
+        "body": "4xyz/(x^2+y^2+z^2)^2"
+      },
+      {
+        "label": "D",
+        "body": "-2xyz/(x^2+y^2+z^2)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "u_yz=-4yz/(x^2+y^2+z^2)^2; cyclic permutations give the same product.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 87; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      87
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-088",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=\\(\\operatorname{asin}{\\left(\\frac{2 x}{y} \\right)}\\) on y>0 and |2x|<y, find the common value u_xy=u_yx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2}{\\sqrt{\\frac{- 4 x^{2} + y^{2}}{y^{2}}} \\left(4 x^{2} - y^{2}\\right)}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{2}{\\sqrt{\\frac{- 4 x^{2} + y^{2}}{y^{2}}} \\left(4 x^{2} - y^{2}\\right)}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(1 + \\frac{2}{\\sqrt{\\frac{- 4 x^{2} + y^{2}}{y^{2}}} \\left(4 x^{2} - y^{2}\\right)}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{4}{\\sqrt{\\frac{- 4 x^{2} + y^{2}}{y^{2}}} \\left(4 x^{2} - y^{2}\\right)}\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Differentiate in either order in the stated open domain. Both mixed derivatives equal \\(\\frac{2}{\\sqrt{\\frac{- 4 x^{2} + y^{2}}{y^{2}}} \\left(4 x^{2} - y^{2}\\right)}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 88; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      88
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-089",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=\\(\\log{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)} \\right)}\\) on y sin(x)+x sin(y)>0, find the common value u_xy=u_yx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{- x y \\cos{\\left(x \\right)} \\cos{\\left(y \\right)} + x \\sin{\\left(y \\right)} \\cos{\\left(x \\right)} + y \\sin{\\left(x \\right)} \\cos{\\left(y \\right)} - \\sin{\\left(x \\right)} \\sin{\\left(y \\right)}}{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)}\\right)^{2}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(1 + \\frac{- x y \\cos{\\left(x \\right)} \\cos{\\left(y \\right)} + x \\sin{\\left(y \\right)} \\cos{\\left(x \\right)} + y \\sin{\\left(x \\right)} \\cos{\\left(y \\right)} - \\sin{\\left(x \\right)} \\sin{\\left(y \\right)}}{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)}\\right)^{2}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{2 \\left(- x y \\cos{\\left(x \\right)} \\cos{\\left(y \\right)} + x \\sin{\\left(y \\right)} \\cos{\\left(x \\right)} + y \\sin{\\left(x \\right)} \\cos{\\left(y \\right)} - \\sin{\\left(x \\right)} \\sin{\\left(y \\right)}\\right)}{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)}\\right)^{2}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{- x y \\cos{\\left(x \\right)} \\cos{\\left(y \\right)} + x \\sin{\\left(y \\right)} \\cos{\\left(x \\right)} + y \\sin{\\left(x \\right)} \\cos{\\left(y \\right)} - \\sin{\\left(x \\right)} \\sin{\\left(y \\right)}}{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)}\\right)^{2}}\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Differentiate in either order in the stated open domain. Both mixed derivatives equal \\(\\frac{- x y \\cos{\\left(x \\right)} \\cos{\\left(y \\right)} + x \\sin{\\left(y \\right)} \\cos{\\left(x \\right)} + y \\sin{\\left(x \\right)} \\cos{\\left(y \\right)} - \\sin{\\left(x \\right)} \\sin{\\left(y \\right)}}{\\left(x \\sin{\\left(y \\right)} + y \\sin{\\left(x \\right)}\\right)^{2}}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 89; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      89
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-090",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=\\(\\frac{x y}{\\sqrt{x^{2} + y^{2} + 1}}\\) on all real x,y, find the common value u_xy=u_yx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(1 + \\frac{3 x^{2} y^{2} - \\left(x^{2} + y^{2}\\right) \\left(x^{2} + y^{2} + 1\\right) + \\left(x^{2} + y^{2} + 1\\right)^{2}}{\\left(x^{2} + y^{2} + 1\\right)^{\\frac{5}{2}}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{2 \\left(3 x^{2} y^{2} - \\left(x^{2} + y^{2}\\right) \\left(x^{2} + y^{2} + 1\\right) + \\left(x^{2} + y^{2} + 1\\right)^{2}\\right)}{\\left(x^{2} + y^{2} + 1\\right)^{\\frac{5}{2}}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{3 x^{2} y^{2} - \\left(x^{2} + y^{2}\\right) \\left(x^{2} + y^{2} + 1\\right) + \\left(x^{2} + y^{2} + 1\\right)^{2}}{\\left(x^{2} + y^{2} + 1\\right)^{\\frac{5}{2}}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{3 x^{2} y^{2} - \\left(x^{2} + y^{2}\\right) \\left(x^{2} + y^{2} + 1\\right) + \\left(x^{2} + y^{2} + 1\\right)^{2}}{\\left(x^{2} + y^{2} + 1\\right)^{\\frac{5}{2}}}\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Differentiate in either order in the stated open domain. Both mixed derivatives equal \\(\\frac{3 x^{2} y^{2} - \\left(x^{2} + y^{2}\\right) \\left(x^{2} + y^{2} + 1\\right) + \\left(x^{2} + y^{2} + 1\\right)^{2}}{\\left(x^{2} + y^{2} + 1\\right)^{\\frac{5}{2}}}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 90; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      90
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-091",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=\\(\\operatorname{atan}{\\left(\\frac{y}{x} \\right)}\\) on x!=0, find the common value u_xy=u_yx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{2 \\left(- x^{2} + y^{2}\\right)}{\\left(x^{2} + y^{2}\\right)^{2}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{- x^{2} + y^{2}}{\\left(x^{2} + y^{2}\\right)^{2}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{- x^{2} + y^{2}}{\\left(x^{2} + y^{2}\\right)^{2}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{- x^{2} + y^{2}}{\\left(x^{2} + y^{2}\\right)^{2}} + 1\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Differentiate in either order in the stated open domain. Both mixed derivatives equal \\(\\frac{- x^{2} + y^{2}}{\\left(x^{2} + y^{2}\\right)^{2}}\\).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 91; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      91
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-095",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat z as a differentiable function of x,y in \\(x^{3} y + 2 x z + y z^{3} + 5 = 0\\). Where F_z!=0, find (z_x,z_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} y - 2 z}{2 x + 3 y z^{2}}, \\  - \\frac{- x^{3} - z^{3}}{2 x + 3 y z^{2}}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( \\frac{- 3 x^{2} y - 2 z}{2 x + 3 y z^{2}}, \\  \\frac{- x^{3} - z^{3}}{2 x + 3 y z^{2}}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} y - 2 z}{2 x + 3 y z^{2}}, \\  \\frac{- x^{3} - z^{3}}{2 x + 3 y z^{2}}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( \\frac{- 3 x^{2} y - 2 z}{2 x + 3 y z^{2}}, \\  - \\frac{- x^{3} - z^{3}}{2 x + 3 y z^{2}}\\right)\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "For F(x,y,z)=0 and F_z!=0, implicit differentiation gives z_x=-F_x/F_z and z_y=-F_y/F_z.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 95; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      95
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-096",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat z as a differentiable function of x,y in \\(x^{3} - 2 x y z + y^{3} - 8 = 0\\). Where F_z!=0, find (z_x,z_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} + 2 y z}{2 x y}, \\  - \\frac{2 x z - 3 y^{2}}{2 x y}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( \\frac{- 3 x^{2} + 2 y z}{2 x y}, \\  - \\frac{2 x z - 3 y^{2}}{2 x y}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} + 2 y z}{2 x y}, \\  \\frac{2 x z - 3 y^{2}}{2 x y}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( \\frac{- 3 x^{2} + 2 y z}{2 x y}, \\  \\frac{2 x z - 3 y^{2}}{2 x y}\\right)\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "For F(x,y,z)=0 and F_z!=0, implicit differentiation gives z_x=-F_x/F_z and z_y=-F_y/F_z.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 96; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      96
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-097",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat z as a differentiable function of x,y in \\(x^{3} + 2 x^{2} y + 8 x^{2} z + y^{3} - 4 y z^{2} + z^{3} - 4 = 0\\). Where F_z!=0, find (z_x,z_y).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} - 4 x y - 16 x z}{8 x^{2} - 8 y z + 3 z^{2}}, \\  \\frac{- 2 x^{2} - 3 y^{2} + 4 z^{2}}{8 x^{2} - 8 y z + 3 z^{2}}\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\left( \\frac{- 3 x^{2} - 4 x y - 16 x z}{8 x^{2} - 8 y z + 3 z^{2}}, \\  - \\frac{- 2 x^{2} - 3 y^{2} + 4 z^{2}}{8 x^{2} - 8 y z + 3 z^{2}}\\right)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\left( - \\frac{- 3 x^{2} - 4 x y - 16 x z}{8 x^{2} - 8 y z + 3 z^{2}}, \\  - \\frac{- 2 x^{2} - 3 y^{2} + 4 z^{2}}{8 x^{2} - 8 y z + 3 z^{2}}\\right)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\left( \\frac{- 3 x^{2} - 4 x y - 16 x z}{8 x^{2} - 8 y z + 3 z^{2}}, \\  \\frac{- 2 x^{2} - 3 y^{2} + 4 z^{2}}{8 x^{2} - 8 y z + 3 z^{2}}\\right)\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "For F(x,y,z)=0 and F_z!=0, implicit differentiation gives z_x=-F_x/F_z and z_y=-F_y/F_z.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 97; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      97
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-098",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat y as a differentiable function of x in \\(x^{3} + 2 x y - y^{2} - 3 = 0\\). Where F_y!=0, find dy/dx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{3 x^{2} + 2 y}{x - y}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(1 - \\frac{3 x^{2} + 2 y}{2 \\left(x - y\\right)}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{3 x^{2} + 2 y}{2 \\left(x - y\\right)}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{3 x^{2} + 2 y}{2 \\left(x - y\\right)}\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Treat y as a function of x. Differentiate F(x,y(x))=0 to get F_x+F_y y'=0, hence y'=-F_x/F_y.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 98; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      98
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-099",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat y as a differentiable function of x in \\(2 x^{2} y + x^{2} - y^{2} - 5 = 0\\). Where F_y!=0, find dy/dx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{x \\left(2 y + 1\\right)}{x^{2} - y} + 1\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(- \\frac{x \\left(2 y + 1\\right)}{x^{2} - y}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{x \\left(2 y + 1\\right)}{x^{2} - y}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{2 x \\left(2 y + 1\\right)}{x^{2} - y}\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Treat y as a function of x. Differentiate F(x,y(x))=0 to get F_x+F_y y'=0, hence y'=-F_x/F_y.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 99; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      99
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-100",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat y as a differentiable function of x in \\(x^{3} + y^{3} - 8 = 0\\). Where F_y!=0, find dy/dx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{x^{2}}{y^{2}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{x^{2}}{y^{2}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{2 x^{2}}{y^{2}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{x^{2}}{y^{2}} + 1\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Treat y as a function of x. Differentiate F(x,y(x))=0 to get F_x+F_y y'=0, hence y'=-F_x/F_y.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 100; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      100
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-101",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Treat y as a differentiable function of x in \\(- x^{3} + x y^{2} - y \\left(2 - x^{2}\\right) = 0\\). Where F_y!=0, find dy/dx.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- \\frac{\\left(x - y\\right) \\left(3 x + y\\right)}{x^{2} + 2 x y - 2}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{2 \\left(x - y\\right) \\left(3 x + y\\right)}{x^{2} + 2 x y - 2}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{\\left(x - y\\right) \\left(3 x + y\\right)}{x^{2} + 2 x y - 2} + 1\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{\\left(x - y\\right) \\left(3 x + y\\right)}{x^{2} + 2 x y - 2}\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Treat y as a function of x. Differentiate F(x,y(x))=0 to get F_x+F_y y'=0, hence y'=-F_x/F_y.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 101; adapted to MCQ",
+    "lesson_title": "Implicit differentiation of related variables",
+    "source_numbers": [
+      101
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-102",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=arcsin((x+y)/(sqrt(x)+sqrt(y))), at an interior point of its real differentiability domain, find x u_x+y u_y.",
+    "options": [
+      {
+        "label": "A",
+        "body": "2tan(u)"
+      },
+      {
+        "label": "B",
+        "body": "(1/2)sin(u)"
+      },
+      {
+        "label": "C",
+        "body": "(1/2)tan(u)"
+      },
+      {
+        "label": "D",
+        "body": "tan(u)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "v=(x+y)/(sqrt(x)+sqrt(y)) is homogeneous of degree 1/2. Euler gives x v_x+y v_y=v/2. Since v=sin u, divide cos u to get tan(u)/2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 102; adapted to MCQ",
+    "lesson_title": "Euler theorem for homogeneous functions",
+    "source_numbers": [
+      102
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-103",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If u = sin^(-1)(x - y), x = 3t and y = 4t^3, find du/dt by direct substitution and by total differentiation. Work where |3t-4t^3|<1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{3}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{3 - 12 t^{2}}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{3 - 12 t^{2}}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{12 t^{2} + 3}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Substitute x-y=3t-4t^3 into arcsin. Its derivative is (3-12t^2)/sqrt(1-(3t-4t^3)^2); the total derivative gives the same result.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 103; adapted to MCQ",
+    "lesson_title": "Total derivatives along a curve",
+    "source_numbers": [
+      103
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-104",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Find d(x,y)/d(r,theta) given x = r cos(theta), y = r sin(theta).",
+    "options": [
+      {
+        "label": "A",
+        "body": "r"
+      },
+      {
+        "label": "B",
+        "body": "-r"
+      },
+      {
+        "label": "C",
+        "body": "r^2"
+      },
+      {
+        "label": "D",
+        "body": "1"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "The determinant is cos(theta)*r cos(theta)-(-r sin(theta))*sin(theta)=r.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 104; adapted to MCQ",
+    "lesson_title": "Jacobians and coordinate changes",
+    "source_numbers": [
+      104
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-105",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If x = r sin(theta) cos(phi), y = r sin(theta) sin(phi), z = r cos(theta), find/show the Jacobian d(x,y,z)/d(r,theta,phi).",
+    "options": [
+      {
+        "label": "A",
+        "body": "r sin(theta)"
+      },
+      {
+        "label": "B",
+        "body": "-r^2 sin(theta)"
+      },
+      {
+        "label": "C",
+        "body": "r^2 cos(theta)"
+      },
+      {
+        "label": "D",
+        "body": "r^2 sin(theta)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Differentiate the three outputs in the column order (r,theta,phi) and take the determinant; it simplifies to r^2 sin(theta).",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 7, entries 105; adapted to MCQ",
+    "lesson_title": "Jacobians and coordinate changes",
+    "source_numbers": [
+      105
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-106",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For x=sqrt(vw), y=sqrt(wu), z=sqrt(uv), with u,v,w>0, find d(x,y,z)/d(u,v,w).",
+    "options": [
+      {
+        "label": "A",
+        "body": "-1/4"
+      },
+      {
+        "label": "B",
+        "body": "1"
+      },
+      {
+        "label": "C",
+        "body": "1/4"
+      },
+      {
+        "label": "D",
+        "body": "1/2"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "For u,v,w>0, the derivative matrix has zero diagonal. Its two nonzero determinant products are each xyz/(8uvw); since xyz=uvw, their sum is 1/4.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 7, entries 106; adapted to MCQ",
+    "lesson_title": "Jacobians and coordinate changes",
+    "source_numbers": [
+      106
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-107",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Classify the stationary point of f(x,y)=x^2+y^2+3xy using the second-derivative test.",
+    "options": [
+      {
+        "label": "A",
+        "body": "Every point on x=y is stationary"
+      },
+      {
+        "label": "B",
+        "body": "(0,0) is a saddle point; there is no local maximum or minimum"
+      },
+      {
+        "label": "C",
+        "body": "(0,0) is a local minimum"
+      },
+      {
+        "label": "D",
+        "body": "(0,0) is a local maximum"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Solve 2x+3y=0 and 3x+2y=0 to obtain (0,0). D=2*2-3^2=-5<0. Along y=x, f=5x^2; along y=-x, f=-x^2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 7, entries 107; adapted to MCQ",
+    "lesson_title": "Two-variable stationary point classification",
+    "source_numbers": [
+      107
+    ]
+  }
+]

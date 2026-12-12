@@ -1,0 +1,35 @@
+[
+  {
+    "number": 65,
+    "reason": "The interval is not supplied.",
+    "source": {
+      "number": 65,
+      "text": "Find the points of maximum and minimum of f(x) = 3cos^2(x) + sin^6(x) on the interval stated in the notes.",
+      "topic_number": 30,
+      "topic_title": "Maximum and Minimum Points",
+      "page": 5
+    }
+  },
+  {
+    "number": 78,
+    "reason": "The formula is undefined at every nonzero point on x=y; the requested continuity proof is invalid as written.",
+    "source": {
+      "number": 78,
+      "text": "Show that the piecewise function f(x,y) = exp(-|x-y|/(x^2 - 2xy + y^2)) for (x,y) != (0,0), with f(0,0) = 0, is continuous at the origin.",
+      "topic_number": 34,
+      "topic_title": "Continuity of Functions of Two Variables",
+      "page": 5
+    }
+  },
+  {
+    "number": 86,
+    "reason": "The differential-operator identities to verify are not supplied.",
+    "source": {
+      "number": 86,
+      "text": "If u = log(x^3 + y^3 + z^3 - 3xyz), verify the differential-operator identities developed in the notes, including the second application of (d/dx + d/dy + d/dz).",
+      "topic_number": 37,
+      "topic_title": "Second-Order and Higher-Order Partial Derivatives",
+      "page": 6
+    }
+  }
+]

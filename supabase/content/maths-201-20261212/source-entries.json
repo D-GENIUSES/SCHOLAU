@@ -1,0 +1,751 @@
+[
+  {
+    "number": 1,
+    "text": "Determine the domain of y = sqrt(1 - x^2).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 2,
+    "text": "Determine the domain of y = (x - 1)/(x - 2).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 3,
+    "text": "Find the domain of y = 1/sqrt((1 - x)(x - 2)).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 4,
+    "text": "Find the domain of y = sqrt((1 - x)(x - 2)).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 5,
+    "text": "Find the domain of y = 1/sqrt(x).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 6,
+    "text": "Find the domain of y = 1/sqrt(1 - x).",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 7,
+    "text": "Find the domain of the piecewise function f(x) = x^2 for x < 0; f(x) = x for 0 <= x <= 1; f(x) = 1/x for x > 1.",
+    "topic_number": 5,
+    "topic_title": "Domain of a Function",
+    "page": 3
+  },
+  {
+    "number": 8,
+    "text": "Show that f(x) = 3x - 1 is continuous at x = 1.",
+    "topic_number": 6,
+    "topic_title": "Continuity of a Function",
+    "page": 3
+  },
+  {
+    "number": 9,
+    "text": "Show that f(x) = 3x + 2 is continuous at x = 4.",
+    "topic_number": 6,
+    "topic_title": "Continuity of a Function",
+    "page": 3
+  },
+  {
+    "number": 10,
+    "text": "Prove that f(x) = sin x is continuous for every real x.",
+    "topic_number": 6,
+    "topic_title": "Continuity of a Function",
+    "page": 3
+  },
+  {
+    "number": 11,
+    "text": "Prove that f(x) = sin^2 x is continuous for every real x.",
+    "topic_number": 6,
+    "topic_title": "Continuity of a Function",
+    "page": 3
+  },
+  {
+    "number": 12,
+    "text": "Evaluate lim(x->1) [(x^2 - 1)/(x - 1)].",
+    "topic_number": 8,
+    "topic_title": "Limits of Functions",
+    "page": 3
+  },
+  {
+    "number": 13,
+    "text": "Evaluate lim(x->1) [(sqrt(x) - 1)/(x - 1)].",
+    "topic_number": 8,
+    "topic_title": "Limits of Functions",
+    "page": 3
+  },
+  {
+    "number": 14,
+    "text": "Show that lim(x->0) cos(1/x) does not exist.",
+    "topic_number": 8,
+    "topic_title": "Limits of Functions",
+    "page": 3
+  },
+  {
+    "number": 15,
+    "text": "Show that lim(x->0) 1/x does not exist.",
+    "topic_number": 8,
+    "topic_title": "Limits of Functions",
+    "page": 3
+  },
+  {
+    "number": 16,
+    "text": "Using the epsilon-delta definition, show that lim(x->1) (4x - 2) = 2.",
+    "topic_number": 9,
+    "topic_title": "Epsilon-Delta Definition of a Limit",
+    "page": 3
+  },
+  {
+    "number": 17,
+    "text": "Evaluate Integral (3x + 2)^4 dx.",
+    "topic_number": 12,
+    "topic_title": "Integration by Substitution",
+    "page": 3
+  },
+  {
+    "number": 18,
+    "text": "Evaluate Integral (4x - 3)^2 dx.",
+    "topic_number": 12,
+    "topic_title": "Integration by Substitution",
+    "page": 3
+  },
+  {
+    "number": 19,
+    "text": "Evaluate Integral cos(3x) dx.",
+    "topic_number": 12,
+    "topic_title": "Integration by Substitution",
+    "page": 3
+  },
+  {
+    "number": 20,
+    "text": "Evaluate Integral e^(5x + 2) dx.",
+    "topic_number": 12,
+    "topic_title": "Integration by Substitution",
+    "page": 3
+  },
+  {
+    "number": 21,
+    "text": "Evaluate Integral x^2 ln(x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 22,
+    "text": "Evaluate Integral x^2 e^(3x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 23,
+    "text": "Evaluate Integral e^(5x) sin(3x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 24,
+    "text": "Evaluate Integral x^4 cos(2x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 25,
+    "text": "Evaluate Integral x^3 ln(x + 4) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 26,
+    "text": "Evaluate Integral x^4 e^(3x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 27,
+    "text": "Evaluate Integral e^(2x) cos(4x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 3
+  },
+  {
+    "number": 28,
+    "text": "Evaluate Integral x ln(x) dx.",
+    "topic_number": 13,
+    "topic_title": "Integration by Parts",
+    "page": 4
+  },
+  {
+    "number": 29,
+    "text": "Evaluate Integral (5x - 10)/(x^2 - 3x - 4) dx.",
+    "topic_number": 14,
+    "topic_title": "Integration by Partial Fractions",
+    "page": 4
+  },
+  {
+    "number": 30,
+    "text": "Evaluate Integral dx/(x^2 + x - 2).",
+    "topic_number": 14,
+    "topic_title": "Integration by Partial Fractions",
+    "page": 4
+  },
+  {
+    "number": 31,
+    "text": "Evaluate Integral (2x + 4)/(x^3 - 2x^2) dx.",
+    "topic_number": 14,
+    "topic_title": "Integration by Partial Fractions",
+    "page": 4
+  },
+  {
+    "number": 32,
+    "text": "Evaluate Integral (x^2 + x - 2)/(3x^3 - x^2 + 3x - 1) dx.",
+    "topic_number": 14,
+    "topic_title": "Integration by Partial Fractions",
+    "page": 4
+  },
+  {
+    "number": 33,
+    "text": "Evaluate Integral (3x^4 + 4x^3 + 16x^2 + 20x + 9)/((x + 2)(x^2 + 3)^2) dx.",
+    "topic_number": 14,
+    "topic_title": "Integration by Partial Fractions",
+    "page": 4
+  },
+  {
+    "number": 34,
+    "text": "Using reduction formulae, evaluate Integral x^2 cos(2x) dx.",
+    "topic_number": 18,
+    "topic_title": "Reduction Formulae",
+    "page": 4
+  },
+  {
+    "number": 35,
+    "text": "Using reduction formulae, evaluate Integral e^x cos(x) dx.",
+    "topic_number": 18,
+    "topic_title": "Reduction Formulae",
+    "page": 4
+  },
+  {
+    "number": 36,
+    "text": "Using reduction formulae, evaluate Integral x ln(x) dx.",
+    "topic_number": 18,
+    "topic_title": "Reduction Formulae",
+    "page": 4
+  },
+  {
+    "number": 37,
+    "text": "Using reduction formulae, evaluate Integral e^(-x) cos(3x) dx.",
+    "topic_number": 18,
+    "topic_title": "Reduction Formulae",
+    "page": 4
+  },
+  {
+    "number": 38,
+    "text": "Using reduction formulae, evaluate Integral e^(-2x) sin(3x) dx.",
+    "topic_number": 18,
+    "topic_title": "Reduction Formulae",
+    "page": 4
+  },
+  {
+    "number": 39,
+    "text": "Using the reduction formula for Integral x^n e^x dx, evaluate Integral x e^x dx.",
+    "topic_number": 19,
+    "topic_title": "Reduction Formula for x^n e^x",
+    "page": 4
+  },
+  {
+    "number": 40,
+    "text": "Using the reduction formula for Integral x^n e^x dx, evaluate Integral x^3 e^x dx.",
+    "topic_number": 19,
+    "topic_title": "Reduction Formula for x^n e^x",
+    "page": 4
+  },
+  {
+    "number": 41,
+    "text": "Using reduction formulae, evaluate Integral x^2 sin(x) dx.",
+    "topic_number": 20,
+    "topic_title": "Reduction Formulae for Trigonometric Functions",
+    "page": 4
+  },
+  {
+    "number": 42,
+    "text": "Using reduction formulae, evaluate Integral x^3 cos(x) dx.",
+    "topic_number": 20,
+    "topic_title": "Reduction Formulae for Trigonometric Functions",
+    "page": 4
+  },
+  {
+    "number": 43,
+    "text": "For y = (2x + 7)^(-3), obtain the successive derivatives y_1, y_2 and y_3.",
+    "topic_number": 21,
+    "topic_title": "Successive Differentiation",
+    "page": 4
+  },
+  {
+    "number": 44,
+    "text": "Find the n-th derivative of y = 8/(x + 2).",
+    "topic_number": 22,
+    "topic_title": "n-th Differentiation",
+    "page": 4
+  },
+  {
+    "number": 45,
+    "text": "Find the n-th derivative of y = 9/(2x + 3).",
+    "topic_number": 22,
+    "topic_title": "n-th Differentiation",
+    "page": 4
+  },
+  {
+    "number": 46,
+    "text": "Find the n-th derivative of y = x^2/((x + 2)(2x + 3)).",
+    "topic_number": 22,
+    "topic_title": "n-th Differentiation",
+    "page": 4
+  },
+  {
+    "number": 47,
+    "text": "Verify Rolle's Theorem for f(x) = 4x^3 + x^2 - 4x - 1 on [-1, 1], and find the roots of f'(x) in the interval.",
+    "topic_number": 23,
+    "topic_title": "Rolle's Theorem",
+    "page": 4
+  },
+  {
+    "number": 48,
+    "text": "Verify Rolle's Theorem for f(x) = x^2(1 - x^2) on [0, 1].",
+    "topic_number": 23,
+    "topic_title": "Rolle's Theorem",
+    "page": 4
+  },
+  {
+    "number": 49,
+    "text": "Verify Rolle's Theorem for f(x) = e^x sin(x) on [0, pi].",
+    "topic_number": 23,
+    "topic_title": "Rolle's Theorem",
+    "page": 4
+  },
+  {
+    "number": 50,
+    "text": "Verify Rolle's Theorem for f(x) = cos^2(x) on [-pi/4, pi/4].",
+    "topic_number": 23,
+    "topic_title": "Rolle's Theorem",
+    "page": 4
+  },
+  {
+    "number": 51,
+    "text": "Use the Mean Value Theorem for f(x) = (x - 1)(x - 2)(x - 3) on [0, 4].",
+    "topic_number": 24,
+    "topic_title": "Lagrange Mean Value Theorem",
+    "page": 4
+  },
+  {
+    "number": 52,
+    "text": "Apply the Mean Value Theorem to f(x) = log(x) to prove that 0 < 1/log(1 + x) - 1/x < 1.",
+    "topic_number": 24,
+    "topic_title": "Lagrange Mean Value Theorem",
+    "page": 4
+  },
+  {
+    "number": 53,
+    "text": "Find the Maclaurin expansion of f(x) = (1 + x)^n.",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 4
+  },
+  {
+    "number": 54,
+    "text": "Use the Maclaurin series to find a series for f(x) = sin(x).",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 4
+  },
+  {
+    "number": 55,
+    "text": "Use the Maclaurin series to expand f(x) = (1 + x)^(1/4).",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 5
+  },
+  {
+    "number": 56,
+    "text": "Find the Maclaurin series of f(x) = e^x.",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 5
+  },
+  {
+    "number": 57,
+    "text": "Find the Maclaurin series of f(x) = cos(3x).",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 5
+  },
+  {
+    "number": 58,
+    "text": "Find the Maclaurin series of f(x) = sin(3x + pi).",
+    "topic_number": 26,
+    "topic_title": "Maclaurin Expansion",
+    "page": 5
+  },
+  {
+    "number": 59,
+    "text": "Find the Taylor series of f(x) = e^(-x) about a = -4.",
+    "topic_number": 28,
+    "topic_title": "Taylor Expansion",
+    "page": 5
+  },
+  {
+    "number": 60,
+    "text": "Find the Taylor series of f(x) = ln(x) about a = 2.",
+    "topic_number": 28,
+    "topic_title": "Taylor Expansion",
+    "page": 5
+  },
+  {
+    "number": 61,
+    "text": "Find the Taylor series of f(x) = sin(x) about a = pi/6.",
+    "topic_number": 28,
+    "topic_title": "Taylor Expansion",
+    "page": 5
+  },
+  {
+    "number": 62,
+    "text": "Expand the polynomial f(x) = x^5 + 2x^4 - x^2 + x + 1 in powers of (x + 1).",
+    "topic_number": 28,
+    "topic_title": "Taylor Expansion",
+    "page": 5
+  },
+  {
+    "number": 63,
+    "text": "Given y = x^3/3 - x^2/2 - 2x + 5, find the stationary points and determine their types.",
+    "topic_number": 29,
+    "topic_title": "Stationary Points",
+    "page": 5
+  },
+  {
+    "number": 64,
+    "text": "Find the stationary points of the functions: (a) y = 2x^3 - 3x^2 + 4x - 1; (b) the rational function written in the notes as x(x - 1)/(x - 2).",
+    "topic_number": 29,
+    "topic_title": "Stationary Points",
+    "page": 5
+  },
+  {
+    "number": 65,
+    "text": "Find the points of maximum and minimum of f(x) = 3cos^2(x) + sin^6(x) on the interval stated in the notes.",
+    "topic_number": 30,
+    "topic_title": "Maximum and Minimum Points",
+    "page": 5
+  },
+  {
+    "number": 66,
+    "text": "For f(x) = |x - 2||x - 3|, show the minimum values at x = 2 and x = 3 and determine the maximum value between them.",
+    "topic_number": 30,
+    "topic_title": "Maximum and Minimum Points",
+    "page": 5
+  },
+  {
+    "number": 67,
+    "text": "For y = x^3/3 - x^2/2 - 2x + 5, identify the local maximum and local minimum points.",
+    "topic_number": 30,
+    "topic_title": "Maximum and Minimum Points",
+    "page": 5
+  },
+  {
+    "number": 68,
+    "text": "Find the point(s) of inflexion of y = x^3/3 - x^2/2 - 2x + 5.",
+    "topic_number": 31,
+    "topic_title": "Points of Inflexion",
+    "page": 5
+  },
+  {
+    "number": 69,
+    "text": "Find the point(s) of inflexion of y = 3x^5 - 5x^4 + x + 4.",
+    "topic_number": 31,
+    "topic_title": "Points of Inflexion",
+    "page": 5
+  },
+  {
+    "number": 70,
+    "text": "Find the values of x at which points of inflexion occur for y = x^4 - 10x^2 + 2x + 4.",
+    "topic_number": 31,
+    "topic_title": "Points of Inflexion",
+    "page": 5
+  },
+  {
+    "number": 71,
+    "text": "Find the values of x at which points of inflexion occur for y = e^(-2x)(2x^2 + 2x + 1).",
+    "topic_number": 31,
+    "topic_title": "Points of Inflexion",
+    "page": 5
+  },
+  {
+    "number": 72,
+    "text": "Evaluate lim((x,y)->(2,-1)) [x^2 - 2xy + 3y^2 - 4x + 3y - 6].",
+    "topic_number": 32,
+    "topic_title": "Limits of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 73,
+    "text": "Evaluate lim((x,y)->(2,3)) (x + y).",
+    "topic_number": 32,
+    "topic_title": "Limits of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 74,
+    "text": "Evaluate lim((x,y)->(2,1)) (3x^2 + 4y - 5).",
+    "topic_number": 32,
+    "topic_title": "Limits of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 75,
+    "text": "Evaluate lim((x,y)->(2,1)) [(x + y)/(x - y)].",
+    "topic_number": 32,
+    "topic_title": "Limits of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 76,
+    "text": "Show that f(x,y) = (3x + 2y)/(x + y + 1) is continuous at (5, -3).",
+    "topic_number": 34,
+    "topic_title": "Continuity of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 77,
+    "text": "Examine whether f(x,y) = x^2 + 4y for (x,y) != (1,2), and f(1,2) = 0, is continuous at (1,2).",
+    "topic_number": 34,
+    "topic_title": "Continuity of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 78,
+    "text": "Show that the piecewise function f(x,y) = exp(-|x-y|/(x^2 - 2xy + y^2)) for (x,y) != (0,0), with f(0,0) = 0, is continuous at the origin.",
+    "topic_number": 34,
+    "topic_title": "Continuity of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 79,
+    "text": "Show that f(x,y) = 2xy/sqrt(x^2 + y^2) for (x,y) != (0,0), with f(0,0) = 0, is continuous at the origin.",
+    "topic_number": 34,
+    "topic_title": "Continuity of Functions of Two Variables",
+    "page": 5
+  },
+  {
+    "number": 80,
+    "text": "For z = cos(xy), find the first partial derivatives with respect to x and y.",
+    "topic_number": 35,
+    "topic_title": "Partial Differentiation",
+    "page": 5
+  },
+  {
+    "number": 81,
+    "text": "For u = x^2 + y^2, find u_x and u_y.",
+    "topic_number": 35,
+    "topic_title": "Partial Differentiation",
+    "page": 5
+  },
+  {
+    "number": 82,
+    "text": "For f = e^(x^2 + y^2), find df/dx and df/dy.",
+    "topic_number": 35,
+    "topic_title": "Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 83,
+    "text": "Given f = (x - y)(x + y), find df/dx and df/dy.",
+    "topic_number": 36,
+    "topic_title": "First-Order Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 84,
+    "text": "If u = e^x(x cos y - y sin y), show that u_xx + u_yy = 0.",
+    "topic_number": 37,
+    "topic_title": "Second-Order and Higher-Order Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 85,
+    "text": "If u = e^(xyz), find the mixed third partial derivative with respect to x, y and z.",
+    "topic_number": 37,
+    "topic_title": "Second-Order and Higher-Order Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 86,
+    "text": "If u = log(x^3 + y^3 + z^3 - 3xyz), verify the differential-operator identities developed in the notes, including the second application of (d/dx + d/dy + d/dz).",
+    "topic_number": 37,
+    "topic_title": "Second-Order and Higher-Order Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 87,
+    "text": "Given u = log(x^2 + y^2 + z^2), prove that x u_yz = y u_zx = z u_xy.",
+    "topic_number": 38,
+    "topic_title": "Mixed Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 88,
+    "text": "Verify that u_xy = u_yx for u = sin^(-1)(2x/y).",
+    "topic_number": 38,
+    "topic_title": "Mixed Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 89,
+    "text": "Verify that u_xy = u_yx for u = log(y sin x + x sin y).",
+    "topic_number": 38,
+    "topic_title": "Mixed Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 90,
+    "text": "Verify that u_xy = u_yx for u = xy/sqrt(1 + x^2 + y^2).",
+    "topic_number": 38,
+    "topic_title": "Mixed Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 91,
+    "text": "If z = tan^(-1)(y/x), verify that z_xy = z_yx.",
+    "topic_number": 38,
+    "topic_title": "Mixed Partial Derivatives",
+    "page": 6
+  },
+  {
+    "number": 92,
+    "text": "Using the product rule for partial differentiation, if f = (x - y)(x + y), find df/dx and df/dy.",
+    "topic_number": 39,
+    "topic_title": "Product Rule for Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 93,
+    "text": "Using the quotient rule for partial differentiation, differentiate the quotient example in the notes, f = (y + 3x^2)/(xy), with respect to x and y.",
+    "topic_number": 40,
+    "topic_title": "Quotient Rule for Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 94,
+    "text": "For f = e^(x^2 + y^2), treat u = x^2 + y^2 as an inner function and find df/dx and df/dy by the chain rule.",
+    "topic_number": 41,
+    "topic_title": "Functions of Functions / Chain Rule",
+    "page": 6
+  },
+  {
+    "number": 95,
+    "text": "For the implicit relation x^3 y + y z^3 + 2xz + 5 = 0, obtain the required partial derivatives.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 96,
+    "text": "For the implicit relation x^3 + y^3 - 2xyz = 8, obtain the required partial derivatives.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 97,
+    "text": "If z is a function of x and y satisfying x^3 + y^3 + z^3 + 2x^2y - 4yz^2 + 8x^2z = 4, find dz/dx and dz/dy.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 98,
+    "text": "Find the required partial derivative(s) for x^3 - y^2 + 2xy = 3.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 99,
+    "text": "Find the required partial derivative(s) for x^2 - y^2 + 2x^2y = 5.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 100,
+    "text": "Find the required partial derivative(s) for x^3 + y^3 = 8.",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 101,
+    "text": "Find the required partial derivative(s) for xy^2 - x^3 = y(2 - x^2).",
+    "topic_number": 42,
+    "topic_title": "Implicit Partial Differentiation",
+    "page": 6
+  },
+  {
+    "number": 102,
+    "text": "If u = sin^(-1)((x + y)/(sqrt(x) + sqrt(y))), prove that x u_x + y u_y = (1/2) tan(u).",
+    "topic_number": 47,
+    "topic_title": "Euler's Theorem for Homogeneous Functions",
+    "page": 6
+  },
+  {
+    "number": 103,
+    "text": "If u = sin^(-1)(x - y), x = 3t and y = 4t^3, find du/dt by direct substitution and by total differentiation.",
+    "topic_number": 48,
+    "topic_title": "Total Differentiation",
+    "page": 6
+  },
+  {
+    "number": 104,
+    "text": "Find d(x,y)/d(r,theta) given x = r cos(theta), y = r sin(theta).",
+    "topic_number": 49,
+    "topic_title": "Jacobians",
+    "page": 6
+  },
+  {
+    "number": 105,
+    "text": "If x = r sin(theta) cos(phi), y = r sin(theta) sin(phi), z = r cos(theta), find/show the Jacobian d(x,y,z)/d(r,theta,phi).",
+    "topic_number": 49,
+    "topic_title": "Jacobians",
+    "page": 7
+  },
+  {
+    "number": 106,
+    "text": "If x = sqrt(vw), y = sqrt(wu), z = sqrt(uv), show that d(x,y,z)/d(u,v,w) = 1/4.",
+    "topic_number": 49,
+    "topic_title": "Jacobians",
+    "page": 7
+  },
+  {
+    "number": 107,
+    "text": "Obtain the maximum or minimum value of f(x,y) = x^2 + y^2 + 3xy using the two-variable second-derivative test.",
+    "topic_number": 50,
+    "topic_title": "Maxima and Minima of Functions of Two Variables",
+    "page": 7
+  }
+]

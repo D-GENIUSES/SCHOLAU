@@ -1,0 +1,191 @@
+[
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 1,
+    "title": "Domains of real functions",
+    "objective": "Apply domains of real functions to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "Require nonnegative radicands and nonzero denominators. A square root in a denominator requires a strictly positive radicand."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 5; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 2,
+    "title": "Continuity and epsilon-delta limits",
+    "objective": "Apply continuity and epsilon-delta limits to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "Continuity at a means the limit equals f(a). For a linear function mx+b, |f(x)-f(a)|=|m||x-a|, so delta=epsilon/|m| suffices when m is nonzero."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 6; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 3,
+    "title": "Successive and nth derivatives",
+    "objective": "Apply successive and nth derivatives to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "Differentiate repeatedly, retaining chain-rule factors. For n >= 1, the nth derivative of A/(ax+b) is A(-1)^n n! a^n/(ax+b)^(n+1)."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 21; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 4,
+    "title": "Rolle and mean value theorems",
+    "objective": "Apply rolle and mean value theorems to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "A continuous function on [a,b], differentiable on (a,b), has f'(c)=(f(b)-f(a))/(b-a). If the endpoint values agree, Rolle's theorem gives f'(c)=0."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 23; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 5,
+    "title": "Limits and continuity in two variables",
+    "objective": "Apply limits and continuity in two variables to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "Polynomial limits follow by substitution. Rational functions are continuous wherever the denominator is nonzero. A piecewise value must equal the limit to give continuity."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 32; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 6,
+    "title": "Euler theorem for homogeneous functions",
+    "objective": "Apply euler theorem for homogeneous functions to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "If v(tx,ty)=t^k v(x,y), then x v_x+y v_y=k v. For v=sin(u), the chain rule gives cos(u)(x u_x+y u_y)=k sin(u)."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 47; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 7,
+    "title": "Total derivatives along a curve",
+    "objective": "Apply total derivatives along a curve to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "For u(x(t),y(t)), du/dt=u_x dx/dt+u_y dy/dt. The derivative exists where the component derivatives and composition are defined."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 48; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 8,
+    "title": "Jacobians and coordinate changes",
+    "objective": "Apply jacobians and coordinate changes to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Jacobian is the determinant of the derivative matrix, with rows in the stated output order and columns in the stated input order. Reversing one order changes its sign."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 49; editorial method summary"
+  },
+  {
+    "course_code": "MTH 201",
+    "module_title": "Additional calculus practice topics",
+    "module_position": 6,
+    "lesson_position": 9,
+    "title": "Two-variable stationary point classification",
+    "objective": "Apply two-variable stationary point classification to the supplied practice problems.",
+    "estimated_minutes": 5,
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Method"
+      },
+      {
+        "type": "paragraph",
+        "text": "Solve f_x=f_y=0, then compute D=f_xx f_yy-f_xy^2. D<0 gives a saddle, D>0 with f_xx>0 a minimum, and D>0 with f_xx<0 a maximum. D=0 is inconclusive."
+      }
+    ],
+    "flashcards": [],
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf; topic 50; editorial method summary"
+  }
+]
