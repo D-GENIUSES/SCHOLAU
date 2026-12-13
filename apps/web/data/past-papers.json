@@ -22268,5 +22268,125 @@
         }
       }
     ]
+  },
+  {
+    "id": "mth-201-extension-2024-2025",
+    "courseCode": "MTH 201",
+    "courseLabel": "Mathematical Method I",
+    "kind": "past",
+    "title": "MTH 201 · Extension examination · 2024/2025",
+    "year": "2024/2025",
+    "source": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+    "sourceReference": "/past-papers/mth-201-20261213/extension-exam.png",
+    "answerKeyAvailable": false,
+    "durationMinutes": 120,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Question 1. Answer all subparts of Question 1 in the original examination image. Use the original subpart labels in your response.",
+        "source": {
+          "filename": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+          "sha256": "cd5307c5035c0cdaa3e4cb4f28fd028bd23b8bdcd103505b46473de16c427b9f",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/extension-exam.png",
+          "alt": "MTH 201 original 2024/2025 extension examination",
+          "width": 720,
+          "height": 1600
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Question 2. Answer all subparts of Question 2 in the original examination image. Use the original subpart labels in your response.",
+        "source": {
+          "filename": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+          "sha256": "cd5307c5035c0cdaa3e4cb4f28fd028bd23b8bdcd103505b46473de16c427b9f",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/extension-exam.png",
+          "alt": "MTH 201 original 2024/2025 extension examination",
+          "width": 720,
+          "height": 1600
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Question 3. Answer all subparts of Question 3 in the original examination image. Use the original subpart labels in your response.",
+        "source": {
+          "filename": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+          "sha256": "cd5307c5035c0cdaa3e4cb4f28fd028bd23b8bdcd103505b46473de16c427b9f",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/extension-exam.png",
+          "alt": "MTH 201 original 2024/2025 extension examination",
+          "width": 720,
+          "height": 1600
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Question 4. Answer all subparts of Question 4 in the original examination image. Use the original subpart labels in your response.",
+        "source": {
+          "filename": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+          "sha256": "cd5307c5035c0cdaa3e4cb4f28fd028bd23b8bdcd103505b46473de16c427b9f",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/extension-exam.png",
+          "alt": "MTH 201 original 2024/2025 extension examination",
+          "width": 720,
+          "height": 1600
+        }
+      },
+      {
+        "type": "written",
+        "prompt": "Question 5. Answer all subparts of Question 5 in the original examination image. Use the original subpart labels in your response.",
+        "source": {
+          "filename": "codex-clipboard-36d7a230-21e3-4d77-bcda-923c0aa8f5cb.png",
+          "sha256": "cd5307c5035c0cdaa3e4cb4f28fd028bd23b8bdcd103505b46473de16c427b9f",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/extension-exam.png",
+          "alt": "MTH 201 original 2024/2025 extension examination",
+          "width": 720,
+          "height": 1600
+        }
+      }
+    ],
+    "notes": "Adeleke University, Ede; Faculty of Science; Department of Mathematics. Answer any FOUR (4) questions. Original scan retained to preserve mathematical notation. Handwritten workings are not an official answer key."
+  },
+  {
+    "id": "mth-201-handwritten-20261213",
+    "courseCode": "MTH 201",
+    "courseLabel": "Mathematical Method I",
+    "kind": "practice",
+    "title": "MTH 201 · Handwritten exam question (undated)",
+    "year": "",
+    "source": "codex-clipboard-e6a03a03-bb4b-4b00-937d-02592cf1ffd4.png",
+    "sourceReference": "/past-papers/mth-201-20261213/handwritten-question.png",
+    "answerKeyAvailable": false,
+    "durationMinutes": null,
+    "questions": [
+      {
+        "type": "written",
+        "prompt": "Prove the partial-derivative identity shown in the original handwritten question. The supplied photograph is sideways; open the original image to inspect its notation.",
+        "source": {
+          "filename": "codex-clipboard-e6a03a03-bb4b-4b00-937d-02592cf1ffd4.png",
+          "sha256": "a36db56c98625daa23f78e97703e24f51d8a9b7ed3774141fb9b49233f919393",
+          "page": 1
+        },
+        "sourceImage": {
+          "src": "/past-papers/mth-201-20261213/handwritten-question.png",
+          "alt": "MTH 201 original handwritten question",
+          "width": 219,
+          "height": 652
+        }
+      }
+    ],
+    "notes": "Owner-supplied handwritten question, labelled “Exam Question”. Institution and academic session are not shown; kept as an undated practice extract. No verified answer key supplied."
   }
 ]
