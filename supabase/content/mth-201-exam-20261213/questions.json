@@ -1,0 +1,335 @@
+[
+  {
+    "logical_question_key": "mth201-exam-20261213-1a",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For \\(x>0\\), find \\(\\frac{d}{dx}x^{2x}\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x^{2 x} \\left(2 \\log{\\left(x \\right)} + 2\\right)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(2 x x^{2 x - 1}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(2 x^{2 x} \\log{\\left(x \\right)}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(x^{2 x} \\left(\\log{\\left(x \\right)} + 1\\right)\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Logarithmic differentiation gives \\(\\ln y=2x\\ln x\\), hence \\(y\\prime/y=2\\ln x+2\\).",
+    "lesson_title": "Successive and nth derivatives",
+    "source_numbers": [
+      "1a"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 1a; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-1b",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\int\\ln x\\,dx\\) for \\(x>0\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(x\\ln x+C\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(1/x+C\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\((\\ln x)^2/2+C\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(x\\ln x-x+C\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Integration by parts with \\(u=\\ln x\\) and \\(dv=dx\\) gives \\(x\\ln x-\\int1\\,dx\\).",
+    "lesson_title": "Integration by parts",
+    "source_numbers": [
+      "1b"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 1b; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-1c",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Evaluate \\(\\lim_{(x,y)\\to(0,0)}\\frac{x^2y^2}{x^4+y^4}\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "1/2"
+      },
+      {
+        "label": "B",
+        "body": "1"
+      },
+      {
+        "label": "C",
+        "body": "The limit does not exist."
+      },
+      {
+        "label": "D",
+        "body": "0"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Along \\(y=0\\) the value is 0; along \\(y=x\\), for \\(x\\ne0\\), it is \\(1/2\\). Different path limits rule out a limit.",
+    "lesson_title": "Limits and continuity in two variables",
+    "source_numbers": [
+      "1c"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 1c; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-3a",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let \\(h=x+1\\). Expand \\(x^5-2x^4-x^2+x+1\\) in powers of \\(h\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(- h^{5} + 7 h^{4} - 18 h^{3} + 23 h^{2} - 16 h + 4\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(h^{5} - 7 h^{4} + 18 h^{3} - 23 h^{2} + 16 h - 4\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(h^{5} - 7 h^{4} + 18 h^{3} - 23 h^{2} + 16 h - 2\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(h^{5} - 3 h^{4} + 18 h^{3} - 23 h^{2} + 16 h - 4\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Substitute \\(x=h-1\\), expand each power and collect terms. The result is exact.",
+    "lesson_title": "Taylor expansion about a nonzero point",
+    "source_numbers": [
+      "3a"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 3a; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-3b",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Using the Maclaurin series for \\(\\sin x\\), find the expansion of \\(e^{x\\sin x}\\) through degree 6.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{x^{6}}{120} + \\frac{x^{4}}{3} + x^{2} + 1\\)\\(+O(x^8)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{x^{6}}{6} + \\frac{x^{4}}{2} + x^{2} + 1\\)\\(+O(x^8)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(\\frac{x^{6}}{120} - \\frac{x^{4}}{3} + x^{2} + 1\\)\\(+O(x^8)\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(- \\frac{x^{6}}{120} + \\frac{x^{4}}{3} + x^{2} + 1\\)\\(+O(x^8)\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "Use \\(x\\sin x=x^2-x^4/6+x^6/120+O(x^8)\\) in \\(e^v=1+v+v^2/2+v^3/6+O(v^4)\\). The coefficients of \\(x^4\\) and \\(x^6\\) are \\(1/3\\) and \\(1/120\\).",
+    "lesson_title": "Maclaurin series and binomial expansion",
+    "source_numbers": [
+      "3b"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 3b; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-4b",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let \\(u=\\ln(x^3+y^3+z^3-3xyz)\\), where the logarithm argument is positive. Find \\(u_x+u_y+u_z\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(1/(x+y+z)\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(3(x+y+z)\\)"
+      },
+      {
+        "label": "C",
+        "body": "0"
+      },
+      {
+        "label": "D",
+        "body": "\\(3/(x+y+z)\\)"
+      }
+    ],
+    "correct_option": "D",
+    "explanation": "Factor the argument as \\((x+y+z)(x^2+y^2+z^2-xy-yz-zx)\\). The sum of the three derivatives of the second factor is zero, leaving \\(3/(x+y+z)\\).",
+    "lesson_title": "Sum, product and quotient rules for partial derivatives",
+    "source_numbers": [
+      "4b"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 4b; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-4c",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let \\(u=\\ln(x^3+y^3+z^3-3xyz)\\) on its real domain and \\(D=\\partial_x+\\partial_y+\\partial_z\\). Find \\(D^2u\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(9/(x+y+z)^2\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(3/(x+y+z)\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(-9/(x+y+z)^2\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(-3/(x+y+z)^2\\)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "Since \\(Du=3/(x+y+z)\\), applying each of the three derivatives gives \\(-3/(x+y+z)^2\\); their sum is \\(-9/(x+y+z)^2\\).",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      "4c"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 4c; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-5a",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For \\(u=\\ln(x^3+y^3-x^2y-xy^2)\\), where the logarithm argument is positive, find \\(u_{xx}+2u_{xy}+u_{yy}\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "0"
+      },
+      {
+        "label": "B",
+        "body": "\\(-4/(x+y)^2\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(-2/(x+y)^2\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(4/(x+y)^2\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Factor the argument as \\((x+y)(x-y)^2\\). With \\(D=\\partial_x+\\partial_y\\), the factor \\(x-y\\) is unchanged by D, so \\(Du=2/(x+y)\\) and \\(D^2u=-4/(x+y)^2\\).",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      "5a"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 5a; owner-supplied photograph; reviewed MCQ adaptation"
+  },
+  {
+    "logical_question_key": "mth201-exam-20261213-5b",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Let \\(x=\\sqrt{vw},\\ y=\\sqrt{uw},\\ z=\\sqrt{uv}\\), where \\(u=r\\sin\\theta\\cos\\phi,\\ v=r\\sin\\theta\\sin\\phi,\\ w=r\\cos\\theta\\). For \\(r>0\\) and \\(0<\\theta,\\phi<\\pi/2\\), find \\(\\partial(x,y,z)/\\partial(r,\\theta,\\phi)\\).",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(r^2\\sin\\theta/4\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(r^2\\sin\\theta\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(-r^2\\sin\\theta/4\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(r\\sin\\theta/4\\)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "The Jacobian chain rule multiplies \\(\\partial(x,y,z)/\\partial(u,v,w)=1/4\\) by the spherical-coordinate Jacobian \\(r^2\\sin\\theta\\).",
+    "lesson_title": "Jacobians and coordinate changes",
+    "source_numbers": [
+      "5b"
+    ],
+    "source_reference": "Adeleke University MTH 201 extension examination, 2024/2025, question 5b; owner-supplied photograph; reviewed MCQ adaptation"
+  }
+]

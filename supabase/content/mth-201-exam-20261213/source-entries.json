@@ -1,0 +1,86 @@
+[
+  {
+    "number": "1a",
+    "text": "Find the derivative of x^(2x).",
+    "bank_key": "mth201-exam-20261213-1a",
+    "editorial_note": "Exponent read as 2x. State x>0 for the real logarithmic derivative."
+  },
+  {
+    "number": "1b",
+    "text": "Evaluate integral ln x.",
+    "bank_key": "mth201-exam-20261213-1b",
+    "editorial_note": "Supply the omitted dx and state x>0."
+  },
+  {
+    "number": "1c",
+    "text": "Evaluate lim((x,y)->(0,0)) x^2 y^2/(x^4+y^4).",
+    "bank_key": "mth201-exam-20261213-1c",
+    "editorial_note": null
+  },
+  {
+    "number": "2a",
+    "text": "State Rolle's theorem and verify it for f(x)=4x^3+x^2-4x-1 on [-1,1].",
+    "bank_key": "maths201-20261212-047",
+    "editorial_note": "Reuse existing checked theorem application."
+  },
+  {
+    "number": "2b",
+    "text": "Apply the mean value theorem to log x and prove 0<1/log(1+x)-1/x<1.",
+    "bank_key": "maths201-20261212-052",
+    "editorial_note": "Existing adaptation explicitly states x>0 and natural logarithms."
+  },
+  {
+    "number": "2c",
+    "text": "If u=arcsin(x-y), x=3t, y=4t^3, show using total differentiation that du/dt=3/sqrt(1-t^2).",
+    "bank_key": "maths201-20261212-103",
+    "editorial_note": "Printed positive simplification is valid only for -1/2<t<1/2. Reuse the general chain-rule derivative on |3t-4t^3|<1."
+  },
+  {
+    "number": "3a",
+    "text": "Expand x^5-2x^4-x^2+x+1 in powers of x+1.",
+    "bank_key": "mth201-exam-20261213-3a",
+    "editorial_note": "The attached exam has -2x^4, unlike +2x^4 in the earlier PDF; this is a distinct question."
+  },
+  {
+    "number": "3b",
+    "text": "Expand sin x in Maclaurin series. Hence prove e^(x sin x)=1+x^2+(1/3)x^4+(1/120)x^6.",
+    "bank_key": "mth201-exam-20261213-3b",
+    "editorial_note": "Printed finite equality is a truncated series; include O(x^8)."
+  },
+  {
+    "number": "4a",
+    "text": "If u=e^x(x cos y-y sin y), verify u_xx+u_yy=0.",
+    "bank_key": "maths201-20261212-084",
+    "editorial_note": null
+  },
+  {
+    "number": "4b",
+    "text": "Given u=log(x^3+y^3+z^3-3xyz), show u_x+u_y+u_z=3/(x+y+z).",
+    "bank_key": "mth201-exam-20261213-4b",
+    "editorial_note": "Natural logarithm; require its argument to be positive."
+  },
+  {
+    "number": "4c",
+    "text": "The displayed operator (d/dx+d/dy+d/dz) applied to u is stated as -9(x+y+z)^(-2).",
+    "bank_key": "mth201-exam-20261213-4c",
+    "editorial_note": "The printed operator omits its square. This is the second application D^2u, not Du; restate u and D explicitly."
+  },
+  {
+    "number": "5a",
+    "text": "If u=log(x^3+y^3-x^2y-xy^2), prove u_xx+2u_xy+u_yy=-4(x+y)^(-2).",
+    "bank_key": "mth201-exam-20261213-5a",
+    "editorial_note": "Natural logarithm on its real domain; the faint exponent on the right is read as -2."
+  },
+  {
+    "number": "5b",
+    "text": "Show d(x,y,z)/d(r,theta,phi)=r^2 sin(theta)/4, given x=sqrt(vw), y=sqrt(uw), z=sqrt(uv), u=r sin(theta) cos(phi), v=r sin(theta) sin(phi), w=r cos(theta).",
+    "bank_key": "mth201-exam-20261213-5b",
+    "editorial_note": "Restrict to r>0 and 0<theta,phi<pi/2 so all radicals are differentiable."
+  },
+  {
+    "number": "handwritten",
+    "text": "Show that if u=arcsin((x+y)/(sqrt(x)+sqrt(y))), then x u_x+y u_y=(1/2)tan u.",
+    "bank_key": "maths201-20261212-102",
+    "editorial_note": "Handwritten radical strokes overlap; interpreted as sqrt(x)+sqrt(y), matching the stated homogeneous identity and the independently supplied earlier PDF entry 102. Existing bank question states the interior differentiability domain."
+  }
+]

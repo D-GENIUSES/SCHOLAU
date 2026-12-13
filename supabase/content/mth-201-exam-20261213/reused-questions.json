@@ -1,0 +1,187 @@
+[
+  {
+    "logical_question_key": "maths201-20261212-047",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "Verify Rolle's Theorem for f(x) = 4x^3 + x^2 - 4x - 1 on [-1, 1], and find the roots of f'(x) in the interval. Which interior value(s) c satisfy the theorem?",
+    "options": [
+      {
+        "label": "A",
+        "body": "-1/2 and 1/2"
+      },
+      {
+        "label": "B",
+        "body": "-2/3 and 1/2"
+      },
+      {
+        "label": "C",
+        "body": "-1 and 1"
+      },
+      {
+        "label": "D",
+        "body": "0 only"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "f(-1)=f(1)=0 and f'(x)=12x^2+2x-4. Its roots are -2/3 and 1/2, both interior.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 47; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      47
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-052",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For x>0, which MVT bound proves 0<1/ln(1+x)-1/x<1?",
+    "options": [
+      {
+        "label": "A",
+        "body": "x/(1+x) < ln(1+x) < x"
+      },
+      {
+        "label": "B",
+        "body": "ln(1+x)>x for all x>0"
+      },
+      {
+        "label": "C",
+        "body": "ln(1+x)<0 for all x>0"
+      },
+      {
+        "label": "D",
+        "body": "ln(1+x)=x for all x>0"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "MVT on [1,1+x] gives ln(1+x)=x/c with 1<c<1+x. Taking positive reciprocals yields 0<1/ln(1+x)-1/x<1.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 4, entries 52; adapted to MCQ",
+    "lesson_title": "Rolle and mean value theorems",
+    "source_numbers": [
+      52
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-103",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If u = sin^(-1)(x - y), x = 3t and y = 4t^3, find du/dt by direct substitution and by total differentiation. Work where |3t-4t^3|<1.",
+    "options": [
+      {
+        "label": "A",
+        "body": "\\(\\frac{3}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "B",
+        "body": "\\(\\frac{3 - 12 t^{2}}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "C",
+        "body": "\\(- \\frac{3 - 12 t^{2}}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      },
+      {
+        "label": "D",
+        "body": "\\(\\frac{12 t^{2} + 3}{\\sqrt{1 - \\left(- 4 t^{3} + 3 t\\right)^{2}}}\\)"
+      }
+    ],
+    "correct_option": "B",
+    "explanation": "Substitute x-y=3t-4t^3 into arcsin. Its derivative is (3-12t^2)/sqrt(1-(3t-4t^3)^2); the total derivative gives the same result.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 103; adapted to MCQ",
+    "lesson_title": "Total derivatives along a curve",
+    "source_numbers": [
+      103
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-084",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "If u=e^x(x cos y-y sin y), find u_xx+u_yy.",
+    "options": [
+      {
+        "label": "A",
+        "body": "0"
+      },
+      {
+        "label": "B",
+        "body": "2e^x cos(y)"
+      },
+      {
+        "label": "C",
+        "body": "e^x(x cos(y)-y sin(y))"
+      },
+      {
+        "label": "D",
+        "body": "2e^x sin(y)"
+      }
+    ],
+    "correct_option": "A",
+    "explanation": "u_xx=e^x((x+2)cos y-y sin y) and u_yy=e^x(-(x+2)cos y+y sin y), which cancel.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 84; adapted to MCQ",
+    "lesson_title": "Chain rule and second partial derivatives",
+    "source_numbers": [
+      84
+    ]
+  },
+  {
+    "logical_question_key": "maths201-20261212-102",
+    "course_code": "MTH 201",
+    "pool": "learning",
+    "usage": [
+      "practice",
+      "mock"
+    ],
+    "difficulty": "intermediate",
+    "answer_format": "standard",
+    "prompt": "For u=arcsin((x+y)/(sqrt(x)+sqrt(y))), at an interior point of its real differentiability domain, find x u_x+y u_y.",
+    "options": [
+      {
+        "label": "A",
+        "body": "2tan(u)"
+      },
+      {
+        "label": "B",
+        "body": "(1/2)sin(u)"
+      },
+      {
+        "label": "C",
+        "body": "(1/2)tan(u)"
+      },
+      {
+        "label": "D",
+        "body": "tan(u)"
+      }
+    ],
+    "correct_option": "C",
+    "explanation": "v=(x+y)/(sqrt(x)+sqrt(y)) is homogeneous of degree 1/2. Euler gives x v_x+y v_y=v/2. Since v=sin u, divide cos u to get tan(u)/2.",
+    "source_reference": "MATHS_201_Complete_Topics_and_Questions.pdf, page 6, entries 102; adapted to MCQ",
+    "lesson_title": "Euler theorem for homogeneous functions",
+    "source_numbers": [
+      102
+    ]
+  }
+]
