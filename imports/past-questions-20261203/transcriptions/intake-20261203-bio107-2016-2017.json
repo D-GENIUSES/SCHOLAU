@@ -1,0 +1,51 @@
+{
+  "paperId": "intake-20261203-bio107-2016-2017",
+  "sourceHash": "7cad2746fa722b2dfd18dca5aa1365ef105ef7aec73a5bdfbf096dbcd4a2ad36",
+  "reviewed": false,
+  "instructions": "Answer all questions",
+  "questions": [
+    {
+      "number": "1a",
+      "type": "written",
+      "prompt": "Mention six safety rules in biology lab.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1b",
+      "type": "written",
+      "prompt": "Explain what you meant by pyrex and soda glassware.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1c",
+      "type": "written",
+      "prompt": "State four reasons for using glass wares.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2a",
+      "type": "written",
+      "prompt": "Label the provided diagram of a microscope, identifying parts i through x.",
+      "imageIndex": 0,
+      "needsFigure": true
+    },
+    {
+      "number": "2b",
+      "type": "written",
+      "prompt": "State the functions of each labelled parts (i-x) of the microscope diagram.",
+      "imageIndex": 0,
+      "needsFigure": true
+    },
+    {
+      "number": "2c",
+      "type": "written",
+      "prompt": "As a scientist briefly explain handling of microscope",
+      "imageIndex": 0,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": []
+}

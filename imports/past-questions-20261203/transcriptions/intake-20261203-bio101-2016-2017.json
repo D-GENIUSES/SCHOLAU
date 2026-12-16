@@ -1,0 +1,360 @@
+{
+  "paperId": "intake-20261203-bio101-2016-2017",
+  "sourceHash": "c02fcf7cd304559b2bce04795f3d84fc80b77c8db19d43cba6273803d11b0847",
+  "reviewed": false,
+  "instructions": "ADELEKE UNIVERSITY, EDE\nFACULTY OF SCIENCE\nDepartment of Basic Sciences\n1st Semester Examination (2016/2017 Session)\nCourse Code: BIO 101 Unit: 2/3 Credits\nCourse Title: General Biology I\nDuration: 1 Hr. 30 Mins. (Sciences and Engineering), 1 Hr. 10 Mins. (Basic Medical Health Sciences)\nQuestion Instructions:\nFor Basic Sciences and Engineering students, answer section A, section B and any other two questions in section C\nFor Basic Medical Health Sciences students, answer section A, section B and any other one question in section C",
+  "questions": [
+    {
+      "number": "A.1",
+      "type": "fill_in_gap",
+      "prompt": "Two examples of plants that carry out obvious movement are ________ and ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.2",
+      "type": "fill_in_gap",
+      "prompt": "A sequence of cell growth and division is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.3",
+      "type": "fill_in_gap",
+      "prompt": "Four sub-stages of cell cycle are ________, ________, ________ and ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.4",
+      "type": "fill_in_gap",
+      "prompt": "A complex array of feeding relationship in an ecosystem is termed ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.5",
+      "type": "fill_in_gap",
+      "prompt": "Pairing of homologous chromosomes occurs at ________ during cell division",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.6",
+      "type": "fill_in_gap",
+      "prompt": "Another name for gamete is ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.7",
+      "type": "fill_in_gap",
+      "prompt": "When a cell contains one set of chromosome, it is termed ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.8",
+      "type": "fill_in_gap",
+      "prompt": "The structural and functional unit of life is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.9",
+      "type": "fill_in_gap",
+      "prompt": "A cell that do not have distinct nucleus is termed ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.10",
+      "type": "fill_in_gap",
+      "prompt": "The community that is first established neither in a primary or secondary succession is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.11",
+      "type": "fill_in_gap",
+      "prompt": "Primary consumer is also known as ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.12",
+      "type": "fill_in_gap",
+      "prompt": "A habitat that is predominated by grasses is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.13",
+      "type": "fill_in_gap",
+      "prompt": "Aquatic habitat can be classified into ________, ________ and ________ based on salinity",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.14",
+      "type": "fill_in_gap",
+      "prompt": "Biosphere is divided into ________, ________ and ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.15",
+      "type": "fill_in_gap",
+      "prompt": "A place where organisms live is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.16",
+      "type": "fill_in_gap",
+      "prompt": "Ecological succession that starts on barren rocks or in places where there is extreme deficiency of water is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.17",
+      "type": "fill_in_gap",
+      "prompt": "Ecological succession that starts in the habitat which is rich in water is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.18",
+      "type": "fill_in_gap",
+      "prompt": "Ecological succession in the habitat which is moderate in water is called ________",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "A.19",
+      "type": "fill_in_gap",
+      "prompt": "Graphical representation of number is known as ________",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "A.20",
+      "type": "fill_in_gap",
+      "prompt": "A branch of biology is ________",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "A.21",
+      "type": "fill_in_gap",
+      "prompt": "For the photosynthesis to take place ________ and ________ must be available",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.1",
+      "type": "mcq",
+      "prompt": "Mitosis is a reductional division",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.2",
+      "type": "mcq",
+      "prompt": "Meiosis 1 is a reductional division",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.3",
+      "type": "mcq",
+      "prompt": "Meiosis 2 is an equational division",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.4",
+      "type": "mcq",
+      "prompt": "A cell becomes turgid when it is placed in hypotonic solution",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.5",
+      "type": "mcq",
+      "prompt": "Mitochondrion is an organ in the cell",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.6",
+      "type": "mcq",
+      "prompt": "The paired homologous chromosome is called dyad",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.7",
+      "type": "mcq",
+      "prompt": "During anaphase 1 chromatids moves to their respective poles",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.8",
+      "type": "mcq",
+      "prompt": "Cytokinesis occurs once in meiosis",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.9",
+      "type": "mcq",
+      "prompt": "Creation of genetic variability is an importance of mitosis",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.10",
+      "type": "mcq",
+      "prompt": "Heterotrophs can synthesized their food through the process of chemosynthesis and photosynthesis",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.11",
+      "type": "mcq",
+      "prompt": "The degree of alkalinity and acidity is known as pH meter",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.12",
+      "type": "mcq",
+      "prompt": "Rain, sleet, drizzle and snow are examples of precipitation",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.13",
+      "type": "mcq",
+      "prompt": "Chromoplasts store coloured pigments in animal cells",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.14",
+      "type": "mcq",
+      "prompt": "Cell division and turgidity are activities of the cell",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.15",
+      "type": "mcq",
+      "prompt": "Chloroplasts are located in the cells found in the leaves of plant",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "B.16",
+      "type": "mcq",
+      "prompt": "Intermittent fresh water is seasonal",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "C.1",
+      "type": "written",
+      "prompt": "a) Outline cell theory\nb) List four differences between the eukaryotic and prokaryotic cells\nc) i List the stages of cell cycle\nii In one sentence each describe what happened during each stage mentioned in 1 c i\nd) Draw a large eukaryotic cell with at least ten (8) labeled organelles",
+      "imageIndex": 1,
+      "needsFigure": true
+    },
+    {
+      "number": "C.2",
+      "type": "written",
+      "prompt": "a) Define mitosis\nb) Outline eight differences between mitosis and meiosis\nc) Write short note on the stages of mitosis (draw appropriate diagrams)",
+      "imageIndex": 1,
+      "needsFigure": true
+    },
+    {
+      "number": "C.3",
+      "type": "written",
+      "prompt": "a) Define ecology and state the branches\nb) Mention four levels of studying ecology\nc) Define food chain with a typical example consisting of four feeding level\nd) Mention three links in food web and draw appropriate representations of the links",
+      "imageIndex": 2,
+      "needsFigure": true
+    },
+    {
+      "number": "C.4",
+      "type": "written",
+      "prompt": "a) Mention six interrelationships that you know\nb) Write on four interrelationships that you mentioned in 4a\nc) List three types of aquatic and terrestrial habitats that you know with an organism living in the habitat",
+      "imageIndex": 2,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": []
+}
