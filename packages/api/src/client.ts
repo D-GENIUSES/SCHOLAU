@@ -66,8 +66,17 @@ export function createScholauApi(supabase: AnySupabaseClient, options: ScholauAp
   return {
     supabase,
     clock,
-    recordPastPaperActivity: (a: { completionId: string; offeringId: string; paperId: string; answered: number }) =>
-      rpc<{ streak: T.Streak }>("record_past_paper_activity_v1", { p_completion_id: a.completionId, p_offering_id: a.offeringId, p_paper_id: a.paperId, p_answered: a.answered }),
+    getPastPaperBank: () => rpc<import("@scholau/core").BankData>("admin_past_paper_bank_v1"),
+    mutatePastPaper: (a: import("@scholau/core").BankMutation) => rpc<import("@scholau/core").BankRow>("admin_mutate_past_paper_v1", {
+      p_action: a.action, p_id: a.id, p_revision: a.revision, p_university_id: a.universityId,
+      p_course_id: a.courseId, p_department_ids: a.departmentIds, p_document: a.paper,
+    }),
+    getPastPaperHistory: (id: string) => rpc<{ id: number; actor_id: string | null; action: string; revision: number; created_at: string }[]>("admin_past_paper_history_v1", { p_id: id }),
+    retryPastPaperImport: (id: string) => rpc<void>("admin_retry_past_import_v1", { p_id: id }),
+    listPastPapers: (offeringId: string) => rpc<(Omit<import("@scholau/core").PastPaper, "questions"> & { questionCount: number })[]>("list_past_papers_v1", { p_offering_id: offeringId }),
+    openPastPaper: (offeringId: string, paperId: string) => rpc<import("@scholau/core").PastPaper>("open_past_paper_v1", { p_offering_id: offeringId, p_paper_id: paperId }),
+    recordPastPaperActivity: (a: { completionId: string; offeringId: string; paperId: string; answered: number; revision?: number }) =>
+      rpc<{ streak: T.Streak }>(a.revision ? "record_past_paper_activity_v2" : "record_past_paper_activity_v1", { p_completion_id: a.completionId, p_offering_id: a.offeringId, p_paper_id: a.paperId, p_answered: a.answered, ...(a.revision ? { p_revision: a.revision } : {}) }),
     getPuzzleLibrary: () => rpc<import("@scholau/core").PuzzleLibrary>("get_puzzle_library_v1"),
     savePuzzleRun: (a: { id: string; levelId: string; moves: number[] }) =>
       rpc<import("@scholau/core").PuzzleRun>("save_puzzle_run_v1", { p_id: a.id, p_level_id: a.levelId, p_moves: a.moves }),

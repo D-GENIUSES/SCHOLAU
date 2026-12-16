@@ -1,0 +1,777 @@
+{
+  "paperId": "intake-20261203-library-2018-2019",
+  "sourceHash": "ebd9a19d8b619c89aaaea6a1d78162fe0146b71dab7a22ddf58765788bbafcd7",
+  "reviewed": false,
+  "instructions": "INSTRUCTION: ANSWER ALL QUESTIONS.",
+  "questions": [
+    {
+      "number": "1",
+      "type": "mcq",
+      "prompt": "__________ is a module of Koha integrated Library system.",
+      "options": [
+        "OPAC Module",
+        "Reference Module",
+        "Search Module",
+        "All of the above"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2",
+      "type": "mcq",
+      "prompt": "__________ is an open source integrated library system.",
+      "options": [
+        "Millenium",
+        "Koha",
+        "LexisNexis",
+        "None of the above."
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "3",
+      "type": "mcq",
+      "prompt": "__________ is a protection that covers published and unpublished works.",
+      "options": [
+        "Plagiarism",
+        "Piracy",
+        "Fair use",
+        "Copyrights"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "4",
+      "type": "mcq",
+      "prompt": "__________ department assigns call number to a book.",
+      "options": [
+        "Serial",
+        "Acquisition",
+        "Cataloguing",
+        "Reference"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "5",
+      "type": "mcq",
+      "prompt": "__________ department assigns Accession Number to a book",
+      "options": [
+        "Acquisition",
+        "Cataloguing",
+        "Serials",
+        "Bindery"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "6",
+      "type": "mcq",
+      "prompt": "__________ is used in librarianship to arrange all knowledge into generally accepted classes.",
+      "options": [
+        "classification scheme",
+        "catalogue",
+        "dictionary",
+        "encyclopedia"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "7",
+      "type": "mcq",
+      "prompt": "__________ use a mixture of different content forms such as text, audio, animation.",
+      "options": [
+        "Compound",
+        "multimedia",
+        "magic",
+        "Library mixer"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "8",
+      "type": "mcq",
+      "prompt": "__________ is not an element of multimedia.",
+      "options": [
+        "Text",
+        "Graphics",
+        "Earpiece",
+        "Video"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "9",
+      "type": "mcq",
+      "prompt": "__________ is an example of search engines",
+      "options": [
+        "Firefox",
+        "LinkedIn",
+        "Twitter",
+        "Yahoo"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "10",
+      "type": "mcq",
+      "prompt": "__________ and __________ are examples of Boolean operators",
+      "options": [
+        "AND and NOT",
+        "NEAR and FAR",
+        "IN and OR",
+        "None of the above"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "11",
+      "type": "mcq",
+      "prompt": "__________ are lists of publications",
+      "options": [
+        "Indexes",
+        "Abstracts",
+        "List",
+        "Bibliographies"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "12",
+      "type": "mcq",
+      "prompt": "__________ can be done to a material that has already lost its original cover",
+      "options": [
+        "Accessioning",
+        "Copyright",
+        "Binding",
+        "Stamping"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "13",
+      "type": "mcq",
+      "prompt": "__________ is a direct approach that includes changing the physical states of library material like rebinding the damaged ones",
+      "options": [
+        "Organisation.",
+        "Conservation",
+        "Weeding",
+        "Preservation"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "14",
+      "type": "mcq",
+      "prompt": "__________ is a register of all bibliographic items found in a library",
+      "options": [
+        "Book file",
+        "Catalogue",
+        "Shelf list",
+        "Collection folder"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "15",
+      "type": "mcq",
+      "prompt": "__________ is not an agent of deterioration of library materials",
+      "options": [
+        "Biological",
+        "Physical",
+        "Mental",
+        "Chemical"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "16",
+      "type": "mcq",
+      "prompt": "__________ refers to a plan put in place by library management to prepare for and reduce the effects of disaster in the library.",
+      "options": [
+        "Library Management",
+        "non preparation practice",
+        "Disaster preparedness",
+        "Conservation of library resources"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "17",
+      "type": "mcq",
+      "prompt": "__________ sources are not evidence, but rather commentary on or discussion of evidence",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Archive"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "18",
+      "type": "mcq",
+      "prompt": "__________ Speed up chemical actions in materials and causes them to become brittle.",
+      "options": [
+        "Moderate temperature",
+        "Relative high humidity",
+        "High temperature",
+        "Low temperature"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "19",
+      "type": "mcq",
+      "prompt": "__________ is not a major drawback of multimedia technology use.",
+      "options": [
+        "Power",
+        "Cost",
+        "Storage",
+        "Efficiency"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "20",
+      "type": "mcq",
+      "prompt": "__________ is a summary of the significant events of a particular year",
+      "options": [
+        "an atlas",
+        "directory",
+        "yearbook",
+        "dictionary"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "21",
+      "type": "mcq",
+      "prompt": "Graphics, sketches, maps, and charts are examples of __________ materials",
+      "options": [
+        "media aid",
+        "audio",
+        "social media",
+        "visual"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "22",
+      "type": "mcq",
+      "prompt": "Information literacy would enable an individual to",
+      "options": [
+        "utilize information more efficiently",
+        "ask questions about the library staff",
+        "memorize all the sources of information",
+        "visit the library only"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "23",
+      "type": "mcq",
+      "prompt": "Internal deterioration of paper-based materials is majorly caused by -------",
+      "options": [
+        "Gases",
+        "light",
+        "Water",
+        "Acid"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "24",
+      "type": "mcq",
+      "prompt": "Koha has two interfaces, __________ and __________.",
+      "options": [
+        "User and Admin",
+        "Vendor and User",
+        "Librarian and Patron",
+        "Manager and customer."
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "25",
+      "type": "mcq",
+      "prompt": "Koha permits user to do the following except __________",
+      "options": [
+        "right to loan books",
+        "modify loan records",
+        "place books on hold",
+        "recommend books to library"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "26",
+      "type": "mcq",
+      "prompt": "L M S means __________.",
+      "options": [
+        "Library Modulation Services",
+        "Library Management Services",
+        "Librarians Management System",
+        "Library Management System"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "27",
+      "type": "mcq",
+      "prompt": "Library of Congress is an example of __________ library.",
+      "options": [
+        "Academic",
+        "School",
+        "National",
+        "Public"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "28",
+      "type": "mcq",
+      "prompt": "Multimedia hardware depends on __________ to carry out specific task.",
+      "options": [
+        "Software",
+        "Storage device",
+        "CPU",
+        "RAM"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "29",
+      "type": "mcq",
+      "prompt": "Ogbomoso Baptist Theological Seminary Library is an example of __________ library",
+      "options": [
+        "Special",
+        "Private",
+        "Academic",
+        "School"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "30",
+      "type": "mcq",
+      "prompt": "OPAC means ----------",
+      "options": [
+        "Online Public Access Catalogue",
+        "Online Access Catalogue",
+        "Online Access Public",
+        "Online Public Ask Catalogue"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "31",
+      "type": "written",
+      "prompt": "Write your course of study and the Alphabet your course represent in the library of Congress classification scheme __________",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "32",
+      "type": "mcq",
+      "prompt": "Which of the following is not a library standard?",
+      "options": [
+        "MARC 21",
+        "UNIMARC",
+        "Z39.50",
+        "HTML"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "33",
+      "type": "mcq",
+      "prompt": "Which of the following is not a feature of Koha?",
+      "options": [
+        "Full-text searching",
+        "Library standard compliance",
+        "Vendor Lock-in",
+        "Web-based interfaces"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "34",
+      "type": "mcq",
+      "prompt": "When was Koha launched?",
+      "options": [
+        "2010",
+        "1998",
+        "2000",
+        "1960"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "35",
+      "type": "mcq",
+      "prompt": "What element of multimedia will be more effective for a visually impaired man?",
+      "options": [
+        "Text",
+        "Images",
+        "Audio",
+        "Animation"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "36",
+      "type": "mcq",
+      "prompt": "What classification scheme uses numbers and alphabet to represent its classes?",
+      "options": [
+        "Library of Congress",
+        "Colon",
+        "Dewey Decimal",
+        "Moys"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "37",
+      "type": "mcq",
+      "prompt": "What classification scheme divides subjects into 21 broad classes?",
+      "options": [
+        "Library of Congress",
+        "Colon",
+        "Dewey Decimal",
+        "Moys"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "38",
+      "type": "mcq",
+      "prompt": "Using or copying someone else idea or work without permission is called __________.",
+      "options": [
+        "Copyrights",
+        "Plagiarism",
+        "Fair use",
+        "Piracy"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "39",
+      "type": "mcq",
+      "prompt": "Unauthorized copying of materials for commercial purpose is __________",
+      "options": [
+        "Copyrights",
+        "Fair use",
+        "Plagiarism",
+        "Piracy"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "40",
+      "type": "mcq",
+      "prompt": "Ultraviolet radiation ----------",
+      "options": [
+        "Causes materials to become swollen and warped which promotes mould growth.",
+        "Emitted by the sun fluorescent bulbs and is particularly damaging to paper items",
+        "Restores damaged library materials to useable condition",
+        "Eradicates internal sources of pollutant in the library"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "41",
+      "type": "mcq",
+      "prompt": "Examples of library software system are the following except",
+      "options": [
+        "KOHA",
+        "ALICE for WINDOW",
+        "TINLIB",
+        "GOOGLE"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "42",
+      "type": "mcq",
+      "prompt": "Copyrights last to the death of author and __________ years after.",
+      "options": [
+        "60",
+        "50",
+        "20",
+        "70"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "43",
+      "type": "mcq",
+      "prompt": "Conventional libraries were introduced in Nigeria by Christian Missionaries and the __________",
+      "options": [
+        "Canadian Colonial Administration",
+        "American Colonial Administration",
+        "British Colonial Administration",
+        "European Colonial Administration"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "44",
+      "type": "mcq",
+      "prompt": "An integrated Library system helps efficient and effective management of a library.",
+      "options": [
+        "True",
+        "False",
+        "I don't know",
+        "I am not sure."
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "45",
+      "type": "mcq",
+      "prompt": "An empty page at the back of a half title page is called __________.",
+      "options": [
+        "Title page",
+        "Bibliography",
+        "Fly leaf",
+        "Preliminary page"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "46",
+      "type": "mcq",
+      "prompt": "All necessary strategies and measures including storage/accommodation provision, staffing level, policies as well as methods involved in prolonging the lives of library information resources is-------",
+      "options": [
+        "Storage",
+        "Conservation",
+        "Classification",
+        "Preservation"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "47",
+      "type": "mcq",
+      "prompt": "Adeleke University Law Library is an example of __________ library.",
+      "options": [
+        "School",
+        "National",
+        "Special",
+        "Academic"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "48",
+      "type": "mcq",
+      "prompt": "A pictorial source of geographical information is",
+      "options": [
+        "An Atlas",
+        "yearbook",
+        "directories",
+        "Dictionary"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "49",
+      "type": "fill_in_gap",
+      "prompt": "A library catalogue access point are __________ and __________",
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "50",
+      "type": "mcq",
+      "prompt": "A classification scheme often used to organize information resources in public libraries is __________",
+      "options": [
+        "Universal Decimal classification",
+        "Library of congress classification",
+        "Moys Classification",
+        "Dewey Decimal classification"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "51",
+      "type": "mcq",
+      "prompt": "The __________ heads the Administrative Section of the Library.",
+      "options": [
+        "University Liberarian",
+        "University Librian",
+        "University Librarian",
+        "University Libraran"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "52",
+      "type": "mcq",
+      "prompt": "The electronic section of Adeleke University Library is located on which floor?",
+      "options": [
+        "Basement",
+        "Ground floor",
+        "First floor",
+        "Second floor"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "53",
+      "type": "mcq",
+      "prompt": "The following are examples of L M S except",
+      "options": [
+        "Koha",
+        "Millenium",
+        "Microsoft Excel",
+        "Libsys."
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "54",
+      "type": "mcq",
+      "prompt": "The following are necessary for disaster preparedness except",
+      "options": [
+        "Planning",
+        "Mock emergency to measure the effectiveness of the process",
+        "Staff involved in planning should be properly trained",
+        "None of the above"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "55",
+      "type": "mcq",
+      "prompt": "The following basic functions are performed by any type of library except __________",
+      "options": [
+        "Recreation",
+        "Education",
+        "Information",
+        "Rotation"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "56",
+      "type": "mcq",
+      "prompt": "The major reason why eating is not allowed in the library is to --------",
+      "options": [
+        "Maintain total silence",
+        "Avoid sleeping",
+        "Promote pest control",
+        "Control eating in the library"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "57",
+      "type": "mcq",
+      "prompt": "The manual/traditional version of OPAC is called __________",
+      "options": [
+        "Form catalogue",
+        "Card catalogue",
+        "Machine catalogue",
+        "E-catalogue"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "58",
+      "type": "mcq",
+      "prompt": "The movable type of printing machine was developed by __________",
+      "options": [
+        "Diodorus",
+        "Ts'aiLun",
+        "Ramses",
+        "Gutenberg"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "59",
+      "type": "mcq",
+      "prompt": "The multimedia hardware consists of the following except.",
+      "options": [
+        "Monitor",
+        "USB",
+        "Photoshop",
+        "CPU"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "60",
+      "type": "mcq",
+      "prompt": "The technical services of a library include the following except __________",
+      "options": [
+        "Cataloguing department",
+        "Reference department",
+        "Bindery department",
+        "Acquisition department"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": []
+}

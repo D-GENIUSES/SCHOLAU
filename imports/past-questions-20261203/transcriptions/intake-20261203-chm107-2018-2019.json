@@ -1,0 +1,58 @@
+{
+  "paperId": "intake-20261203-chm107-2018-2019",
+  "sourceHash": "7a8677f7f4a27dc69447b732faefc52551b230a654059386c9cf13691dc1198c",
+  "reviewed": false,
+  "instructions": "ADELEKE UNIVERSITY, EDE\nFACULTY OF SCIENCE\nDEPARTMENT OF BASIC SCIENCES\n1st SEMEMESTER EXAMINATION ( 2018/ 2019 SESSION )\n\nCOUERSE CODE: CHM111\nCOURSE TITLE: EXPERIMENTAL CHEMISTRY 1\nunit : 1 credit\nDurations 1hr 45mins\n\nInstruction: Attempt all the questions.\nAll calculations must be done in your booklet.",
+  "questions": [
+    {
+      "number": "1",
+      "type": "written",
+      "prompt": "A is a solution of \\(0.17\\text{mol/dm}^3 \\text{ HCl}\\). B is a solution containing \\(8.5\\text{g}\\) of an impure sample of \\(\\text{NaHCO}_3\\) in \\(500\\text{cm}^3\\) solution. Put A into a burette and titrate it against \\(25.0\\text{cm}^3\\) portion of B, using methyl orange as indicator. Repeat the titration to obtain consistent titre values.\n\nCopy and complete the table below and use it to calculate the average titre value. (\\(\\text{H}=1, \\text{C}=12, \\text{O}=16, \\text{Na}=23\\)).\n\n| Burette reading (\\(\\text{cm}^3\\)) | Rough | \\(1^{\\text{st}}\\) | \\(2^{\\text{nd}}\\) | \\(3^{\\text{rd}}\\) |\n| :--- | :--- | :--- | :--- | :--- |\n| Final burette reading (\\(\\text{cm}^3\\)) | | | | |\n| Initial burette reading (\\(\\text{cm}^3\\)) | | | | |\n| Volume of acid used (\\(\\text{cm}^3\\)) | | | | |\n\nb) From your result and the information provided, calculate the,\ni. Concentration of \\(\\text{NaHCO}_3\\) in \\(\\text{mol/dm}^3\\)\nii. Concentration of \\(\\text{NaHCO}_3\\) in \\(\\text{g/dm}^3\\)\niii. Percentage impurity of \\(\\text{NaHCO}_3\\)",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2.",
+      "type": "written",
+      "prompt": "List two physical properties each of the Base and Acid, that you discovered during you practical class.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2.b.",
+      "type": "written",
+      "prompt": "Give names of two examples of acid and base that you have used in the laboratory.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2.c.",
+      "type": "written",
+      "prompt": "what is heat of dissolution?",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "3.",
+      "type": "written",
+      "prompt": "Write balance equation for sodium hydrogen trioxocarbonate (iv) and citric acid.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "3(b)",
+      "type": "written",
+      "prompt": "Define exothermic and endothermic reaction.",
+      "imageIndex": 0,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": [
+    {
+      "number": "3(c)",
+      "imageIndex": 0,
+      "reason": "The table mentioned is on the back of the paper and not visible in the image.",
+      "partialText": "Copy and complete the table below\nTurn the paper back for the table"
+    }
+  ]
+}

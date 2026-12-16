@@ -8,6 +8,8 @@ export function pastPaperCourseKey(code: string): string {
   return key;
 }
 type QuestionBase = {
+  id?: string;
+  reviewNote?: string;
   option_explanations?: Record<string, string>;
   note_references?: import("./practice-correction").CourseNoteReference[];
   prompt: string;
@@ -23,6 +25,11 @@ export type PaperQuestion = QuestionBase & (
   | { type: "fill_in_gap"; acceptedAnswers?: string[]; verified?: boolean }
 );
 export type PastPaper = {
+  revision?: number;
+  semester?: string;
+  yearUnknownConfirmed?: boolean;
+  classificationConfirmed?: boolean;
+  reviewIssues?: string[];
   id: string; courseCode: string; courseLabel: string; kind: "past" | "practice";
   title: string; year: string; source: string; sourceReference: string;
   answerKeyAvailable: boolean; durationMinutes: number | null; questions: PaperQuestion[];

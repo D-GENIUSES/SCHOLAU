@@ -32,6 +32,16 @@ export function useScholauApi(): ScholauApi {
   return api;
 }
 
+export function usePastPapers(offeringId: string) {
+  const api = useScholauApi();
+  return useQuery({ queryKey: ["past-papers", offeringId], queryFn: () => api.listPastPapers(offeringId), enabled: !!offeringId, staleTime: 30_000 });
+}
+
+export function usePastPaper(offeringId: string, paperId: string) {
+  const api = useScholauApi();
+  return useQuery({ queryKey: ["past-paper", offeringId, paperId], queryFn: () => api.openPastPaper(offeringId, paperId), enabled: !!offeringId && !!paperId, staleTime: Infinity, gcTime: 0, refetchOnWindowFocus: false, refetchOnReconnect: false });
+}
+
 export function usePuzzleLibrary(userId: string) {
   const api = useScholauApi();
   return useQuery({ queryKey: qk.puzzles(userId), queryFn: api.getPuzzleLibrary, enabled: !!userId, staleTime: 60_000, retry: shouldRetry });

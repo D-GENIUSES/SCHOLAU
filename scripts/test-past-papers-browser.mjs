@@ -14,26 +14,45 @@ await mkdir(dir, { recursive: true });
 const profile = {id:"86000000-0000-4000-8000-000000000001"};
 const data = {
   get_my_profile_v1: profile,
-  record_past_paper_activity_v1: { streak: { current: 1, longest: 1 } },
+  resolve_practice_notes_v1: {notes:[]},
+  record_past_paper_activity_v2: { streak: { current: 1, longest: 1 } },
   get_home_summary_v1: { streak: { current: 1, longest: 1 } },
   get_course_overview_v1: {offering_id:"course-1",course:{code:"CSC 309"}},
 };
 await writeFile(resolve(dir, "loader.cjs"), `const ts=require(${JSON.stringify(web.resolve("typescript"))});module.exports=source=>ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2022}}).outputText;`);
 await writeFile(resolve(dir, "link.tsx"), `export default function Link({href,children,...props}){return <a href={href} {...props}>{children}</a>}`);
-await writeFile(resolve(dir, "navigation.ts"), `export function useParams(){return {offeringId:"course-1",paperId:new URLSearchParams(location.search).get("paperId")||"computing-20261130-csc-309-midsemester-2025"}};export function useRouter(){return {push:path=>{window.lastRoute=path},refresh:()=>{},replace:()=>{}}}`);
+await writeFile(resolve(dir, "navigation.ts"), `import {useSyncExternalStore} from "react"; export function useSearchParams(){const value=useSyncExternalStore(cb=>{window.addEventListener('popstate',cb);return()=>window.removeEventListener('popstate',cb)},()=>location.search);return new URLSearchParams(value)};export function usePathname(){return location.pathname};export function useParams(){return {offeringId:"course-1",paperId:new URLSearchParams(location.search).get("paperId")||"computing-20261130-csc-309-midsemester-2025"}};export function useRouter(){return {push:path=>{window.lastRoute=path;history.pushState({},'',path);window.dispatchEvent(new PopStateEvent('popstate'))},refresh:()=>{},replace:()=>{}}}`);
 await writeFile(resolve(dir, "image.tsx"), `export default function Image({unoptimized,priority,fill,...props}){return <img {...props}/>}`);
 await writeFile(resolve(dir, "supabase.ts"), `export const client={auth:{signOut:async()=>({error:null})},rpc:async(name,args)=>{const res=await fetch('/rpc',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,args,empty:location.search.includes('empty')})});return res.json()}};export const getBrowserSupabase=()=>client;`);
-await writeFile(resolve(dir, "entry.tsx"), `import React from'react';import{createRoot}from'react-dom/client';import{QueryClient,QueryClientProvider}from'@tanstack/react-query';import{createScholauApi}from'@scholau/api';import{ScholauApiProvider}from'@scholau/api/react';import PaperPage from'@/app/(student)/study/courses/[offeringId]/past-questions/[paperId]/page';import PapersPage from'@/app/(student)/study/courses/[offeringId]/past-questions/page';import{client}from'./supabase';const api=createScholauApi(client);const qc=new QueryClient({defaultOptions:{queries:{retry:false}}});createRoot(document.getElementById('root')).render(<QueryClientProvider client={qc}><ScholauApiProvider api={api}>{location.pathname==="/papers"?<PapersPage/>:<PaperPage/>}</ScholauApiProvider></QueryClientProvider>);`);
-await writeFile(resolve(dir,"css-loader.cjs"), `module.exports=source=>{const names=Object.fromEntries([...source.matchAll(/\\.([A-Za-z_][\\w-]*)/g)].map(m=>[m[1],m[1]]));return 'const style=document.createElement("style");style.textContent='+JSON.stringify(source)+';document.head.append(style);export default '+JSON.stringify(names)+';';}`);
+await writeFile(resolve(dir, "entry.tsx"), `import React from'react';import{createRoot}from'react-dom/client';import{QueryClient,QueryClientProvider}from'@tanstack/react-query';import{createScholauApi}from'@scholau/api';import{ScholauApiProvider}from'@scholau/api/react';import{PastQuestionBank}from'@/components/admin/past-question-bank';import PaperPage from'@/app/(student)/study/courses/[offeringId]/past-questions/[paperId]/page';import PapersPage from'@/app/(student)/study/courses/[offeringId]/past-questions/page';import{client}from'./supabase';const api=createScholauApi(client);const qc=new QueryClient({defaultOptions:{queries:{retry:false}}});createRoot(document.getElementById('root')).render(<QueryClientProvider client={qc}><ScholauApiProvider api={api}>{location.pathname==="/admin/past-questions"?<PastQuestionBank/>:location.pathname==="/papers"?<PapersPage/>:<PaperPage/>}</ScholauApiProvider></QueryClientProvider>);`);
+await writeFile(resolve(dir,"css-loader.cjs"), `module.exports=function(source){const prefix=require('node:crypto').createHash('sha1').update(this.resourcePath).digest('hex').slice(0,8);const names=Object.fromEntries([...source.matchAll(/\\.([A-Za-z_][\\w-]*)/g)].map(m=>[m[1],'c'+prefix+'_'+m[1]]));const scoped=source.replace(/\\.([A-Za-z_][\\w-]*)/g,(_,name)=>'.'+names[name]);return 'const style=document.createElement("style");style.textContent='+JSON.stringify(scoped)+';document.head.append(style);export default '+JSON.stringify(names)+';';}`);
 await new Promise((done, reject) => webpack({ mode: "development", devtool: false, entry: resolve(dir, "entry.tsx"), output: { path: dir, filename: "bundle.js", publicPath: "/" }, resolve: { extensions: [".tsx", ".ts", ".js", ".mjs"], modules: [resolve("apps/web/node_modules"), "node_modules"], alias: { "next/link": resolve(dir, "link.tsx"), "next/navigation": resolve(dir, "navigation.ts"), "next/image": resolve(dir, "image.tsx"), "@/lib/supabase/browser": resolve(dir, "supabase.ts"), "@": resolve("apps/web") } }, module: { rules: [{test:/\.css$/,use:[resolve(dir,"css-loader.cjs")]},{ test: /\.tsx?$/, use: [resolve(dir, "loader.cjs")] }] } }, (error, stats) => error ? reject(error) : stats.hasErrors() ? reject(Error(stats.toString({ all: false, errors: true }))) : done()));
 const css = readdirSync("apps/web/.next/static", { recursive: true }).filter(n => n.endsWith(".css")).map(n => readFileSync(resolve("apps/web/.next/static", n), "utf8")).join("\n");
 const calls = [], errors = [];
+const paperFixtures = JSON.parse(readFileSync("apps/web/data/past-papers.json", "utf8"));
+const courseKey = value => { const key = value.toLowerCase().replace(/[^a-z0-9]/g, ""); return key === "gst201" ? "auegst201" : key === "aueges100" ? "auegst100" : key; };
+const bankPaper={...structuredClone(paperFixtures[0]),classificationConfirmed:true,questions:paperFixtures[0].questions.map((q,i)=>({...q,id:`q${i}`}))};
+const bank={universities:[{id:'u',name:'Adeleke University'}],faculties:[{id:'f',university_id:'u',name:'Science'}],departments:[{id:'d',university_id:'u',faculty_id:'f',name:'Physics'}],courses:[{id:'c',code:bankPaper.courseCode,title:'General Physics'}],offerings:[{course_id:'c',department_id:'d',university_id:'u',level_id:'l',semester_id:'s'}],levels:[{id:'l',label:'100'}],semesters:[{id:'s',name:'First semester'}],imports:[],papers:[{id:bankPaper.id,university_id:'u',course_id:'c',department_ids:[],revision:1,published_revision:1,deleted_at:null,updated_at:new Date().toISOString(),import_id:null,draft:bankPaper}]};
 const server = http.createServer(async (req, res) => {
   try {
     if (req.url === "/rpc") {
       let body = ""; for await (const chunk of req) body += chunk;
-      const { name } = JSON.parse(body); calls.push(name);
+      const { name, args } = JSON.parse(body); calls.push(name);
       let result = structuredClone(data[name]); if(name==="get_course_overview_v1") result.course.code=new URL(req.headers.referer).searchParams.get("course")||"CSC 309";
+      if(name === "list_past_papers_v1") result = paperFixtures.filter(p => courseKey(p.courseCode) === courseKey(new URL(req.headers.referer).searchParams.get("course") || "CSC 309")).map(({questions,...p}) => ({...p, questionCount:questions.length}));
+      if(name === "open_past_paper_v1") result = {...paperFixtures.find(p => p.id === args.p_paper_id), revision:1};
+      if(name === 'admin_past_paper_bank_v1') result=bank;
+      if(name === 'admin_past_paper_history_v1') result=[];
+      if(name === 'admin_mutate_past_paper_v1') {
+        let row=bank.papers.find(p=>p.id===args.p_id);
+        if(!row) {row={id:args.p_id,university_id:args.p_university_id,revision:0,published_revision:null,deleted_at:null,import_id:null};bank.papers.push(row);}
+        assert.equal(row.revision,args.p_revision);
+        row.revision++;row.course_id=args.p_course_id;row.department_ids=args.p_department_ids;row.draft=args.p_document;row.updated_at=new Date().toISOString();
+        if(args.p_action==='publish')row.published_revision=row.revision;
+        if(args.p_action==='delete'){row.deleted_at=new Date().toISOString();row.published_revision=null;}
+        if(args.p_action==='restore'){row.deleted_at=null;row.published_revision=null;}
+        result=row;
+      }
       if (!result) throw Error(`Unexpected RPC: ${name}`);
       res.setHeader("Content-Type", "application/json"); res.end(JSON.stringify({ data: result, error: null, status: 200 })); return;
     }
@@ -75,7 +94,7 @@ try {
   await page.getByRole('button',{name:'End exam',exact:true}).click();
   await page.getByText(/no automatically graded questions/).waitFor();checks++;
   await page.getByRole('button',{name:'Review answers',exact:true}).click();
-  await page.getByRole('heading',{name:'Source-provided solution / marking guide',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'Solution / marking guide',exact:true}).waitFor();
   await page.setViewportSize({width:390,height:844});
   eq(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.screenshot({path:resolve(dir,'written-mobile.png'),fullPage:true});
@@ -95,7 +114,7 @@ try {
   await page.getByRole('button',{name:'End exam',exact:true}).click();
   await page.getByText('0 / 3',{exact:true}).waitFor();checks++;
   await page.getByRole('button',{name:'Review answers',exact:true}).click();
-  await page.getByRole('heading',{name:'Study explanation (authored)',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'Study explanation',exact:true}).waitFor();
   await page.setViewportSize({width:1440,height:900});
   await page.screenshot({path:resolve(dir,'mcq-desktop.png'),fullPage:true});
   // Recovered/corrected written questions remain editorial self-assessment.
@@ -107,7 +126,7 @@ try {
   await page.getByText('0 / 1',{exact:true}).waitFor();checks++;
   await page.getByRole('button',{name:'Review answers',exact:true}).click();
   await page.getByRole('button',{name:'Question 20, answered',exact:true}).click();
-  await page.getByRole('heading',{name:'Study explanation (authored)',exact:true}).waitFor();
+  await page.getByRole('heading',{name:'Study explanation',exact:true}).waitFor();
   await page.getByText(/A binary tree is a tree in which each node has at most two children/).waitFor();checks++;
   // Existing papers remain compatible without a type discriminator.
   const old=JSON.parse(readFileSync('apps/web/data/past-papers.json','utf8'))[0];
@@ -139,6 +158,35 @@ try {
   await page.clock.fastForward(30*60*1000);
   await page.getByText(/Time is up/).waitFor();
   eq(await page.getByLabel('Your answer',{exact:true}).isDisabled(),true);
+  const adminPage=await browser.newPage({viewport:{width:1440,height:1000}});
+  adminPage.on('pageerror',e=>errors.push(e.message));adminPage.on('dialog',d=>d.accept());
+  await adminPage.goto(url+'/admin/past-questions');
+  await adminPage.getByRole('heading',{name:'Past Questions Bank'}).waitFor();
+  await adminPage.getByRole('button',{name:/Science/}).click();
+  await adminPage.getByRole('button',{name:/Physics.*exams/}).click();
+  await adminPage.getByRole('button',{name:/PHY 102.*General Physics/}).click();
+  await adminPage.getByRole('button',{name:/2016\/2017.*exams/}).click();
+  await adminPage.getByRole('button',{name:/Open exam/}).click();
+  await adminPage.getByLabel('Title',{exact:true}).fill('Reviewed Physics exam');
+  await adminPage.getByRole('button',{name:'Save draft',exact:true}).click();
+  await adminPage.getByText('Draft saved.',{exact:true}).waitFor();
+  eq(bank.papers[0].published_revision,1);
+  await adminPage.getByRole('button',{name:'Publish reviewed exam',exact:true}).click();
+  await adminPage.getByText('Exam published. Students can now open this version.',{exact:true}).waitFor();
+  eq(bank.papers[0].published_revision,3);
+  await adminPage.screenshot({path:resolve(dir,'bank-editor-desktop.png'),fullPage:true});
+  await adminPage.setViewportSize({width:390,height:844});
+  await adminPage.screenshot({path:resolve(dir,'bank-editor-mobile.png'),fullPage:true});
+  eq(await adminPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  await adminPage.getByRole('button',{name:'Move to trash',exact:true}).click();
+  await adminPage.getByRole('button',{name:'Restore as draft',exact:true}).waitFor();
+  await adminPage.getByRole('button',{name:'Restore as draft',exact:true}).click();
+  await adminPage.getByText('Exam restored as a draft.',{exact:true}).waitFor();
+  eq(bank.papers[0].published_revision,null);
+  await adminPage.getByRole('button',{name:'Back to bank',exact:false}).click();
+  await adminPage.getByRole('button',{name:/Open exam/}).waitFor();
+  await adminPage.screenshot({path:resolve(dir,'bank-mobile.png'),fullPage:true});
+  await adminPage.close();
   eq(errors,[]);
-  console.log(`Past-paper browser: ${checks} checks passed for three formats, scoring, review, timer, legacy papers and responsive layout.`);
+  console.log(`Past-paper browser: ${checks} checks passed for student practice, admin hierarchy, draft/publication, trash/restoration and responsive layout.`);
 } finally {await browser.close();await new Promise(done=>server.close(done));}

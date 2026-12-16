@@ -9,7 +9,7 @@ import { useCourseOverview, useEnrollCourse } from "@scholau/api/react";
 import { COPY } from "@scholau/core";
 import { Button } from "@/components/ui/button";
 import { EmptyState, ErrorState, InlineError, LoadingState } from "@/components/ui/states";
-import pastPapers from "@/data/past-papers.json";
+import { usePastPapers } from "@scholau/api/react";
 
 function BackToStudy() {
   return (
@@ -102,9 +102,8 @@ export default function CourseOverviewPage() {
 
 function Overview({ data }: { data: CourseOverview }) {
   const lessonCount = data.modules.reduce((total, module) => total + module.lessons.length, 0);
-  const pastQuestionCount = pastPapers
-    .filter(paper => paper.courseCode.toLowerCase() === data.course.code.toLowerCase())
-    .reduce((total, paper) => total + paper.questions.length, 0);
+  const pastPapers = usePastPapers(data.offering_id);
+  const pastQuestionCount = pastPapers.data?.reduce((total, paper) => total + paper.questionCount, 0) ?? null;
   const cards = [
     { label: "Course Outline", count: lessonCount, icon: FileText, href: `/study/courses/${data.offering_id}/outline`, tone: "violet" },
     { label: "Course Material", count: null, icon: BookOpen, href: `/study/courses/${data.offering_id}/materials`, tone: "teal" },

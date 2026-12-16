@@ -1,6 +1,7 @@
 export * from "./domain";
 export * from "./practice-correction";
 export * from "./past-papers";
+export * from "./past-paper-bank";
 export * from "./xp";
 export * from "./play";
 export * from "./errors";

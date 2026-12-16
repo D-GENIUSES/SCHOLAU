@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { PracticeCorrection } from "@/components/attempt/practice-correction";
 import { indexedCorrectionOptions } from "@scholau/core";
-import Image from "next/image";
 import { useParams } from "next/navigation";
 import { ArrowLeft, Check, Circle, CircleCheck, Flag, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -11,26 +10,27 @@ import type { KeyboardEvent, MouseEvent } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { newRequestKey } from "@scholau/api";
 import { celebrateActivity } from "@/lib/celebrate-activity";
-import { useCourseOverview, useScholauApi, useProfile } from "@scholau/api/react";
-import paperData from "@/data/past-papers.json";
+import { useCourseOverview, useScholauApi, useProfile, usePastPaper } from "@scholau/api/react";
+
 import { pastPaperCourseKey, isPaperAnswerPresent, isPaperQuestionScorable, isPaperAnswerCorrect, type PastPaper, type PaperAnswer } from "@scholau/core";
 import styles from "./exam.module.css";
 
-const papers = paperData as PastPaper[];
+
 
 type Paper = PastPaper;
 
 export default function PastPaperExamPage() {
   const { offeringId, paperId } = useParams<{ offeringId: string; paperId: string }>();
   const overview = useCourseOverview(offeringId);
-  const paper = papers.find(item => item.id === paperId) as Paper | undefined;
+  const loaded = usePastPaper(overview.data?.offering_id ?? "", paperId);
+  const paper = loaded.data as Paper | undefined;
   const matchesCourse = paper && pastPaperCourseKey(overview.data?.course.code ?? "") === pastPaperCourseKey(paper.courseCode);
   return <main className={styles.page}>
     <header className={styles.header}>
       <Link href={`/study/courses/${offeringId}/past-questions`} aria-label="Back to past questions" className={styles.back}><ArrowLeft size={20} /></Link>
       <div><h1>{matchesCourse ? paper.title : "Past paper"}</h1><p>{matchesCourse ? `${paper.courseCode} · ${paper.kind === "past" ? "Past examination" : "Practice exam"}` : ""}</p></div>
     </header>
-    {!paper || (overview.data && !matchesCourse) ? <div className={styles.state}>This past paper is unavailable for this course.</div>
+    {loaded.isPending && !overview.isError ? <div className={styles.state}>Loading paper…</div> : loaded.isError ? <div className={styles.state}>This paper could not be opened. <button onClick={() => void loaded.refetch()}>Try again</button></div> : !paper || (overview.data && !matchesCourse) ? <div className={styles.state}>This past paper is unavailable for this course.</div>
       : overview.isError ? <div className={styles.state}>Your course could not be verified. Return to Study and open this paper from the course page.</div>
         : !overview.data ? <div className={styles.state}>Loading paper…</div>
         : <Exam key={`${offeringId}:${paper.id}`} paper={paper} offeringId={offeringId} />}
@@ -67,12 +67,12 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
     if (!answered || savingActivity.current || streakSync === "saved") return;
     savingActivity.current = true;
     try {
-      await api.recordPastPaperActivity({ completionId, offeringId, paperId: paper.id, answered });
+      await api.recordPastPaperActivity({ completionId, offeringId, paperId: paper.id, revision: paper.revision, answered });
       await celebrateActivity(api, qc, `past-paper:${completionId}`, owner);
       setStreakSync("saved");
     } catch { setStreakSync("failed"); }
     finally { savingActivity.current = false; }
-  }, [answered, api, completionId, offeringId, paper.id, owner, qc, streakSync]);
+  }, [answered, api, completionId, offeringId, paper.id, owner, qc, streakSync, paper.revision]);
   useEffect(() => {
     if (!ended || !answered || streakSync !== "pending") return;
     const timer = setTimeout(() => void syncActivity(), 0);
@@ -104,6 +104,7 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
   </section>;
   if (!question) return <div className={styles.state}>This paper has no readable questions.</div>;
   return <>
+    {paper.notes ? <p className={styles.state}>{paper.notes}</p> : null}
     <div className={styles.examBar}>
       <span className={styles.time}><Circle size={13} /> {remaining == null ? `Practice · ${formatTime(elapsed)}` : `Time left · ${formatTime(remaining)}`}</span>
       <button type="button" className={styles.endButton} onClick={() => setConfirmEnd(true)}>End Exam</button>
@@ -113,11 +114,6 @@ function Exam({ paper, offeringId }: { paper: Paper; offeringId: string }) {
     <section className={styles.questionCard} aria-labelledby="question-prompt">
       <p className={styles.questionNumber}>{unit.toUpperCase()} {String(index + 1).padStart(2, "0")}</p>
       <h2 id="question-prompt">{question.prompt}</h2>
-      {question.sourceImage ? paper.responseUnit === "part" ? <figure className={styles.sourceFigure}>
-        <a href={question.sourceImage.src} target="_blank" rel="noopener noreferrer" aria-label="Open original question page at full size">
-          <Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} />
-        </a><figcaption>Original questions · Select the page to zoom. Number your answers as printed.</figcaption>
-      </figure> : <details className={styles.originalPage}><summary>View original question page</summary><a href={question.sourceImage.src} target="_blank" rel="noopener noreferrer"><Image src={question.sourceImage.src} alt={question.sourceImage.alt} width={question.sourceImage.width} height={question.sourceImage.height} unoptimized className={styles.sourceImage} /></a></details> : null}
       {question.marks ? <p>{question.marks} marks · {question.type === "written" ? "Self-assessment" : ""}</p> : null}
       {question.type === "written" || question.type === "fill_in_gap" ? <div className={styles.writtenAnswer}>
         <label htmlFor="paper-response">{question.type === "written" ? (paper.responseUnit === "part" ? "Your answers for this part" : "Your answer") : "Complete the blank"}</label>

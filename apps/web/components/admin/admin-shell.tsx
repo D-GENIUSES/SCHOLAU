@@ -58,6 +58,7 @@ export const adminNavGroups: readonly {
     label: "Content",
     items: [
       { href: "/admin/courses", label: "Courses", icon: BookOpen },
+      { href: "/admin/past-questions", label: "Past Questions Bank", icon: ScrollText },
       { href: "/admin/review", label: "Review queue", icon: ClipboardCheck },
       { href: "/admin/import", label: "Imports", icon: FileUp },
       {

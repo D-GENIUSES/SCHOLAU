@@ -1,0 +1,505 @@
+{
+  "paperId": "intake-20261203-cos101-2017-2018",
+  "sourceHash": "92476f32bff85169dbda9bcd994db0b18dd6b8b70423997fc5de739e3154e7c1",
+  "reviewed": true,
+  "reviewMethod": "Direct visual transcription of the three source images; uncertain items withheld.",
+  "instructions": "Answer all questions.",
+  "questions": [
+    {
+      "number": "1",
+      "type": "mcq",
+      "prompt": "Computer performs its functions under the control of a _______.",
+      "options": [
+        "Keyboard",
+        "Mouse",
+        "Program",
+        "None of the above"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2",
+      "type": "mcq",
+      "prompt": "Which of the following is not computer hardware?",
+      "options": [
+        "Operating System",
+        "Interpreter",
+        "Assembler",
+        "All of the above"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "3",
+      "type": "mcq",
+      "prompt": "CD ROM stands for _______.",
+      "options": [
+        "Computer Disk Read Only Memory",
+        "Compact Disk Read Over Memory",
+        "Compact Disk Read Only Memory",
+        "Computer Disk Read Over Memory"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "4",
+      "type": "mcq",
+      "prompt": "The following are examples of secondary storage except _______.",
+      "options": [
+        "Flash drive",
+        "CD ROM",
+        "Hard Disk",
+        "ROM"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "5",
+      "type": "mcq",
+      "prompt": "A computer that combines the features of both analog and digital computers is called _______.",
+      "options": [
+        "Analog-digital",
+        "Digital-analog",
+        "Hybrid",
+        "Combined"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "6",
+      "type": "mcq",
+      "prompt": "A computer that is designed to perform a specific task is a _______ computer.",
+      "options": [
+        "General purpose",
+        "Single purpose",
+        "Special purpose",
+        "Simple"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "7",
+      "type": "mcq",
+      "prompt": "Which of the following operating systems is used on mobile phones?",
+      "options": [
+        "Windows Vista",
+        "Android",
+        "Windows 95",
+        "All of the above"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "8",
+      "type": "mcq",
+      "prompt": "Microsoft Word is a _______ type of application package.",
+      "options": [
+        "Spreadsheet",
+        "Word processing",
+        "Document processing",
+        "File processing"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "9",
+      "type": "mcq",
+      "prompt": "RAM stands for _______.",
+      "options": [
+        "Random Access Memory",
+        "Rigid Access Memory",
+        "Rapid Access Memory",
+        "Revolving Access Memory"
+      ],
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "10",
+      "type": "mcq",
+      "prompt": "Which of the following is not a browser?",
+      "options": [
+        "Mozilla Firefox",
+        "Internet Explorer",
+        "Google Chrome",
+        "Google App"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "11",
+      "type": "mcq",
+      "prompt": "Mouse can be used for all of the following except _______.",
+      "options": [
+        "Clicking",
+        "Pointing",
+        "Right-clicking",
+        "None"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "12",
+      "type": "mcq",
+      "prompt": "The _______ tells the computer how to use its components.",
+      "options": [
+        "Utility",
+        "Network",
+        "Operating system",
+        "Motherboard"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "13",
+      "type": "mcq",
+      "prompt": "An output device that produces a hard copy of an output is _______.",
+      "options": [
+        "A printer",
+        "A monitor",
+        "A disk drive",
+        "Smart phone"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "14",
+      "type": "mcq",
+      "prompt": "_______ is the part of the main memory that holds information temporarily.",
+      "options": [
+        "RAM",
+        "EPROM",
+        "ROM",
+        "Cache"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "15",
+      "type": "mcq",
+      "prompt": "The following are examples of application software except _______.",
+      "options": [
+        "Payroll",
+        "MS Word",
+        "Window 7",
+        "MS Excel"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "16",
+      "type": "mcq",
+      "prompt": "Pick the odd one out of the following operations.",
+      "options": [
+        "Hibernate",
+        "Log off",
+        "Shutdown",
+        "Boot"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "17",
+      "type": "mcq",
+      "prompt": "_______ is the software that directs the operation of the hardware components and helps to manage the resources of the computer.",
+      "options": [
+        "Operating system",
+        "Interpreter",
+        "Loader",
+        "Utility"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "18",
+      "type": "mcq",
+      "prompt": "Which of the following is not a computer language?",
+      "options": [
+        "High level language",
+        "Low level language",
+        "Machine language",
+        "None"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "19",
+      "type": "mcq",
+      "prompt": "_______ enables quick and easy access to programs on desktop.",
+      "options": [
+        "Shortcut",
+        "Program",
+        "Windows",
+        "Keyboard"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "20",
+      "type": "mcq",
+      "prompt": "_______ is processed by the computer to produce information.",
+      "options": [
+        "Software",
+        "Data",
+        "Program",
+        "Raw material"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "21",
+      "type": "mcq",
+      "prompt": "Which of the following supports one user at a time?",
+      "options": [
+        "Mainframe computer",
+        "Micro computer",
+        "Mini computer",
+        "None"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "22",
+      "type": "mcq",
+      "prompt": "The following can be shared by computers in a network except _______.",
+      "options": [
+        "Files",
+        "Data",
+        "Mouse",
+        "Printer"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "23",
+      "type": "mcq",
+      "prompt": "A network of computers located within Adeleke University is an example of _______.",
+      "options": [
+        "WAN",
+        "LAN",
+        "PAN",
+        "MAN"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "24",
+      "type": "mcq",
+      "prompt": "The Control Unit is a computer hardware component.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "25",
+      "type": "mcq",
+      "prompt": "A laptop is an example of a mainframe computer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "27",
+      "type": "mcq",
+      "prompt": "An electronic device which accepts raw data and processes it to produce information is called a _______.",
+      "options": [
+        "Computer",
+        "Printer",
+        "Scanner",
+        "Hard drive"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "28",
+      "type": "mcq",
+      "prompt": "The part of the computer memory whose contents are lost in the event that the power supply to the computer gets disconnected is _______.",
+      "options": [
+        "RAM",
+        "PROM",
+        "ROM",
+        "EPROM"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "30",
+      "type": "mcq",
+      "prompt": "A sequence of instructions required to be followed by the computer to perform a task is _______.",
+      "options": [
+        "Program",
+        "Process",
+        "Procedure",
+        "Result"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "31",
+      "type": "mcq",
+      "prompt": "Interconnection of computers across different countries is an example of _______.",
+      "options": [
+        "WAN",
+        "MAN",
+        "LAN",
+        "None"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "32",
+      "type": "mcq",
+      "prompt": "_______ is the brain of the computer.",
+      "options": [
+        "ALU",
+        "Control Unit",
+        "ROM",
+        "CPU"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "33",
+      "type": "mcq",
+      "prompt": "_______ is not an example of an Operating System.",
+      "options": [
+        "Unix",
+        "Window 2000 XP",
+        "MS Word",
+        "Netware"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "34",
+      "type": "mcq",
+      "prompt": "The shortcut to cut a text is _______.",
+      "options": [
+        "CTRL + X",
+        "CTRL + Z",
+        "CTRL + O",
+        "CTRL + I"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "35",
+      "type": "mcq",
+      "prompt": "Payroll is a User Application Software.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "36",
+      "type": "mcq",
+      "prompt": "Computers are not as intelligent as human beings.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "37",
+      "type": "mcq",
+      "prompt": "High level languages are not machine-dependent.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "38",
+      "type": "mcq",
+      "prompt": "CTRL + V is used _______.",
+      "options": [
+        "To insert vertical line",
+        "To paste",
+        "To view a document",
+        "To print"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "40",
+      "type": "mcq",
+      "prompt": "ALU stands for American Logic Unit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "imageIndex": 2,
+      "needsFigure": false
+    },
+    {
+      "number": "41",
+      "type": "fill_in_gap",
+      "prompt": "Machine language is made up of _______.",
+      "imageIndex": 2,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": [
+    {
+      "number": "26",
+      "imageIndex": 2,
+      "reason": "The question and options at the top of the page are too blurred to verify.",
+      "partialText": ""
+    },
+    {
+      "number": "29",
+      "imageIndex": 2,
+      "reason": "Some printed expansions of ALU in the answer choices are too blurred to distinguish reliably.",
+      "partialText": "_______ is responsible for performing arithmetic and logical operations in the computer."
+    },
+    {
+      "number": "39",
+      "imageIndex": 2,
+      "reason": "Option B is cut off at the right edge of the photograph.",
+      "partialText": "My Document is _______."
+    }
+  ]
+}

@@ -12,3 +12,4 @@ export * from "./flashcards";
 export * from "./gemini-outline";
 export * from "./gemini-quiz-extract";
 export * from "./gemini-quiz-from-topics";
+export * from "./past-paper-extract";
