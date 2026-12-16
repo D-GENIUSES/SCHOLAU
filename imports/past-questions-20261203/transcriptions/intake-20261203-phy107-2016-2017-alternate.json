@@ -1,0 +1,93 @@
+{
+  "paperId": "adeleke-phy111-2016-2017-1st-semester",
+  "sourceHash": "f8c2efbefc114d019162ad9edf6967c53bf450db15fd230f975f09bda9e7fb60",
+  "reviewed": true,
+  "instructions": "Answer all questions",
+  "questions": [
+    {
+      "number": "1(a)",
+      "type": "written",
+      "prompt": "State the appropriate instruments used to measure the following quantities in the laboratory\ni. Diameter of a solid ball\nii. Internal diameter of a cylinder\niii. Thickness of a wire\niv. Weight of a solid Newton\nv. Height of a rectangular block / prism",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(b)i",
+      "type": "written",
+      "prompt": "State the Archimedes principle",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(b)ii",
+      "type": "written",
+      "prompt": "An object has a mass of 25g in air, its apparent mass is 15g when immerse in water and 13g when totally immerse in another liquid. Calculate the relative density of the object and that of liquid.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(c)i",
+      "type": "written",
+      "prompt": "Define elasticity of a wire",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(c)ii",
+      "type": "written",
+      "prompt": "Determine the length of a pendulum 'L' with a period 'T' of 1.50 seconds if the acceleration due to gravity 'g' and '\\(\\pi\\)' are 9.8 m/s\\(^2\\) and \\(\\frac{22}{7}\\) respectively.",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(d)i",
+      "type": "written",
+      "prompt": "Write short note on the experiment to verify the hooks law",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "1(d)ii",
+      "type": "written",
+      "prompt": "A body of mass 58g is suspended at the 20cm mark of a uniform meter rule. The meter rule is adjusted on a pivot until it balances horizontally at 40cm mark.\n1. Illustrate this expression diagrammatically\n2. Determine the mass of meter rule",
+      "imageIndex": 0,
+      "needsFigure": false
+    },
+    {
+      "number": "2(a)",
+      "type": "written",
+      "prompt": "In an experiment to demonstrate simple pendulum using sets of apparatus, the following readings were obtained. Where L is the length of thread used and t is the time taking to complete 20 (i.e. n) oscillations and T is the period of oscillation.\n\n| L (cm) | \\(t_1\\) (s) | \\(t_2\\) (s) | \\(t_3\\) (s) | \\(t_{\\text{mean}}\\)(s) | \\(T = \\frac{t}{n}\\)(s) | \\(T^2\\) (\\(s^2\\)) | \\(L^{-1}\\) (\\(s^{-1}\\)) |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 100.00 | 41.50 | 41.00 | 40.50 | | | | |\n| 80.00 | 36.40 | 36.20 | 36.30 | | | | |\n| 60.00 | 31.80 | 31.00 | 31.80 | | | | |\n| 40.00 | 26.50 | 26.00 | 26.20 | | | | |\n| 20.00 | 20.00 | 20.00 | 20.00 | | | | |\n\ni. Copy and complete the table above\nii. Plot the graph of \\(T^2 / s^2\\) in vertical against \\(L / cm\\) in horizontal axis\niii. Determine the slope(s) of the graph\niv. Evaluate \\(S = \\frac{4\\pi^2}{g}\\), where s is the slope obtained from graph\nv. If you were to carry out the experiment yourself, give two (2) reasonable precautions you would have taken to ensure accurate results.",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "2(b)i",
+      "type": "written",
+      "prompt": "Define centre of Gravity of a body",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "2(b)ii",
+      "type": "written",
+      "prompt": "Distinguish between frequency and Period of an oscillation.",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "2(b)iii",
+      "type": "written",
+      "prompt": "Sketch a diagram of a simple pendulum performing simple harmonic motion and indicate the position of maximum potential energy and kinetic energy",
+      "imageIndex": 1,
+      "needsFigure": false
+    },
+    {
+      "number": "2(b)iv",
+      "type": "written",
+      "prompt": "State law of solid friction",
+      "imageIndex": 1,
+      "needsFigure": false
+    }
+  ],
+  "unreadable": []
+}
